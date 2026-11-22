@@ -1,0 +1,31 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>OpenGOAL brings the Jak and Daxter games to modern computers using data from the original PlayStation 2 games.</text>
+			<text lang="es">OpenGOAL lleva los juegos de Jak and Daxter a ordenadores actuales usando datos de los juegos originales de PlayStation 2.</text>
+			<text lang="ca">OpenGOAL porta els jocs de Jak and Daxter a ordinadors actuals amb les dades dels jocs originals de PlayStation 2.</text>
+			<text lang="eu">OpenGOALek Jak and Daxter jokoak egungo ordenagailuetara ekartzen ditu, PlayStation 2ko jatorrizko jokoetako datuak erabiliz.</text>
+			<text lang="fr">OpenGOAL apporte les jeux Jak et Daxter aux ordinateurs modernes en utilisant des données des jeux originaux de PlayStation 2.</text>
+			<text lang="pt">O OpenGOAL traz os jogos Jak e Daxter para computadores modernos usando dados dos jogos originais da PlayStation 2.</text>
+			<text lang="it">OpenGOAL porta i giochi Jak e Daxter ai computer moderni utilizzando i dati dei giochi originali PlayStation 2.</text>
+			<text lang="ja">OpenGOALは,オリジナルのPlayStation 2ゲームからのデータを活用して,ジャックとダクスターのゲームを現代コンピュータに持ち込みます.</text>
+			<text lang="de">OpenGOAL bringt die Jak- und Daxter-Spiele mit Daten aus den ursprünglichen PlayStation 2-Spielen auf moderne Computer.</text>
+			<text lang="ar">أوبنغول يوصل ألعاب جاك وداكستر إلى أجهزة الكمبيوتر الحديثة باستخدام بيانات من ألعاب PlayStation 2 الأصلية.</text>
+			<text lang="he">OpenGOAL מביא את המשחקים Jak ו Daxter למחשבים מודרניים באמצעות נתונים משחקי PlayStation 2 המקוריים.</text>
+			<text lang="ru">OpenGOAL приводит игры Jak и Daxter на современные компьютеры с использованием данных из оригинальных игр PlayStation 2.</text>
+			<text lang="pl">OpenGOAL dostarcza gry Jak i Daxter na nowoczesne komputery, wykorzystując dane z oryginalnych gier PlayStation 2.</text>
+			<text lang="zh">开放GOAL将Jak和Daxter游戏带到现代计算机上,使用原始PlayStation2游戏的数据.</text>
+			<text lang="gl">OpenGOAL leva os xogos de Jak and Daxter a ordenadores actuais cos datos dos xogos orixinais de PlayStation 2.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text>OpenGOAL</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>79A800</color>
+			<colorEnd>F4CC13</colorEnd>
+		</image>
+	</view>
+</theme>

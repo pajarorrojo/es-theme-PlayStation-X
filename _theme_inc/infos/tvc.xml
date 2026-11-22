@@ -1,0 +1,65 @@
+<!-- Photograph by Christo. The computer was cropped and masked, and its lettering was extracted and rearranged.
+https://commons.wikimedia.org/wiki/File:Videoton_TVC.jpg
+Image adaptations: https://creativecommons.org/licenses/by-sa/4.0/
+History and specifications: https://itf.njszt.hu/en/termek_hardware/vt-tvc-teve-szamitogep/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Videoton TVC</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Videoton made the TV Computer, or TVC, in Hungary in the 1980s as part of the country’s school computer programme. This 8-bit computer used a Z80 processor and could connect to a television or monitor.
+
+The family included the 32K, 64K and 64K+ models. The TVC had built-in BASIC and could load and save programs on cassette.</text>
+			<text lang="es">Videoton fabricó el TV Computer, o TVC, en Hungría en los años ochenta como parte del programa nacional de informática escolar. Este ordenador de 8 bits utilizaba un procesador Z80 y podía conectarse a un televisor o a un monitor.
+
+La familia incluía los modelos 32K, 64K y 64K+. El TVC incorporaba BASIC y permitía cargar y guardar programas en casete.</text>
+			<text lang="ca">Videoton va fabricar el TV Computer, o TVC, a Hongria als anys vuitanta com a part del programa nacional d’informàtica escolar. Aquest ordinador de 8 bits utilitzava un processador Z80 i es podia connectar a un televisor o a un monitor.
+
+La família incloïa els models 32K, 64K i 64K+. El TVC incorporava BASIC i permetia carregar i desar programes en casset.</text>
+			<text lang="eu">Videotonek TV Computer edo TVC Hungarian fabrikatu zuen 1980ko hamarkadan, eskola-informatikako programa nazionalaren barruan. 8 biteko ordenagailuak Z80 prozesadorea zuen eta telebista edo monitore batera konekta zitekeen.
+
+Familian 32K, 64K eta 64K+ modeloak zeuden. TVCk BASIC integratua zuen, eta programak kasetetik kargatu eta kasetean gorde zitzakeen.</text>
+			<text lang="gl">Videoton fabricou o TV Computer, ou TVC, en Hungría nos anos oitenta como parte do programa nacional de informática escolar. Este ordenador de 8 bits empregaba un procesador Z80 e podía conectarse a un televisor ou a un monitor.
+
+A familia incluía os modelos 32K, 64K e 64K+. O TVC incorporaba BASIC e permitía cargar e gardar programas en casete.</text>
+			<text lang="fr">Videoton a fabriqué le TV Computer, ou TVC, en Hongrie dans les années 1980 dans le cadre du programme national d’informatique scolaire. Cet ordinateur 8 bits utilisait un processeur Z80 et se branchait sur un téléviseur ou un moniteur.
+
+La gamme comprenait les modèles 32K, 64K et 64K+. Le TVC intégrait le BASIC et permettait de charger et d’enregistrer des programmes sur cassette.</text>
+			<text lang="pt">A Videoton fabricou o TV Computer, ou TVC, na Hungria nos anos 1980, no âmbito do programa nacional de informática escolar. Este computador de 8 bits usava um processador Z80 e podia ligar-se a um televisor ou monitor.
+
+A gama incluía os modelos 32K, 64K e 64K+. O TVC tinha BASIC integrado e permitia carregar e guardar programas em cassete.</text>
+			<text lang="it">Videoton produsse il TV Computer, o TVC, in Ungheria negli anni ottanta nell’ambito del programma nazionale di informatica scolastica. Questo computer a 8 bit utilizzava un processore Z80 e si collegava a un televisore o a un monitor.
+
+La famiglia comprendeva i modelli 32K, 64K e 64K+. Il TVC aveva il BASIC integrato e consentiva di caricare e salvare programmi su cassetta.</text>
+			<text lang="de">Videoton stellte den TV Computer, kurz TVC, in den 1980er-Jahren in Ungarn im Rahmen des staatlichen Schulcomputerprogramms her. Der 8-Bit-Rechner nutzte einen Z80-Prozessor und ließ sich an einen Fernseher oder Monitor anschließen.
+
+Zur Familie gehörten die Modelle 32K, 64K und 64K+. Der TVC hatte integriertes BASIC und konnte Programme von Kassette laden und darauf speichern.</text>
+			<text lang="pl">Videoton produkował TV Computer, czyli TVC, na Węgrzech w latach 80. w ramach krajowego programu komputeryzacji szkół. Ten 8-bitowy komputer miał procesor Z80 i można go było podłączyć do telewizora lub monitora.
+
+Rodzina obejmowała modele 32K, 64K i 64K+. TVC miał wbudowany BASIC oraz pozwalał wczytywać i zapisywać programy na kasetach.</text>
+			<text lang="ru">Videoton выпускала TV Computer, или TVC, в Венгрии в 1980-х годах в рамках национальной программы школьной информатики. Этот 8-битный компьютер использовал процессор Z80 и подключался к телевизору или монитору.
+
+В семейство входили модели 32K, 64K и 64K+. TVC имел встроенный BASIC и мог загружать и сохранять программы на кассетах.</text>
+			<text lang="zh">20 世纪 80 年代，Videoton 在匈牙利为全国学校电脑计划制造了 TV Computer，简称 TVC。这台 8 位电脑搭载 Z80 处理器，可连接电视机或显示器。
+
+该系列包括 32K、64K 和 64K+ 三种型号。TVC 内置 BASIC，可以用盒式磁带加载和保存程序。</text>
+			<text lang="ja">Videotonは1980年代、ハンガリーの学校向けコンピュータ計画の一環としてTV Computer（TVC）を製造しました。Z80を搭載した8ビット機で、テレビやモニターに接続できました。
+
+32K、64K、64K+のモデルがありました。BASICを内蔵し、カセットテープにプログラムを保存したり、読み込んだりできました。</text>
+			<text lang="ar">صنعت Videoton حاسوب TV Computer، المعروف اختصارًا باسم TVC، في المجر في ثمانينيات القرن العشرين ضمن البرنامج الوطني للحوسبة المدرسية. استخدم هذا الحاسوب ذو الثمانية بتات معالج Z80 وكان يتصل بتلفاز أو شاشة.
+
+ضمت السلسلة طرازات 32K و64K و64K+. تضمن TVC لغة BASIC مدمجة وأتاح تحميل البرامج وحفظها على أشرطة الكاسيت.</text>
+			<text lang="he">חברת Videoton ייצרה בהונגריה את TV Computer, או TVC, בשנות ה-80 במסגרת התוכנית הלאומית למחשוב בתי הספר. במחשב 8 הסיביות היה מעבד Z80, ואפשר היה לחבר אותו לטלוויזיה או לצג.
+
+הסדרה כללה את הדגמים 32K, 64K ו-64K+. ב-TVC הייתה שפת BASIC מובנית, והוא אפשר לטעון ולשמור תוכניות בקלטות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>68584F</color>
+			<colorEnd>28282A</colorEnd>
+		</image>
+	</view>
+</theme>

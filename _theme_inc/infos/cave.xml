@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text>CAVE Interactive Co., Ltd. is a Japanese video game company founded in 1994 by former employees of Toaplan following its bankruptcy. They are known primarily for their "bullet hell" shoot 'em ups; from 1995 up to 2013, CAVE was one of the most prolific shoot 'em up developers in the Japanese market. Alongside this, CAVE has produced a variety of other types games for arcades, home consoles, PCs, and smartphones, also dating back to 1995. 
 			
 "CAVE" is an acronym for "Computer Art Visual Entertainment".</text>
-		<text lang="es,gl">CAVE Interactive Co., Ltd. es una empresa japonesa de videojuegos fundada en 1994 por ex empleados de Toaplan tras su quiebra. Son conocidos principalmente por sus juegos de disparos "bullet hell"; desde 1995 hasta 2013, CAVE fue uno de los desarrolladores de juegos de disparos más prolíficos del mercado japonés. Además de esto, CAVE ha producido una variedad de otros tipos de juegos para arcades, consolas domésticas, PC y teléfonos inteligentes, también desde 1995. 
+		<text lang="es">CAVE Interactive Co., Ltd. es una empresa japonesa de videojuegos fundada en 1994 por ex empleados de Toaplan tras su quiebra. Son conocidos principalmente por sus juegos de disparos "bullet hell"; desde 1995 hasta 2013, CAVE fue uno de los desarrolladores de juegos de disparos más prolíficos del mercado japonés. Además de esto, CAVE ha producido una variedad de otros tipos de juegos para arcades, consolas domésticas, PC y teléfonos inteligentes, también desde 1995. 
 			
 "CAVE" es un acrónimo de "Computer Art Visual Entertainment".</text>
+		<text lang="gl">CAVE Interactive Co., Ltd. é unha empresa xaponesa de videoxogos fundada en 1994 por ex-empleados de Toaplan despois da súa bancarrota. Son coñecidos principalmente polos seus xogos de tiro "bullet hell"; desde 1995 ata 2013, CAVE foi un dos desenvolvedores de xogos de tiro máis prolíficos do mercado xaponés. Ademais diso, CAVE produciu unha variedade de outros tipos de xogos para arcades, consolas domésticas, PC e teléfonos intelixentes, tamén dende 1995.
+
+"CAVE" é un acrónimo de "Computer Art Visual Entertainment".</text>
 		<text lang="ca">CAVE Interactive Co., Ltd. és una empresa japonesa de videojocs fundada el 1994 per antics empleats de Toaplan després de la seva fallida. Són coneguts principalment pels seus jocs de tiroteig "bullet hell"; des de 1995 fins al 2013, CAVE va ser un dels desenvolupadors de jocs de tiroteig més prolífics del mercat japonès. A més d'això, CAVE ha produït una varietat d'altres tipus de jocs per a arcades, consoles domèstiques, PC i telèfons intel·ligents, també des de 1995. 
 			
 "CAVE" és un acrònim de "Computer Art Visual Entertainment".</text>
@@ -45,5 +48,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>CAVE</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E60013</color>
+			<colorEnd>009944</colorEnd>
+		</image>
 	</view>
 </theme>

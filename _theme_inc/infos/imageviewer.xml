@@ -8,7 +8,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>This system is used to display your screenshots, captured with the shortcut Hotkey+L.</text>
-			<text lang="es,gl">Aquí encontrarás todas tus capturas de pantalla guardadas con la combinación del mando: Hotkey+L.</text>
+			<text lang="es">Aquí encontrarás todas tus capturas de pantalla guardadas con la combinación del mando: Hotkey+L.</text>
+			<text lang="gl">Aquí atoparás todas as túas capturas de pantalla guardadas coa combinación do mando: Hotkey+L.</text>
 			<text lang="ca">Aquí trobaràs totes les teves captures de pantalla guardades amb la combinació del comandament: Hotkey+L.</text>
 			<text lang="eu">Hemen Hotkey+L kombinezioarekin gorde dituzun zure pantaila-kaptura guztiak aurkituko dituzu.</text>
 			<text lang="fr">Vous trouverez ici toutes vos captures d'écran enregistrées avec la combinaison de touches : Hotkey+L.</text>
@@ -19,10 +20,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">Здесь вы найдете все свои сохраненные снимки экрана с сочетанием горячих клавиш: Hotkey+L.</text>
 			<text lang="zh">这里可以找到所有使用热键组合 Hotkey+L 保存的屏幕截图。</text>
 			<text lang="ja">ここには、ホットキー+Lの組み合わせで保存されたすべてのスクリーンショットが表示されます。</text>
+			<text lang="ar">يُستخدم هذا النظام لعرض لقطات الشاشة التي تم التقاطها باستخدام الاختصار Hotkey+L.</text>
+			<text lang="he">מערכת זו משמשת להצגת צילומי המסך שלך, שצולמו באמצעות קיצור הקיצור Hotkey+L.</text>
 		</text>
 
 		<text name="system_name" extra="true">
-			<text lang="es,gl">Galería de capturas</text>
+			<text lang="es">Galería de capturas</text>
+			<text lang="gl">Galería de capturas</text>
 			<text lang="ca">Galeria de captures</text>
 			<text lang="eu">Kaptura galeria</text>
 			<text lang="fr">Galerie des Screenshots</text>
@@ -31,4 +35,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 	</view>
 
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D50F2A</color>
+			<colorEnd>E66F7F</colorEnd>
+		</image>
+	</view>
 </theme>

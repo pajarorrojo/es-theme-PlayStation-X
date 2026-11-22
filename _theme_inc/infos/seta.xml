@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SETA</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>SETA developed Japanese arcade and console games. Its hardware and software catalogue includes arcade shooters such as Twin Eagle.</text>
+			<text lang="es">SETA desarrolló juegos de consola y arcade japoneses. Su catálogo de hardware y software incluye shooters arcade como Twin Eagle.</text>
+			<text lang="ca">SETA va desenvolupar jocs d'arcade i consola japonesos. El seu catàleg de maquinari i programari inclou jocs d'arcade com ara Twin Eagle.</text>
+			<text lang="eu">SETAk Japoniako arcade eta kontsola jokoak garatu zituen. Bere hardware eta software katalogoan, besteak beste, Twin Eagle bezalako arcade tiroak daude.</text>
+			<text lang="gl">SETA desenvolveu xogos de arcade e consola xaponeses. O seu catálogo de hardware e software inclúe xogos de disparos arcade como Twin Eagle.</text>
+			<text lang="fr">SETA a développé des jeux d'arcade et de console japonais. Son catalogue matériel et logiciel comprend des jeux de tir d'arcade tels que Twin Eagle.</text>
+			<text lang="pt">A SETA desenvolveu jogos japoneses de arcade e console. Seu catálogo de hardware e software inclui jogos de arcade como Twin Eagle.</text>
+			<text lang="it">SETA ha sviluppato giochi arcade e console giapponesi. Il suo catalogo hardware e software include sparatutto arcade come Twin Eagle.</text>
+			<text lang="de">SETA entwickelte japanische Arcade- und Konsolenspiele. Der Hardware- und Softwarekatalog umfasst Arcade-Shooter wie Twin Eagle.</text>
+			<text lang="pl">SETA opracowała japońskie gry zręcznościowe i konsolowe. Katalog sprzętu i oprogramowania obejmuje strzelanki zręcznościowe, takie jak Twin Eagle.</text>
+			<text lang="ru">SETA разработала японские аркадные и консольные игры. В его каталог аппаратного и программного обеспечения входят аркадные шутеры, такие как Twin Eagle.</text>
+			<text lang="zh">SETA 开发了日本街机和游戏机游戏。其硬件和软件目录包括街机射击游戏，例如 Twin Eagle。</text>
+			<text lang="ja">SETA は日本のアーケード ゲームとコンソール ゲームを開発しました。そのハードウェアとソフトウェアのカタログには、Twin Eagle などのアーケード シューターが含まれています。</text>
+			<text lang="ar">قامت شركة SETA بتطوير ألعاب الآركيد ووحدات التحكم اليابانية. يتضمن كتالوج الأجهزة والبرامج الخاصة به ألعاب إطلاق نار مثل Twin Eagle.</text>
+			<text lang="he">SETA פיתחה משחקי ארקייד וקונסולות יפניים. קטלוג החומרה והתוכנה שלה כולל יריות ארקייד כגון Twin Eagle.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0B4199</color>
+			<colorEnd>6D8DC2</colorEnd>
+		</image>
 	</view>
 </theme>

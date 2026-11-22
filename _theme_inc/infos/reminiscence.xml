@@ -1,0 +1,62 @@
+<!-- Batocera: https://wiki.batocera.org/systems:reminiscence -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>REminiscence</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Flashback is a cinematic platform game released by Delphine Software in 1992. You play as Conrad B. Hart, who sets out to recover his memory.
+
+REminiscence is Gregory Montoir’s reimplementation of the Flashback engine. Batocera runs it through a Libretro core using data files from the original game.</text>
+			<text lang="es">Flashback es un juego de plataformas cinematográfico que Delphine Software publicó en 1992. Juegas como Conrad B. Hart, que intenta recuperar la memoria.
+
+REminiscence es la reimplementación del motor de Flashback creada por Gregory Montoir. Batocera lo ejecuta con un núcleo Libretro que utiliza los archivos de datos del juego original.</text>
+			<text lang="ca">Flashback és un joc de plataformes cinematogràfic que Delphine Software va publicar el 1992. Jugues com a Conrad B. Hart, que intenta recuperar la memòria.
+
+REminiscence és la reimplementació del motor de Flashback creada per Gregory Montoir. Batocera l’executa amb un nucli Libretro que utilitza els fitxers de dades del joc original.</text>
+			<text lang="eu">Flashback Delphine Softwarek 1992an argitaratutako plataforma-joko zinematografikoa da. Conrad B. Harten rola hartzen duzu, oroimena berreskuratu nahian.
+
+REminiscence Gregory Montoirrek egindako Flashback motorraren berrinplementazioa da. Batocerak Libretro nukleo baten bidez exekutatzen du, jatorrizko jokoaren datu-fitxategiak erabiliz.</text>
+			<text lang="gl">Flashback é un xogo de plataformas cinematográfico que Delphine Software publicou en 1992. Xogas como Conrad B. Hart, que intenta recuperar a memoria.
+
+REminiscence é a reimplementación do motor de Flashback creada por Gregory Montoir. Batocera execútao cun núcleo Libretro que utiliza os ficheiros de datos do xogo orixinal.</text>
+			<text lang="fr">Flashback est un jeu de plates-formes cinématographique publié par Delphine Software en 1992. Vous incarnez Conrad B. Hart, qui tente de retrouver la mémoire.
+
+REminiscence est la réimplémentation du moteur de Flashback réalisée par Gregory Montoir. Batocera le lance avec un cœur Libretro qui utilise les fichiers de données du jeu d’origine.</text>
+			<text lang="pt">Flashback é um jogo de plataformas cinematográfico que a Delphine Software lançou em 1992. Jogas na pele de Conrad B. Hart, que tenta recuperar a memória.
+
+REminiscence é a reimplementação do motor de Flashback criada por Gregory Montoir. O Batocera executa-o com um núcleo Libretro que utiliza os ficheiros de dados do jogo original.</text>
+			<text lang="it">Flashback è un gioco di piattaforme cinematografico pubblicato da Delphine Software nel 1992. Vesti i panni di Conrad B. Hart, che cerca di recuperare la memoria.
+
+REminiscence è la reimplementazione del motore di Flashback realizzata da Gregory Montoir. Batocera lo esegue con un core Libretro che utilizza i file di dati del gioco originale.</text>
+			<text lang="de">Flashback ist ein kinoreifes Plattformspiel, das Delphine Software 1992 veröffentlichte. Du spielst Conrad B. Hart, der versucht, sein Gedächtnis wiederzuerlangen.
+
+REminiscence ist Gregory Montoirs Neuimplementierung der Flashback-Engine. Batocera führt sie über einen Libretro-Core mit den Datendateien des Originalspiels aus.</text>
+			<text lang="pl">Flashback to filmowa gra platformowa wydana przez Delphine Software w 1992 roku. Grasz Conradem B. Hartem, który próbuje odzyskać pamięć.
+
+REminiscence to odtworzony przez Gregory’ego Montoira silnik gry Flashback. Batocera uruchamia go przez rdzeń Libretro, korzystając z plików danych oryginalnej gry.</text>
+			<text lang="ru">Flashback — кинематографический платформер, выпущенный Delphine Software в 1992 году. Вы играете за Конрада Б. Харта, который пытается вернуть память.
+
+REminiscence — воссозданный Грегори Монтуаром движок Flashback. Batocera запускает его через ядро Libretro, используя файлы данных оригинальной игры.</text>
+			<text lang="zh">《Flashback》是 Delphine Software 于 1992 年发行的电影风格平台游戏。玩家扮演康拉德·B·哈特，试图找回失去的记忆。
+
+REminiscence 是 Gregory Montoir 对《Flashback》引擎的重新实现。Batocera 通过 Libretro 核心运行它，并使用原版游戏的数据文件。</text>
+			<text lang="ja">『Flashback』はDelphine Softwareが1992年に発売した映画風のアクションゲームです。プレイヤーはコンラッド・B・ハートとなり、失った記憶を取り戻そうとします。
+
+REminiscenceはGregory Montoirによる『Flashback』のエンジンの再実装です。Batoceraでは、オリジナル版のデータファイルを使ってLibretroコアで動作します。</text>
+			<text lang="ar">Flashback لعبة منصات بأسلوب سينمائي أصدرتها Delphine Software عام 1992. تلعب بشخصية كونراد بي. هارت الذي يحاول استعادة ذاكرته.
+
+REminiscence إعادة تنفيذ لمحرك Flashback أنشأها غريغوري مونتوار. يشغّله Batocera عبر نواة Libretro تستخدم ملفات بيانات اللعبة الأصلية.</text>
+			<text lang="he">Flashback הוא משחק פלטפורמה קולנועי שהוציאה Delphine Software ב-1992. משחקים בתור קונרד ב׳ הארט, שמנסה להשיב לעצמו את זיכרונו.
+
+REminiscence הוא מימוש מחדש של מנוע Flashback שיצר גרגורי מונטואר. Batocera מריצה אותו דרך ליבת Libretro שמשתמשת בקובצי הנתונים של המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>243D37</color>
+			<colorEnd>563B28</colorEnd>
+		</image>
+	</view>
+</theme>

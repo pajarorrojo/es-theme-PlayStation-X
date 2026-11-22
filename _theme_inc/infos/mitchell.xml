@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Mitchell</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Mitchell Corporation was a Japanese developer known for Pang, a series of arcade games in which players burst bouncing bubbles, and for the puzzle game Puzz Loop.</text>
+			<text lang="es">Mitchell Corporation era un desarrollador japonés conocido por Pang, una serie de juegos arcade en los que los jugadores explotan burbujas que rebotan, y por el juego de rompecabezas Puzz Loop.</text>
+			<text lang="ca">Mitchell Corporation va ser un desenvolupador japonès conegut per Pang, una sèrie de jocs arcade en què els jugadors rebenten bombolles, i pel joc de trencaclosques Puzz Loop.</text>
+			<text lang="eu">Mitchell Corporation Pang, jokalariek burbuilak lehertzen dituzten arcade-joko batzuengatik eta Puzz Loop puzzle-jokoagatik ezaguna den garatzaile japoniarra izan zen.</text>
+			<text lang="gl">Mitchell Corporation foi un desenvolvedor xaponés coñecido por Pang, unha serie de xogos de arcade nos que os xogadores fan rebotar burbullas, e polo xogo de puzzle Puzz Loop.</text>
+			<text lang="fr">Mitchell Corporation était un développeur japonais connu pour Pang, une série de jeux d'arcade dans lesquels les joueurs font éclater des bulles rebondissantes, et pour le jeu de réflexion Puzz Loop.</text>
+			<text lang="pt">Mitchell Corporation foi um desenvolvedor japonês conhecido por Pang, uma série de jogos de arcade em que os jogadores estouram bolhas saltitantes, e pelo jogo de quebra-cabeça Puzz Loop.</text>
+			<text lang="it">Mitchell Corporation era uno sviluppatore giapponese noto per Pang, una serie di giochi arcade in cui i giocatori facevano scoppiare bolle rimbalzanti, e per il puzzle game Puzz Loop.</text>
+			<text lang="de">Mitchell Corporation war ein japanischer Entwickler, der für Pang, eine Reihe von Arcade-Spielen, bei denen Spieler hüpfende Blasen platzen lassen, und für das Puzzlespiel Puzz Loop bekannt war.</text>
+			<text lang="pl">Mitchell Corporation był japońskim deweloperem znanym z Pang, serii gier zręcznościowych, w których gracze pękają odbijając bąbelki, oraz z gry logicznej Puzz Loop.</text>
+			<text lang="ru">Mitchell Corporation — японский разработчик, известный серией аркадных игр Pang, в которых игроки лопают прыгающие пузыри, а также игрой-головоломкой Puzz Loop.</text>
+			<text lang="zh">Mitchell Corporation 是一家日本开发商，以 Pang 和益智游戏 Puzz Loop 闻名，Pang 是一系列街机游戏，玩家可以在其中爆破弹跳的泡泡。</text>
+			<text lang="ja">ミッチェル コーポレーションは、プレイヤーが跳ねるバブルを割るアーケード ゲーム シリーズである Pang と、パズル ゲーム Puzz Loop で知られる日本の開発会社です。</text>
+			<text lang="ar">شركة ميتشل كانت مطورًا يابانيًا معروفًا بـ Pang، وهي سلسلة من ألعاب الآركيد التي يقوم فيها اللاعبون بتفجير الفقاعات المرتدة، ولعبة الألغاز Puzz Loop.</text>
+			<text lang="he">Mitchell Corporation היה מפתח יפני הידוע בזכות Pang, סדרה של משחקי ארקייד שבהם שחקנים פורצים בועות מקפצות, ובמשחק הפאזל Puzz Loop.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>55BEED</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

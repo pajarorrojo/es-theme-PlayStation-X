@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Windows</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>This collection groups Windows games configured to launch from the frontend, including titles run through a compatibility layer on Linux.</text>
+			<text lang="es">Esta colección agrupa juegos de Windows configurados para iniciarse desde la interfaz, incluidos títulos que se ejecutan a través de una capa de compatibilidad en Linux.</text>
+			<text lang="ca">Aquesta col·lecció agrupa els jocs de Windows configurats per llançar-se des de la interfície, inclosos els títols executats a través d'una capa de compatibilitat a Linux.</text>
+			<text lang="eu">Bilduma honek frontend-etik abiarazteko konfiguratutako Windows jokoak taldekatzen ditu, Linux-en bateragarritasun-geruza baten bidez exekutatzen diren tituluak barne.</text>
+			<text lang="gl">Esta colección agrupa os xogos de Windows configurados para lanzar desde o frontend, incluídos os títulos executados a través dunha capa de compatibilidade en Linux.</text>
+			<text lang="fr">Cette collection regroupe les jeux Windows configurés pour être lancés depuis le frontend, y compris les titres exécutés via une couche de compatibilité sous Linux.</text>
+			<text lang="pt">Esta coleção agrupa jogos do Windows configurados para serem iniciados a partir do frontend, incluindo títulos executados por meio de uma camada de compatibilidade no Linux.</text>
+			<text lang="it">Questa raccolta raggruppa i giochi Windows configurati per l'avvio dal frontend, inclusi i titoli eseguiti tramite un livello di compatibilità su Linux.</text>
+			<text lang="de">In dieser Sammlung sind Windows-Spiele zusammengefasst, die für den Start über das Frontend konfiguriert sind, einschließlich Titeln, die über eine Kompatibilitätsebene unter Linux ausgeführt werden.</text>
+			<text lang="pl">Ta kolekcja grupuje gry dla systemu Windows skonfigurowane do uruchamiania z interfejsu użytkownika, w tym tytuły uruchamiane w warstwie zgodności w systemie Linux.</text>
+			<text lang="ru">В этой коллекции собраны игры для Windows, настроенные для запуска из внешнего интерфейса, включая игры, запускаемые через уровень совместимости в Linux.</text>
+			<text lang="zh">该集合对配置为从前端启动的 Windows 游戏进行分组，包括通过 Linux 上的兼容层运行的游戏。</text>
+			<text lang="ja">このコレクションは、Linux 上の互換性レイヤーを介して実行されるタイトルを含む、フロントエンドから起動するように構成された Windows ゲームをグループ化します。</text>
+			<text lang="ar">تقوم هذه المجموعة بتجميع ألعاب Windows التي تم تكوينها للتشغيل من الواجهة الأمامية، بما في ذلك العناوين التي يتم تشغيلها من خلال طبقة التوافق على Linux.</text>
+			<text lang="he">אוסף זה מקבץ משחקי Windows המוגדרים להפעלה מהחזית, כולל כותרים הפועלים בשכבת תאימות ב-Linux.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0078D4</color>
+			<colorEnd>00BCF2</colorEnd>
+		</image>
 	</view>
 </theme>

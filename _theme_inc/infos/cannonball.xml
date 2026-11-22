@@ -13,14 +13,59 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 Cannonball is not an emulator; it is a complete rewrite of the original game into portable C++
 			</text>
 
-			<text lang="es,gl,ca,eu">Cannonball es un programa que te permite jugar una versión mejorada del juego de carreras arcade de Yu Suzuki, OutRun, en una variedad de sistemas.
+			<text lang="es">Cannonball es un programa que te permite jugar una versión mejorada del juego de carreras arcade de Yu Suzuki, OutRun, en una variedad de sistemas.
 
 Cannonball no es un emulador; es una reescritura completa del juego original en C ++ portable
 			</text>
+			<text lang="gl">Cannonball é un programa que permite xogar unha versión mellorada do xogo de carreras arcade de Yu Suzuki, OutRun, nunha variedade de sistemas.
+
+Cannonball non é un emulador; é unha reescritura completa do xogo orixinal en C ++ portátil</text>
+			<text lang="ca">Cannonball és un programa que et permet jugar una versió millorada del joc d'arcades de Yu Suzuki, OutRun, en una varietat de sistemes.
+
+Cannonball no és un emulador; és una reescriptura completa del joc original en C ++ portàtil</text>
+			<text lang="eu">Cannonball Yu Suzukiren lasterketa-jokoaren bertsio hobetu bat jokatzeko aukera ematen duen programa da, OutRun, sistema anitzetan.
+
+Cannonball ez da emulagailua; jatorrizko jokoaren berridatzi osoa da C++ eramangarrian.</text>
+			<text lang="fr">Cannonball est un programme qui vous permet de jouer à une version améliorée du jeu de course d'arcade phare de Yu Suzuki, OutRun, sur une variété de systèmes.
+
+Cannonball n'est pas un émulateur ; c'est une réécriture complète du jeu original en C++ portable</text>
+			<text lang="pt">Cannonball é um programa que permite que você jogue uma versão aprimorada do jogo de corrida arcade seminal de Yu Suzuki, OutRun, em uma variedade de sistemas.
+
+Cannonball não é um emulador; é uma reescrita completa do jogo original em C++ portátil</text>
+			<text lang="it">Cannonball è un programma che ti permette di giocare a una versione migliorata del gioco di corse arcade di Yu Suzuki, OutRun, su una varietà di sistemi.
+
+Cannonball non è un emulatore; è una riscrittura completa del gioco originale in C++ portatile</text>
+			<text lang="de">Cannonball ist ein Programm, mit dem Sie eine erweiterte Version von Yu Suzukis bahnbrechendem Arcade-Rennspiel OutRun auf verschiedenen Systemen spielen können.
+
+Cannonball ist kein Emulator; Es ist eine komplette Neufassung des Originalspiels in portables C++</text>
+			<text lang="pl">Cannonball to program, który pozwala grać w ulepszoną wersję nowatorskiej gry zręcznościowej Yu Suzuki, OutRun, na różnych systemach.
+
+Cannonball nie jest emulatorem; jest to całkowite przepisanie oryginalnej gry na przenośny język C++</text>
+			<text lang="ru">Cannonball — это программа, которая позволяет вам играть в улучшенную версию оригинальной аркадной гонки Ю Судзуки OutRun на различных системах.
+
+Cannonball — не эмулятор; это полная переписка оригинальной игры на портативный C++.</text>
+			<text lang="zh">Cannonball 程序允许您在各种系统上玩铃木裕的开创性街机赛车游戏 OutRun 的增强版本。
+
+Cannonball 不是模拟器；它是将原始游戏完全重写为可移植的 C++</text>
+			<text lang="ja">Cannonball は、鈴木裕氏の独創的なアーケード レーサー、OutRun の拡張バージョンをさまざまなシステムでプレイできるようにするプログラムです。
+
+Cannonball はエミュレータではありません。オリジナルのゲームをポータブル C++ に完全に書き直したものです</text>
+			<text lang="ar">Cannonball هو برنامج يسمح لك بلعب نسخة محسنة من لعبة سباق الآركيد الشهيرة لـ Yu سوزوكي، OutRun، على مجموعة متنوعة من الأنظمة.
+
+Cannonball ليست محاكياً؛ إنها إعادة كتابة كاملة للعبة الأصلية إلى لغة C++ المحمولة</text>
+			<text lang="he">Cannonball היא תוכנית המאפשרת לך לשחק בגרסה משופרת של מרוץ הארקייד המכונן של יו סוזוקי, OutRun, במגוון מערכות.
+
+Cannonball אינו אמולטור; זהו שכתוב מלא של המשחק המקורי ל-C++ נייד</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Cannonball</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0000</color>
+			<colorEnd>FFFC00</colorEnd>
+		</image>
 	</view>
 </theme>

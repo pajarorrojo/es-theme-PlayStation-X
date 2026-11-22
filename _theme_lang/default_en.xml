@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.gameDescription>Show game descriptions</theme.gameDescription>
 		<carouselViewName>Horizontal Carousel</carouselViewName>
 		<ps4StylelViewName>PS4 Style</ps4StylelViewName>
-		<ps5StylelViewName>PS5 Style</ps5StylelViewName>
+		<ps5StylelViewName>PS5 Grid</ps5StylelViewName>
+		<ps5ClassicViewName>PS5 Style</ps5ClassicViewName>
 		<theme.mainImage>Featured image</theme.mainImage>
 		<theme.gridImage>Carousel or grid image</theme.gridImage>
 		<fullGridlViewName>Full Grid</fullGridlViewName>
 		<theme.gamesplash-type>Gamesplash type</theme.gamesplash-type>
+		<theme.splashStyle>Loading screen style</theme.splashStyle>
 		<image-full-size>Full size image</image-full-size>
 		<theme.nav-sounds>Navigation sounds set</theme.nav-sounds>
 		<singlelViewName>Game by game</singlelViewName>
@@ -104,6 +106,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.thumbnail-type>Game box type (priority)</theme.thumbnail-type>
 		<theme.showlogo>Show game logo</theme.showlogo>
 		<theme.topinfoarea>Top Info Area</theme.topinfoarea>
+		<theme.showrapoints>Show RetroAchievements points</theme.showrapoints>
+		<theme.showrarank>Show RetroAchievements rank</theme.showrarank>
+		<theme.showrafriends>Show RetroAchievements contacts</theme.showrafriends>
+		<theme.ra.mutual>Mutual</theme.ra.mutual>
+		<theme.ra.following>Following</theme.ra.following>
+		<theme.ra.followers>Followers</theme.ra.followers>
+		<theme.ra.refresh>RetroAchievements updates</theme.ra.refresh>
+		<theme.ra.refresh.auto>Automatic reload</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>Notification only</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>RetroAchievements changes detected. Refresh the game list.</theme.ra.refresh.notice>
+		<theme.rapointsupdating>Changes detected in RetroAchievements… updating data</theme.rapointsupdating>
+		<theme.rapointssetup>See the README to enable</theme.rapointssetup>
+		<theme.hide_ra_setup>Hide this message</theme.hide_ra_setup>
 		<theme.clean>Clean / Minimal</theme.clean>
 		<theme.region>Region</theme.region>
 		<theme.europe>Europe</theme.europe>

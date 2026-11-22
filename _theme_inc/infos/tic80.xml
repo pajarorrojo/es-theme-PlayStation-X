@@ -11,10 +11,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 There are built-in tools for development: code, sprites, maps, sound editors and the command line, which is enough to create a mini retro game. At the exit you will get a cartridge file, which can be stored and played on the website.
 			</text>
-			<text lang="es,gl,ca,eu">TIC-80 es una computadora imaginaria para crear, jugar y compartir juegos pequeños.
+			<text lang="es">TIC-80 es una computadora imaginaria para crear, jugar y compartir juegos pequeños.
 
 Hay herramientas integradas para el desarrollo: código, sprites, mapas, editores de sonido y línea de comandos, suficiente para crear un mini juego retro. Al finalizar, obtendrá un archivo de cartucho, que se puede almacenar y reproducir en el sitio web.
 			</text>
+			<text lang="gl">TIC-80 é un ordenador imaginario para crear, xogar e compartir xogos pequenos.
+
+Hai ferramentas integradas para o desenvolvemento: código, sprites, mapas, editores de son e liña de comandos, suficiente para crear un mini xogo retro. Ao finalizar, obterás un arquivo de cartucho, que se pode almacenar e reproducir no sitio web.</text>
+			<text lang="ca">TIC-80 és un ordinador imaginari per a crear, jugar i compartir petits jocs.
+
+Hi ha eines integrades per al desenvolupament: codi, sprites, mapes, editors de so i línia de comandos, suficient per crear un mini joc retro. Al final, obtindrà un arxiu de cartuix, que es pot emmagatzemar i reproducir al lloc web.</text>
+			<text lang="eu">TIC-80 irudimenezko ordenagailua da joko txikiak sortzeko, jokatzeko eta partekatzeko.
+
+Garapenerako tresna integratuak daude: kodea, spritesak, mapak, soinu editoreak eta agindu lerroa, mini joko retro bat sortzeko adina. Amaitutakoan, kartoizko fitxategi bat lortuko duzu, webgunean gorde eta erreproduzitu daitekeena.</text>
 			<text lang="fr">TIC-80 est une fantasy console sous licence libre, inspirée de Pico-8</text>
 			<text lang="pt">TIC-80 é um computador de fantasia para criar, jogar e compartilhar pequenos jogos.
 
@@ -24,6 +33,27 @@ Existem ferramentas integradas para desenvolvimento: código, sprites, mapas, ed
 
 Ci sono strumenti integrati per lo sviluppo: codice, sprite, mappe, editor di suoni e riga di comando, sufficienti per creare un mini gioco retrò. Al termine, otterrai un file della cartuccia, che può essere memorizzato e riprodotto sul sito web.
 			</text>
+			<text lang="de">TIC-80 ist ein Fantasy-Computer zum Erstellen, Spielen und Teilen kleiner Spiele.
+
+Es gibt integrierte Tools für die Entwicklung: Code, Sprites, Karten, Sound-Editoren und die Befehlszeile, die ausreicht, um ein Mini-Retro-Spiel zu erstellen. Am Ende erhalten Sie eine Kassettendatei, die auf der Website gespeichert und abgespielt werden kann.</text>
+			<text lang="pl">TIC-80 to komputer fantasy do tworzenia, grania i udostępniania małych gier.
+
+Wbudowane narzędzia do programowania: kod, sprite'y, mapy, edytory dźwięku i linia poleceń, co wystarczy, aby stworzyć mini grę retro. Przy wyjściu otrzymasz plik kasety, który można zapisać i odtworzyć na stronie internetowej.</text>
+			<text lang="ru">TIC-80 — это фантастический компьютер для создания, запуска и обмена крошечными играми.
+
+Есть встроенные инструменты для разработки: код, спрайты, карты, звуковые редакторы и командная строка, чего достаточно для создания мини-ретро-игры. На выходе вы получите файл картриджа, который можно сохранить и воспроизвести на сайте.</text>
+			<text lang="zh">TIC-80 是一款用于制作、玩和分享小游戏的奇幻计算机。
+
+有内置的开发工具：代码、精灵、地图、声音编辑器和命令行，这足以创建一个迷你复古游戏。退出时你会得到一个卡带文件，可以在网站上存储和播放。</text>
+			<text lang="ja">TIC-80 は、小さなゲームを作成、プレイ、共有するためのファンタジー コンピューターです。
+
+コード、スプライト、マップ、サウンド エディター、コマンド ラインなどの開発用ツールが組み込まれており、ミニ レトロ ゲームを作成するには十分です。出口でカートリッジ ファイルを取得し、ウェブサイト上で保存および再生できます。</text>
+			<text lang="ar">TIC-80 هو كمبيوتر خيالي لصنع الألعاب الصغيرة ولعبها ومشاركتها.
+
+هناك أدوات مدمجة للتطوير: التعليمات البرمجية، والعفاريت، والخرائط، ومحرري الصوت، وسطر الأوامر، وهو ما يكفي لإنشاء لعبة قديمة صغيرة. عند الخروج سوف تحصل على ملف خرطوشة، والذي يمكن تخزينه وتشغيله على الموقع.</text>
+			<text lang="he">TIC-80 הוא מחשב פנטזיה ליצירה, משחק ושיתוף של משחקים זעירים.
+
+ישנם כלים מובנים לפיתוח: קוד, ספרייטים, מפות, עורכי סאונד ושורת הפקודה, שמספיקה ליצירת מיני משחק רטרו. ביציאה תקבלו קובץ מחסנית, אותו ניתן לאחסן ולהפעיל באתר.</text>
 		</text>
 		
 				
@@ -31,5 +61,11 @@ Ci sono strumenti integrati per lo sviluppo: codice, sprite, mappe, editor di su
 		<text name="system_name" extra="true">
 			<text>Tic 80</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>C23334</color>
+			<colorEnd>DA8585</colorEnd>
+		</image>
 	</view>
 </theme>

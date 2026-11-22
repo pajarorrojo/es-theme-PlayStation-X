@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>Jokoaren deskribapenak erakutsi</theme.gameDescription>
     <carouselViewName>Karrusel horizontala</carouselViewName>
     <ps4StylelViewName>PS4 estiloa</ps4StylelViewName>    
-    <ps5StylelViewName>PS5 estiloa</ps5StylelViewName>    
+    <ps5StylelViewName>PS5 sareta</ps5StylelViewName>
+    <ps5ClassicViewName>PS5 estiloa</ps5ClassicViewName>
     <theme.mainImage>Irudi aipagarria</theme.mainImage>    
     <theme.gridImage>Karrusela edo sareta irudia</theme.gridImage>
     <fullGridlViewName>Sare hedatua</fullGridlViewName>    
     <theme.gamesplash-type>Jokoen kargatzeko pantaila</theme.gamesplash-type>
+    <theme.splashStyle>Karga-pantailaren estiloa</theme.splashStyle>
     <image-full-size>Irudi oso-pantaila</image-full-size>
     <theme.nav-sounds>Nabigazio soinuak</theme.nav-sounds>
     <singlelViewName>Jokoaz jokoa</singlelViewName>
@@ -106,6 +108,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.thumbnail-type>Joko kutxa mota (lehentasuna)</theme.thumbnail-type>
     <theme.showlogo>Erakutsi jokoaren logotipoa</theme.showlogo>
     <theme.topinfoarea>Goiko informazio eremua</theme.topinfoarea>
+    <theme.showrapoints>Erakutsi RetroAchievements puntuak</theme.showrapoints>
+    <theme.showrarank>Erakutsi RetroAchievements sailkapena</theme.showrarank>
+		<theme.showrafriends>Erakutsi RetroAchievements kontaktuak</theme.showrafriends>
+		<theme.ra.mutual>Elkarrekikoak</theme.ra.mutual>
+		<theme.ra.following>Jarraitzen</theme.ra.following>
+		<theme.ra.followers>Jarraitzaileak</theme.ra.followers>
+		<theme.ra.refresh>RetroAchievements eguneratzea</theme.ra.refresh>
+		<theme.ra.refresh.auto>Birkarga automatikoa</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>Abisua bakarrik</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>Aldaketak hauteman dira RetroAchievements-en. Eguneratu jokoen zerrenda.</theme.ra.refresh.notice>
+    <theme.rapointsupdating>Aldaketak hauteman dira RetroAchievements-en… datuak eguneratzen</theme.rapointsupdating>
+    <theme.rapointssetup>Ikusi README fitxategia aktibatzeko</theme.rapointssetup>
+		<theme.hide_ra_setup>Ezkutatu mezu hau</theme.hide_ra_setup>
     <theme.clean>Garbitu / Gutxieneko</theme.clean>
     <theme.region>Eskualdea</theme.region>
     <theme.europe>Europa</theme.europe>

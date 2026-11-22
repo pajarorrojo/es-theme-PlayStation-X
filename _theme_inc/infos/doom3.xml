@@ -1,0 +1,31 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Doom 3</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Doom 3 is a first-person horror shooter released by id Software in 2004. Batocera runs it through dhewm3, an open-source port that requires the original game data.</text>
+			<text lang="es">Doom 3 es un juego de disparos y terror en primera persona lanzado por id Software en 2004. Batocera lo ejecuta con dhewm3, un port de código abierto que requiere los datos del juego original.</text>
+			<text lang="ca">Doom 3 és un joc de trets i terror en primera persona llançat per id Software el 2004. Batocera l’executa amb dhewm3, un port de codi obert que requereix les dades del joc original.</text>
+			<text lang="eu">Doom 3 id Softwarek 2004an kaleratutako lehen pertsonako beldurrezko tiro-jokoa da. Batocerak dhewm3 bidez exekutatzen du, jatorrizko jokoaren datuak behar dituen kode irekiko ataka baten bidez.</text>
+			<text lang="gl">Doom 3 é un xogo de disparos e terror en primeira persoa lanzado por id Software en 2004. Batocera execútao con dhewm3, unha adaptación de código aberto que require os datos do xogo orixinal.</text>
+			<text lang="fr">Doom 3 est un jeu de tir horrifique à la première personne sorti en 2004 et développé par id Software. Batocera le lance avec dhewm3, un port open source qui nécessite les données du jeu original.</text>
+			<text lang="pt">Doom 3 é um jogo de tiro e terror na primeira pessoa lançado pela id Software em 2004. O Batocera executa-o com o dhewm3, um port de código aberto que requer os dados do jogo original.</text>
+			<text lang="it">Doom 3 è uno sparatutto horror in prima persona uscito nel 2004 e sviluppato da id Software. Batocera lo esegue tramite dhewm3, un port open source che richiede i dati del gioco originale.</text>
+			<text lang="de">Doom 3 ist ein Ego-Shooter mit Horrorelementen von id Software aus dem Jahr 2004. Batocera nutzt dafür dhewm3, eine Open-Source-Portierung, die die Originalspieldaten benötigt.</text>
+			<text lang="pl">Doom 3 to pierwszoosobowa strzelanka grozy wydana przez id Software w 2004 roku. Batocera uruchamia ją za pomocą dhewm3, otwartoźródłowego portu wymagającego danych oryginalnej gry.</text>
+			<text lang="ru">Doom 3 — шутер от первого лица с элементами хоррора, выпущенный id Software в 2004 году. Batocera запускает игру через dhewm3, порт с открытым исходным кодом, которому нужны данные оригинальной игры.</text>
+			<text lang="zh">《Doom 3》是 id Software 于 2004 年推出的第一人称恐怖射击游戏。Batocera 通过开源移植版 dhewm3 运行该游戏，需要原版游戏数据。</text>
+			<text lang="ja">Doom 3 は、id Software が2004年に発表した一人称視点のホラーシューティングゲームです。Batocera ではオープンソース移植版の dhewm3 で動作し、オリジナルのゲームデータが必要です。</text>
+			<text lang="ar">Doom 3 لعبة تصويب ورعب بمنظور الشخص الأول أطلقتها id Software عام 2004. يشغّلها Batocera عبر dhewm3، وهو إصدار مفتوح المصدر يتطلب بيانات اللعبة الأصلية.</text>
+			<text lang="he">Doom 3 הוא משחק יריות ואימה בגוף ראשון שיצא ב-2004 ופותח על ידי id Software. ‏Batocera מריצה אותו באמצעות dhewm3, גרסת קוד פתוח הדורשת את נתוני המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>9A331F</color>
+			<colorEnd>F8A65C</colorEnd>
+		</image>
+	</view>
+</theme>

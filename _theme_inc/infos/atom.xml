@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Acorn Atom is a home computer made by Acorn Computers Ltd from 1980 to 1982, when it was replaced by the BBC Micro. The Micro began life as an upgrade to the Atom, originally known as the Proton.</text>
-			<text lang="es,gl,ca,eu">El Acorn Atom era un ordenador doméstico vendido por Acorn Computers desde 1981 a 1983, cuando fue sustituido por el BBC Micro, (originalmente Proton), y después por el Acorn Electron (una versión barata del BBC Micro).</text>
+			<text lang="es">El Acorn Atom era un ordenador doméstico vendido por Acorn Computers desde 1981 a 1983, cuando fue sustituido por el BBC Micro, (originalmente Proton), y después por el Acorn Electron (una versión barata del BBC Micro).</text>
+			<text lang="gl">O Acorn Atom foi un ordenador doméstico vendido por Acorn Computers desde 1981 ata 1983, cando foi substituído polo BBC Micro, (originalmente Proton), e despois polo Acorn Electron (una versión barata do BBC Micro).</text>
+			<text lang="ca">L'Acorn Atom era un ordinador domèstic venut per Acorn Computers des de 1981 fins a 1983, quan va ser substituït pel BBC Micro, (originalment Proton), i després pel Acorn Electron (una versió barata del BBC Micro).</text>
+			<text lang="eu">Acorn Atom 1981etik 1983ra bitartean Acorn Computers-ek saldu zuen etxeko ordenagailua izan zen, orduan BBC Micro-k (jatorriz Proton) ordezkatu zuenean, eta gero Acorn Electron-ek (BBC Microaren bertsio merkea).</text>
+			<text lang="fr">L'Acorn Atom est un ordinateur domestique fabriqué par Acorn Computers Ltd de 1980 à 1982, date à laquelle il a été remplacé par le BBC Micro. Le Micro a commencé sa vie comme une mise à niveau de l'Atom, initialement connu sous le nom de Proton.</text>
+			<text lang="pt">O Acorn Atom é um computador doméstico fabricado pela Acorn Computers Ltd de 1980 a 1982, quando foi substituído pela BBC Micro. O Micro começou como uma atualização do Atom, originalmente conhecido como Proton.</text>
+			<text lang="it">L'Acorn Atom è un computer domestico prodotto dalla Acorn Computers Ltd dal 1980 al 1982, quando fu sostituito dal BBC Micro. Il Micro è nato come aggiornamento dell'Atom, originariamente noto come Proton.</text>
+			<text lang="de">Der Acorn Atom ist ein Heimcomputer, der von 1980 bis 1982 von Acorn Computers Ltd hergestellt wurde und dann durch den BBC Micro ersetzt wurde. Der Micro begann als Weiterentwicklung des Atom, der ursprünglich als Proton bekannt war.</text>
+			<text lang="pl">Acorn Atom to komputer domowy produkowany przez Acorn Computers Ltd od 1980 do 1982, kiedy to został zastąpiony przez BBC Micro. Micro rozpoczął życie jako ulepszenie Atomu, pierwotnie znanego jako Proton.</text>
+			<text lang="ru">Acorn Atom — домашний компьютер, производившийся компанией Acorn Computers Ltd с 1980 по 1982 год, когда его заменила BBC Micro. Micro начал свою жизнь как модернизация Atom, первоначально известного как Proton.</text>
+			<text lang="zh">Acorn Atom 是 Acorn Computers Ltd 于 1980 年至 1982 年间生产的一款家用电脑，随后被 BBC Micro 取代。 Micro 最初是 Atom 的升级版，最初被称为 Proton。</text>
+			<text lang="ja">Acorn Atom は、1980 年から 1982 年まで Acorn Computers Ltd によって製造された家庭用コンピュータであり、その後 BBC Micro に置き換えられました。 Micro は、当初 Proton として知られていた Atom のアップグレードとして誕生しました。</text>
+			<text lang="ar">Acorn Atom هو جهاز كمبيوتر منزلي صنعته شركة Acorn Computers Ltd في الفترة من 1980 إلى 1982، عندما تم استبداله بـ BBC Micro. بدأ Micro في الحياة كترقية إلى Atom، المعروف أصلاً باسم Proton.</text>
+			<text lang="he">ה-Acorn Atom הוא מחשב ביתי מתוצרת Acorn Computers Ltd מ-1980 עד 1982, אז הוחלף ב-BBC Micro. המיקרו התחיל את החיים כשדרוג לאטום, הידוע במקור כפרוטון.</text>
 		</text>
 
 

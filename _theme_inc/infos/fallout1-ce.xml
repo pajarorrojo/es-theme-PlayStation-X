@@ -1,0 +1,63 @@
+<!-- Game: https://fallout.bethesda.net/en-US/games/fallout
+Project: https://github.com/alexbatalov/fallout1-ce -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Fallout Community Edition</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Fallout is a post-apocalyptic role-playing game released in 1997. You leave Vault 13 to find a replacement chip for its water purification system.
+
+Community Edition reimplements the engine for modern systems, preserves the original gameplay and adds bug fixes. It uses the data files from a copy of Fallout.</text>
+			<text lang="es">Fallout es un juego de rol posapocalíptico publicado en 1997. Sales del Refugio 13 en busca de un chip de repuesto para su sistema de purificación de agua.
+
+Community Edition reimplementa el motor para sistemas modernos, conserva la jugabilidad original y corrige errores. Utiliza los archivos de datos de una copia de Fallout.</text>
+			<text lang="ca">Fallout és un joc de rol postapocalíptic publicat el 1997. Surts del Refugi 13 per trobar un xip de recanvi per al seu sistema de purificació d’aigua.
+
+Community Edition reimplementa el motor per a sistemes moderns, conserva la jugabilitat original i corregeix errors. Utilitza els fitxers de dades d’una còpia de Fallout.</text>
+			<text lang="eu">Fallout 1997an argitaratutako rol-joko postapokaliptikoa da. 13. babeslekutik irteten zara ura arazteko sistemaren ordezko txipa aurkitzeko.
+
+Community Editionek motorra sistema modernoetarako berrinplementatzen du, jatorrizko jokagarritasuna mantendu eta akatsak zuzentzen ditu. Falloutren kopia bateko datu-fitxategiak erabiltzen ditu.</text>
+			<text lang="gl">Fallout é un xogo de rol posapocalíptico publicado en 1997. Saes do Refuxio 13 na procura dun chip de reposto para o seu sistema de purificación de auga.
+
+Community Edition reimplementa o motor para sistemas modernos, conserva a xogabilidade orixinal e corrixe erros. Utiliza os ficheiros de datos dunha copia de Fallout.</text>
+			<text lang="fr">Fallout est un jeu de rôle post-apocalyptique sorti en 1997. Vous quittez l’Abri 13 pour trouver une puce de rechange pour son système de purification de l’eau.
+
+Community Edition réimplémente le moteur pour les systèmes modernes, conserve le gameplay d’origine et corrige des bugs. Elle utilise les fichiers de données d’une copie de Fallout.</text>
+			<text lang="pt">Fallout é um jogo de interpretação de papéis pós-apocalíptico lançado em 1997. Sais do Abrigo 13 à procura de um chip de substituição para o seu sistema de purificação de água.
+
+A Community Edition reimplementa o motor para sistemas modernos, preserva a jogabilidade original e corrige erros. Utiliza os ficheiros de dados de uma cópia do Fallout.</text>
+			<text lang="it">Fallout è un gioco di ruolo postapocalittico uscito nel 1997. Lasci il Vault 13 per cercare un chip di ricambio per il suo sistema di purificazione dell’acqua.
+
+Community Edition reimplementa il motore per i sistemi moderni, conserva la giocabilità originale e corregge alcuni bug. Utilizza i file di dati di una copia di Fallout.</text>
+			<text lang="de">Fallout ist ein postapokalyptisches Rollenspiel aus dem Jahr 1997. Du verlässt Vault 13, um einen Ersatzchip für seine Wasseraufbereitungsanlage zu finden.
+
+Die Community Edition implementiert die Engine für moderne Systeme neu, bewahrt das ursprüngliche Spielprinzip und behebt Fehler. Sie nutzt die Datendateien einer Kopie von Fallout.</text>
+			<text lang="pl">Fallout to postapokaliptyczna gra fabularna wydana w 1997 roku. Opuszczasz Kryptę 13, aby znaleźć zapasowy układ scalony do systemu oczyszczania wody.
+
+Community Edition odtwarza silnik na potrzeby współczesnych systemów, zachowuje oryginalną rozgrywkę i poprawia błędy. Korzysta z plików danych kopii Fallout.</text>
+			<text lang="ru">Fallout — постапокалиптическая ролевая игра, вышедшая в 1997 году. Вы покидаете Убежище 13, чтобы найти запасной чип для системы очистки воды.
+
+Community Edition воссоздаёт движок для современных систем, сохраняет исходный игровой процесс и исправляет ошибки. Она использует файлы данных из копии Fallout.</text>
+			<text lang="zh">《辐射》是一款于 1997 年发行的末世角色扮演游戏。玩家离开 13 号避难所，为净水系统寻找替换芯片。
+
+Community Edition 为现代系统重新实现了引擎，保留原版玩法并修复错误。它使用《辐射》游戏副本中的数据文件。</text>
+			<text lang="ja">『Fallout』は1997年に発売された終末世界を舞台とするRPGです。Vault 13を出て、浄水システムの交換用チップを探します。
+
+Community Editionは現代のシステム向けにエンジンを再実装し、原作のゲーム性を保ちながら不具合を修正しています。動作には『Fallout』のゲームデータを使用します。</text>
+			<text lang="ar">Fallout لعبة تقمّص أدوار تدور في عالم ما بعد الكارثة وصدرت عام 1997. تغادر الملجأ 13 بحثًا عن شريحة بديلة لنظام تنقية المياه.
+
+تعيد Community Edition بناء المحرك للأنظمة الحديثة، وتحافظ على أسلوب اللعب الأصلي وتصلح الأخطاء. وتستخدم ملفات البيانات من نسخة من Fallout.</text>
+			<text lang="he">Fallout הוא משחק תפקידים פוסט־אפוקליפטי שיצא ב-1997. יוצאים מכספת 13 בחיפוש אחר שבב חלופי למערכת טיהור המים שלה.
+
+Community Edition מממשת מחדש את המנוע למערכות מודרניות, שומרת על המשחקיות המקורית ומתקנת תקלות. היא משתמשת בקובצי הנתונים מעותק של Fallout.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4B3B27</color>
+			<colorEnd>252A20</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -1,0 +1,63 @@
+<!-- Project: https://github.com/opentyrian/opentyrian/wiki
+Batocera: https://wiki.batocera.org/systems:tyrian -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Tyrian</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Tyrian is a vertical-scrolling shooter released for DOS in 1995. You pilot a spaceship and upgrade its weapons and equipment between missions.
+
+Batocera runs the game with OpenTyrian, an open-source port. The game files are available through the Content Downloader.</text>
+			<text lang="es">Tyrian es un juego de disparos de desplazamiento vertical publicado para DOS en 1995. Pilotarás una nave y podrás mejorar sus armas y su equipamiento entre misiones.
+
+Batocera ejecuta el juego con OpenTyrian, un port de código abierto. Los archivos del juego están disponibles en el descargador de contenido.</text>
+			<text lang="ca">Tyrian és un joc de trets de desplaçament vertical publicat per a DOS el 1995. Pilotes una nau i pots millorar-ne les armes i l’equipament entre missions.
+
+Batocera executa el joc amb OpenTyrian, un port de codi obert. Els fitxers del joc estan disponibles al descarregador de contingut.</text>
+			<text lang="eu">Tyrian 1995ean DOSerako argitaratutako korritze bertikaleko tiro-jokoa da. Espazio-ontzi bat gidatzen duzu eta misioen artean armak eta ekipamendua hobetu ditzakezu.
+
+Batocerak OpenTyrian kode irekiko atakarekin exekutatzen du jokoa. Jokoaren fitxategiak edukia deskargatzeko tresnan daude.</text>
+			<text lang="gl">Tyrian é un xogo de disparos de desprazamento vertical publicado para DOS en 1995. Pilotas unha nave e podes mellorar as súas armas e o seu equipamento entre misións.
+
+Batocera executa o xogo con OpenTyrian, un port de código aberto. Os ficheiros do xogo están dispoñibles no descargador de contido.</text>
+			<text lang="fr">Tyrian est un jeu de tir à défilement vertical sorti sur DOS en 1995. Vous pilotez un vaisseau dont vous pouvez améliorer les armes et l’équipement entre les missions.
+
+Batocera lance le jeu avec OpenTyrian, un portage libre. Les fichiers du jeu sont disponibles dans le téléchargeur de contenu.</text>
+			<text lang="pt">Tyrian é um jogo de tiros de deslocamento vertical lançado para DOS em 1995. Pilotas uma nave e podes melhorar as suas armas e o equipamento entre missões.
+
+O Batocera executa o jogo com o OpenTyrian, um port de código aberto. Os ficheiros do jogo estão disponíveis no gestor de transferências de conteúdos.</text>
+			<text lang="it">Tyrian è uno sparatutto a scorrimento verticale pubblicato per DOS nel 1995. Piloti un’astronave e puoi potenziarne armi ed equipaggiamento tra una missione e l’altra.
+
+Batocera esegue il gioco con OpenTyrian, un port open source. I file di gioco sono disponibili nello strumento per scaricare contenuti.</text>
+			<text lang="de">Tyrian ist ein vertikal scrollendes Shoot ’em up, das 1995 für DOS erschien. Du steuerst ein Raumschiff und kannst seine Waffen und Ausrüstung zwischen den Missionen verbessern.
+
+Batocera startet das Spiel mit OpenTyrian, einer Open-Source-Portierung. Die Spieldateien sind über den Inhalts-Downloader verfügbar.</text>
+			<text lang="pl">Tyrian to strzelanka z pionowym przewijaniem, wydana na DOS w 1995 roku. Pilotujesz statek kosmiczny i możesz ulepszać jego broń oraz wyposażenie między misjami.
+
+Batocera uruchamia grę za pomocą OpenTyrian, portu o otwartym kodzie źródłowym. Pliki gry są dostępne w narzędziu do pobierania zawartości.</text>
+			<text lang="ru">Tyrian — скролл-шутер с вертикальной прокруткой, выпущенный для DOS в 1995 году. Вы управляете космическим кораблём и можете улучшать его оружие и оборудование между миссиями.
+
+Batocera запускает игру через OpenTyrian, порт с открытым исходным кодом. Файлы игры доступны через загрузчик контента.</text>
+			<text lang="zh">Tyrian 是一款于 1995 年在 DOS 上发行的纵向卷轴射击游戏。玩家驾驶飞船，可在任务之间升级武器和装备。
+
+Batocera 通过开源移植版 OpenTyrian 运行游戏，游戏文件可通过内容下载器获取。</text>
+			<text lang="ja">『Tyrian』は1995年にDOS向けに発売された縦スクロールシューティングゲームです。宇宙船を操縦し、ミッションの合間に武器や装備を強化できます。
+
+Batoceraではオープンソースの移植版OpenTyrianで動作します。ゲームファイルはコンテンツダウンローダーから入手できます。</text>
+			<text lang="ar">Tyrian لعبة تصويب بتمرير عمودي صدرت لنظام DOS عام 1995. تقود مركبة فضائية ويمكنك ترقية أسلحتها ومعداتها بين المهام.
+
+يشغّل Batocera اللعبة عبر OpenTyrian، وهي نسخة مفتوحة المصدر. تتوفر ملفات اللعبة عبر أداة تنزيل المحتوى.</text>
+			<text lang="he">Tyrian הוא משחק יריות בגלילה אנכית שיצא ל-DOS ב-1995. מטיסים חללית ואפשר לשדרג את הנשק והציוד שלה בין משימות.
+
+Batocera מריצה את המשחק באמצעות OpenTyrian, הסבה בקוד פתוח. קובצי המשחק זמינים דרך כלי הורדת התוכן.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>253452</color>
+			<colorEnd>693D31</colorEnd>
+		</image>
+	</view>
+</theme>

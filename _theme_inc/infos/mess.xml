@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>MESS</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>MESS emulated home computers, consoles and other hardware. Its emulator drivers were integrated into MAME, where support for these systems continues.</text>
+			<text lang="es">MESS emuló computadoras domésticas, consolas y otro hardware. Sus controladores de emulador se integraron en MAME, donde continúa el soporte para estos sistemas.</text>
+			<text lang="ca">MESS va emular ordinadors domèstics, consoles i altre maquinari. Els seus controladors d'emulador es van integrar a MAME, on continua el suport per a aquests sistemes.</text>
+			<text lang="eu">MESS-ek etxeko ordenagailuak, kontsolak eta bestelako hardwareak emulatzen zituen. Bere emulatzaileen kontrolatzaileak MAMEn integratu ziren, non sistema hauetarako laguntzak jarraitzen duen.</text>
+			<text lang="gl">MESS emulou ordenadores domésticos, consolas e outro hardware. Os seus controladores de emulador integráronse en MAME, onde continúa o soporte para estes sistemas.</text>
+			<text lang="fr">MESS émulait des ordinateurs personnels, des consoles et d'autres matériels. Ses pilotes d'émulateur ont été intégrés à MAME, où la prise en charge de ces systèmes continue.</text>
+			<text lang="pt">MESS emulou computadores domésticos, consoles e outros hardwares. Seus drivers de emulador foram integrados ao MAME, onde continua o suporte para esses sistemas.</text>
+			<text lang="it">MESS emulava computer domestici, console e altro hardware. I suoi driver di emulazione sono stati integrati in MAME, dove continua il supporto per questi sistemi.</text>
+			<text lang="de">MESS emulierte Heimcomputer, Konsolen und andere Hardware. Seine Emulatortreiber wurden in MAME integriert, wo die Unterstützung für diese Systeme weiterhin besteht.</text>
+			<text lang="pl">MESS emuluje komputery domowe, konsole i inny sprzęt. Jego sterowniki emulatora zostały zintegrowane z MAME, gdzie kontynuowane jest wsparcie dla tych systemów.</text>
+			<text lang="ru">MESS эмулировал домашние компьютеры, консоли и другое оборудование. Драйверы его эмулятора были интегрированы в MAME, где поддержка этих систем продолжается.</text>
+			<text lang="zh">MESS 模拟家用计算机、控制台和其他硬件。其仿真器驱动程序已集成到 MAME 中，继续支持这些系统。</text>
+			<text lang="ja">MESS は、家庭用コンピュータ、コンソール、その他のハードウェアをエミュレートします。そのエミュレータ ドライバは MAME に統合され、これらのシステムのサポートは継続されます。</text>
+			<text lang="ar">قامت MESS بمحاكاة أجهزة الكمبيوتر المنزلية ووحدات التحكم والأجهزة الأخرى. تم دمج برامج تشغيل المحاكاة الخاصة بها في MAME، حيث يستمر دعم هذه الأنظمة.</text>
+			<text lang="he">MESS חיקו מחשבים ביתיים, קונסולות וחומרה אחרת. מנהלי ההתקן של האמולטור שלו שולבו ב-MAME, שם התמיכה במערכות אלו נמשכת.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFA102</color>
+			<colorEnd>A05F00</colorEnd>
+		</image>
 	</view>
 </theme>

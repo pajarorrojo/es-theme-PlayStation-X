@@ -1,0 +1,63 @@
+<!-- Model 1 video PCB photo from OKQubit, cropped for the theme.
+https://www.okqubit.net/segamodel1/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>Sega Model 1 is a 1992 arcade board that brought 3D polygon graphics to games such as Virtua Racing and Virtua Fighter.
+
+The system paired an NEC V60 processor with Fujitsu chips for 3D geometry. Sega also used Model 1 for Star Wars Arcade and Wing War.</text>
+			<text lang="es">SEGA Model 1 es una placa recreativa de 1992 que llevó los gráficos poligonales en 3D a juegos como Virtua Racing y Virtua Fighter.
+
+El sistema combinaba un procesador NEC V60 con chips Fujitsu para calcular la geometría 3D. Sega también utilizó Model 1 en Star Wars Arcade y Wing War.</text>
+			<text lang="ca">SEGA Model 1 és una placa recreativa de 1992 que va portar els gràfics poligonals en 3D a jocs com Virtua Racing i Virtua Fighter.
+
+El sistema combinava un processador NEC V60 amb xips Fujitsu per calcular la geometria 3D. Sega també va utilitzar Model 1 a Star Wars Arcade i Wing War.</text>
+			<text lang="eu">SEGA Model 1 1992ko arcade-plaka da. Haren 3Dko grafiko poligonalak Virtua Racing eta Virtua Fighter jokoetan erabili ziren.
+
+Sistemak NEC V60 prozesadorea eta 3D geometria kalkulatzeko Fujitsu txipak uztartzen zituen. Segak Model 1 Star Wars Arcade eta Wing War jokoetan ere erabili zuen.</text>
+			<text lang="fr">Le Sega Model 1 est une carte d’arcade lancée en 1992. Elle a permis à des jeux comme Virtua Racing et Virtua Fighter d’afficher des graphismes polygonaux en 3D.
+
+Le système associait un processeur NEC V60 à des puces Fujitsu pour les calculs de géométrie 3D. Sega a également utilisé le Model 1 pour Star Wars Arcade et Wing War.</text>
+			<text lang="pt">O Sega Model 1 é uma placa arcade de 1992 que trouxe gráficos poligonais em 3D a jogos como Virtua Racing e Virtua Fighter.
+
+O sistema combinava um processador NEC V60 com chips Fujitsu para calcular a geometria 3D. A Sega também utilizou o Model 1 em Star Wars Arcade e Wing War.</text>
+			<text lang="it">Sega Model 1 è una scheda arcade del 1992 che ha portato grafica poligonale 3D a giochi come Virtua Racing e Virtua Fighter.
+
+Il sistema abbinava un processore NEC V60 a chip Fujitsu per il calcolo della geometria 3D. Sega utilizzò Model 1 anche per Star Wars Arcade e Wing War.</text>
+			<text lang="ja">セガモデル1は1992年のアーケードボードで,Virtua RacingやVirtua Fighterなどのゲームに3D多角形グラフィックをもたらした.
+
+NEC V60プロセッサーと、3Dジオメトリ演算用の富士通製チップを組み合わせていました。セガは『Star Wars Arcade』や『Wing War』にもModel 1を採用しました。</text>
+			<text lang="de">Sega Model 1 ist ein 1992 erschienenes Arcade-Board, das 3D-Polygon-Grafiken in Spiele wie Virtua Racing und Virtua Fighter brachte.
+
+Das System kombinierte einen NEC-V60-Prozessor mit Fujitsu-Chips für die 3D-Geometrieberechnung. Sega setzte Model 1 auch für Star Wars Arcade und Wing War ein.</text>
+			<text lang="ar">سيغا موديل 1 هو لوحة أركاد عام 1992 التي جلبت الرسومات البوليغونية ثلاثية الأبعاد إلى ألعاب مثل فيرتويا ريسينغ و فيرتويا فائتر.
+
+جمع النظام بين معالج NEC V60 وشرائح من Fujitsu لحساب الهندسة ثلاثية الأبعاد. استخدمت Sega منصة Model 1 أيضًا في Star Wars Arcade وWing War.</text>
+			<text lang="he">Sega Model 1 הוא לוח ארקייד מ-1992 שאפשר להציג גרפיקה תלת־ממדית פוליגונלית במשחקים כמו Virtua Racing ו-Virtua Fighter.
+
+המערכת שילבה מעבד NEC V60 עם שבבי Fujitsu לחישובי גאומטריה תלת־ממדית. Sega השתמשה ב-Model 1 גם עבור Star Wars Arcade ו-Wing War.</text>
+			<text lang="ru">Sega Model 1 - это аркадная доска 1992 года, которая принесла 3D-полигонную графику в такие игры, как Virtua Racing и Virtua Fighter.
+
+В системе использовались процессор NEC V60 и микросхемы Fujitsu для расчёта трёхмерной геометрии. Sega также применила Model 1 в Star Wars Arcade и Wing War.</text>
+			<text lang="pl">Sega Model 1 to płyta arcade z 1992 roku, która umożliwiła wyświetlanie grafiki wielokątowej 3D w grach takich jak Virtua Racing i Virtua Fighter.
+
+System łączył procesor NEC V60 z układami Fujitsu obliczającymi geometrię 3D. Sega wykorzystała Model 1 również w Star Wars Arcade i Wing War.</text>
+			<text lang="zh">世嘉 Model 1 是 1992 年推出的街机主板，为《Virtua Racing》和《Virtua Fighter》等游戏带来了 3D 多边形图形。
+
+该系统采用 NEC V60 处理器，并由富士通芯片负责 3D 几何运算。世嘉还将 Model 1 用于《Star Wars Arcade》和《Wing War》。</text>
+			<text lang="gl">SEGA Model 1 é unha placa recreativa de 1992 que levou os gráficos poligonais en 3D a xogos como Virtua Racing e Virtua Fighter.
+
+O sistema combinaba un procesador NEC V60 con chips Fujitsu para calcular a xeometría 3D. Sega tamén usou Model 1 en Star Wars Arcade e Wing War.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text>SEGA Model 1</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>255CA3</color>
+			<colorEnd>101C38</colorEnd>
+		</image>
+	</view>
+</theme>

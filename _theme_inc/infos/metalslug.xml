@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Metal Slug</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Metal Slug is SNK's side-scrolling run-and-gun series, first released for Neo Geo. The games are known for detailed pixel animation, vehicle combat and cooperative play.</text>
+			<text lang="es">Metal Slug es la serie de desplazamiento lateral de SNK, lanzada por primera vez para Neo Geo. Los juegos son conocidos por su animación detallada de píxeles, combate con vehículos y juego cooperativo.</text>
+			<text lang="ca">Metal Slug és la sèrie d'execució i pistola de desplaçament lateral de SNK, llançada per primera vegada per a Neo Geo. Els jocs són coneguts per l'animació detallada de píxels, el combat de vehicles i el joc cooperatiu.</text>
+			<text lang="eu">Metal Slug SNK-ren alboko korritze-sorta seriea da, lehen aldiz Neo Georentzat kaleratua. Jolasak pixel animazio zehatzagatik, ibilgailuen borrokagatik eta jolas kooperatiboengatik ezagunak dira.</text>
+			<text lang="gl">Metal Slug é a serie de carreiras e armas de desprazamento lateral de SNK, lanzada por primeira vez para Neo Geo. Os xogos son coñecidos pola animación detallada de píxeles, o combate de vehículos e o xogo cooperativo.</text>
+			<text lang="fr">Metal Slug est la série run-and-gun à défilement latéral de SNK, sortie pour la première fois sur Neo Geo. Les jeux sont connus pour leur animation détaillée en pixels, leurs combats de véhicules et leur jeu coopératif.</text>
+			<text lang="pt">Metal Slug é a série run-and-gun da SNK, lançada pela primeira vez para Neo Geo. Os jogos são conhecidos por animações detalhadas de pixels, combate de veículos e jogo cooperativo.</text>
+			<text lang="it">Metal Slug è la serie run-and-gun a scorrimento laterale di SNK, rilasciata per la prima volta per Neo Geo. I giochi sono noti per l'animazione pixel dettagliata, il combattimento tra veicoli e il gioco cooperativo.</text>
+			<text lang="de">Metal Slug ist SNKs Side-Scrolling-Run-and-Gun-Serie, die erstmals für Neo Geo veröffentlicht wurde. Die Spiele sind bekannt für detaillierte Pixelanimationen, Fahrzeugkämpfe und kooperatives Spielen.</text>
+			<text lang="pl">Metal Slug to seria gier typu bieganie i strzelanie firmy SNK, wydana po raz pierwszy dla Neo Geo. Gry znane są ze szczegółowej animacji pikselowej, walki pojazdami i gry kooperacyjnej.</text>
+			<text lang="ru">Metal Slug — это серия игр SNK с боковой прокруткой, впервые выпущенная для Neo Geo. Игры известны детальной пиксельной анимацией, боевыми машинами и совместной игрой.</text>
+			<text lang="zh">《合金弹头》是 SNK 的横向卷轴跑轰系列游戏，首次针对 Neo Geo 发布。这些游戏以细致的像素动画、车辆战斗和合作游戏而闻名。</text>
+			<text lang="ja">メタルスラッグは、SNK の横スクロール ラン アンド ガン シリーズで、最初はネオジオ用にリリースされました。このゲームは、詳細なピクセル アニメーション、車両戦闘、協力プレイで知られています。</text>
+			<text lang="ar">Metal Slug عبارة عن سلسلة تشغيل وبندقية ذات تمرير جانبي من SNK، تم إصدارها لأول مرة لـ Neo Geo. تشتهر الألعاب بالرسوم المتحركة التفصيلية بالبكسل وقتال المركبات واللعب التعاوني.</text>
+			<text lang="he">Metal Slug היא סדרת הריצה והאקדח הגלילה הצידה של SNK, שפורסמה לראשונה עבור Neo Geo. המשחקים ידועים בהנפשת פיקסלים מפורטת, קרב כלי רכב ומשחק שיתופי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>C59A50</color>
+			<colorEnd>785A33</colorEnd>
+		</image>
 	</view>
 </theme>

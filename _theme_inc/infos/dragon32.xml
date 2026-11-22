@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Dragon 32</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>The Dragon 32 is a British 8-bit home computer released in 1982. It uses a Motorola 6809 processor and offers a built-in BASIC interpreter and a cartridge slot.</text>
+			<text lang="es">Dragon 32 es una computadora doméstica británica de 8 bits lanzada en 1982. Utiliza un procesador Motorola 6809 y ofrece un intérprete BASIC incorporado y una ranura para cartuchos.</text>
+			<text lang="ca">El Dragon 32 és un ordinador domèstic britànic de 8 bits llançat l'any 1982. Utilitza un processador Motorola 6809 i ofereix un intèrpret BASIC integrat i una ranura per a cartutxos.</text>
+			<text lang="eu">Dragon 32 1982an kaleratutako 8 biteko etxeko ordenagailu britainiarra da. Motorola 6809 prozesadorea erabiltzen du eta BASIC interprete integratua eta kartutxoen zirrikitua eskaintzen ditu.</text>
+			<text lang="gl">O Dragon 32 é un ordenador doméstico británico de 8 bits lanzado en 1982. Utiliza un procesador Motorola 6809 e ofrece un intérprete BASIC incorporado e unha ranura para cartuchos.</text>
+			<text lang="fr">Le Dragon 32 est un ordinateur domestique britannique 8 bits sorti en 1982. Il utilise un processeur Motorola 6809 et propose un interpréteur BASIC intégré et un emplacement pour cartouche.</text>
+			<text lang="pt">O Dragon 32 é um computador doméstico britânico de 8 bits lançado em 1982. Ele usa um processador Motorola 6809 e oferece um interpretador BASIC integrado e um slot de cartucho.</text>
+			<text lang="it">Il Dragon 32 è un computer domestico britannico a 8 bit rilasciato nel 1982. Utilizza un processore Motorola 6809 e offre un interprete BASIC integrato e uno slot per cartucce.</text>
+			<text lang="de">Der Dragon 32 ist ein britischer 8-Bit-Heimcomputer, der 1982 auf den Markt kam. Er verwendet einen Motorola 6809-Prozessor und bietet einen integrierten BASIC-Interpreter und einen Kassettensteckplatz.</text>
+			<text lang="pl">Dragon 32 to brytyjski 8-bitowy komputer domowy wydany w 1982 roku. Wykorzystuje procesor Motorola 6809 i oferuje wbudowany interpreter języka BASIC oraz gniazdo na kasetę.</text>
+			<text lang="ru">Dragon 32 — британский 8-битный домашний компьютер, выпущенный в 1982 году. Он использует процессор Motorola 6809, имеет встроенный интерпретатор BASIC и слот для картриджей.</text>
+			<text lang="zh">Dragon 32是1982年发布的英国8位家用电脑。它采用Motorola 6809处理器，并提供内置BASIC解释器和卡带插槽。</text>
+			<text lang="ja">Dragon 32 は、1982 年に発売された英国の 8 ビット ホーム コンピュータです。Motorola 6809 プロセッサを使用し、内蔵 BASIC インタプリタとカートリッジ スロットを備えています。</text>
+			<text lang="ar">Dragon 32 هو كمبيوتر منزلي بريطاني 8 بت تم إصداره في عام 1982. ويستخدم معالج Motorola 6809 ويوفر مترجم BASIC مدمجًا وفتحة خرطوشة.</text>
+			<text lang="he">ה-Dragon 32 הוא מחשב ביתי בריטי 8 סיביות שיצא בשנת 1982. הוא משתמש במעבד מוטורולה 6809 ומציע מתורגמן BASIC מובנה וחריץ מחסניות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>33ff33</color>
+			<colorEnd>000000</colorEnd>
+		</image>
 	</view>
 </theme>

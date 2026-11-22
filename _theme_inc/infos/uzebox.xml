@@ -8,12 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>The Uzebox is a retro-minimalist 8-bit open source game console. It is based on an AVR 8-bit general purpose microcontroller made by Atmel. </text>
-			<text lang="es,gl,ca,eu">Uzebox es una videoconsola libre de diseño retro. Se basa en el microcontrolador AVR de 8 bits de Atmel.</text>
+			<text lang="es">Uzebox es una videoconsola libre de diseño retro. Se basa en el microcontrolador AVR de 8 bits de Atmel.</text>
+			<text lang="gl">Uzebox é unha consola de vídeo libre de deseño retro. É baseado no microcontrolador AVR de 8 bits de Atmel.</text>
+			<text lang="ca">Uzebox és una videoconsola lliure de disseny retro. Es basa en el microcontrolador AVR de 8 bits d'Atmel.</text>
+			<text lang="eu">Uzebox atzerako diseinuaren bideo-konsola librea da. Atmel-en AVR 8 biteko mikrocontrollerrean oinarritzen da.</text>
 			<text lang="fr">La Uzebox est une console de jeux vidéo open source, aux graphismes rétro minimalistes. Elle est basée sur un microcontrôleur AVR 8-bit, fabriqué par la société Atmel. La particularité du système est l'utilisation d'un noyau conduit interrompu, et qu'il n'a pas de framebuffer. Les jeux sont développables en C.</text>
+			<text lang="pt">O Uzebox é um console de jogos retro-minimalista de código aberto de 8 bits. É baseado em um microcontrolador de uso geral AVR de 8 bits fabricado pela Atmel.</text>
+			<text lang="it">Uzebox è una console di gioco open source retrò-minimalista a 8 bit. Si basa su un microcontrollore AVR a 8 bit per uso generale prodotto da Atmel.</text>
+			<text lang="de">Die Uzebox ist eine retro-minimalistische 8-Bit-Open-Source-Spielekonsole. Es basiert auf einem AVR 8-Bit-Allzweck-Mikrocontroller von Atmel.</text>
+			<text lang="pl">Uzebox to retro-minimalistyczna 8-bitowa konsola do gier typu open source. Oparty jest na 8-bitowym mikrokontrolerze ogólnego przeznaczenia AVR firmy Atmel.</text>
+			<text lang="ru">Uzebox — это ретро-минималистичная 8-битная игровая консоль с открытым исходным кодом. Он основан на 8-битном микроконтроллере общего назначения AVR производства Atmel.</text>
+			<text lang="zh">Uzebox 是一款复古简约的 8 位开源游戏机。它基于 Atmel 制造的 AVR 8 位通用微控制器。</text>
+			<text lang="ja">Uzebox は、レトロでミニマルな 8 ビットのオープンソース ゲーム コンソールです。これは、Atmel 製の AVR 8 ビット汎用マイクロコントローラーをベースとしています。</text>
+			<text lang="ar">Uzebox عبارة عن وحدة تحكم ألعاب مفتوحة المصدر ذات 8 بتات وبسيطة. يعتمد على متحكم AVR 8 بت للأغراض العامة من إنتاج شركة Atmel.</text>
+			<text lang="he">ה-Uzebox היא קונסולת משחקים רטרו-מינימליסטית של 8 סיביות בקוד פתוח. הוא מבוסס על מיקרו-בקר תכליתי של 8 סיביות AVR תוצרת Atmel.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>Uzebox</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

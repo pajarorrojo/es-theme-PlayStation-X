@@ -1,0 +1,64 @@
+<!-- PC-6001 photo by Darklanlan. Resized and cut out for this theme.
+https://commons.wikimedia.org/wiki/File:NEC_PC-6001.jpg
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>NEC PC-6000</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>NEC introduced the PC-6000 family of 8-bit home computers in Japan in 1981. The first model, the PC-6001, had a built-in keyboard and Microsoft N60 BASIC in ROM.
+
+The computer could display colour graphics on a television and load programs from cassette. NEC later released a North American version called NEC TREK, model PC-6001A.</text>
+			<text lang="es">NEC presentó en Japón la familia de ordenadores domésticos de 8 bits PC-6000 en 1981. El primer modelo, el PC-6001, tenía teclado integrado y Microsoft N60 BASIC en ROM.
+
+Podía mostrar gráficos en color en un televisor y cargar programas desde casete. NEC lanzó después una versión norteamericana llamada NEC TREK, modelo PC-6001A.</text>
+			<text lang="ca">NEC va presentar al Japó la família d’ordinadors domèstics de 8 bits PC-6000 el 1981. El primer model, el PC-6001, tenia teclat integrat i Microsoft N60 BASIC en ROM.
+
+Podia mostrar gràfics en color en un televisor i carregar programes des de casset. NEC va llançar més tard una versió nord-americana anomenada NEC TREK, model PC-6001A.</text>
+			<text lang="eu">NECek 1981ean aurkeztu zuen Japonian 8 biteko PC-6000 etxeko ordenagailuen familia. Lehen modeloak, PC-6001ak, teklatu integratua eta ROMeko Microsoft N60 BASIC zituen.
+
+Telebistan koloretako grafikoak erakuts zitzakeen eta programak kasetetik karga zitzakeen. NECek gero Ipar Amerikarako NEC TREK bertsioa kaleratu zuen, PC-6001A modeloa.</text>
+			<text lang="gl">NEC presentou no Xapón a familia de ordenadores domésticos de 8 bits PC-6000 en 1981. O primeiro modelo, o PC-6001, tiña teclado integrado e Microsoft N60 BASIC en ROM.
+
+Podía amosar gráficos en cor nun televisor e cargar programas desde casete. NEC lanzou despois unha versión norteamericana chamada NEC TREK, modelo PC-6001A.</text>
+			<text lang="fr">NEC a présenté au Japon la gamme d’ordinateurs familiaux 8 bits PC-6000 en 1981. Le premier modèle, le PC-6001, avait un clavier intégré et Microsoft N60 BASIC en ROM.
+
+Il pouvait afficher des graphismes en couleur sur un téléviseur et charger des programmes depuis une cassette. NEC a ensuite lancé une version nord-américaine appelée NEC TREK, modèle PC-6001A.</text>
+			<text lang="pt">A NEC apresentou no Japão a família de computadores domésticos de 8 bits PC-6000 em 1981. O primeiro modelo, o PC-6001, tinha um teclado integrado e Microsoft N60 BASIC em ROM.
+
+Podia apresentar gráficos a cores num televisor e carregar programas a partir de cassetes. Mais tarde, a NEC lançou uma versão norte-americana chamada NEC TREK, modelo PC-6001A.</text>
+			<text lang="it">NEC presentò in Giappone la famiglia di home computer a 8 bit PC-6000 nel 1981. Il primo modello, il PC-6001, aveva una tastiera integrata e Microsoft N60 BASIC in ROM.
+
+Poteva visualizzare grafica a colori sul televisore e caricare programmi da cassetta. NEC pubblicò in seguito una versione nordamericana chiamata NEC TREK, modello PC-6001A.</text>
+			<text lang="de">NEC stellte die 8-Bit-Heimcomputerfamilie PC-6000 1981 in Japan vor. Das erste Modell, der PC-6001, hatte eine eingebaute Tastatur und Microsoft N60 BASIC im ROM.
+
+Der Computer konnte Farbgrafik auf einem Fernseher ausgeben und Programme von Kassette laden. NEC brachte später eine nordamerikanische Variante namens NEC TREK heraus, Modell PC-6001A.</text>
+			<text lang="pl">NEC zaprezentowało rodzinę 8-bitowych komputerów domowych PC-6000 w Japonii w 1981 roku. Pierwszy model, PC-6001, miał wbudowaną klawiaturę i Microsoft N60 BASIC w pamięci ROM.
+
+Komputer wyświetlał kolorową grafikę na telewizorze i wczytywał programy z kaset. NEC wypuściło później wersję na rynek północnoamerykański pod nazwą NEC TREK, model PC-6001A.</text>
+			<text lang="ru">NEC представила семейство 8-разрядных домашних компьютеров PC-6000 в Японии в 1981 году. Первая модель, PC-6001, имела встроенную клавиатуру и Microsoft N60 BASIC в ПЗУ.
+
+Компьютер выводил цветную графику на телевизор и загружал программы с кассет. Позже NEC выпустила североамериканскую версию NEC TREK, модель PC-6001A.</text>
+			<text lang="zh">NEC 于 1981 年在日本推出 PC-6000 系列 8 位家用电脑。首款机型 PC-6001 配有内置键盘，ROM 中预装 Microsoft N60 BASIC。
+
+电脑可在电视上显示彩色图像，并可从盒式磁带加载程序。NEC 后来推出名为 NEC TREK 的北美版本，型号为 PC-6001A。</text>
+			<text lang="ja">NECは1981年に日本で8ビット家庭用コンピューターのPC-6000シリーズを発表しました。初代PC-6001はキーボードを内蔵し、ROMにMicrosoft N60 BASICを搭載していました。
+
+テレビにカラーグラフィックスを表示でき、カセットテープからプログラムを読み込めました。のちに北米向けのNEC TREK（PC-6001A）が発売されました。</text>
+			<text lang="ar">قدّمت NEC عائلة الحواسيب المنزلية PC-6000 ذات 8 بت في اليابان عام 1981. تضمن الطراز الأول PC-6001 لوحة مفاتيح مدمجة ولغة Microsoft N60 BASIC في ذاكرة ROM.
+
+كان الحاسوب يعرض الرسوم الملونة على التلفاز ويحمّل البرامج من أشرطة الكاسيت. أطلقت NEC لاحقًا نسخة لأمريكا الشمالية باسم NEC TREK، طراز PC-6001A.</text>
+			<text lang="he">NEC הציגה ביפן ב-1981 את משפחת המחשבים הביתיים PC-6000 בני 8 סיביות. הדגם הראשון, PC-6001, כלל מקלדת מובנית ואת Microsoft N60 BASIC בזיכרון ROM.
+
+המחשב הציג גרפיקה צבעונית בטלוויזיה וטען תוכנות מקלטות. בהמשך השיקה NEC גרסה לצפון אמריקה בשם NEC TREK, דגם PC-6001A.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4D3E39</color>
+			<colorEnd>211D20</colorEnd>
+		</image>
+	</view>
+</theme>

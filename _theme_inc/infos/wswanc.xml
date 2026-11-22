@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>WonderSwan Color and SwanCrystal were officially supported until being discontinued by Bandai in 2003. During its lifespan, no variation of the WonderSwan was released outside of Japan.</text>
-			<text lang="es,gl,ca,eu">WonderSwan Color (ワンダースワンカラー Wandāsuwan Karā?) es una videoconsola portátil diseñada por Bandai. Fue lanzada en Japón el 30 de diciembre de 1999, teniendo un éxito moderado.</text>
+			<text lang="es">WonderSwan Color (ワンダースワンカラー Wandāsuwan Karā?) es una videoconsola portátil diseñada por Bandai. Fue lanzada en Japón el 30 de diciembre de 1999, teniendo un éxito moderado.</text>
+			<text lang="gl">WonderSwan Color (ワンダースワンカラー Wandāsuwan Karā?) é unha videoconsola portátil deseñada por Bandai. Foi lanzada en Xapón o 30 de decembro de 1999, tendo un éxito moderado.</text>
+			<text lang="ca">WonderSwan Color (ワンダースワンカラー Wandāsuwan Karā?) és una consola de vídeo portàtil dissenyada per Bandai. Va ser llançada al Japó el 30 de desembre de 1999, amb un èxit moderat.</text>
+			<text lang="eu">WonderSwan Color (ワンダースワンカラー Wandāsuwan Karā?) bideo kontsola eramangarria da, Bandai-k diseinatua. 1999ko abenduaren 30ean kaleratu zen Japonian, arrakasta ertainarekin.</text>
 			<text lang="fr">La WonderSwan Color est une amélioration de la WonderSwan originale. Elle sort le 30/12/2000 au Japon et rencontre un assez grand succès, prenant jusqu'à 8 % du marché japonais, dominé par Nintendo et ses différentes Game Boy.</text>
 			<text lang="pt">Além de tela colorida, ele possui uma memória de 512kbit, que permite a criação de jogos mais complexos. A Bandai conseguiu uma parceria com a Square, que lançou títulos como os remakes de Final Fantasy I, II e IV.</text>
+			<text lang="it">WonderSwan Color e SwanCrystal sono stati ufficialmente supportati fino a quando non sono stati interrotti da Bandai nel 2003. Durante la sua vita, nessuna variazione di WonderSwan è stata rilasciata al di fuori del Giappone.</text>
+			<text lang="de">WonderSwan Color und SwanCrystal wurden offiziell unterstützt, bis sie 2003 von Bandai eingestellt wurden. Während seiner Lebensdauer wurde keine Variante des WonderSwan außerhalb Japans veröffentlicht.</text>
+			<text lang="pl">WonderSwan Color i SwanCrystal były oficjalnie wspierane aż do zaprzestania ich przez Bandai w 2003 roku. W całym okresie istnienia żadna odmiana WonderSwan nie została wypuszczona poza Japonią.</text>
+			<text lang="ru">WonderSwan Color и SwanCrystal официально поддерживались до тех пор, пока Bandai не прекратила их выпуск в 2003 году. За время своего существования ни одна вариация WonderSwan не была выпущена за пределами Японии.</text>
+			<text lang="zh">WonderSwan Color 和 SwanCrystal 一直受到官方支持，直到 2003 年被 Bandai 停产。在其生命周期内，WonderSwan 的任何版本都没有在日本以外的地区发布。</text>
+			<text lang="ja">ワンダースワン カラーとスワン クリスタルは、2003 年にバンダイによって廃止されるまで公式にサポートされました。その存続期間中、ワンダースワンのバリエーションは日本国外でリリースされませんでした。</text>
+			<text lang="ar">تم دعم WonderSwan Color وSwanCrystal رسميًا حتى تم إيقافهما بواسطة Bandai في عام 2003. خلال عمرها الافتراضي، لم يتم إصدار أي شكل مختلف من WonderSwan خارج اليابان.</text>
+			<text lang="he">WonderSwan Color ו-SwanCrystal נתמכו רשמית עד שהופסקו על ידי Bandai בשנת 2003. במהלך חייה, לא שוחררה וריאציה של WonderSwan מחוץ ליפן.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>WonderSwan Color</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>3186fd</color>
+			<colorEnd>6116db</colorEnd>
+		</image>
 	</view>
 </theme>

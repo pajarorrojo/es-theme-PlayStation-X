@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Mr Boom</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Mr.Boom is a multiplayer game inspired by Bomberman. Players place bombs, open paths through destructible blocks and compete in enclosed arenas.</text>
+			<text lang="es">Mr.Boom es un juego multijugador inspirado en Bomberman. Los jugadores colocan bombas, abren caminos a través de bloques destructibles y compiten en arenas cerradas.</text>
+			<text lang="ca">Mr.Boom és un joc multijugador inspirat en Bomberman. Els jugadors col·loquen bombes, obren camins a través de blocs destructibles i competeixen en arenes tancades.</text>
+			<text lang="eu">Mr.Boom Bomberman-en inspiratutako jokalari anitzeko jokoa da. Jokalariek bonbak jartzen dituzte, bideak irekitzen dituzte bloke suntsigarrietatik eta areto itxietan lehiatzen dira.</text>
+			<text lang="gl">Mr.Boom é un xogo multixogador inspirado en Bomberman. Os xogadores colocan bombas, abren camiños a través de bloques destrutibles e compiten en arelas pechadas.</text>
+			<text lang="fr">Mr.Boom est un jeu multijoueur inspiré de Bomberman. Les joueurs placent des bombes, ouvrent des chemins à travers des blocs destructibles et s'affrontent dans des arènes fermées.</text>
+			<text lang="pt">Mr.Boom é um jogo multijogador inspirado em Bomberman. Os jogadores colocam bombas, abrem caminhos através de blocos destrutíveis e competem em arenas fechadas.</text>
+			<text lang="it">Mr.Boom è un gioco multiplayer ispirato a Bomberman. I giocatori posizionano bombe, aprono percorsi attraverso blocchi distruttibili e competono in arene chiuse.</text>
+			<text lang="de">Mr.Boom ist ein von Bomberman inspiriertes Multiplayer-Spiel. Die Spieler platzieren Bomben, öffnen Wege durch zerstörbare Blöcke und treten in geschlossenen Arenen gegeneinander an.</text>
+			<text lang="pl">Mr.Boom to gra wieloosobowa inspirowana Bombermanem. Gracze umieszczają bomby, otwierają ścieżki przez zniszczalne bloki i rywalizują na zamkniętych arenach.</text>
+			<text lang="ru">Mr.Boom — многопользовательская игра, вдохновленная Bomberman. Игроки раскладывают бомбы, прокладывают пути сквозь разрушаемые блоки и соревнуются на закрытых аренах.</text>
+			<text lang="zh">Mr.Boom 是一款受炸弹人启发的多人游戏。玩家放置炸弹，穿过可破坏的方块开辟道路，并在封闭的竞技场中竞争。</text>
+			<text lang="ja">Mr.Boom はボンバーマンからインスピレーションを得たマルチプレイヤー ゲームです。プレイヤーは爆弾を設置し、破壊可能なブロックを通る道を開け、囲まれたアリーナで競い合います。</text>
+			<text lang="ar">Mr.Boom هي لعبة متعددة اللاعبين مستوحاة من Bomberman. يضع اللاعبون القنابل ويفتحون المسارات عبر الكتل القابلة للتدمير ويتنافسون في ساحات مغلقة.</text>
+			<text lang="he">Mr.Boom הוא משחק מרובה משתתפים בהשראת בומברמן. שחקנים מניחים פצצות, פותחים שבילים דרך בלוקים הניתנים להרס ומתחרים בזירות סגורות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FCF700</color>
+			<colorEnd>0965AE</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Porting is also the term used when a video game designed to run on one platform, be it an arcade, video game console, or personal computer, is converted to run on a different platform.</text>
-			<text lang="es,gl,ca,eu">"Port" es un videojuego que ha sido convertido o "portado" de la plataforma para la que ha sido desarrollada originalmente a una nueva plataforma, sin sufrir ningún cambio significativo en su estructura.</text>
+			<text lang="es">"Port" es un videojuego que ha sido convertido o "portado" de la plataforma para la que ha sido desarrollada originalmente a una nueva plataforma, sin sufrir ningún cambio significativo en su estructura.</text>
+			<text lang="gl">"Port" é un videoxogo que foi convertido ou "portado" da plataforma para a que se desenvolveu orixinalmente nunha nova plataforma, sen sufrir ningún cambio significativo na súa estrutura.</text>
+			<text lang="ca">"Port" és un videojoc que ha estat convertit o "portat" de la plataforma per a la qual s'ha desenvolupat originàriament a una nova plataforma, sense sofrir cap canvi significatiu en la seva estructura.</text>
+			<text lang="eu">"Port" bideo-jokoa da, jatorriz garatu zen plataformatik plataforma berri batera bihurtua edo "portatua" izan dena, egituran aldaketa nabarmenik egin gabe.</text>
 			<text lang="fr">Plusieurs développeurs ont publié le code source sur bon nombre de leurs anciens titres, leur permettant d’exécuter des applications natives sur de nombreuses plates-formes alternatives, y compris Linux.</text>
 			<text lang="pt">Vários desenvolvedores lançaram o código-fonte para muitos de seus títulos clássicos, permitindo que eles sejam nativos para muitas plataformas alternativas, incluindo o Linux.</text>
+			<text lang="it">Porting è anche il termine utilizzato quando un videogioco progettato per funzionare su una piattaforma, sia essa una sala giochi, una console per videogiochi o un personal computer, viene convertito per funzionare su una piattaforma diversa.</text>
+			<text lang="de">Portierung ist auch der Begriff, der verwendet wird, wenn ein Videospiel, das für die Ausführung auf einer Plattform entwickelt wurde, sei es eine Spielhalle, eine Videospielkonsole oder ein PC, für die Ausführung auf einer anderen Plattform konvertiert wird.</text>
+			<text lang="pl">Przenoszenie to także termin używany, gdy gra wideo zaprojektowana do działania na jednej platformie, niezależnie od tego, czy jest to salon gier, konsola do gier wideo czy komputer osobisty, jest konwertowana do działania na innej platformie.</text>
+			<text lang="ru">Портирование — это также термин, используемый, когда видеоигра, предназначенная для работы на одной платформе, будь то аркада, игровая консоль или персональный компьютер, преобразуется для работы на другой платформе.</text>
+			<text lang="zh">移植也是当设计为在一个平台（无论是街机、视频游戏机还是个人计算机）上运行的视频游戏转换为在不同平台上运行时使用的术语。</text>
+			<text lang="ja">移植は、アーケード、ビデオ ゲーム コンソール、パーソナル コンピュータなど、1 つのプラットフォームで実行するように設計されたビデオ ゲームを、別のプラットフォームで実行できるように変換するときに使用される用語でもあります。</text>
+			<text lang="ar">النقل هو أيضًا المصطلح المستخدم عندما يتم تحويل لعبة فيديو مصممة للتشغيل على منصة واحدة، سواء كانت آركيد أو وحدة تحكم ألعاب فيديو أو كمبيوتر شخصي، لتعمل على منصة مختلفة.</text>
+			<text lang="he">Porting הוא גם המונח המשמש כאשר משחק וידאו שנועד לרוץ על פלטפורמה אחת, בין אם זה ארקייד, קונסולת משחקי וידאו או מחשב אישי, מומר לרוץ בפלטפורמה אחרת.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Ports</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E04305</color>
+			<colorEnd>F9DA55</colorEnd>
+		</image>
 	</view>
 </theme>

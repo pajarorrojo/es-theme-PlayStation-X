@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The PC-FX is a video game console released by NEC Corporation in Japan in 1994. Designed as the successor to the popular PC Engine (TurboGrafx-16 in North America), it primarily focused on offering CD-ROM-based gaming experiences with improved graphics and sound compared to its predecessor.
 				
 It featured advanced multimedia capabilities for its time, including high-quality video sequences and CD audio. However, it failed to achieve significant commercial success due to its limited game catalog and competition from other consoles like Sony's PlayStation.</text>
-			<text lang="es,gl">La PC-FX es una consola de videojuegos lanzada por NEC Corporation en Japón en 1994. Diseñada como sucesora de la popular PC Engine (TurboGrafx-16 en América del Norte), se centró principalmente en ofrecer experiencias de juego basadas en CD-ROM con gráficos y sonido mejorados en comparación con su predecesora.
+			<text lang="es">La PC-FX es una consola de videojuegos lanzada por NEC Corporation en Japón en 1994. Diseñada como sucesora de la popular PC Engine (TurboGrafx-16 en América del Norte), se centró principalmente en ofrecer experiencias de juego basadas en CD-ROM con gráficos y sonido mejorados en comparación con su predecesora.
 				
 Presentaba capacidades multimedia avanzadas para su época, incluidas secuencias de video de alta calidad y audio de CD. Sin embargo no logró alcanzar un éxito comercial significativo debido a su limitado catálogo de juegos y a la competencia de otras consolas como la PlayStation de Sony.</text>
+			<text lang="gl">O PC-FX é unha consola de videoxogos lanzada pola NEC Corporation no Xapón en 1994. Diseñada como sucesora do popular PC Engine (TurboGrafx-16 en América do Norte), centrouse principalmente en ofrecer experiencias de xogo baseadas en CD-ROM con gráficos e son mellorados en comparación co seu predecesor.
+
+Presentaba capacidades multimedia avanzadas para a súa época, incluíndo secuencias de vídeo de alta calidade e audio de CD. Con todo, non logrou alcanzar un éxito comercial significativo debido ao seu limitado catálogo de xogos e á competencia doutras consolas como PlayStation de Sony.</text>
 			<text lang="ca">La PC-FX és una consola de videojocs llançada per NEC Corporation al Japó el 1994. Dissenyada com a successora de la popular PC Engine (TurboGrafx-16 a Amèrica del Nord), es va centrar principalment en oferir experiències de joc basades en CD-ROM amb gràfics i so millorats en comparació amb la seva predecessora.
 				
 Presentava capacitats multimèdia avançades per a la seva època, incloses seqüències de vídeo de alta qualitat i àudio de CD. No obstant això, no va aconseguir un èxit comercial significatiu a causa del seu catàleg de jocs limitat i de la competència d'altres consoles com la PlayStation de Sony.</text>
@@ -40,6 +43,9 @@ Wyposażona była w zaawansowane możliwości multimedialne jak na tamte czasy, 
 			<text lang="he">ה-PC-FX הוא מכשיר משחקים לסרטונים שיצא לאור על ידי NEC Corporation ביפן ב-1994. הוא עוצב כצורן להמשך הפופולרי PC Engine (TurboGrafx-16 בצפון אמריקה), והתמקד בעיקר בספק חוויות משחק מבוססות על CD-ROM עם גרפיקה וצליל משופרים בהשוואה לקודמו. הוא הציג יכולות מולטימדיה מתקדמות לתקופתו, כולל רצפי וידאו באיכות גבוהה ושמע של תקליטורים. אף על פי שלא הצליח להשיג הצלחה מסחרית משמעותית עקב קטלוג משחקים מוגבל והתחרות מקונסולות אחרות כמו ה-PlayStation של סוני.</text>
 			<text lang="zh">PC-FX是NEC Corporation于1994年在日本推出的一款视频游戏主机。 PC-FX被设计为PC Engine（北美的TurboGrafx-16）的继任者，主要专注于提供基于CD-ROM的游戏体验，与其前身相比，图形和声音都得到了改进。 它具有当时先进的多媒体功能，包括高质量的视频序列和CD音频。 但由于其有限的游戏目录和其他游戏机（如索尼的PlayStation）的竞争，它未能取得显着的商业成功。</text>
 			<text lang="ja">PC-FXは、1994年にNEC Corporationによって日本で発売されたビデオゲームコンソールです。 PC Engine（北米ではTurboGrafx-16）の後継機として設計され、CD-ROMベースのゲーム体験を提供することに主眼を置き、前機種と比較してグラフィックスとサウンドが向上しています。 当時の先進的なマルチメディア機能を備えており、高品質のビデオシーケンスやCD音声を含んでいます。 しかし、限られたゲームカタログと他のゲーム機（ソニーのPlayStationなど）との競争のため、商業的な成功を収めることはできませんでした。</text>
+			<text lang="ar">PC-FX عبارة عن وحدة تحكم لألعاب الفيديو تم إصدارها بواسطة شركة NEC في اليابان عام 1994. تم تصميمها لتكون خليفة لمحرك الكمبيوتر الشخصي الشهير (TurboGrafx-16 في أمريكا الشمالية)، وقد ركزت بشكل أساسي على تقديم تجارب الألعاب المستندة إلى الأقراص المضغوطة مع رسومات وصوت محسّنين مقارنة بسابقها.
+
+لقد تميز بقدرات الوسائط المتعددة المتقدمة في وقته، بما في ذلك تسلسلات الفيديو عالية الجودة والأقراص الصوتية المضغوطة. ومع ذلك، فقد فشلت في تحقيق نجاح تجاري كبير بسبب كتالوج الألعاب المحدود والمنافسة من وحدات التحكم الأخرى مثل PlayStation من سوني.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

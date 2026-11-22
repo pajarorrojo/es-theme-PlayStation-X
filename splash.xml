@@ -3,7 +3,15 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme>
 	<formatVersion>7</formatVersion>
+	<!-- Splash is loaded without system variables. Expose the RA and Netplay choices locally;
+	     the generated addon data below still decides which name is shown. -->
+	<variables>
+		<global.cheevos>true</global.cheevos>
+		<global.netplay>true</global.netplay>
+	</variables>
 	<include>${themePath}/theme.xml</include>
+	<!-- Splash has no account bindings; read the addon state separately here. -->
+	<include>${themePath}/retroachievements-addons/ra-counter.generated.xml</include>
 
 
 	<view name="splash">
@@ -11,6 +19,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="label">
 			<fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
 			<pos>0 0.703</pos>
+			<pos ifSubset="splash-style:ps5">0 0.8556</pos>
 			<color>${splash.labelColor}</color>
 			<fontSize>0.030</fontSize>
 			<fontSize ifSubset="aspect-ratio:4-3|5-4" tinyScreen="true">0.023</fontSize>
@@ -23,6 +32,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<image name="progressbar">
 			<origin>0 0</origin>
 			<pos>0.250 0.703</pos>
+			<pos ifSubset="splash-style:ps5">0.250 0.8436</pos>
+			<size ifSubset="splash-style:ps5">0.5 0.0028</size>
 			<rotation>0</rotation>
 			<rotationOrigin>1.1 1.6</rotationOrigin>
 			<color>${splash.progressbar}</color>
@@ -31,13 +42,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<image name="progressbar:active">
 			<color>${splash.progressbarActive}</color>
 			<colorEnd>${splash.progressbarActiveEnd}</colorEnd>
+			<color ifSubset="splash-style:ps5">${psx-theme-yellow}</color>
+			<colorEnd ifSubset="splash-style:ps5">${psx-theme-yellow}</colorEnd>
 			<gradientType>vertical</gradientType>
 			<size>0.5 0.04</size>
+			<size ifSubset="splash-style:ps5">0.5 0.0028</size>
 		</image>
 
 		<image name="background">
 			<linearSmooth>true</linearSmooth>
 			<path>${themePath}/_theme_options/colorsets/${subset.colorset}/background.jpg</path>
+			<path ifSubset="splash-style:ps5">${themePath}/_theme_inc/images/background-splash-ps5.png</path>
 			<origin>0.5 0.5</origin>
 			<pos>0.5 0.5</pos>
 			<minSize>1 1</minSize>
@@ -81,11 +96,32 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		</text>
 
 		<text name="version" extra="true">
-			<text>Theme by pajarorrojo - Version 43.1</text>
+			<text>Theme by pajarorrojo - Version 44</text>
 			<pos>0.02 0.951</pos>
 			<color>999999</color>
 			<fontPath>${themePath}/_theme_inc/fonts/SST Roman.ttf</fontPath>
 			<fontSize>0.0220</fontSize>
+			<alignment>left</alignment>
+			<zIndex>99</zIndex>
+		</text>
+
+
+		<image name="ra-addon-icon" extra="static" if="{ra.points.ready} == true &amp;&amp; {ra.generated.username} != &apos;_unlinked_&apos;">
+			<path>${themePath}/retroachievements-addons/readme_assets/ra-icon.webp</path>
+			<origin>0 0.5</origin>
+			<pos>0.465 0.966</pos>
+			<maxSize>0.024 0.027</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>99</zIndex>
+		</image>
+
+		<text name="ra-addon-ready" extra="true" if="{ra.points.ready} == true &amp;&amp; {ra.generated.username} != &apos;_unlinked_&apos;">
+			<text>ready</text>
+			<origin>0 0.5</origin>
+			<pos>0.493 0.966</pos>
+			<color>999999</color>
+			<fontPath>${themePath}/_theme_inc/fonts/SST Roman.ttf</fontPath>
+			<fontSize>0.025</fontSize>
 			<alignment>left</alignment>
 			<zIndex>99</zIndex>
 		</text>
@@ -96,8 +132,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<pos>0.03 0.05</pos>
 			<maxSize>0.25 0.25</maxSize>
 			<maxSize ifSubset="aspect-ratio:4-3|5-4">0.1 0.1</maxSize>
+			<maxSize ifSubset="frontend:RetroAchievements">0.20 0.20</maxSize>
+			<maxSize ifSubset="frontend:RetroAchievements,aspect-ratio:4-3|5-4">0.08 0.08</maxSize>
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.png</path>
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.svg</path>
+			<path ifSubset="frontend:RetroAchievements">${themePath}/_theme_inc/images/frontend-logos/RA.png</path>
 			<linearSmooth>true</linearSmooth>
 		</image>
 
@@ -105,10 +144,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="welcome" extra="true">
 			<text>${theme.welcome} ${subset.frontend}</text>
 			<text ifSubset="frontend:none">${theme.welcome} EmulationStation</text>
+			<text ifSubset="frontend:RetroAchievements">${theme.welcome} Batocera</text>
 			<color>ffffff</color>
 			<fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
 			<fontSize>0.04</fontSize>
 			<fontSize ifSubset="aspect-ratio:4-3|5-4">0.038</fontSize>
+			<fontSize ifSubset="splash-style:ps5">0.04224</fontSize>
+			<fontSize ifSubset="splash-style:ps5,aspect-ratio:4-3|5-4">0.0396</fontSize>
 			<fontPath tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
 			<forceUppercase tinyScreen="true">true</forceUppercase>
 			<alignment>center</alignment>
@@ -124,9 +166,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<image name="avatarFrame" extra="true">
 			<origin>0.5 0</origin>
+			<origin ifSubset="splash-style:ps5">0.5 0.5</origin>
 			<path>${themePath}/_theme_inc/images/frame-splash.png</path>
+			<path ifSubset="splash-style:ps5">${themePath}/_theme_inc/images/frame-splash-ps5.svg</path>
 			<pos>0.5 0.326</pos>
+			<pos ifSubset="splash-style:ps5">0.5 0.4535</pos>
 			<maxSize>0.255 0.255</maxSize>
+			<maxSize ifSubset="splash-style:ps5">0.2807805 0.2807805</maxSize>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>9</zIndex>
 		</image>
@@ -135,6 +181,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<origin>0.5 0</origin>
 			<pos>0.498 0.34</pos>
 			<maxSize>0.222 0.222</maxSize>
+			<origin ifSubset="splash-style:ps5">0.5 0.5</origin>
+			<pos ifSubset="splash-style:ps5">0.5 0.4535</pos>
+			<maxSize ifSubset="splash-style:ps5">0.1735965 0.1735965</maxSize>
 			<backgroundColor>ff000000</backgroundColor>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>10</zIndex>
@@ -144,9 +193,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="username" extra="true">
 			<text>${subset.system-username}</text>
 			<text ifSubset="system-username:custom">${custom.nick}</text>
+			<text ifSubset="system-username:cheevos">PlayStation-X</text>
+			<text ifSubset="system-username:cheevos" if="{ra.points.ready} == true &amp;&amp; {ra.generated.username} != &apos;_unlinked_&apos;">${ra.generated.username}</text>
 			<text ifSubset="system-username:netplay">PlayStation-X</text>
    
 			<pos>0 0.59</pos>
+			<pos ifSubset="splash-style:ps5">0 0.6097</pos>
 			<size>1 0.034</size>
 			<color>ffffff</color>
 			<fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
@@ -160,8 +212,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<backgroundColor>ff000000</backgroundColor>
 		</text>
 
+
 		<image name="linea-inferior" extra="static">
 			<path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
+			<visible ifSubset="splash-style:ps5">false</visible>
 			<pos>0 0.935</pos>
 			<size>1 0.002</size>
 			<size tinyScreen="true">1 0.005</size>
@@ -177,17 +231,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<path ifSubset="system-avatar:custom">${themePath}/custom-avatar.png</path>
 			<path ifSubset="system-avatar:cheevos">${themePath}/_theme_options/avatars/psx-logo.png</path>
 		</image>
-		<!--
-		<webimage name="avatar-test"  extra="true">
-			<path>https://media.retroachievements.org/UserPic/pajarorrojo.png</path>
-			<path>https://media.retroachievements.org/UserPic/${global.cheevos.username}.png</path>
-			<pos>0.618 0.035</pos>
-			<pos ifSubset="aspect-ratio:4-3|5-4">0.613 0.035</pos>
-			<maxSize>0.063 0.063</maxSize>
-			<zIndex>99</zIndex>
+		<webimage name="ra-splash-avatar" extra="true" ifSubset="system-avatar:cheevos" if="{ra.points.ready} == true &amp;&amp; {ra.generated.username} != &apos;_unlinked_&apos;">
+			<path>https://media.retroachievements.org/UserPic/${ra.generated.username}.png</path>
+			<origin>0.5 0</origin>
+			<pos>0.498 0.34</pos>
+			<maxSize>0.222 0.222</maxSize>
+			<origin ifSubset="splash-style:ps5">0.5 0.5</origin>
+			<pos ifSubset="splash-style:ps5">0.5 0.4535</pos>
+			<maxSize ifSubset="splash-style:ps5">0.1735965 0.1735965</maxSize>
 			<linearSmooth>true</linearSmooth>
-		  </webimage>
-		-->
+			<zIndex>11</zIndex>
+		</webimage>
 	</view>
 	<include>${themePath}/custom-username.xml</include>
 </theme>

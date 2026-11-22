@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Namco</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Namco helped shape arcade gaming with Pac-Man, Galaga and later 3D games such as Ridge Racer and Tekken. This collection brings together releases carrying the Namco name.</text>
+			<text lang="es">Namco ayudó a dar forma a los juegos arcade con Pac-Man, Galaga y posteriores juegos 3D como Ridge Racer y Tekken. Esta colección reúne lanzamientos que llevan el nombre de Namco.</text>
+			<text lang="ca">Namco va ajudar a donar forma als jocs arcade amb Pac-Man, Galaga i jocs en 3D posteriors com Ridge Racer i Tekken. Aquesta col·lecció reuneix llançaments que porten el nom de Namco.</text>
+			<text lang="eu">Namco-k arcade jokoak moldatzen lagundu zuen Pac-Man, Galaga eta geroago Ridge Racer eta Tekken bezalako 3D jokoekin. Bilduma honek Namco izena daramaten argitalpenak biltzen ditu.</text>
+			<text lang="gl">Namco axudou a dar forma aos xogos de arcade con Pac-Man, Galaga e máis tarde xogos en 3D como Ridge Racer e Tekken. Esta colección reúne lanzamentos co nome de Namco.</text>
+			<text lang="fr">Namco a contribué à façonner le jeu d'arcade avec Pac-Man, Galaga et plus tard des jeux 3D tels que Ridge Racer et Tekken. Cette collection rassemble les sorties portant le nom Namco.</text>
+			<text lang="pt">A Namco ajudou a moldar os jogos de arcade com Pac-Man, Galaga e jogos 3D posteriores, como Ridge Racer e Tekken. Esta coleção reúne lançamentos que levam o nome Namco.</text>
+			<text lang="it">Namco ha contribuito a dare forma ai giochi arcade con Pac-Man, Galaga e successivamente giochi 3D come Ridge Racer e Tekken. Questa raccolta riunisce le versioni che portano il nome Namco.</text>
+			<text lang="de">Namco prägte das Arcade-Gaming mit Pac-Man, Galaga und späteren 3D-Spielen wie Ridge Racer und Tekken. Diese Sammlung vereint Veröffentlichungen, die den Namen Namco tragen.</text>
+			<text lang="pl">Namco pomogło ukształtować gry zręcznościowe z Pac-Manem, Galagą i późniejszymi grami 3D, takimi jak Ridge Racer i Tekken. Ta kolekcja skupia wydawnictwa noszące nazwę Namco.</text>
+			<text lang="ru">Namco помогла сформировать аркадные игры, выпустив Pac-Man, Galaga и более поздние 3D-игры, такие как Ridge Racer и Tekken. В этом сборнике собраны релизы, носящие имя Namco.</text>
+			<text lang="zh">Namco 帮助塑造了《Pac-Man》、《Galaga》以及后来的《Ridge Racer》和《Tekken》等 3D 游戏的街机游戏。该系列汇集了带有 Namco 名称的版本。</text>
+			<text lang="ja">ナムコは、パックマン、ギャラガ、そしてその後のリッジ レーサーや鉄拳などの 3D ゲームでアーケード ゲームの形成に貢献しました。このコレクションには、ナムコの名前を冠したリリースがまとめられています。</text>
+			<text lang="ar">ساعدت Namco في تشكيل ألعاب الآركيد باستخدام Pac-Man وGalaga والألعاب ثلاثية الأبعاد اللاحقة مثل Ridge Racer وTekken. تجمع هذه المجموعة الإصدارات التي تحمل اسم نامكو.</text>
+			<text lang="he">Namco עזרה לעצב משחקי ארקייד עם Pac-Man, Galaga ומאוחר יותר משחקי תלת מימד כמו Ridge Racer ו-Tekken. אוסף זה מפגיש מהדורות הנושאות את השם Namco.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E60020</color>
+			<colorEnd>FFFFFF</colorEnd>
+		</image>
 	</view>
 </theme>

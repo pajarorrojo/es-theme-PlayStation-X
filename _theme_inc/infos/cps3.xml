@@ -9,9 +9,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The CP System III (CPシステムIII, shīpī shisutemu surī) or CPS-3 is an arcade system board that was first used by Capcom in 1996 with the arcade game Red Earth. It was the second successor to the CP System arcade hardware, following the CP System II.
 				
 It would be the last proprietary system board Capcom would produce before moving on to the Dreamcast-based Naomi platform.</text>
-			<text  lang="es,gl">El CP System III (CPシステムIII, shīpī shisutemu surī) o CPS-3 es una placa de sistema arcade que fue utilizada por primera vez por Capcom en 1996 con el juego arcade Red Earth. Fue el segundo sucesor del hardware arcade CP System, siguiendo al CP System II.
+			<text  lang="es">El CP System III (CPシステムIII, shīpī shisutemu surī) o CPS-3 es una placa de sistema arcade que fue utilizada por primera vez por Capcom en 1996 con el juego arcade Red Earth. Fue el segundo sucesor del hardware arcade CP System, siguiendo al CP System II.
 				
 Sería la última placa de sistema propietaria que Capcom produciría antes de pasar a la plataforma Naomi basada en Dreamcast.</text>
+			<text  lang="gl">O CP System III (CPシステムIII, shīpī shisutemu surī) ou CPS-3 é unha placa de sistema arcade que foi utilizada por primeira vez por Capcom en 1996 co xogo arcade Red Earth. Foi o segundo sucesor do hardware arcade CP System, seguindo ao CP System II.
+
+Sería a última placa de sistema propietaria que Capcom produciría antes de pasar á plataforma Naomi baseada en Dreamcast.</text>
 			<text  lang="ca">El CP System III (CPシステムIII, shīpī shisutemu surī) o CPS-3 és una placa de sistema arcade que va ser utilitzada per primera vegada per Capcom el 1996 amb el joc d'arcade Red Earth. Va ser el segon successor del hardware arcade CP System, seguint al CP System II.
 				
 Seria l'última placa de sistema propietària que Capcom produiria abans de passar a la plataforma Naomi basada en Dreamcast.</text>
@@ -45,5 +48,11 @@ Byłaby to ostatnia płytka systemowa własnościowa, którą Capcom wyprodukowa
 		<text name="system_name" extra="true">
 			<text>CAPCOM Play System 3</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFD522</color>
+			<colorEnd>194A9F</colorEnd>
+		</image>
 	</view>
 </theme>

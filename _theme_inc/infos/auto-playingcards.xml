@@ -7,7 +7,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 			<text>In this list you will find classic card games, especially poker games in their many variations. It also includes any type of game that uses cards for its performance, such as role-playing, casual, collectible, etc...</text>
-			<text lang="es,gl">En esta lista encontrarás juegos de cartas clásicos, sobretodo de poker en sus muchas variantes. También se incluye cualquier tipo de juego que utilice cartas para su desarrollo, ya sean del tipo rol, casual, coleccionables  etc...</text>
+			<text lang="es">En esta lista encontrarás juegos de cartas clásicos, sobretodo de poker en sus muchas variantes. También se incluye cualquier tipo de juego que utilice cartas para su desarrollo, ya sean del tipo rol, casual, coleccionables  etc...</text>
+			<text lang="gl">Nesta lista atoparás xogos de cartas clásicos, sobre todo poker nas súas moitas variantes. Tamén se inclúe calquera tipo de xogo que use cartas para o seu desenvolvemento, xa sexa do tipo papel, casual, coleccionables etc...</text>
 			<text lang="ca">En aquesta llista trobaràs jocs de cartes clàssics, especialment jocs de pòquer en les seves moltes variants. També inclou qualsevol tipus de joc que utilitzi cartes per al seu funcionament, com ara jocs de rol, casuals, col·leccionables, etc...</text>
 			<text lang="eu">Kartako joko klasikoak, bere anitzetako poker jokoak batez ere, aurkituko dituzu zerrenda honetan. Kartak erabiltzen dituzten jokoen mota guztiak ere barne hartzen ditu, hala nola rol-jokoak, casual, bildagarriak, eta abar...</text>
 			<text lang="fr">Dans cette liste, vous trouverez des jeux de cartes classiques, en particulier des jeux de poker dans leurs nombreuses variantes. Il comprend également tout type de jeu qui utilise des cartes pour sa performance, tels que des jeux de rôle, des jeux occasionnels, collectionnables, etc...</text>
@@ -18,6 +19,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">В этом списке вы найдете классические карточные игры, особенно игры в покер в их многих вариантах. Он также включает любой тип игры, который использует карты для своей производительности, такой как ролевые игры, игры для отдыха, коллекционные и т. д...</text>
 			<text lang="zh">在此列表中，您将找到经典的纸牌游戏，特别是在它们的众多变化中的扑克游戏。它还包括任何类型的使用卡牌进行表演的游戏，例如角色扮演游戏，休闲游戏，收藏品等...</text>
 			<text lang="ja">このリストには、特に多数のバリエーションを持つポーカーゲームを含む古典的なカードゲームが含まれています。また、カードを使用してパフォーマンスを行うあらゆるタイプのゲーム、例えばロールプレイング、カジュアル、コレクタブルなども含まれます...</text>
+			<text lang="ar">ستجد في هذه القائمة ألعاب الورق الكلاسيكية، وخاصة ألعاب البوكر بأشكالها المتعددة. ويشمل أيضًا أي نوع من الألعاب التي تستخدم البطاقات في أدائها، مثل لعب الأدوار، والألعاب غير الرسمية، والألعاب القابلة للتحصيل، وما إلى ذلك...</text>
+			<text lang="he">ברשימה זו תמצאו משחקי קלפים קלאסיים, במיוחד משחקי פוקר בשלל הווריאציות שלהם. זה כולל גם כל סוג של משחק שמשתמש בקלפים לביצועים שלו, כמו משחק תפקידים, מזדמנים, פריטי אספנות וכו'...</text>
 		</text>
 
 	</view>

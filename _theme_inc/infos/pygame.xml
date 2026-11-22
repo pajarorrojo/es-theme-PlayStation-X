@@ -9,12 +9,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_description" extra="true">
 			<text>Pygame is a set of Python modules designed for writing video games. Pygame adds functionality on top of the excellent SDL library. This allows you to create fully featured games and multimedia programs in the python language.</text>
 			<text lang="fr">Pygame est une bibliothèque libre multiplate-forme qui facilite le développement de jeux vidéo temps réel avec le langage de programmation Python. </text>
-			<text lang="es,gl,ca,eu">Pygame es un conjunto de módulos del lenguaje Python que permiten la creación de videojuegos en dos dimensiones de una manera sencilla. Está orientado al manejo de sprites. Gracias al lenguaje, se puede prototipar y desarrollar rápidamente</text>
+			<text lang="es">Pygame es un conjunto de módulos del lenguaje Python que permiten la creación de videojuegos en dos dimensiones de una manera sencilla. Está orientado al manejo de sprites. Gracias al lenguaje, se puede prototipar y desarrollar rápidamente</text>
+			<text lang="gl">Pygame é un conxunto de módulos da lingua Python que permiten crear videoxogos en dúas dimensións dun xeito sinxelo. Está orientado ao manexo de sprites. Grazas á linguaxe, podemos prototipar e desenvolver rapidamente.</text>
+			<text lang="ca">Pygame és un conjunt de mòduls del llenguatge Python que permeten crear videojocs en dues dimensions d'una manera senzilla. És orientat a manejar sprites. Gràcies al llenguatge, es pot prototipar i desenvolupar ràpidament.</text>
+			<text lang="eu">Pygame Python hizkuntzako modulu multzo bat da, bideo-jokoak bi dimentsioetan erraz sortzeko aukera ematen dutena. Spriteak kudeatzeari buruzkoa da. Hizkuntzari esker, prototipoa eta garapena azkar egin daitezke.</text>
 			<text lang="pt">Pygame é uma biblioteca de jogos multiplataforma (independente de sistema operacional) feita para ser utilizada em conjunto com a linguagem de programação Python. O seu nome tem origem da junção de Py, proveniente de Python e Game, que significa Jogo, ou seja, Jogos em Python. </text>
+			<text lang="it">Pygame è un insieme di moduli Python progettati per scrivere videogiochi. Pygame aggiunge funzionalità all'eccellente libreria SDL. Ciò ti consente di creare giochi completi e programmi multimediali nel linguaggio Python.</text>
+			<text lang="de">Pygame ist eine Reihe von Python-Modulen, die zum Schreiben von Videospielen entwickelt wurden. Pygame erweitert die hervorragende SDL-Bibliothek um weitere Funktionen. Auf diese Weise können Sie voll funktionsfähige Spiele und Multimediaprogramme in der Python-Sprache erstellen.</text>
+			<text lang="pl">Pygame to zestaw modułów Pythona przeznaczonych do pisania gier wideo. Pygame dodaje funkcjonalność do doskonałej biblioteki SDL. Pozwala to na tworzenie w pełni funkcjonalnych gier i programów multimedialnych w języku Python.</text>
+			<text lang="ru">Pygame — это набор модулей Python, предназначенных для написания видеоигр. Pygame добавляет функциональность поверх превосходной библиотеки SDL. Это позволяет создавать полнофункциональные игры и мультимедийные программы на языке Python.</text>
+			<text lang="zh">Pygame 是一组专为编写视频游戏而设计的 Python 模块。 Pygame 在优秀的 SDL 库之上添加了功能。这允许您使用 python 语言创建功能齐全的游戏和多媒体程序。</text>
+			<text lang="ja">Pygame は、ビデオ ゲームを作成するために設計された Python モジュールのセットです。 Pygame は、優れた SDL ライブラリに機能を追加します。これにより、完全な機能を備えたゲームやマルチメディア プログラムを Python 言語で作成できるようになります。</text>
+			<text lang="ar">Pygame عبارة عن مجموعة من وحدات Python المصممة لكتابة ألعاب الفيديو. تضيف Pygame وظائف أعلى مكتبة SDL الممتازة. يتيح لك هذا إنشاء ألعاب وبرامج وسائط متعددة كاملة الميزات بلغة بايثون.</text>
+			<text lang="he">Pygame הוא סט של מודולים של Python המיועדים לכתיבת משחקי וידאו. Pygame מוסיף פונקציונליות על גבי ספריית SDL המצוינת. זה מאפשר לך ליצור משחקים ותוכניות מולטימדיה עם כל התכונות בשפת python.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Pygame</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FEE32D</color>
+			<colorEnd>AC9300</colorEnd>
+		</image>
 	</view>
 </theme>

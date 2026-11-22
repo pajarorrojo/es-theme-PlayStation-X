@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>Mostra les descripcions dels jocs</theme.gameDescription>
     <carouselViewName>Carrusel horitzontal</carouselViewName>
     <ps4StylelViewName>Estil PS4</ps4StylelViewName>
-    <ps5StylelViewName>Estil PS5</ps5StylelViewName>    
+    <ps5StylelViewName>Quadrícula PS5</ps5StylelViewName>
+    <ps5ClassicViewName>Estil PS5</ps5ClassicViewName>
     <theme.mainImage>Imatge destacada</theme.mainImage>   
     <theme.gridImage>Imatge del carrusel o graella</theme.gridImage>
     <fullGridlViewName>Graella ampliada</fullGridlViewName>
     <theme.gamesplash-type>Pantalla de càrrega de jocs</theme.gamesplash-type>
+    <theme.splashStyle>Estil de la pantalla de càrrega</theme.splashStyle>
     <image-full-size>Imatge a pantalla completa</image-full-size>
     <theme.nav-sounds>Sons de navegació</theme.nav-sounds>
     <singlelViewName>Joc a joc</singlelViewName>
@@ -106,6 +108,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.thumbnail-type>Tipus de caixa de joc (prioritat)</theme.thumbnail-type>
     <theme.showlogo>Mostrar el logo del joc</theme.showlogo>
     <theme.topinfoarea>Àrea superior d'informació</theme.topinfoarea>
+    <theme.showrapoints>Mostra els punts de RetroAchievements</theme.showrapoints>
+    <theme.showrarank>Mostra el rànquing de RetroAchievements</theme.showrarank>
+		<theme.showrafriends>Mostra connexions de RetroAchievements</theme.showrafriends>
+		<theme.ra.mutual>Mutus</theme.ra.mutual>
+		<theme.ra.following>Seguint</theme.ra.following>
+		<theme.ra.followers>Seguidors</theme.ra.followers>
+		<theme.ra.refresh>Actualització de RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh.auto>Recàrrega automàtica</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>Només avís</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>Canvis detectats a RetroAchievements. Actualitza la llista de jocs.</theme.ra.refresh.notice>
+    <theme.rapointsupdating>S’han detectat canvis a RetroAchievements… actualitzant dades</theme.rapointsupdating>
+    <theme.rapointssetup>Consulta "README" per activar-ho</theme.rapointssetup>
+		<theme.hide_ra_setup>Amaga aquest missatge</theme.hide_ra_setup>
     <theme.clean>Net / Mínim</theme.clean>
     <theme.region>Regió</theme.region>
     <theme.europe>Europa</theme.europe>

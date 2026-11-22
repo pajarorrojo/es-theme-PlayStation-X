@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Banpresto</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Banpresto developed and published Japanese arcade and console games. Its releases span licensed properties such as Gundam and Dragon Ball, and the Super Robot Wars crossover series.</text>
+			<text lang="es">Banpresto desarrolló y publicó juegos de consola y arcade japoneses. Sus lanzamientos abarcan propiedades con licencia como Gundam y Dragon Ball, y la serie cruzada Super Robot Wars.</text>
+			<text lang="ca">Banpresto va desenvolupar i va publicar jocs d'arcade i consola japonesos. Els seus llançaments abasten propietats amb llicència com Gundam i Bola de Drac, i la sèrie crossover Super Robot Wars.</text>
+			<text lang="eu">Banprestok Japoniako arcade eta kontsola jokoak garatu eta argitaratu zituen. Bere argitalpenek baimendutako propietateak barne hartzen dituzte, hala nola Gundam eta Dragon Ball, eta Super Robot Wars serie gurutzatua.</text>
+			<text lang="gl">Banpresto desenvolveu e publicou xogos de arcade e consola xaponeses. Os seus lanzamentos abarcan propiedades con licenza como Gundam e Dragon Ball, e a serie cruzada Super Robot Wars.</text>
+			<text lang="fr">Banpresto a développé et publié des jeux d'arcade et de console japonais. Ses versions couvrent des propriétés sous licence telles que Gundam et Dragon Ball, ainsi que la série croisée Super Robot Wars.</text>
+			<text lang="pt">Banpresto desenvolveu e publicou jogos japoneses de arcade e console. Seus lançamentos abrangem propriedades licenciadas como Gundam e Dragon Ball, e a série crossover Super Robot Wars.</text>
+			<text lang="it">Banpresto ha sviluppato e pubblicato giochi arcade e per console giapponesi. Le sue uscite abbracciano proprietà su licenza come Gundam e Dragon Ball e la serie crossover Super Robot Wars.</text>
+			<text lang="de">Banpresto entwickelte und veröffentlichte japanische Arcade- und Konsolenspiele. Die Veröffentlichungen umfassen lizenzierte Filme wie Gundam und Dragon Ball sowie die Crossover-Serie Super Robot Wars.</text>
+			<text lang="pl">Banpresto opracowywało i publikowało japońskie gry zręcznościowe i konsolowe. Jej wydawnictwa obejmują licencjonowane gry, takie jak Gundam i Dragon Ball, a także serię crossoverów Super Robot Wars.</text>
+			<text lang="ru">Banpresto разработал и издал японские аркадные и консольные игры. Его выпуски охватывают такие лицензированные объекты, как Gundam и Dragon Ball, а также серию кроссоверов Super Robot Wars.</text>
+			<text lang="zh">Banpresto 开发并发行了日本街机和游戏机游戏。其发行的作品涵盖《高达》和《龙珠》等授权作品，以及《超级机器人大战》跨界系列。</text>
+			<text lang="ja">バンプレストは日本のアーケードゲームや家庭用ゲームを開発、発売しました。そのリリースは、ガンダムやドラゴンボール、スーパーロボット大戦クロスオーバー シリーズなどのライセンス作品に及びます。</text>
+			<text lang="ar">قامت شركة Banpresto بتطوير ونشر ألعاب الآركيد ووحدات التحكم اليابانية. تشمل إصداراتها خصائص مرخصة مثل Gundam وDragon Ball وسلسلة Super Robot Wars المتقاطعة.</text>
+			<text lang="he">Banpresto פיתחה ופרסמה משחקי ארקייד וקונסולות יפניים. המהדורות שלה משתרעות על נכסים מורשים כמו Gundam ו-Dragon Ball, וסדרת ה-Super Robot Wars.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>ED1C24</color>
+			<colorEnd>F4777C</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Seibu Kaihatsu</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Seibu Kaihatsu was a Japanese arcade developer best known for the Raiden series of vertically scrolling shooters and the Raiden Fighters games.</text>
+			<text lang="es">Seibu Kaihatsu fue un desarrollador de arcade japonés mejor conocido por la serie Raiden de shooters de desplazamiento vertical y los juegos Raiden Fighters.</text>
+			<text lang="ca">Seibu Kaihatsu va ser un desenvolupador d'arcades japonès més conegut per la sèrie Raiden de trets de desplaçament vertical i els jocs Raiden Fighters.</text>
+			<text lang="eu">Seibu Kaihatsu japoniar arcade garatzaile bat izan zen, bertikalean korritzen duten jaurtitzaileen Raiden serieagatik eta Raiden Fighters jokoengatik ezaguna.</text>
+			<text lang="gl">Seibu Kaihatsu foi un programador de arcade xaponés máis coñecido pola serie Raiden de tiradores de desprazamento vertical e os xogos Raiden Fighters.</text>
+			<text lang="fr">Seibu Kaihatsu était un développeur d'arcade japonais surtout connu pour la série Raiden de jeux de tir à défilement vertical et les jeux Raiden Fighters.</text>
+			<text lang="pt">Seibu Kaihatsu foi um desenvolvedor de arcade japonês mais conhecido pela série Raiden de jogos de tiro com rolagem vertical e pelos jogos Raiden Fighters.</text>
+			<text lang="it">Seibu Kaihatsu era uno sviluppatore arcade giapponese noto soprattutto per la serie Raiden di sparatutto a scorrimento verticale e i giochi Raiden Fighters.</text>
+			<text lang="de">Seibu Kaihatsu war ein japanischer Arcade-Entwickler, der vor allem für die Raiden-Reihe vertikal scrollender Shooter und die Raiden Fighters-Spiele bekannt war.</text>
+			<text lang="pl">Seibu Kaihatsu był japońskim twórcą gier arkadowych, najbardziej znanym z serii pionowo przewijanych strzelanek Raiden i gier Raiden Fighters.</text>
+			<text lang="ru">Сэйбу Кайхацу — японский разработчик игровых автоматов, наиболее известный благодаря серии шутеров с вертикальной прокруткой Raiden и играм Raiden Fighters.</text>
+			<text lang="zh">Seibu Kaihatsu 是一家日本街机开发商，以垂直卷轴射击游戏《雷电》系列和《雷电战士》游戏而闻名。</text>
+			<text lang="ja">西部開発は、縦スクロール シューティング ゲームの雷電シリーズと雷電ファイターズ ゲームで最もよく知られている日本のアーケード デベロッパーです。</text>
+			<text lang="ar">Seibu Kaihatsu كان مطور ألعاب أركيد يابانيًا اشتهر بسلسلة Raiden من ألعاب إطلاق النار ذات التمرير العمودي وألعاب Raiden Fighters.</text>
+			<text lang="he">Seibu Kaihatsu היה מפתח ארקייד יפני הידוע בעיקר בזכות סדרת Raiden של יריות עם גלילה אנכית ומשחקי Raiden Fighters.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>2546A0</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

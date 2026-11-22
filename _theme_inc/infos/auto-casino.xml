@@ -7,7 +7,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 			<text>Slot machines, roulette, cards or any other type of casino game adapted for the screen.</text>
-			<text lang="es,gl">Tragaperras, ruleta, cartas o cualquier otro tipo de juego de casino adaptado a la pantalla.</text>
+			<text lang="es">Tragaperras, ruleta, cartas o cualquier otro tipo de juego de casino adaptado a la pantalla.</text>
+			<text lang="gl">Slotmas, ruleta, cartas ou calquera outro tipo de xogo de casino adaptado á pantalla.</text>
 			<text lang="ca">Tragamonedes, ruleta, cartes o qualsevol altre tipus de joc de casino adaptat a la pantalla.</text>
 			<text lang="eu">Pantailara egokitu diren slot makina, erruleta, karta edo kasino joko mota guztiak.</text>
 			<text lang="fr">Machines à sous, roulette, cartes ou tout autre type de jeu de casino adapté à l'écran.</text>
@@ -18,6 +19,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">Слоты, рулетка, карты или любая другая азартная игра, адаптированная для экрана.</text>
 			<text lang="zh">老虎机、轮盘、扑克牌或任何其他适合屏幕的赌场游戏。</text>
 			<text lang="ja">スロットマシン、ルーレット、カード、またはスクリーンに適応された他の種類のカジノゲーム。</text>
+			<text lang="ar">ماكينات القمار أو الروليت أو البطاقات أو أي نوع آخر من ألعاب الكازينو المتوافقة مع الشاشة.</text>
+			<text lang="he">מכונות מזל, רולטה, קלפים או כל סוג אחר של משחק קזינו המותאם למסך.</text>
 		</text>
 	</view>
 	<view name="system,detailed, grid">

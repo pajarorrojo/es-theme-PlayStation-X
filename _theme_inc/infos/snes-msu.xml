@@ -8,6 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_name" extra="true">
 			<text>Super Nintendo MSU</text>
+			<text region="jp">Super Famicom MSU-1</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>MSU-1 is an enhancement specification for Super Nintendo and Super Famicom software. Compatible patches and homebrew can use streamed audio and additional data.</text>
+			<text lang="es">MSU-1 es una especificación mejorada para el software Super Nintendo y Super Famicom. Los parches compatibles y el homebrew pueden utilizar audio transmitido y datos adicionales.</text>
+			<text lang="ca">MSU-1 és una especificació de millora per al programari Super Nintendo i Super Famicom. Els pedaços compatibles i el homebrew poden utilitzar l'àudio en streaming i dades addicionals.</text>
+			<text lang="eu">MSU-1 Super Nintendo eta Super Famicom softwareentzako hobekuntza-zehaztapena da. Adabaki bateragarriak eta homebrew-ek erreproduzitutako audioa eta datu gehigarriak erabil ditzakete.</text>
+			<text lang="gl">MSU-1 é unha especificación de mellora para o software Super Nintendo e Super Famicom. Os parches compatibles e o homebrew poden usar audio transmitido e datos adicionais.</text>
+			<text lang="fr">MSU-1 est une spécification d'amélioration pour les logiciels Super Nintendo et Super Famicom. Les correctifs et homebrews compatibles peuvent utiliser du flux audio et des données supplémentaires.</text>
+			<text lang="pt">MSU-1 é uma especificação de aprimoramento para software Super Nintendo e Super Famicom. Patches compatíveis e homebrew podem usar áudio transmitido e dados adicionais.</text>
+			<text lang="it">MSU-1 è una specifica di miglioramento per il software Super Nintendo e Super Famicom. Le patch e gli homebrew compatibili possono utilizzare audio in streaming e dati aggiuntivi.</text>
+			<text lang="de">MSU-1 ist eine Erweiterungsspezifikation für Super Nintendo- und Super Famicom-Software. Kompatible Patches und Homebrew können gestreamtes Audio und zusätzliche Daten verwenden.</text>
+			<text lang="pl">MSU-1 to specyfikacja rozszerzenia oprogramowania Super Nintendo i Super Famicom. Zgodne poprawki i homebrew mogą korzystać ze strumieniowego dźwięku i dodatkowych danych.</text>
+			<text lang="ru">MSU-1 — это усовершенствованная версия программного обеспечения Super Nintendo и Super Famicom. Совместимые патчи и доморощенные версии могут использовать потоковое аудио и дополнительные данные.</text>
+			<text lang="zh">MSU-1 是 Super Nintendo 和 Super Famicom 软件的增强规范。兼容的补丁和自制程序可以使用流式音频和附加数据。</text>
+			<text lang="ja">MSU-1は、スーパーファミコンおよびスーパーファミコンソフトの強化仕様です。互換性のあるパッチと自作では、ストリーミングされたオーディオと追加データを使用できます。</text>
+			<text lang="ar">MSU-1 هي مواصفات محسنة لبرنامج Super Nintendo وSuper Famicom. يمكن للتصحيحات المتوافقة والبيرة المنزلية استخدام الصوت المتدفق والبيانات الإضافية.</text>
+			<text lang="he">MSU-1 הוא מפרט שיפור עבור תוכנות Super Nintendo ו- Super Famicom. טלאים תואמים ו-homebrew יכולים להשתמש באודיו זורם ובנתונים נוספים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0000</color>
+			<colorEnd>444444</colorEnd>
+		</image>
 	</view>
 </theme>

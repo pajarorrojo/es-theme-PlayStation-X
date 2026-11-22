@@ -8,10 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Thomson MO/TO are home computers created by the French company between 1982 and 1986. Among the most popular models were the Thomson MO5 and T09. The acronym TO refers to "Télé-Ordinateur" while the acronym MO refers to "Micro-Ordinateur".</text>
-			<text lang="es,gl,ca,eu">Thomson MO/TO son unos ordenadores domésticos creados por la compañía francesa entre 1982 y 1986. Entre los modelos más populares se encontraban el MO5 y el TO9. Las siglas TO hacen referencia a "Télé-Ordinateur" mientras que las siglas MO hacen referencia a "Micro-Ordinateur".</text>
+			<text lang="es">Thomson MO/TO son unos ordenadores domésticos creados por la compañía francesa entre 1982 y 1986. Entre los modelos más populares se encontraban el MO5 y el TO9. Las siglas TO hacen referencia a "Télé-Ordinateur" mientras que las siglas MO hacen referencia a "Micro-Ordinateur".</text>
+			<text lang="gl">Thomson MO/TO son computadores domésticos creados pola empresa francesa entre 1982 e 1986. Entre os modelos máis populares estaban o MO5 e o TO9. As siglas TO refírense a "Télé-Ordinateur" mentres que as siglas MO refírense a "Micro-Ordinateur".</text>
+			<text lang="ca">Thomson MO/TO són ordinadors domèstics creats per la companyia francesa entre 1982 i 1986. Entre els models més populars es trobaven el MO5 i el TO9. Les sigles TO fa referència a "Télé-Ordinateur" mentre que les sigles MO fa referència a "Micro-Ordinateur".</text>
+			<text lang="eu">Thomson MO/TO etxe-ordenagailuak dira, Frantziako enpresak 1982 eta 1986 artean sortutakoak. Modelo ezagunen artean MO5 eta TO9 zeuden. TO-k "Télé-Ordinateur"ri egiten dio erreferentzia, eta MO-k "Micro-Ordinateur"ri.</text>
 			<text lang="fr">Thomson MO/TO sont des ordinateurs personnels créés par la société française entre 1982 et 1986. Parmi les modèles les plus populaires, on trouve le Thomson MO5 ou le T09. L'acronyme TO fait référence à «Télé-Ordinateur» tandis que l'acronyme MO fait référence à «Micro-Ordinateur».</text>
 			<text lang="pt">Thomson MO/TO são computadores domésticos criados pela empresa francesa entre 1982 e 1986. Entre os modelos mais populares estavam o Thomson MO5 ou T09. A sigla TO refere-se a "Télé-Ordinateur", enquanto a sigla MO refere-se a "Micro-Ordinateur".</text>
 			<text lang="it">Thomson MO/TO sono computer domestici creati dalla società francese tra il 1982 e il 1986. Tra i modelli più popolari c'erano Thomson MO5 o T09. L'acronimo TO si riferisce a "Télé-Ordinateur" mentre l'acronimo MO si riferisce a "Micro-Ordinateur".</text>
+			<text lang="de">Thomson MO/TO sind Heimcomputer, die das französische Unternehmen zwischen 1982 und 1986 entwickelte. Zu den beliebtesten Modellen gehörten der Thomson MO5 und der T09. Das Akronym TO bezieht sich auf „Télé-Ordinateur“, während sich das Akronym MO auf „Micro-Ordinateur“ bezieht.</text>
+			<text lang="pl">Thomson MO/TO to komputery domowe tworzone przez francuską firmę w latach 1982-1986. Do najpopularniejszych modeli należały Thomson MO5 i T09. Akronim TO odnosi się do „Télé-Ordinateur”, natomiast akronim MO odnosi się do „Micro-Ordinateur”.</text>
+			<text lang="ru">Thomson MO/TO — домашние компьютеры, созданные французской компанией в период с 1982 по 1986 год. Среди наиболее популярных моделей были Thomson MO5 и T09. Аббревиатура TO относится к «Télé-Ordinateur», а аббревиатура MO относится к «Micro-Ordinateur».</text>
+			<text lang="zh">Thomson MO/TO 是这家法国公司在 1982 年至 1986 年间生产的家用电脑。其中最受欢迎的型号是 Thomson MO5 和 T09。首字母缩略词 TO 指的是“Télé-Ordinateur”，而首字母缩略词 MO 指的是“Micro-Ordinateur”。</text>
+			<text lang="ja">Thomson MO/TO は、1982 年から 1986 年にかけてフランスの会社によって開発された家庭用コンピュータです。最も人気のあるモデルには、Thomson MO5 と T09 がありました。 TO の頭字語は「Télé-Ordinateur」を指し、MO の頭字語は「Micro-Ordinateur」を指します。</text>
+			<text lang="ar">Thomson MO/TO هي أجهزة كمبيوتر منزلية أنشأتها الشركة الفرنسية بين عامي 1982 و1986. ومن بين النماذج الأكثر شعبية كان Thomson MO5 وT09. يشير الاختصار TO إلى "Télé-Ordinateur" بينما يشير الاختصار MO إلى "Micro-Ordinateur".</text>
+			<text lang="he">Thomson MO/TO הם מחשבים ביתיים שנוצרו על ידי החברה הצרפתית בין השנים 1982 ו-1986. בין הדגמים הפופולריים ביותר היו ה-Thomson MO5 ו-T09. ראשי התיבות TO מתייחסים ל"Télé-Ordinateur" ואילו ראשי התיבות MO מתייחסים ל"Micro-Ordinateur".</text>
 		</text>
 
 		<text name="system_name" extra="true">
@@ -19,4 +29,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		</text>
 	</view>
 
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
+	</view>
 </theme>

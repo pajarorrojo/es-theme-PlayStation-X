@@ -9,6 +9,7 @@ Download the Zip file from GitHub repository, unzip and copy its contents into t
 # PlayStation-X Retrogaming theme
 
 
+![](https://es-theme-playstation-x.tocapixels.com/44/02.png)
 ![](https://es-theme-playstation-x.tocapixels.com/41/00.jpg)
 
 A PlayStation-inspired theme that brings the look and feel of the PS3, PS4, and PS5 interfaces, with custom avatars, usernames, RetroAchievements support, and much more for Batocera, RetroBat, and EmuElec (Or any frontend using the Batocera EmulationStation fork)
@@ -16,14 +17,14 @@ A PlayStation-inspired theme that brings the look and feel of the PS3, PS4, and 
 We hope you enjoy it! Your feedback is always welcome, and if you like the theme, don’t forget to give it a ⭐ on GitHub to help others discover it!
 
 |                                    |                                    |
-| :--------------------------------: | :--------------------------------: |
+| :---------------------------: | :--------------------------------: |
 | ![](https://es-theme-playstation-x.tocapixels.com/42/05.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/42/04.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/01.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/04.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/42/01.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/42/02.jpg) |
-| ![](https://es-theme-playstation-x.tocapixels.com/41/15.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/43/05.jpg) |
+| ![](https://es-theme-playstation-x.tocapixels.com/41/15.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/44/01.png) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/07.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/08.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/09.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/10.jpg) |
-| ![](https://es-theme-playstation-x.tocapixels.com/43/02.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/43/03.jpg) |
+| ![](https://es-theme-playstation-x.tocapixels.com/43/05.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/43/03.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/13.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/14.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/43/04.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/16.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/17.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/42/03.jpg) |
@@ -32,6 +33,57 @@ We hope you enjoy it! Your feedback is always welcome, and if you like the theme
 
 
 [![Playstation X Config guide](https://es-theme-playstation-x.tocapixels.com/thumbvideo/psx-video-guide.jpg)](https://www.youtube.com/watch?v=6xfdHXLDhWs)
+
+## Important notice for theme version 44: New RetroAchievements addon <img src="retroachievements-addons/readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
+
+[Español](retroachievements-addons/readme_langs/README.es.md) | [Català](retroachievements-addons/readme_langs/README.ca.md) | [Euskara](retroachievements-addons/readme_langs/README.eu.md) | [Galego](retroachievements-addons/readme_langs/README.gl.md) | [Français](retroachievements-addons/readme_langs/README.fr.md) | [Português](retroachievements-addons/readme_langs/README.pt.md) | [Italiano](retroachievements-addons/readme_langs/README.it.md) | [Deutsch](retroachievements-addons/readme_langs/README.de.md) | [Polski](retroachievements-addons/readme_langs/README.pl.md) | [Русский](retroachievements-addons/readme_langs/README.ru.md) | [العربية](retroachievements-addons/readme_langs/README.ar.md) | [עברית](retroachievements-addons/readme_langs/README.he.md) | [简体中文](retroachievements-addons/readme_langs/README.zh.md) | [日本語](retroachievements-addons/readme_langs/README.ja.md)
+
+Version 44 includes an optional addon that connects PlayStation-X to RetroAchievements to display your points, global rank and contact counts. **The addon must be installed separately on Batocera.** It has not been tested on Batocera versions earlier than 43.
+
+### How to install
+
+1. Before installing, enable RetroAchievements in Batocera and sign in to your account.
+2. Edit the theme’s `retroachievements-addons/api-ra.json` file and enter the Web API Key belonging to the RetroAchievements account active in Batocera, available in the [RetroAchievements control panel](https://retroachievements.org/settings?tab=applications). Enter the key between the quotation marks. Save the file.
+3. Connect to Batocera via SSH.
+4. Run the following command. The example uses the GitHub ZIP folder name; change it if your theme folder has a different name.
+
+   ```sh
+   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   ```
+
+5. If installation succeeds, the game list will reload automatically and your RetroAchievements points and the new options will appear.
+
+### How it works
+
+By default, after exiting a game, the addon checks for changes and automatically updates the theme with the latest data. If an automatic reload fails, use **Update Gamelists** to display the saved data. The latest automatic update is logged in `share/system/playstation-x-ra-addon/last-refresh.log`. Data may not update immediately and can sometimes take a few minutes, depending on your network connection and the RetroAchievements API load.
+
+### New theme options for RetroAchievements
+
+Once installed, these options are available in the theme settings:
+
+- **Show RetroAchievements points:** Choose Hardcore (gold star), Casual / Softcore (silver star), or No. Points appear beside the star in the normal and clean top info areas. In the normal layout, the points replace the placeholder year (2026).
+
+   <table><tr><td align="center"><img src="retroachievements-addons/readme_assets/softcore.jpg" alt="Softcore" height="60"><br>Softcore points</td><td align="center"><img src="retroachievements-addons/readme_assets/hardcore.jpg" alt="Hardcore" height="60"><br>Hardcore points</td></tr></table>
+
+- **Show RetroAchievements rank:** Choose Yes or No. When enabled and the rank is available, it alternates with the star and points using an animation in the same area.
+
+   <table><tr><td align="center"><img src="retroachievements-addons/readme_assets/points-ranking.gif" alt="Ranking" width="111"><br>Ranking</td></tr></table>
+
+- **Show RetroAchievements contacts:** Choose No, Following, Followers, or Mutual (accounts that follow each other). In the normal layout the count replaces the version (v.44); in the clean layout it appears above the blue dot by the avatar.
+
+   <img src="retroachievements-addons/readme_assets/friends-avatar-username.jpg" alt="Following, avatar and username" width="220">
+
+   Want another RetroAchievements friend? Feel free to follow [pajarorrojo](https://retroachievements.org/user/pajarorrojo)!
+
+- **RetroAchievements updates:** Choose **Automatic reload** (default) or **Notification only**. With notification only, the addon saves new data and asks you to update the game list manually; you may need to do this twice.
+
+When addon data is available, the loading screen shows the RetroAchievements logo and **ready** beside the theme version.
+
+### Switch RetroAchievements accounts
+
+Sign in to the new RetroAchievements account in Batocera. The previous account’s data will disappear from the theme. To display the new account’s data, replace the Web API Key in `retroachievements-addons/api-ra.json` with the new account’s key and run the installation command again over SSH.
+
+
 
 ## Important notice to the theme Version 39 and next
 **Warning:** Due to substantial changes in the source code of Batocera EmulationStation regarding theme building, the theme version 39 is only compatible with Batocera 39 or RetroBat 6 and next versions. If you encounter issues, please update your frontend or downgrade to an earlier version of the theme.

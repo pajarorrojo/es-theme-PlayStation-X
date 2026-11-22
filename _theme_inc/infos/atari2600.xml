@@ -9,9 +9,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Atari 2600, also known as the Atari Video Computer System, is a home video game console released by Atari, Inc. in 1977. It is credited with popularizing the use of microprocessor-based hardware and cartridges containing game code, instead of having non-microprocessor dedicated hardware with all games built in. 
 
 The 2600 was initially bundled with two joystick controllers, a conjoined pair of paddle controllers, and a cartridge game—initially Combat and later Pac-Man.</text>        
-			<text lang="es,gl">El Atari 2600, también conocido como Atari Video Computer System, es una consola de videojuegos casera lanzada por Atari, Inc. en 1977. Se le atribuye la popularización del uso de hardware basado en microprocesadores y cartuchos que contienen el código del juego, en lugar de tener hardware dedicado sin microprocesador con todos los juegos integrados. 
+			<text lang="es">El Atari 2600, también conocido como Atari Video Computer System, es una consola de videojuegos casera lanzada por Atari, Inc. en 1977. Se le atribuye la popularización del uso de hardware basado en microprocesadores y cartuchos que contienen el código del juego, en lugar de tener hardware dedicado sin microprocesador con todos los juegos integrados. 
 
-El 2600 fue inicialmente vendido con dos controladores de joystick, un par de controladores de paletas y un juego de cartucho, inicialmente Combat y más tarde Pac-Man.</text>        
+El 2600 fue inicialmente vendido con dos controladores de joystick, un par de controladores de paletas y un juego de cartucho, inicialmente Combat y más tarde Pac-Man.</text>
+			<text lang="gl">O Atari 2600, tamén coñecido como Atari Video Computer System, é unha consola de videoxogos caseiros lanzada por Atari, Inc. en 1977. Atribúanse a ela a popularización do uso de hardware baseado en microprocesadores e cartuchos que conteñen o código do xogo, en lugar de ter hardware dedicado sen microprocesador con todos os xogos integrados.
+
+O 2600 foi inicialmente vendido con dous controladores de joystick, un par de controladores de paletas e un xogo de cartucho, inicialmente Combat e posteriormente Pac-Man.</text>        
 			<text lang="ca">L'Atari 2600, també coneguda com a Atari Video Computer System, és una consola de videojocs casolana llançada per Atari, Inc. el 1977. Se li atribueix la popularització de l'ús de maquinari basat en microprocessadors i cartutxos que contenien el codi del joc, en lloc de tenir maquinari dedicat sense microprocessador amb tots els jocs integrats.
 				
 El 2600 va ser inicialment venut amb dos controladors de joystick, un parell de controladors de pales i un joc de cartutx, inicialment Combat i més tard Pac-Man.</text>        
@@ -36,6 +39,12 @@ Z biblioteką gier liczącą ponad 500 tytułów Atari 2600 była jedną z najpo
 			<text lang="ru">Atari 2600 - игровая приставка, выпущенная в 1977 году компанией Atari, Inc. Она считается одной из первых успешных игровых приставок и способствовала распространению видеоигр по всему миру. С библиотекой игр из более чем 500 титулов Atari 2600 была одной из самых популярных приставок своего времени.</text>        
 			<text lang="zh">Atari 2600是Atari，Inc.在1977年推出的一款游戏机。它被认为是最早成功的游戏机之一，并在全球推广了电子游戏。 Atari 2600拥有超过500个游戏标题的游戏库，是其时最受欢迎的游戏机之一。</text>        
 			<text lang="ja">Atari 2600（アタリ に ろくまる ひゃくにじゅう）は、1977年にアメリカのアタリ社から発売された家庭用ゲーム機。アタリ社が初めて発売した家庭用ゲーム機であり、後に「Atari VCS」と改称された。最も成功した家庭用ゲーム機の一つであり、1980年代には、家庭用ゲーム市場を席巻しました。2600は、その独特のカートリッジ形式のゲームソフトウェアを使用し、その名前の由来となった2,600ビットのRAMを搭載しています。</text>      		
+			<text lang="ar">أتاري 2600، المعروف أيضًا باسم نظام كمبيوتر الفيديو أتاري، هو وحدة تحكم لألعاب الفيديو المنزلية أصدرتها شركة أتاري في عام 1977. ويُنسب إليها الفضل في الترويج لاستخدام الأجهزة القائمة على المعالجات الدقيقة والخراطيش التي تحتوي على رمز اللعبة، بدلاً من وجود أجهزة مخصصة غير المعالجات الدقيقة مع جميع الألعاب المدمجة.
+
+تم تجميع جهاز 2600 في البداية مع وحدتي تحكم بعصا التحكم، وزوج ملتصق من وحدات التحكم بالمجداف، ولعبة خرطوشة - في البداية Combat ولاحقًا Pac-Man.</text>
+			<text lang="he">ה-Atari 2600, הידועה גם בשם Atari Video Computer System, היא קונסולת משחקי וידאו ביתית ששוחררה על ידי Atari, Inc. בשנת 1977. היא זוכה לפופולריות של השימוש בחומרה מבוססת מיקרו-מעבד ומחסניות המכילות קוד משחק, במקום חומרה ייעודית שאינה מיקרו-מעבד עם כל המשחקים מובנים.
+
+ה-2600 היה ארוז בתחילה עם שני בקרי ג'ויסטיק, זוג בקרי משוטים מחוברים ומשחק מחסניות - בתחילה Combat ומאוחר יותר Pac-Man.</text>
 		</text>
 
 		<text name="system_name" extra="true">

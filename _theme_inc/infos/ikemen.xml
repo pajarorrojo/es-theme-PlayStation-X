@@ -1,0 +1,55 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Ikemen GO</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Ikemen GO is an open-source engine for 2D fighting games, written in Go. It reimplements IKEMEN, was already in use in 2021 and supports content created for M.U.G.E.N.
+
+Players can combine fighters, stages and other compatible resources. Creators can use Lua scripting to add game modes or customize story paths.</text>
+			<text lang="es">Ikemen GO es un motor de código abierto para juegos de lucha en 2D, escrito en Go. Es una reimplementación de IKEMEN que ya estaba en uso en 2021 y admite contenido creado para M.U.G.E.N.
+
+Permite combinar luchadores, escenarios y otros recursos compatibles. Los creadores pueden usar scripts en Lua para añadir modos de juego o personalizar el recorrido de la historia.</text>
+			<text lang="ca">Ikemen GO és un motor de codi obert per a jocs de lluita en 2D, escrit en Go. És una reimplementació d’IKEMEN que ja s’utilitzava el 2021 i admet contingut creat per a M.U.G.E.N.
+
+Permet combinar lluitadors, escenaris i altres recursos compatibles. Els creadors poden fer servir scripts en Lua per afegir modes de joc o personalitzar el recorregut de la història.</text>
+			<text lang="eu">Ikemen GO Go lengoaian idatzitako 2D borroka-jokoetarako kode irekiko motorra da. IKEMENen berrinplementazioa da, 2021ean jada erabiltzen zen eta M.U.G.E.N.erako sortutako edukia onartzen du.
+
+Borrokarien, agertokien eta beste baliabide bateragarri batzuen arteko konbinazioak egin daitezke. Sortzaileek Lua scriptak erabil ditzakete joko-moduak gehitzeko edo istorioaren ibilbideak pertsonalizatzeko.</text>
+			<text lang="gl">Ikemen GO é un motor de código aberto para xogos de loita en 2D, escrito en Go. É unha reimplementación de IKEMEN que xa se usaba en 2021 e admite contido creado para M.U.G.E.N.
+
+Permite combinar loitadores, escenarios e outros recursos compatibles. Os creadores poden usar scripts en Lua para engadir modos de xogo ou personalizar os percorridos da historia.</text>
+			<text lang="fr">Ikemen GO est un moteur open source de jeux de combat en 2D écrit en Go. Cette réimplémentation d’IKEMEN était déjà utilisée en 2021 et prend en charge les contenus créés pour M.U.G.E.N.
+
+Il permet de combiner des combattants, des décors et d’autres ressources compatibles. Les créateurs peuvent utiliser des scripts Lua pour ajouter des modes de jeu ou personnaliser les parcours narratifs.</text>
+			<text lang="pt">O Ikemen GO é um motor de código aberto para jogos de luta em 2D, escrito em Go. É uma reimplementação do IKEMEN que já era usada em 2021 e suporta conteúdo criado para o M.U.G.E.N.
+
+Permite combinar lutadores, cenários e outros recursos compatíveis. Os criadores podem usar scripts em Lua para adicionar modos de jogo ou personalizar os percursos da história.</text>
+			<text lang="it">Ikemen GO è un motore open source per picchiaduro 2D, scritto in Go. È una reimplementazione di IKEMEN già in uso nel 2021 e supporta contenuti creati per M.U.G.E.N.
+
+Consente di combinare lottatori, scenari e altre risorse compatibili. Gli autori possono usare script Lua per aggiungere modalità di gioco o personalizzare i percorsi narrativi.</text>
+			<text lang="de">Ikemen GO ist eine in Go geschriebene Open-Source-Engine für 2D-Kampfspiele. Die Neuimplementierung von IKEMEN war bereits 2021 im Einsatz und unterstützt Inhalte für M.U.G.E.N.
+
+Kämpfer, Arenen und weitere kompatible Ressourcen lassen sich kombinieren. Mit Lua-Skripten können Entwickler Spielmodi hinzufügen oder den Verlauf der Handlung anpassen.</text>
+			<text lang="pl">Ikemen GO to otwartoźródłowy silnik bijatyk 2D napisany w Go. Jest nową implementacją IKEMEN używaną już w 2021 roku i obsługuje treści tworzone dla M.U.G.E.N.
+
+Pozwala łączyć zawodników, areny i inne zgodne zasoby. Twórcy mogą korzystać ze skryptów Lua, aby dodawać tryby gry lub zmieniać przebieg fabuły.</text>
+			<text lang="ru">Ikemen GO — движок с открытым исходным кодом для двумерных файтингов, написанный на Go. Эта новая реализация IKEMEN использовалась уже в 2021 году и поддерживает контент для M.U.G.E.N.
+
+Движок позволяет сочетать бойцов, арены и другие совместимые ресурсы. Авторы могут использовать скрипты Lua для добавления режимов игры и настройки сюжетных маршрутов.</text>
+			<text lang="zh">Ikemen GO 是一个用 Go 编写的开源 2D 格斗游戏引擎。它是 IKEMEN 的重新实现，早在 2021 年就已投入使用，并支持为 M.U.G.E.N 制作的内容。
+
+玩家可以组合兼容的角色、场景和其他资源。创作者可以通过 Lua 脚本添加游戏模式或自定义剧情路线。</text>
+			<text lang="ja">Ikemen GOは、Goで書かれたオープンソースの2D格闘ゲームエンジンです。IKEMENを再実装したもので、2021年にはすでに使われており、M.U.G.E.N向けのコンテンツにも対応します。
+
+対応するキャラクターやステージなどの素材を組み合わせられます。制作者はLuaスクリプトでゲームモードを追加したり、ストーリーの進行を変更したりできます。</text>
+			<text lang="ar">Ikemen GO محرك مفتوح المصدر لألعاب القتال ثنائية الأبعاد، مكتوب بلغة Go. وهو إعادة تنفيذ لمحرك IKEMEN كان مستخدمًا بالفعل عام 2021 ويدعم محتوى صُمم لـ M.U.G.E.N.
+
+يتيح الجمع بين المقاتلين والساحات والموارد المتوافقة الأخرى. ويمكن للمطورين استخدام نصوص Lua لإضافة أوضاع لعب أو تخصيص مسارات القصة.</text>
+			<text lang="he">Ikemen GO הוא מנוע קוד פתוח למשחקי לחימה דו־ממדיים, שנכתב בשפת Go. זהו מימוש מחדש של IKEMEN שכבר היה בשימוש ב-2021 ותומך בתוכן שנוצר עבור M.U.G.E.N.
+
+אפשר לשלב לוחמים, זירות ומשאבים תואמים נוספים. יוצרים יכולים להשתמש בסקריפטים של Lua כדי להוסיף מצבי משחק או להתאים את מסלולי העלילה.</text>
+		</text>
+	</view>
+</theme>

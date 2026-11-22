@@ -10,19 +10,58 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>MUGEN is a game engine for 2D fighting games, created by Elecbyte in 1999 using the Allegro software library for display and inputs (keyboard, gamepad). The engine allows you to create characters, scenario and other game components through a compilation of text, graphics and sound files, it also supports MP3 files in order to put music in the background during the game. 
 				
 This engine is advanced and flexible enough to match some commercial 2D fighting fighting games. It is ahead of the equivalent game engines existing in free software.</text>
-			<text lang="es,gl,ca,eu">MUGEN es un motor de juego para juegos de lucha en 2D, creado por Elecbyte en 1999 utilizando la biblioteca de software Allegro. 
+			<text lang="es">MUGEN es un motor de juego para juegos de lucha en 2D, creado por Elecbyte en 1999 utilizando la biblioteca de software Allegro. 
 				
 El motor permite crear personajes, escenarios y otros componentes del juego a través de una compilación de archivos de texto, gráficos y sonido.</text>
+			<text lang="gl">MUGEN é un motor de xogo para xogos de loita en 2D, creado por Elecbyte en 1999 usando a biblioteca de software Allegro.
+
+O motor permite crear personaxes, escenarios e outros compoñentes do xogo a través dunha compilación de arquivos de texto, gráficos e son.</text>
+			<text lang="ca">MUGEN és un motor de joc per a jocs de lluita en 2D, creat per Elecbyte el 1999 utilitzant la biblioteca de programari Allegro.
+
+El motor permet crear personatges, escenaris i altres components del joc a través d'una compilació de fitxers de text, gràfics i so.</text>
+			<text lang="eu">MUGEN 2D borroka jokoetarako motorra da, Elecbyte-k 1999an sortu zuen Allegro software liburutegia erabiliz.
+
+Motorrak pertsonaia, eszena eta beste joko osagai batzuk sortzeko aukera ematen du testu, grafiko eta soinu fitxategien bilduma baten bidez.</text>
 			<text lang="fr">MUGEN est un moteur de jeu pour les jeux de combat 2D, créé par Elecbyte en 1999 en utilisant la bibliothèque logicielle Allegro pour l'affichage et les entrées (clavier, manette de jeu). 
 				
 Le moteur permet de créer des personnages, décors et autres composantes de jeu par le biais d'une compilation de fichiers texte, graphiques et sons, il supporte également les fichiers MP3 afin de mettre des musiques en fond sonore durant le jeu. Ce moteur est assez avancé et flexible pour égaler certains jeux de combat 2D commerciaux de combat. Il est en avance sur les moteurs de jeu équivalents existant dans le logiciel libre.</text>
 			<text lang="pt">MUGEN é um motor de jogo para jogos de luta 2D, criado pela Elecbyte em 1999 usando a biblioteca de software Allegro para exibição e entradas (teclado, gamepad). 
 				
 O motor permite-lhe criar personagens, cenários e outros componentes do jogo através da compilação de arquivos textos, gráficos e som, também suporta arquivos MP3 para colocar música de fundo durante o jogo. Este motor é suficientemente avançado e flexível para corresponder alguns jogos de luta de luta 2D comerciais. Está mais évoluido que bastante dos motores de jogo equivalentes existentes no software livre.</text>
+			<text lang="it">MUGEN è un motore di gioco per giochi di combattimento 2D, creato da Elecbyte nel 1999 utilizzando la libreria software Allegro per la visualizzazione e gli input (tastiera, gamepad). Il motore ti consente di creare personaggi, scenari e altri componenti del gioco attraverso una compilazione di file di testo, grafica e audio, supporta anche file MP3 per poter mettere musica in sottofondo durante il gioco.
+
+Questo motore è sufficientemente avanzato e flessibile da adattarsi ad alcuni giochi di combattimento di combattimento 2D commerciali. È in vantaggio rispetto ai motori di gioco equivalenti esistenti nel software libero.</text>
+			<text lang="de">MUGEN ist eine Game-Engine für 2D-Kampfspiele, die 1999 von Elecbyte unter Verwendung der Allegro-Softwarebibliothek für Anzeige und Eingaben (Tastatur, Gamepad) entwickelt wurde. Mit der Engine können Sie Charaktere, Szenarien und andere Spielkomponenten durch eine Zusammenstellung von Text-, Grafik- und Sounddateien erstellen. Sie unterstützt auch MP3-Dateien, um während des Spiels Musik in den Hintergrund zu legen.
+
+Diese Engine ist fortschrittlich und flexibel genug, um mit einigen kommerziellen 2D-Kampfspielen mithalten zu können. Es ist den entsprechenden Spiele-Engines, die es in freier Software gibt, voraus.</text>
+			<text lang="pl">MUGEN to silnik gry do bijatyk 2D, stworzony przez Elecbyte w 1999 roku przy użyciu biblioteki oprogramowania Allegro do wyświetlania i wprowadzania danych (klawiatura, gamepad). Silnik umożliwia tworzenie postaci, scenariuszy i innych elementów gry poprzez kompilację plików tekstowych, graficznych i dźwiękowych, obsługuje także pliki MP3 w celu umieszczenia muzyki w tle podczas gry.
+
+Silnik ten jest na tyle zaawansowany i elastyczny, że pasuje do niektórych komercyjnych gier walki 2D. Wyprzedza równoważne silniki gier istniejące w wolnym oprogramowaniu.</text>
+			<text lang="ru">MUGEN — игровой движок для 2D-файтингов, созданный компанией Elecbyte в 1999 году с использованием библиотеки программного обеспечения Allegro для отображения и ввода (клавиатура, геймпад). Движок позволяет создавать персонажей, сценарий и другие компоненты игры посредством компиляции текстовых, графических и звуковых файлов, а также поддерживает файлы MP3 для того, чтобы ставить музыку в фоновом режиме во время игры.
+
+Этот движок достаточно продвинут и гибок, чтобы соответствовать некоторым коммерческим 2D-файтингам. Он опережает аналогичные игровые движки, существующие в свободном программном обеспечении.</text>
+			<text lang="zh">MUGEN 是 2D 格斗游戏的游戏引擎，由 Elecbyte 于 1999 年创建，使用 Allegro 软件库进行显示和输入（键盘、游戏手柄）。该引擎允许您通过文本、图形和声音文件的编辑来创建角色、场景和其他游戏组件，它还支持 MP3 文件，以便在游戏过程中将音乐放在背景中。
+
+该引擎先进且灵活，足以匹配一些商业2D格斗格斗游戏。它领先于自由软件中现有的同等游戏引擎。</text>
+			<text lang="ja">MUGEN は、表示と入力 (キーボード、ゲームパッド) に Allegro ソフトウェア ライブラリを使用して 1999 年に Elecbyte によって作成された 2D 格闘ゲーム用のゲーム エンジンです。このエンジンを使用すると、テキスト、グラフィックス、サウンド ファイルを編集してキャラクター、シナリオ、その他のゲーム コンポーネントを作成できます。また、ゲーム中にバックグラウンドで音楽を流すための MP3 ファイルもサポートしています。
+
+このエンジンは、いくつかの商用 2D 格闘格闘ゲームに匹敵するほど高度かつ柔軟です。これは、フリー ソフトウェアに存在する同等のゲーム エンジンよりも優れています。</text>
+			<text lang="ar">MUGEN هو محرك ألعاب لألعاب القتال ثنائية الأبعاد، تم إنشاؤه بواسطة Elecbyte في عام 1999 باستخدام مكتبة برامج Allegro للعرض والمدخلات (لوحة المفاتيح ولوحة الألعاب). يتيح لك المحرك إنشاء الشخصيات والسيناريو ومكونات اللعبة الأخرى من خلال مجموعة من الملفات النصية والرسومات والصوت، كما يدعم ملفات MP3 من أجل وضع الموسيقى في الخلفية أثناء اللعبة.
+
+هذا المحرك متقدم ومرن بدرجة كافية ليتناسب مع بعض ألعاب القتال القتالية التجارية ثنائية الأبعاد. إنها تتفوق على محركات الألعاب المماثلة الموجودة في البرامج المجانية.</text>
+			<text lang="he">MUGEN הוא מנוע משחק למשחקי לחימה דו מימדיים, שנוצר על ידי Elecbyte בשנת 1999 באמצעות ספריית התוכנה Allegro לתצוגה וכניסות (מקלדת, לוח משחק). המנוע מאפשר ליצור דמויות, תרחישים ורכיבי משחק נוספים באמצעות קומפילציה של קבצי טקסט, גרפיקה וסאונד, הוא תומך גם בקבצי MP3 על מנת לשים מוזיקה ברקע במהלך המשחק.
+
+מנוע זה מתקדם וגמיש מספיק כדי להתאים לכמה משחקי לחימה דו-ממדיים מסחריים. היא מקדימה את מנועי המשחק המקבילים הקיימים בתוכנה חופשית.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>MUGEN</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

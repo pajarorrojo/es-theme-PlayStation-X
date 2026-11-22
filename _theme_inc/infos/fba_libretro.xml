@@ -5,13 +5,30 @@
 		
 		<text name="system_description" extra="true">
 			<text>FinalBurn Neo is an active fork of the FinalBurn Alpha emulator, created by many of the former FBA developers.</text>
-			<text lang="es,gl,ca,eu">FBNEO es un nuevo proyecto creado por la mayoría de programadores de Final Burn Alpha y es un multi-emulador, es decir, es capaz de emular diferentes placas arcade y algunas consolas (algo así como Mame pero no engloba tantos sistemas)</text>
+			<text lang="es">FBNEO es un nuevo proyecto creado por la mayoría de programadores de Final Burn Alpha y es un multi-emulador, es decir, es capaz de emular diferentes placas arcade y algunas consolas (algo así como Mame pero no engloba tantos sistemas)</text>
+			<text lang="gl">FBNEO é un novo proxecto creado pola maioría dos programadores de Final Burn Alpha e é un multi-emulador, é dicir, é capaz de emular diferentes placas arcade e algunhas consolas (algo así como Mame pero non engloba tantos sistemas)</text>
+			<text lang="ca">FBNEO és un nou projecte creat per la majoria dels programadors de Final Burn Alpha i és un multi-emulador, és a dir, és capaç d'emular diferents plaques d'arcades i algunes consoles (alguna cosa així com Mame però no engloba tants sistemes)</text>
+			<text lang="eu">FBNEO Final Burn Alpha programatzaile gehienek sortutako proiektu berria da eta multi-emulagailua da, hau da, arcade plaka ezberdinak eta kontsolak emulatzeko gai da (Mame bezalakoa baina ez ditu hainbeste sistemak hartzen)</text>
 			<text lang="fr">FinalBurn Neo est un fork actif de l'émulateur FinalBurn Alpha, créé par de nombreux anciens développeurs FBA.</text>
 			<text lang="pt">FinalBurn Neo é um fork ativo do emulador FinalBurn Alpha, criado por muitos dos ex-desenvolvedores FBA.</text>
+			<text lang="it">FinalBurn Neo è un fork attivo dell'emulatore FinalBurn Alpha, creato da molti degli ex sviluppatori FBA.</text>
+			<text lang="de">FinalBurn Neo ist ein aktiver Zweig des FinalBurn Alpha-Emulators, der von vielen der ehemaligen FBA-Entwickler erstellt wurde.</text>
+			<text lang="pl">FinalBurn Neo to aktywny fork emulatora FinalBurn Alpha, stworzony przez wielu byłych programistów FBA.</text>
+			<text lang="ru">FinalBurn Neo — активная версия эмулятора FinalBurn Alpha, созданная многими бывшими разработчиками FBA.</text>
+			<text lang="zh">FinalBurn Neo 是 FinalBurn Alpha 模拟器的活跃分支，由许多前 FBA 开发人员创建。</text>
+			<text lang="ja">FinalBurn Neo は、FinalBurn Alpha エミュレータのアクティブ フォークであり、元 FBA 開発者の多くによって作成されました。</text>
+			<text lang="ar">FinalBurn Neo هو شوكة نشطة لمحاكي FinalBurn Alpha، تم إنشاؤه بواسطة العديد من مطوري FBA السابقين.</text>
+			<text lang="he">FinalBurn Neo הוא מזלג פעיל של אמולטור FinalBurn Alpha, שנוצר על ידי רבים ממפתחי ה-FBA לשעבר.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>FBA Neo</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>CF8A61</color>
+			<colorEnd>E2B9A0</colorEnd>
+		</image>
 	</view>
 </theme>

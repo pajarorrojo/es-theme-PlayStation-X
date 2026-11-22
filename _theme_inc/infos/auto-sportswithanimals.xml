@@ -7,7 +7,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 			<text>This list basically includes horse racing or equestrian games.</text>
-			<text lang="es,gl">En esta lista encontrás basicamente juegos de hípica o carreras de caballos.</text>
+			<text lang="es">En esta lista encontrás basicamente juegos de hípica o carreras de caballos.</text>
+			<text lang="gl">Nesta lista atoparás basicamente xogos de equitación ou carreiras de cabalos.</text>
 			<text lang="ca">En aquesta llista trobes bàsicament jocs d'hípica o curses de cavalls.</text>
 			<text lang="eu">Listan honetan hipikako jokoak edo zaldi lasterketak daude oinarrizkoz.</text>
 			<text lang="fr">Cette liste comprend essentiellement des jeux de courses hippiques ou équestres.</text>
@@ -18,6 +19,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">В этом списке в основном игры на тему конной езды или скачек.</text>
 			<text lang="zh">这个列表主要包括马术或赛马游戏。</text>
 			<text lang="ja">このリストには、基本的に競馬または乗馬ゲームが含まれています。</text>
+			<text lang="ar">تتضمن هذه القائمة بشكل أساسي سباقات الخيل أو ألعاب الفروسية.</text>
+			<text lang="he">רשימה זו כוללת בעצם מרוצי סוסים או משחקי סוסים.</text>
 		</text>
 		
 	</view>

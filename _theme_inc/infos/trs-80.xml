@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>TRS-80</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>The TRS-80 name began with Radio Shack's Model I home computer. The original machine used a Z80 processor and became a platform for BASIC programs, utilities and games.</text>
+			<text lang="es">El nombre TRS-80 comenzó con la computadora doméstica Modelo I de Radio Shack. La máquina original usaba un procesador Z80 y se convirtió en una plataforma para programas, utilidades y juegos BÁSICOS.</text>
+			<text lang="ca">El nom TRS-80 va començar amb l'ordinador domèstic Model I de Radio Shack. La màquina original utilitzava un processador Z80 i es va convertir en una plataforma per a programes, utilitats i jocs BASIC.</text>
+			<text lang="eu">TRS-80 izena Radio Shack-en Model I etxeko ordenagailuarekin hasi zen. Jatorrizko makinak Z80 prozesadorea erabiltzen zuen eta OINARRIZKO programen, utilitateen eta jokoen plataforma bihurtu zen.</text>
+			<text lang="gl">O nome TRS-80 comezou coa computadora doméstica Model I de Radio Shack. A máquina orixinal utilizaba un procesador Z80 e converteuse nunha plataforma para programas, utilidades e xogos BASIC.</text>
+			<text lang="fr">Le nom TRS-80 a commencé avec l'ordinateur personnel modèle I de Radio Shack. La machine d'origine utilisait un processeur Z80 et est devenue une plate-forme pour les programmes, utilitaires et jeux BASIC.</text>
+			<text lang="pt">O nome TRS-80 começou com o computador doméstico Modelo I da Radio Shack. A máquina original usava um processador Z80 e tornou-se uma plataforma para programas, utilitários e jogos BASIC.</text>
+			<text lang="it">Il nome TRS-80 inizia con il computer domestico Modello I di Radio Shack. La macchina originale utilizzava un processore Z80 e divenne una piattaforma per programmi, utilità e giochi BASIC.</text>
+			<text lang="de">Der Name TRS-80 begann mit dem Heimcomputer Modell I von Radio Shack. Die ursprüngliche Maschine nutzte einen Z80-Prozessor und wurde zu einer Plattform für BASIC-Programme, Dienstprogramme und Spiele.</text>
+			<text lang="pl">Nazwa TRS-80 zaczęła się od domowego komputera Model I firmy Radio Shack. Oryginalna maszyna korzystała z procesora Z80 i stała się platformą dla programów, narzędzi i gier w języku BASIC.</text>
+			<text lang="ru">Название TRS-80 началось с домашнего компьютера Radio Shack Model I. Исходная машина использовала процессор Z80 и стала платформой для программ, утилит и игр BASIC.</text>
+			<text lang="zh">TRS-80 的名称源自 Radio Shack 的 Model I 家用电脑。最初的机器使用 Z80 处理器，成为 BASIC 程序、实用程序和游戏的平台。</text>
+			<text lang="ja">TRS-80 の名前は、Radio Shack の家庭用コンピューター Model I から始まりました。オリジナルのマシンは Z80 プロセッサを使用し、BASIC プログラム、ユーティリティ、ゲームのプラットフォームになりました。</text>
+			<text lang="ar">بدأ اسم TRS-80 بالكمبيوتر المنزلي Model I الخاص بشركة Radio Shack. استخدم الجهاز الأصلي معالج Z80 وأصبح منصة لبرامج BASIC والمرافق والألعاب.</text>
+			<text lang="he">השם TRS-80 התחיל עם המחשב הביתי Model I של Radio Shack. המכונה המקורית השתמשה במעבד Z80 והפכה לפלטפורמה לתוכניות BASIC, כלי עזר ומשחקים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>CE2027</color>
+			<colorEnd>233D98</colorEnd>
+		</image>
 	</view>
 </theme>

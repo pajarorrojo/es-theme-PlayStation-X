@@ -1,0 +1,65 @@
+<!-- Cover artwork by Valve, cropped from the Steam library image.
+https://cdn.cloudflare.steamstatic.com/steam/apps/70/library_600x900_2x.jpg
+Valve wordmark: https://commons.wikimedia.org/wiki/File:Half-Life_Series_Logo.png
+Lambda emblem: https://commons.wikimedia.org/wiki/File:Half-Life_Lambda.svg -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Half-Life 1</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Half-Life is a science-fiction first-person shooter released by Valve in 1998. Physicist Gordon Freeman tries to survive after an experiment goes wrong at the Black Mesa research facility.
+
+Batocera runs the game through Xash3D FWGS, an open-source engine compatible with GoldSrc game data. It requires the original Half-Life files and also supports the Opposing Force and Blue Shift expansions.</text>
+			<text lang="es">Half-Life es un juego de disparos de ciencia ficción en primera persona que Valve lanzó en 1998. El físico Gordon Freeman intenta sobrevivir tras un experimento fallido en el centro de investigación Black Mesa.
+
+Batocera ejecuta el juego con Xash3D FWGS, un motor de código abierto compatible con los datos de GoldSrc. Requiere los archivos originales de Half-Life y también admite las expansiones Opposing Force y Blue Shift.</text>
+			<text lang="ca">Half-Life és un joc de trets de ciència-ficció en primera persona que Valve va llançar el 1998. El físic Gordon Freeman intenta sobreviure després d’un experiment fallit al centre de recerca Black Mesa.
+
+Batocera executa el joc amb Xash3D FWGS, un motor de codi obert compatible amb les dades de GoldSrc. Requereix els fitxers originals de Half-Life i també admet les expansions Opposing Force i Blue Shift.</text>
+			<text lang="eu">Half-Life Valvek 1998an kaleratutako lehen pertsonako zientzia-fikziozko tiro-jokoa da. Gordon Freeman fisikaria Black Mesa ikerketa-zentroko esperimentu batek huts egin ondoren bizirik irauten saiatzen da.
+
+Batocerak Xash3D FWGS bidez exekutatzen du jokoa. GoldSrc datuekin bateragarria den kode irekiko motor horrek Half-Liferen jatorrizko fitxategiak behar ditu eta Opposing Force zein Blue Shift hedapenak onartzen ditu.</text>
+			<text lang="gl">Half-Life é un xogo de disparos de ciencia ficción en primeira persoa que Valve lanzou en 1998. O físico Gordon Freeman intenta sobrevivir tras un experimento fallido no centro de investigación Black Mesa.
+
+Batocera executa o xogo con Xash3D FWGS, un motor de código aberto compatible cos datos de GoldSrc. Precisa os ficheiros orixinais de Half-Life e tamén admite as expansións Opposing Force e Blue Shift.</text>
+			<text lang="fr">Half-Life est un jeu de tir de science-fiction à la première personne publié par Valve en 1998. Le physicien Gordon Freeman tente de survivre après l’échec d’une expérience au centre de recherche de Black Mesa.
+
+Batocera lance le jeu avec Xash3D FWGS, un moteur open source compatible avec les données GoldSrc. Il nécessite les fichiers originaux de Half-Life et prend également en charge les extensions Opposing Force et Blue Shift.</text>
+			<text lang="pt">Half-Life é um jogo de tiro de ficção científica na primeira pessoa que a Valve lançou em 1998. O físico Gordon Freeman tenta sobreviver após uma experiência falhada no centro de investigação Black Mesa.
+
+O Batocera executa o jogo com o Xash3D FWGS, um motor de código aberto compatível com os dados do GoldSrc. Requer os ficheiros originais de Half-Life e também suporta as expansões Opposing Force e Blue Shift.</text>
+			<text lang="it">Half-Life è uno sparatutto fantascientifico in prima persona pubblicato da Valve nel 1998. Il fisico Gordon Freeman cerca di sopravvivere dopo il fallimento di un esperimento nel centro di ricerca Black Mesa.
+
+Batocera esegue il gioco con Xash3D FWGS, un motore open source compatibile con i dati di GoldSrc. Richiede i file originali di Half-Life e supporta anche le espansioni Opposing Force e Blue Shift.</text>
+			<text lang="de">Half-Life ist ein Science-Fiction-Ego-Shooter, den Valve 1998 veröffentlichte. Der Physiker Gordon Freeman versucht nach einem fehlgeschlagenen Experiment im Forschungszentrum Black Mesa zu überleben.
+
+Batocera startet das Spiel mit Xash3D FWGS, einer Open-Source-Engine, die mit GoldSrc-Spieldaten kompatibel ist. Sie benötigt die Originaldateien von Half-Life und unterstützt auch Opposing Force und Blue Shift.</text>
+			<text lang="pl">Half-Life to pierwszoosobowa strzelanka science fiction wydana przez Valve w 1998 roku. Fizyk Gordon Freeman próbuje przeżyć po nieudanym eksperymencie w ośrodku badawczym Black Mesa.
+
+Batocera uruchamia grę za pomocą Xash3D FWGS, silnika open source zgodnego z danymi GoldSrc. Wymaga oryginalnych plików Half-Life i obsługuje także dodatki Opposing Force oraz Blue Shift.</text>
+			<text lang="ru">Half-Life — научно-фантастический шутер от первого лица, выпущенный Valve в 1998 году. Физик Гордон Фримен пытается выжить после неудачного эксперимента в исследовательском центре «Чёрная Меза».
+
+Batocera запускает игру с помощью Xash3D FWGS — движка с открытым исходным кодом, совместимого с данными GoldSrc. Он требует оригинальные файлы Half-Life и поддерживает дополнения Opposing Force и Blue Shift.</text>
+			<text lang="zh">《Half-Life》是 Valve 于 1998 年推出的科幻第一人称射击游戏。物理学家戈登·弗里曼在黑山研究设施的一次实验失败后努力求生。
+
+Batocera 通过与 GoldSrc 游戏数据兼容的开源引擎 Xash3D FWGS 运行本作。它需要《Half-Life》的原始文件，也支持《Opposing Force》和《Blue Shift》资料片。</text>
+			<text lang="ja">Half-LifeはValveが1998年に発売したSFファーストパーソン・シューティングゲームです。物理学者のゴードン・フリーマンは、ブラックメサ研究所での実験事故から生き延びようとします。
+
+Batoceraでは、GoldSrcのゲームデータに対応したオープンソースエンジンXash3D FWGSで動作します。Half-Lifeのオリジナルファイルが必要で、Opposing ForceとBlue Shiftにも対応します。</text>
+			<text lang="ar">Half-Life لعبة تصويب من منظور الشخص الأول بطابع الخيال العلمي أصدرتها Valve عام 1998. يحاول الفيزيائي غوردون فريمان النجاة بعد فشل تجربة في منشأة أبحاث بلاك ميسا.
+
+تشغّل Batocera اللعبة بمحرك Xash3D FWGS المفتوح المصدر والمتوافق مع بيانات GoldSrc. يتطلب المحرك ملفات Half-Life الأصلية ويدعم أيضًا توسعتي Opposing Force وBlue Shift.</text>
+			<text lang="he">Half-Life הוא משחק יריות מדע בדיוני בגוף ראשון שהוציאה Valve ב-1998. הפיזיקאי גורדון פרימן מנסה לשרוד לאחר שניסוי במתקן המחקר בלאק מסה משתבש.
+
+Batocera מפעילה את המשחק באמצעות Xash3D FWGS, מנוע קוד פתוח התואם לנתוני GoldSrc. המנוע דורש את הקבצים המקוריים של Half-Life ותומך גם בהרחבות Opposing Force ו-Blue Shift.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>703A29</color>
+			<colorEnd>F56C2A</colorEnd>
+		</image>
+	</view>
+</theme>

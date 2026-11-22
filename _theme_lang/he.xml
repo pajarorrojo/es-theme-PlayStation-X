@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>הצג תיאורי משחקים</theme.gameDescription>
     <carouselViewName>קרוסלה אופקית</carouselViewName>
     <ps4StylelViewName>סגנון PS4</ps4StylelViewName>    
-    <ps5StylelViewName>סגנון PS5</ps5StylelViewName>       
+    <ps5StylelViewName>רשת PS5</ps5StylelViewName>
+    <ps5ClassicViewName>סגנון PS5</ps5ClassicViewName>
     <theme.mainImage>תמונה מוצגת</theme.mainImage>    
     <theme.gridImage>תמונת רשת</theme.gridImage>
     <fullGridlViewName>רשת מלאה</fullGridlViewName>
     <theme.gamesplash-type>מסך טעינת משחקים</theme.gamesplash-type>
+    <theme.splashStyle>סגנון מסך הטעינה</theme.splashStyle>
     <image-full-size>תמונה במסך מלא</image-full-size>
     <theme.nav-sounds>צלילי ניווט</theme.nav-sounds>
     <singlelViewName>משחק אחר משחק</singlelViewName>
@@ -107,6 +109,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.thumbnail-type>סוג תיבת משחק (עדיפות)</theme.thumbnail-type>
     <theme.showlogo>הצג את לוגו המשחק</theme.showlogo>
     <theme.topinfoarea>אזור מידע מוביל</theme.topinfoarea>
+    <theme.showrapoints>הצגת נקודות RetroAchievements</theme.showrapoints>
+    <theme.showrarank>הצגת הדירוג ב-RetroAchievements</theme.showrarank>
+		<theme.showrafriends>הצגת קשרי RetroAchievements</theme.showrafriends>
+		<theme.ra.mutual>הדדיים</theme.ra.mutual>
+		<theme.ra.following>במעקב</theme.ra.following>
+		<theme.ra.followers>עוקבים</theme.ra.followers>
+		<theme.ra.refresh>עדכוני RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh.auto>טעינה מחדש אוטומטית</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>הודעה בלבד</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>זוהו שינויים ב-RetroAchievements. יש לרענן את רשימת המשחקים.</theme.ra.refresh.notice>
+    <theme.rapointsupdating>זוהו שינויים ב-RetroAchievements… מעדכן נתונים</theme.rapointsupdating>
+    <theme.rapointssetup>להפעלה, עיינו בקובץ README</theme.rapointssetup>
+		<theme.hide_ra_setup>הסתרת הודעה זו</theme.hide_ra_setup>
     <theme.clean>נקי / מינימלי</theme.clean>
     <theme.region>אזור</theme.region>
     <theme.europe>אירופה</theme.europe>

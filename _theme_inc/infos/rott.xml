@@ -1,0 +1,64 @@
+<!-- Cover and wordmark adapted from the Steam library art.
+https://store.steampowered.com/app/358410/Rise_of_the_Triad_Dark_War/
+System and PS3 icons adapted from https://github.com/fabiangreffrath/taradino/blob/HEAD/misc/taradino.png -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Rise of the Triad</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Rise of the Triad is a first-person shooter developed by Apogee Software for DOS. It debuted in 1994 with the shareware episode The HUNT Begins and uses a heavily modified Wolfenstein 3D engine.
+
+Batocera runs it with Taradino, a source port for modern systems. It uses data files from a compatible edition of the original game.</text>
+			<text lang="es">Rise of the Triad es un juego de disparos en primera persona desarrollado por Apogee Software para DOS. Debutó en 1994 con el episodio shareware The HUNT Begins y utiliza una versión muy modificada del motor de Wolfenstein 3D.
+
+Batocera lo ejecuta con Taradino, un port para sistemas modernos. Utiliza los archivos de datos de una edición compatible del juego original.</text>
+			<text lang="ca">Rise of the Triad és un joc de trets en primera persona desenvolupat per Apogee Software per a DOS. Va debutar el 1994 amb l’episodi shareware The HUNT Begins i utilitza una versió molt modificada del motor de Wolfenstein 3D.
+
+Batocera l’executa amb Taradino, un port per a sistemes moderns. Utilitza els fitxers de dades d’una edició compatible del joc original.</text>
+			<text lang="eu">Rise of the Triad Apogee Softwarek DOSerako garatutako lehen pertsonako tiro-jokoa da. 1994an estreinatu zen The HUNT Begins shareware atalarekin, eta Wolfenstein 3Dren motorraren bertsio oso aldatua erabiltzen du.
+
+Batocerak Taradino bidez exekutatzen du, sistema modernoetarako ataka baten bidez. Jatorrizko jokoaren edizio bateragarri bateko datu-fitxategiak erabiltzen ditu.</text>
+			<text lang="gl">Rise of the Triad é un xogo de disparos en primeira persoa desenvolvido por Apogee Software para DOS. Debutou en 1994 co episodio shareware The HUNT Begins e usa unha versión moi modificada do motor de Wolfenstein 3D.
+
+Batocera execútao con Taradino, unha adaptación para sistemas modernos. Usa os ficheiros de datos dunha edición compatible do xogo orixinal.</text>
+			<text lang="fr">Rise of the Triad est un jeu de tir à la première personne développé par Apogee Software pour DOS. Il a fait ses débuts en 1994 avec l’épisode shareware The HUNT Begins et utilise une version largement modifiée du moteur de Wolfenstein 3D.
+
+Batocera le lance avec Taradino, un port pour les systèmes modernes. Il utilise les fichiers de données d’une édition compatible du jeu original.</text>
+			<text lang="pt">Rise of the Triad é um jogo de tiro na primeira pessoa desenvolvido pela Apogee Software para DOS. Estreou-se em 1994 com o episódio shareware The HUNT Begins e utiliza uma versão muito modificada do motor de Wolfenstein 3D.
+
+O Batocera executa-o com o Taradino, um port para sistemas modernos. Utiliza os ficheiros de dados de uma edição compatível do jogo original.</text>
+			<text lang="it">Rise of the Triad è uno sparatutto in prima persona sviluppato da Apogee Software per DOS. Debuttò nel 1994 con l’episodio shareware The HUNT Begins e usa una versione ampiamente modificata del motore di Wolfenstein 3D.
+
+Batocera lo esegue con Taradino, un port per sistemi moderni. Utilizza i file di dati di un’edizione compatibile del gioco originale.</text>
+			<text lang="de">Rise of the Triad ist ein Ego-Shooter von Apogee Software für DOS. Er debütierte 1994 mit der Shareware-Episode The HUNT Begins und verwendet eine stark modifizierte Wolfenstein-3D-Engine.
+
+Batocera startet das Spiel mit Taradino, einer Portierung für moderne Systeme. Sie nutzt die Dateien einer kompatiblen Ausgabe des Originalspiels.</text>
+			<text lang="pl">Rise of the Triad to pierwszoosobowa strzelanka stworzona przez Apogee Software na DOS. Zadebiutowała w 1994 roku epizodem shareware The HUNT Begins i wykorzystuje mocno zmodyfikowany silnik Wolfenstein 3D.
+
+Batocera uruchamia grę przez Taradino, port na współczesne systemy. Korzysta on z plików danych zgodnej edycji oryginalnej gry.</text>
+			<text lang="ru">Rise of the Triad — шутер от первого лица, разработанный Apogee Software для DOS. Он дебютировал в 1994 году с условно-бесплатным эпизодом The HUNT Begins и использует значительно изменённый движок Wolfenstein 3D.
+
+Batocera запускает игру через Taradino, порт для современных систем. Он использует файлы данных совместимого издания оригинальной игры.</text>
+			<text lang="zh">《Rise of the Triad》是 Apogee Software 为 DOS 开发的第一人称射击游戏。它于 1994 年以共享软件章节《The HUNT Begins》首次亮相，采用大幅修改的《Wolfenstein 3D》引擎。
+
+Batocera 通过面向现代系统的移植版 Taradino 运行游戏。它使用兼容版本的原版游戏数据文件。</text>
+			<text lang="ja">Rise of the Triadは、Apogee SoftwareがDOS向けに開発した一人称視点シューティングゲームです。1994年にシェアウェア版のエピソードThe HUNT Beginsで登場し、大幅に改造されたWolfenstein 3Dのエンジンを使用しています。
+
+Batoceraでは、現代のシステム向けの移植版Taradinoで動作します。対応するバージョンのオリジナルゲームデータを使用します。</text>
+			<text lang="ar">Rise of the Triad لعبة تصويب من منظور الشخص الأول طورتها Apogee Software لنظام DOS. ظهرت عام 1994 مع حلقة The HUNT Begins بنظام البرمجيات التجريبية، وتستخدم نسخة معدلة بدرجة كبيرة من محرك Wolfenstein 3D.
+
+تشغّل Batocera اللعبة عبر Taradino، وهو إصدار للأنظمة الحديثة. ويستخدم ملفات البيانات من نسخة متوافقة من اللعبة الأصلية.</text>
+			<text lang="he">Rise of the Triad הוא משחק יריות בגוף ראשון שפיתחה Apogee Software ל-DOS. הוא הופיע ב-1994 עם פרק ה-Shareware בשם The HUNT Begins ומשתמש בגרסה מותאמת משמעותית של מנוע Wolfenstein 3D.
+
+Batocera מפעילה אותו עם Taradino, פורט למערכות מודרניות. הוא משתמש בקובצי הנתונים של מהדורה תואמת של המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>29404A</color>
+			<colorEnd>A86A31</colorEnd>
+		</image>
+	</view>
+</theme>

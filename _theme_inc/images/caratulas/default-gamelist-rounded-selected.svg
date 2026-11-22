@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="2240" viewBox="0 0 1140 2240">
+  <defs>
+    <linearGradient id="shade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="16%" stop-color="#555555"/>
+      <stop offset="90%" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+  <rect y="550.00000" width="1140" height="1140" rx="114" fill="url(#shade)"/>
+</svg>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>IGS</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>International Games System is a Taiwanese arcade developer associated with the PolyGame Master platform. Its games include Knights of Valour and Demon Front.</text>
+			<text lang="es">International Games System es un desarrollador de juegos arcade taiwanés asociado con la plataforma PolyGame Master. Sus juegos incluyen Knights of Valor y Demon Front.</text>
+			<text lang="ca">International Games System és un desenvolupador d'arcades taiwanès associat a la plataforma PolyGame Master. Els seus jocs inclouen Knights of Valor i Demon Front.</text>
+			<text lang="eu">International Games System PolyGame Master plataformarekin lotutako arcade garatzaile taiwandar bat da. Bere jokoen artean, Knights of Valor eta Demon Front daude.</text>
+			<text lang="gl">International Games System é un programador de arcade taiwanés asociado á plataforma PolyGame Master. Os seus xogos inclúen Knights of Valor e Demon Front.</text>
+			<text lang="fr">International Games System est un développeur d'arcade taïwanais associé à la plateforme PolyGame Master. Ses jeux incluent Knights of Valor et Demon Front.</text>
+			<text lang="pt">International Games System é uma desenvolvedora de arcade taiwanesa associada à plataforma PolyGame Master. Seus jogos incluem Knights of Valor e Demon Front.</text>
+			<text lang="it">International Games System è uno sviluppatore arcade taiwanese associato alla piattaforma PolyGame Master. I suoi giochi includono Knights of Valor e Demon Front.</text>
+			<text lang="de">International Games System ist ein taiwanesischer Arcade-Entwickler, der mit der PolyGame Master-Plattform verbunden ist. Zu seinen Spielen gehören Knights of Valor und Demon Front.</text>
+			<text lang="pl">International Games System to tajwański deweloper zręcznościowy powiązany z platformą PolyGame Master. Jej gry to Knights of Valor i Demon Front.</text>
+			<text lang="ru">International Games System — тайваньский разработчик игровых автоматов, связанный с платформой PolyGame Master. В число его игр входят Knights of Valor и Demon Front.</text>
+			<text lang="zh">International Games System 是一家与 PolyGame Master 平台相关的台湾街机开发商。其游戏包括《勇者骑士》和《恶魔前线》。</text>
+			<text lang="ja">International Games System は、PolyGame Master プラットフォームに関連する台湾のアーケード デベロッパーです。同社のゲームには、Knights of Valor や Demon Front などがあります。</text>
+			<text lang="ar">International Games System هو مطور أركيد تايواني مرتبط بمنصة PolyGame Master. وتشمل ألعابها فرسان الشجاعة وجبهة الشيطان.</text>
+			<text lang="he">International Games System הוא מפתח ארקייד טייוואני המשויך לפלטפורמת PolyGame Master. המשחקים שלה כוללים את Knights of Valor ו- Demon Front.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E60002</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

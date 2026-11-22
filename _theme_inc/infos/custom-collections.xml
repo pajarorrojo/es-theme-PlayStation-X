@@ -7,9 +7,33 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 
 		<text name="system_name" extra="true">			
-			<text lang="es,gl">Colecciones Personalizadas</text>
+			<text lang="es">Colecciones Personalizadas</text>
+			<text lang="gl">Coleccións personalizadas</text>
 		</text>
 
+		<text name="system_description" extra="true">
+			<text>Create and browse your own groups of games. Custom collections let you bring titles from different systems together under a name you choose.</text>
+			<text lang="es">Crea y explora tus propios grupos de juegos. Las colecciones personalizadas le permiten reunir títulos de diferentes sistemas bajo el nombre que elija.</text>
+			<text lang="ca">Creeu i navegueu pels vostres propis grups de jocs. Les col·leccions personalitzades us permeten reunir títols de diferents sistemes sota el nom que trieu.</text>
+			<text lang="eu">Sortu eta arakatu zure joko-taldeak. Bilduma pertsonalizatuei esker, sistema ezberdinetako tituluak zuk aukeratzen duzun izen baten pean bil ditzakezu.</text>
+			<text lang="gl">Crea e explora os teus propios grupos de xogos. As coleccións personalizadas permítenche reunir títulos de diferentes sistemas baixo o nome que escollas.</text>
+			<text lang="fr">Créez et parcourez vos propres groupes de jeux. Les collections personnalisées vous permettent de regrouper des titres de différents systèmes sous un nom de votre choix.</text>
+			<text lang="pt">Crie e navegue em seus próprios grupos de jogos. Coleções personalizadas permitem reunir títulos de diferentes sistemas sob um nome de sua escolha.</text>
+			<text lang="it">Crea e sfoglia i tuoi gruppi di giochi. Le raccolte personalizzate ti consentono di riunire titoli di sistemi diversi sotto un nome a tua scelta.</text>
+			<text lang="de">Erstellen und durchsuchen Sie Ihre eigenen Spielgruppen. Mit benutzerdefinierten Sammlungen können Sie Titel aus verschiedenen Systemen unter einem von Ihnen gewählten Namen zusammenführen.</text>
+			<text lang="pl">Twórz i przeglądaj własne grupy gier. Kolekcje niestandardowe umożliwiają łączenie tytułów z różnych systemów pod wybraną przez Ciebie nazwą.</text>
+			<text lang="ru">Создавайте и просматривайте свои собственные группы игр. Пользовательские коллекции позволяют объединять заголовки из разных систем под выбранным вами именем.</text>
+			<text lang="zh">创建并浏览您自己的游戏组。自定义集合让您可以将不同系统中的标题集中到您选择的名称下。</text>
+			<text lang="ja">独自のゲーム グループを作成して参照します。カスタム コレクションを使用すると、さまざまなシステムのタイトルを選択した名前でまとめることができます。</text>
+			<text lang="ar">قم بإنشاء وتصفح مجموعات الألعاب الخاصة بك. تتيح لك المجموعات المخصصة جمع العناوين من أنظمة مختلفة معًا تحت اسم تختاره.</text>
+			<text lang="he">צור ודפדף בקבוצות משחקים משלך. אוספים מותאמים אישית מאפשרים לך להפגיש כותרות ממערכות שונות תחת שם שתבחר.</text>
+		</text>
 	</view>
 
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
+	</view>
 </theme>

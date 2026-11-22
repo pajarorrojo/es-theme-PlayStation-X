@@ -4,4 +4,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
 	<formatVersion>7</formatVersion>
 
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>A catalogue of all the games available in your library. Browse titles from multiple systems and collections in one place.</text>
+			<text lang="es">Un catálogo de todos los juegos disponibles en tu biblioteca. Explore títulos de múltiples sistemas y colecciones en un solo lugar.</text>
+			<text lang="ca">Un catàleg de tots els jocs disponibles a la teva biblioteca. Exploreu títols de diversos sistemes i col·leccions en un sol lloc.</text>
+			<text lang="eu">Zure liburutegian eskuragarri dauden joko guztien katalogoa. Arakatu hainbat sistema eta bildumatako izenburuak leku bakarrean.</text>
+			<text lang="gl">Un catálogo de todos os xogos dispoñibles na túa biblioteca. Explora títulos de varios sistemas e coleccións nun só lugar.</text>
+			<text lang="fr">Un catalogue de tous les jeux disponibles dans votre bibliothèque. Parcourez les titres de plusieurs systèmes et collections en un seul endroit.</text>
+			<text lang="pt">Um catálogo de todos os jogos disponíveis em sua biblioteca. Procure títulos de vários sistemas e coleções em um só lugar.</text>
+			<text lang="it">Un catalogo di tutti i giochi disponibili nella tua libreria. Sfoglia titoli da più sistemi e raccolte in un unico posto.</text>
+			<text lang="de">Ein Katalog aller in Ihrer Bibliothek verfügbaren Spiele. Durchsuchen Sie Titel aus mehreren Systemen und Sammlungen an einem Ort.</text>
+			<text lang="pl">Katalog wszystkich gier dostępnych w Twojej bibliotece. Przeglądaj tytuły z wielu systemów i kolekcji w jednym miejscu.</text>
+			<text lang="ru">Каталог всех игр, доступных в вашей библиотеке. Просматривайте названия из нескольких систем и коллекций в одном месте.</text>
+			<text lang="zh">您的库中所有可用游戏的目录。在一处浏览多个系统和馆藏的标题。</text>
+			<text lang="ja">ライブラリで利用できるすべてのゲームのカタログ。複数のシステムやコレクションのタイトルを 1 か所で閲覧できます。</text>
+			<text lang="ar">كتالوج لجميع الألعاب المتوفرة في مكتبتك. تصفح العناوين من أنظمة ومجموعات متعددة في مكان واحد.</text>
+			<text lang="he">קטלוג של כל המשחקים הזמינים בספרייה שלך. עיין בכותרות ממספר מערכות ואוספים במקום אחד.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
+	</view>
 </theme>

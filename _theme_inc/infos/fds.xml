@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	
 		<text name="system_description" extra="true">
 			<text>The Family Computer Disk System, abbreviated as the FDS or FCD, is a peripheral for Nintendo's Family Computer home video game console, released only in Japan on February 21, 1986.</text>
-			<text lang="es,gl,ca,eu">The Family Computer Disk System, abreviado como FDS o FCD, es un periférico para la consola de videojuegos para el hogar de Nintendo's Family Computer, lanzado solo en Japón el 21 de febrero de 1986.</text>
+			<text lang="es">The Family Computer Disk System, abreviado como FDS o FCD, es un periférico para la consola de videojuegos para el hogar de Nintendo's Family Computer, lanzado solo en Japón el 21 de febrero de 1986.</text>
+			<text lang="gl">The Family Computer Disk System, abreviado como FDS ou FCD, é un periférico para a consola de videoxogos domésticos da Nintendo's Family Computer, lanzado só en Xapón o 21 de febreiro de 1986.</text>
+			<text lang="ca">The Family Computer Disk System, abreviat com FDS o FCD, és un perifèric per a la consola de videojocs domèstics de Nintendo's Family Computer, llançat només al Japó el 21 de febrer de 1986.</text>
+			<text lang="eu">The Family Computer Disk System, FDS edo FCD bezala laburbiltzen dena, Nintendo-ren Family Computer etxeko bideo jokoen kontsolarako periferiakoa da. 1986ko otsailaren 21ean Japonian bakarrik kaleratu zen.</text>
 			<text lang="fr">Est un périphérique de la console de jeux vidéo Famicom. Vendu par Nintendo, il se place sous la console et utilise un format propriétaire de disquette permettant de stocker des jeux.</text>
 			<text lang="pt">Este acessório era utilizado no Nintendo Entertainment System. A sua distribuição ocorreu somente no Japão, mas não foi bem sucedida devido aos problemas a que esse tipo de mídia (disquete) está sujeita.</text>
+			<text lang="it">Il Family Computer Disk System, abbreviato in FDS o FCD, è una periferica per la console per videogiochi domestica Family Computer della Nintendo, rilasciata solo in Giappone il 21 febbraio 1986.</text>
+			<text lang="de">Das Family Computer Disk System, abgekürzt FDS oder FCD, ist ein Peripheriegerät für die Heimvideospielkonsole Family Computer von Nintendo, das am 21. Februar 1986 nur in Japan auf den Markt kam.</text>
+			<text lang="pl">Family Computer Disk System, w skrócie FDS lub FCD, to urządzenie peryferyjne dla domowej konsoli gier wideo Family Computer firmy Nintendo, wydanej wyłącznie w Japonii 21 lutego 1986 roku.</text>
+			<text lang="ru">Family Computer Disk System, сокращенно FDS или FCD, — это периферийное устройство для домашней игровой консоли Nintendo Family Computer, выпущенное только в Японии 21 февраля 1986 года.</text>
+			<text lang="zh">Family Computer Disk System，缩写为 FDS 或 FCD，是任天堂 Family Computer 家用视频游戏机的外围设备，于 1986 年 2 月 21 日仅在日本发布。</text>
+			<text lang="ja">ファミリーコンピュータ ディスクシステム、略称FDSまたはFCDは、1986年2月21日に日本のみで発売された任天堂の家庭用ビデオゲーム機ファミリーコンピュータ用の周辺機器です。</text>
+			<text lang="ar">نظام قرص كمبيوتر العائلة، والمختصر بـ FDS أو FCD، هو جهاز طرفي لوحدة تحكم ألعاب الفيديو المنزلية من Nintendo Family Computer، تم إصداره فقط في اليابان في 21 فبراير 1986.</text>
+			<text lang="he">Family Computer Disk System, המקוצר כ-FDS או FCD, הוא ציוד היקפי לקונסולת משחקי הווידאו הביתית של נינטנדו, שיצא רק ביפן ב-21 בפברואר 1986.</text>
 		</text>
 
 		<text name="system_name" extra="true">

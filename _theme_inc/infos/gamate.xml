@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	    
 		<text name="system_description" extra="true">
 			<text>The Gamate is a handheld game console manufactured by Bit Corporation in the early 1990s, and released in Australia, some parts of Europe, Asia (Taiwan and China), Argentina, and the United States. </text>
-			<text lang="es,gl,ca,eu">La Gamate fue una videoconsola portátil fabricada por Bit Corporation. Se tiene noticias de su venta en Australia, Europa (España, Francia, Reino Unido, Italia, Finlandia, Alemania, Austria...), Asia, Estados Unidos, México, Argentina, Sudáfrica.... Se puso en venta sobre 1990.</text>
+			<text lang="es">La Gamate fue una videoconsola portátil fabricada por Bit Corporation. Se tiene noticias de su venta en Australia, Europa (España, Francia, Reino Unido, Italia, Finlandia, Alemania, Austria...), Asia, Estados Unidos, México, Argentina, Sudáfrica.... Se puso en venta sobre 1990.</text>
+			<text lang="gl">A Gamate foi unha consola portátil de vídeo fabricada pola Bit Corporation. Hai noticias da súa venda en Australia, Europa (España, Francia, Reino Unido, Italia, Finlandia, Alemaña, Austria...), Asia, Estados Unidos, México, Argentina, Sudáfrica.... Foi puxada a venda sobre 1990.</text>
+			<text lang="ca">La Gamate va ser una consola de vídeo portàtil fabricada per Bit Corporation. Hi ha notícies de la seva venda a Austràlia, Europa (Espanya, França, Regne Unit, Itàlia, Finlàndia, Alemanya, Àustria...), Àsia, Estats Units, Mèxic, Argentina, Sud-àfrica.... Es va posar a la venda sobre 1990.</text>
+			<text lang="eu">Gamate Bit Corporationek ekoiztutako bideo kontsola eramangarria izan zen. Australia, Europan (Espainia, Frantzia, Erresuma Batua, Italia, Finlandia, Alemania, Austria...), Asian, AEBn, Mexikon, Argentinan, Hegoafrikan saltzearen berri izan da. 1990ean jarri zuten salgai.</text>
+			<text lang="fr">La Gamate est une console de jeu portable fabriquée par Bit Corporation au début des années 1990 et commercialisée en Australie, dans certaines régions d'Europe, en Asie (Taïwan et Chine), en Argentine et aux États-Unis.</text>
+			<text lang="pt">O Gamate é um console de videogame portátil fabricado pela Bit Corporation no início da década de 1990 e lançado na Austrália, em algumas partes da Europa, Ásia (Taiwan e China), Argentina e Estados Unidos.</text>
+			<text lang="it">Gamate è una console di gioco portatile prodotta da Bit Corporation all'inizio degli anni '90 e rilasciata in Australia, alcune parti dell'Europa, Asia (Taiwan e Cina), Argentina e Stati Uniti.</text>
+			<text lang="de">Das Gamate ist eine Handheld-Spielekonsole, die Anfang der 1990er Jahre von der Bit Corporation hergestellt und in Australien, einigen Teilen Europas, Asien (Taiwan und China), Argentinien und den Vereinigten Staaten veröffentlicht wurde.</text>
+			<text lang="pl">Gamate to przenośna konsola do gier wyprodukowana przez Bit Corporation na początku lat 90. i wydana w Australii, niektórych częściach Europy, Azji (Tajwan i Chiny), Argentynie i Stanach Zjednoczonych.</text>
+			<text lang="ru">Gamate — портативная игровая консоль, произведенная Bit Corporation в начале 1990-х годов и выпущенная в Австралии, некоторых частях Европы, Азии (Тайвань и Китай), Аргентине и США.</text>
+			<text lang="zh">Gamate 是 Bit Corporation 于 20 世纪 90 年代初制造的手持游戏机，在澳大利亚、欧洲部分地区、亚洲（台湾和中国）、阿根廷和美国发布。</text>
+			<text lang="ja">Gamate は、1990 年代初頭にビット コーポレーションによって製造され、オーストラリア、ヨーロッパの一部、アジア (台湾と中国)、アルゼンチン、米国で発売された携帯型ゲーム機です。</text>
+			<text lang="ar">Gamate عبارة عن وحدة تحكم ألعاب محمولة تم تصنيعها بواسطة شركة Bit Corporation في أوائل التسعينيات، وتم إصدارها في أستراليا وبعض أجزاء من أوروبا وآسيا (تايوان والصين) والأرجنتين والولايات المتحدة.</text>
+			<text lang="he">ה-Gamate היא קונסולת משחקים כף יד שיוצרה על ידי Bit Corporation בתחילת שנות ה-90, ושוחררה באוסטרליה, חלקים מסוימים של אירופה, אסיה (טייוואן וסין), ארגנטינה וארצות הברית.</text>
 		</text>
 
 		<text name="system_name" extra="true">

@@ -8,6 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_name" extra="true">
 			<text>Videopac</text>
+			<text region="us">Magnavox Odyssey²</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>The Philips Videopac G7000 is the European counterpart of the Magnavox Odyssey². It combines a cartridge slot with a built-in membrane keyboard.</text>
+			<text lang="es">El Philips Videopac G7000 es la contraparte europea del Magnavox Odyssey². Combina una ranura para cartuchos con un teclado de membrana incorporado.</text>
+			<text lang="ca">El Philips Videopac G7000 és l'homòleg europeu del Magnavox Odyssey². Combina una ranura de cartutx amb un teclat de membrana integrat.</text>
+			<text lang="eu">Philips Videopac G7000 Magnavox Odyssey²-ren Europako parekoa da. Kartutxoen zirrikitua konbinatzen du mintz-teklatu integratua.</text>
+			<text lang="gl">O Philips Videopac G7000 é a contraparte europea do Magnavox Odyssey². Combina unha ranura de cartucho cun teclado de membrana incorporado.</text>
+			<text lang="fr">Le Philips Videopac G7000 est le pendant européen du Magnavox Odyssey². Il combine un emplacement pour cartouche avec un clavier à membrane intégré.</text>
+			<text lang="pt">O Philips Videopac G7000 é o equivalente europeu do Magnavox Odyssey². Ele combina um slot de cartucho com um teclado de membrana integrado.</text>
+			<text lang="it">Il Philips Videopac G7000 è la controparte europea del Magnavox Odyssey². Combina uno slot per cartuccia con una tastiera a membrana incorporata.</text>
+			<text lang="de">Der Philips Videopac G7000 ist das europäische Pendant zum Magnavox Odyssey². Es kombiniert einen Kassettenschacht mit einer integrierten Folientastatur.</text>
+			<text lang="pl">Philips Videopac G7000 to europejski odpowiednik Magnavox Odyssey². Łączy w sobie gniazdo na kartridż z wbudowaną klawiaturą membranową.</text>
+			<text lang="ru">Philips Videopac G7000 — европейский аналог Magnavox Odyssey². Он сочетает в себе слот для картриджа и встроенную мембранную клавиатуру.</text>
+			<text lang="zh">飞利浦 Videopac G7000 是 Magnavox Odyssey² 的欧洲版本。它结合了卡带插槽和内置薄膜键盘。</text>
+			<text lang="ja">Philips Videopac G7000 は、Magnavox Odyssey² のヨーロッパ版です。カートリッジスロットと内蔵メンブレンキーボードを組み合わせています。</text>
+			<text lang="ar">يعتبر Philips Videopac G7000 هو النظير الأوروبي لـ Magnavox Odyssey². فهو يجمع بين فتحة الخرطوشة ولوحة المفاتيح الغشائية المدمجة.</text>
+			<text lang="he">פיליפס Videopac G7000 הוא המקביל האירופי של Magnavox Odyssey². הוא משלב חריץ מחסנית עם מקלדת ממברנה מובנית.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF7700</color>
+			<colorEnd>FFD23F</colorEnd>
+		</image>
 	</view>
 </theme>

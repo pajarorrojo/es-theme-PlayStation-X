@@ -1,0 +1,39 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Recordings</text>
+			<text lang="es">Grabaciones</text>
+			<text lang="ca">Enregistraments</text>
+			<text lang="eu">Grabazioak</text>
+			<text lang="gl">Gravacións</text>
+			<text lang="fr">Enregistrements</text>
+			<text lang="pt">Gravações</text>
+			<text lang="it">Registrazioni</text>
+			<text lang="de">Aufnahmen</text>
+			<text lang="pl">Nagrania</text>
+			<text lang="ru">Записи</text>
+			<text lang="zh">录像</text>
+			<text lang="ja">録画</text>
+			<text lang="ar">التسجيلات</text>
+			<text lang="he">הקלטות</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>This folder stores video clips captured with batocera-record.</text>
+			<text lang="es">Esta carpeta guarda los clips de vídeo grabados con batocera-record.</text>
+			<text lang="ca">Aquesta carpeta desa els clips de vídeo enregistrats amb batocera-record.</text>
+			<text lang="eu">Karpeta honetan batocera-record bidez grabatutako bideoak gordetzen dira.</text>
+			<text lang="gl">Este cartafol garda os clips de vídeo gravados con batocera-record.</text>
+			<text lang="fr">Ce dossier contient les clips vidéo enregistrés avec batocera-record.</text>
+			<text lang="pt">Esta pasta guarda os clipes de vídeo gravados com batocera-record.</text>
+			<text lang="it">Questa cartella contiene i clip video registrati con batocera-record.</text>
+			<text lang="de">Dieser Ordner enthält die mit batocera-record aufgenommenen Videoclips.</text>
+			<text lang="pl">Ten folder zawiera klipy wideo nagrane za pomocą batocera-record.</text>
+			<text lang="ru">В этой папке хранятся видеоклипы, записанные с помощью batocera-record.</text>
+			<text lang="zh">此文件夹保存使用 batocera-record 录制的视频片段。</text>
+			<text lang="ja">このフォルダーには、batocera-recordで撮影した動画が保存されます。</text>
+			<text lang="ar">يحفظ هذا المجلد مقاطع الفيديو المسجّلة باستخدام batocera-record.</text>
+			<text lang="he">בתיקייה זו נשמרים סרטונים שהוקלטו באמצעות batocera-record.</text>
+		</text>
+	</view>
+</theme>

@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SEGA Model 3</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Sega Model 3 succeeded Model 2 as a high-end 3D arcade platform. It powered games such as Scud Race, Virtua Fighter 3 and Daytona USA 2.</text>
+			<text lang="es">Sega Model 3 sucedió al Model 2 como plataforma arcade 3D de alta gama. Impulsaba juegos como Scud Race, Virtua Fighter 3 y Daytona USA 2.</text>
+			<text lang="ca">Sega Model 3 va succeir al Model 2 com a plataforma arcade 3D de gamma alta. Va impulsar jocs com Scud Race, Virtua Fighter 3 i Daytona USA 2.</text>
+			<text lang="eu">Sega Model 3 Model 2-ren arrakasta lortu zuen goi-mailako 3D arcade plataforma gisa. Scud Race, Virtua Fighter 3 eta Daytona USA 2 bezalako jokoak bultzatu zituen.</text>
+			<text lang="gl">Sega Model 3 sucedeu ao Model 2 como plataforma arcade 3D de gama alta. Impulsaba xogos como Scud Race, Virtua Fighter 3 e Daytona USA 2.</text>
+			<text lang="fr">Sega Model 3 a succédé au Model 2 en tant que plateforme d'arcade 3D haut de gamme. Il a propulsé des jeux tels que Scud Race, Virtua Fighter 3 et Daytona USA 2.</text>
+			<text lang="pt">O Sega Model 3 sucedeu o Model 2 como uma plataforma de arcade 3D de última geração. Ele alimentou jogos como Scud Race, Virtua Fighter 3 e Daytona USA 2.</text>
+			<text lang="it">Sega Model 3 è succeduto al Model 2 come piattaforma arcade 3D di fascia alta. Ha alimentato giochi come Scud Race, Virtua Fighter 3 e Daytona USA 2.</text>
+			<text lang="de">Sega Model 3 löste Model 2 als High-End-3D-Arcade-Plattform ab. Es unterstützte Spiele wie Scud Race, Virtua Fighter 3 und Daytona USA 2.</text>
+			<text lang="pl">Sega Model 3 zastąpił Model 2 jako wysokiej klasy platforma zręcznościowa 3D. Obsługiwał takie gry jak Scud Race, Virtua Fighter 3 i Daytona USA 2.</text>
+			<text lang="ru">Sega Model 3 пришла на смену Model 2 как высококлассная аркадная 3D-платформа. На нем работали такие игры, как Scud Race, Virtua Fighter 3 и Daytona USA 2.</text>
+			<text lang="zh">Sega Model 3 继承了 Model 2 的高端 3D 街机平台。它为 Scud Race、Virtua Fighter 3 和 Daytona USA 2 等游戏提供支持。</text>
+			<text lang="ja">Sega Model 3 は Model 2 の後継となるハイエンド 3D アーケード プラットフォームです。これは、Scud Race、Virtua Fighter 3、Daytona USA 2 などのゲームに影響を与えました。</text>
+			<text lang="ar">نجح Sega Model 3 في نجاح الطراز 2 كمنصة أركيد ثلاثية الأبعاد متطورة. إنها تدعم ألعابًا مثل Scud Race وVirtua Fighter 3 وDaytona USA 2.</text>
+			<text lang="he">Sega Model 3 ירש את דגם 2 כפלטפורמת ארקייד תלת מימד מתקדמת. הוא הניע משחקים כמו Scud Race, Virtua Fighter 3 ו-Daytona USA 2.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>18007B</color>
+			<colorEnd>41ABCA</colorEnd>
+		</image>
 	</view>
 </theme>

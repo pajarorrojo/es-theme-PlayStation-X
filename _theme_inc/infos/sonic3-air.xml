@@ -1,0 +1,63 @@
+<!-- Project and release history: https://sonic3air.org/
+Batocera system documentation: https://wiki.batocera.org/systems:sonic3-air -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sonic 3 A.I.R.</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sonic 3 A.I.R. (Angel Island Revisited) is Eukaryot’s fan-made remaster of Sega’s Sonic 3 &amp; Knuckles for the Mega Drive. The first full version was released in 2019.
+
+It adds widescreen support, smoother animation and support for mods. Batocera requires a compatible ROM of the original game to run it.</text>
+			<text lang="es">Sonic 3 A.I.R. (Angel Island Revisited) es la remasterización hecha por Eukaryot de Sonic 3 &amp; Knuckles, el juego de Sega para Mega Drive. Su primera versión completa salió en 2019.
+
+Añade pantalla panorámica, animaciones más fluidas y compatibilidad con mods. Batocera necesita una ROM compatible del juego original para ejecutarlo.</text>
+			<text lang="ca">Sonic 3 A.I.R. (Angel Island Revisited) és la remasterització feta per Eukaryot de Sonic 3 &amp; Knuckles, el joc de Sega per a Mega Drive. La primera versió completa va sortir el 2019.
+
+Afegeix pantalla panoràmica, animacions més fluides i compatibilitat amb mods. Batocera necessita una ROM compatible del joc original per executar-lo.</text>
+			<text lang="eu">Sonic 3 A.I.R. (Angel Island Revisited) Eukaryotek egindako Sega Mega Driveko Sonic 3 &amp; Knuckles jokoaren birmasterizazioa da. Lehen bertsio osoa 2019an kaleratu zen.
+
+Pantaila zabala, animazio leunagoak eta modetarako euskarria eskaintzen ditu. Batocerak jatorrizko jokoaren ROM bateragarri bat behar du hura exekutatzeko.</text>
+			<text lang="gl">Sonic 3 A.I.R. (Angel Island Revisited) é a remasterización feita por Eukaryot de Sonic 3 &amp; Knuckles, o xogo de Sega para Mega Drive. A primeira versión completa saíu en 2019.
+
+Engade pantalla panorámica, animacións máis fluídas e compatibilidade con mods. Batocera precisa unha ROM compatible do xogo orixinal para executalo.</text>
+			<text lang="fr">Sonic 3 A.I.R. (Angel Island Revisited) est une remastérisation de Sonic 3 &amp; Knuckles, le jeu Mega Drive de Sega, réalisée par le passionné Eukaryot. La première version complète est sortie en 2019.
+
+Elle ajoute un affichage panoramique, des animations plus fluides et la prise en charge des mods. Batocera nécessite une ROM compatible du jeu original pour la lancer.</text>
+			<text lang="pt">Sonic 3 A.I.R. (Angel Island Revisited) é a remasterização de Sonic 3 &amp; Knuckles, o jogo da Sega para Mega Drive, feita pelo fã Eukaryot. A primeira versão completa saiu em 2019.
+
+Acrescenta ecrã panorâmico, animações mais fluidas e suporte para mods. O Batocera precisa de uma ROM compatível do jogo original para o executar.</text>
+			<text lang="it">Sonic 3 A.I.R. (Angel Island Revisited) è una rimasterizzazione amatoriale di Sonic 3 &amp; Knuckles, il gioco Sega per Mega Drive, realizzata da Eukaryot. La prima versione completa è uscita nel 2019.
+
+Aggiunge il formato panoramico, animazioni più fluide e il supporto per le mod. Per eseguirlo, Batocera richiede una ROM compatibile del gioco originale.</text>
+			<text lang="de">Sonic 3 A.I.R. (Angel Island Revisited) ist Eukaryots Fan-Remaster von Segas Mega-Drive-Spiel Sonic 3 &amp; Knuckles. Die erste vollständige Version erschien 2019.
+
+Es bietet Breitbild, flüssigere Animationen und Unterstützung für Mods. Batocera benötigt dafür eine kompatible ROM-Datei des Originalspiels.</text>
+			<text lang="pl">Sonic 3 A.I.R. (Angel Island Revisited) to fanowska remasteryzacja gry Sonic 3 &amp; Knuckles firmy Sega na Mega Drive, przygotowana przez Eukaryota. Pierwsza pełna wersja ukazała się w 2019 roku.
+
+Wprowadza tryb panoramiczny, płynniejsze animacje i obsługę modów. Do uruchomienia w Batocerze potrzebny jest zgodny obraz ROM oryginalnej gry.</text>
+			<text lang="ru">Sonic 3 A.I.R. (Angel Island Revisited) — фанатский ремастер игры Sonic 3 &amp; Knuckles для Sega Mega Drive, созданный Eukaryot. Первая полная версия вышла в 2019 году.
+
+Ремастер добавляет широкоформатный режим, более плавную анимацию и поддержку модов. Для запуска в Batocera нужен совместимый ROM оригинальной игры.</text>
+			<text lang="zh">Sonic 3 A.I.R.（Angel Island Revisited）是 Eukaryot 为世嘉 Mega Drive 游戏《Sonic 3 &amp; Knuckles》制作的同人重制版。首个完整版于 2019 年发布。
+
+它加入了宽屏模式、更流畅的动画和模组支持。在 Batocera 上运行时需要兼容的原版游戏 ROM。</text>
+			<text lang="ja">『Sonic 3 A.I.R.』（Angel Island Revisited）は、セガのメガドライブ用ソフト『ソニック3＆ナックルズ』をEukaryotが手がけたファン制作のリマスターです。最初の完全版は2019年に公開されました。
+
+ワイド画面、滑らかなアニメーション、MODに対応しています。Batoceraで実行するには、オリジナル版の互換ROMが必要です。</text>
+			<text lang="ar">Sonic 3 A.I.R. (Angel Island Revisited) نسخة محسّنة صنعها المعجب Eukaryot من لعبة Sega الأصلية Sonic 3 &amp; Knuckles لجهاز Mega Drive. صدر أول إصدار كامل منها عام 2019.
+
+تضيف عرضًا عريضًا ورسومًا متحركة أكثر سلاسة ودعم التعديلات. يتطلب تشغيلها في Batocera ملف ROM متوافقًا من اللعبة الأصلية.</text>
+			<text lang="he">Sonic 3 A.I.R. (Angel Island Revisited) היא גרסה מחודשת שהמעריץ Eukaryot יצר למשחק Sonic 3 &amp; Knuckles של Sega ל-Mega Drive. הגרסה המלאה הראשונה יצאה ב-2019.
+
+היא מוסיפה תמיכה במסך רחב, אנימציה חלקה יותר ותמיכה במודים. להפעלה ב-Batocera דרוש קובץ ROM תואם של המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>1755A1</color>
+			<colorEnd>17836E</colorEnd>
+		</image>
+	</view>
+</theme>

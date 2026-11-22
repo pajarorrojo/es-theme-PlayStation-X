@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Game Master is a handheld game console manufactured by Hartung, and designed to compete with the Nintendo Game Boy. In Germany, it was marketed by Hartung itself, while in the UK it was released as the Systema 2000 by the already well-established maker of cheap LCD games Systema.</text>
-			<text lang="es,gl,ca,eu">Game Master es una consola de juegos portátil fabricada por Hartung y diseñada para competir con Nintendo Game Boy.</text>
+			<text lang="es">Game Master es una consola de juegos portátil fabricada por Hartung y diseñada para competir con Nintendo Game Boy.</text>
+			<text lang="gl">Game Master é unha consola de xogos portátiles fabricada por Hartung e deseñada para competir coa Nintendo Game Boy.</text>
+			<text lang="ca">Game Master és una consola de jocs portàtils fabricada per Hartung i dissenyada per competir amb Nintendo Game Boy.</text>
+			<text lang="eu">Game Master Hartung-ek egindako joko kontsola eramangarria da eta Nintendo Game Boy-rekin lehiatzeko diseinatua dago.</text>
+			<text lang="fr">La Game Master est une console de jeu portable fabriquée par Hartung et conçue pour rivaliser avec la Nintendo Game Boy. En Allemagne, il a été commercialisé par Hartung lui-même, tandis qu'au Royaume-Uni, il a été commercialisé sous le nom de Systema 2000 par le fabricant déjà bien établi de jeux LCD bon marché, Systema.</text>
+			<text lang="pt">O Game Master é um console de videogame portátil fabricado pela Hartung e projetado para competir com o Nintendo Game Boy. Na Alemanha, foi comercializado pela própria Hartung, enquanto no Reino Unido foi lançado como Systema 2000 pelo já bem estabelecido fabricante de jogos LCD baratos, Systema.</text>
+			<text lang="it">Il Game Master è una console di gioco portatile prodotta da Hartung e progettata per competere con il Nintendo Game Boy. In Germania è stato commercializzato dalla stessa Hartung, mentre nel Regno Unito è stato rilasciato come Systema 2000 dal già affermato produttore di giochi LCD economici Systema.</text>
+			<text lang="de">Der Game Master ist eine von Hartung hergestellte Handheld-Spielekonsole, die mit dem Nintendo Game Boy konkurrieren soll. In Deutschland wurde es von Hartung selbst vermarktet, während es in Großbritannien als Systema 2000 vom bereits etablierten Hersteller billiger LCD-Spiele Systema herausgebracht wurde.</text>
+			<text lang="pl">Game Master to przenośna konsola do gier wyprodukowana przez firmę Hartung i zaprojektowana tak, aby konkurować z Nintendo Game Boy. W Niemczech był sprzedawany przez samego Hartunga, podczas gdy w Wielkiej Brytanii został wydany jako Systema 2000 przez uznanego już producenta tanich gier LCD Systema.</text>
+			<text lang="ru">Game Master — портативная игровая консоль производства Hartung, созданная для конкуренции с Nintendo Game Boy. В Германии ее продавала сама компания Hartung, а в Великобритании она была выпущена под названием Systema 2000 уже хорошо зарекомендовавшим себя производителем дешевых игр для ЖК-дисплеев Systema.</text>
+			<text lang="zh">Game Master 是 Hartung 制造的手持游戏机，旨在与任天堂 Game Boy 竞争。在德国，它由 Hartung 自己销售，而在英国，它由已经成熟的廉价 LCD 游戏制造商 Systema 发布，名为 Systema 2000。</text>
+			<text lang="ja">ゲームマスターはHartung社が製造した携帯用ゲーム機で、任天堂のゲームボーイと競合するように設計されています。ドイツでは Hartung 社が販売し、英国では安価な液晶ゲームの老舗メーカー Systema から Systema 2000 として発売されました。</text>
+			<text lang="ar">The Game Master عبارة عن وحدة تحكم ألعاب محمولة تم تصنيعها بواسطة Hartung، وهي مصممة للتنافس مع Nintendo Game Boy. في ألمانيا، تم تسويقه بواسطة شركة Hartung نفسها، بينما تم إصداره في المملكة المتحدة باسم Systema 2000 من قبل الشركة المصنعة لألعاب LCD الرخيصة Systema.</text>
+			<text lang="he">ה-Game Master היא קונסולת משחקים כף יד המיוצרת על ידי Hartung, ונועדה להתחרות ב-Nintendo Game Boy. בגרמניה, הוא שווק על ידי Hartung עצמה, בעוד בבריטניה הוא שוחרר בתור Systema 2000 על ידי היצרנית המבוססת ממילא של משחקי LCD זולים Systema.</text>
 		</text>
 
 		<text name="system_name" extra="true">

@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>PC games, also known as computer games or personal computer games, are video games played on a personal computer rather than a dedicated video game console or arcade machine.</text>
-			<text lang="es,gl,ca,eu">El DOS, las siglas para el sistema operativo de disco o el sistema operativo en disco es un acrónimo para varios sistemas operativos íntimamente relacionados que dominaron el mercado para compatibilidad IBM PC entre 1981 y 1995.</text>
+			<text lang="es">El DOS, las siglas para el sistema operativo de disco o el sistema operativo en disco es un acrónimo para varios sistemas operativos íntimamente relacionados que dominaron el mercado para compatibilidad IBM PC entre 1981 y 1995.</text>
+			<text lang="gl">DOS, abreviaturas para o sistema operativo de disco ou o sistema operativo en disco é un acrónimo para varios sistemas operativos intimamente relacionados que dominaron o mercado para compatibilidade IBM PC entre 1981 e 1995.</text>
+			<text lang="ca">El DOS, sigles per sistema operatiu de disc o sistema operatiu en disc és un acrónim per a diversos sistemes operatius íntimament relacionats que dominaren el mercat per a la compatibilitat IBM PC entre 1981 i 1995.</text>
+			<text lang="eu">DOS, disko eragiketa sistema edo disko eragiketa sistemaren abbreviatua, 1981 eta 1995 artean IBM PC-ren bateragarritasunerako merkatuan nagusitu ziren hainbat sistema eragile elkarlotuta izendatzen da.</text>
 			<text lang="fr">DOS, acronyme de Disk Operating System ou de système d’exploitation de disques, est un acronyme pour plusieurs systèmes d’exploitation étroitement liés qui ont dominé le marché des PC compatibles IBM entre 1981 et 1995.</text>
 			<text lang="pt">O DOS, sigla para Disk Operating System ou sistema operacional em disco é um acrónimo para vários sistemas operativos intimamente relacionados que dominaram o mercado para compatíveis IBM PC entre 1981 e 1995.</text>
+			<text lang="it">I giochi per PC, noti anche come giochi per computer o giochi per personal computer, sono videogiochi giocati su un personal computer anziché su una console per videogiochi dedicata o su una macchina arcade.</text>
+			<text lang="de">PC-Spiele, auch Computerspiele oder PC-Spiele genannt, sind Videospiele, die auf einem PC und nicht auf einer speziellen Videospielkonsole oder einem Arcade-Automaten gespielt werden.</text>
+			<text lang="pl">Gry komputerowe, zwane także grami komputerowymi lub grami na komputerze osobistym, to gry wideo, w które gra się na komputerze osobistym, a nie na dedykowanej konsoli do gier wideo lub automacie do gier.</text>
+			<text lang="ru">Компьютерные игры, также известные как компьютерные игры или игры для персональных компьютеров, представляют собой видеоигры, в которые играют на персональном компьютере, а не на специальной игровой консоли или аркадном автомате.</text>
+			<text lang="zh">PC游戏，也称为计算机游戏或个人电脑游戏，是在个人计算机而不是专用视频游戏控制台或街机上玩的视频游戏。</text>
+			<text lang="ja">PC ゲームは、コンピュータ ゲームまたはパーソナル コンピュータ ゲームとも呼ばれ、専用のビデオ ゲーム機やアーケード マシンではなく、パーソナル コンピュータでプレイされるビデオ ゲームです。</text>
+			<text lang="ar">ألعاب الكمبيوتر، والمعروفة أيضًا بألعاب الكمبيوتر أو ألعاب الكمبيوتر الشخصية، هي ألعاب فيديو يتم لعبها على كمبيوتر شخصي بدلاً من وحدة تحكم ألعاب فيديو مخصصة أو آلة أركيد.</text>
+			<text lang="he">משחקי מחשב, הידועים גם כמשחקי מחשב או משחקי מחשב אישיים, הם משחקי וידאו המושמעים במחשב אישי ולא בקונסולת משחקי וידאו או מכונת ארקייד ייעודית.</text>
 		</text>
 
 		<text name="system_name" extra="true">

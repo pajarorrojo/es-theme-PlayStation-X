@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Atari 5200 is a video game console that was released by Atari in 1982 as a successor to the popular Atari 2600. It featured advanced graphics and sound capabilities, as well as an innovative controller design that included a keypad and analog joystick. 
 				
 However, due to various issues including high price and compatibility problems with older Atari games, the 5200 was ultimately unsuccessful and was discontinued in 1984.</text>        
-			<text lang="es,gl">El Atari 5200 es una consola de videojuegos que fue lanzada por Atari en 1982 como sucesora de la popular Atari 2600. Presentaba capacidades avanzadas de gráficos y sonido, así como un diseño innovador de controlador que incluía un teclado y un joystick analógico. 
+			<text lang="es">El Atari 5200 es una consola de videojuegos que fue lanzada por Atari en 1982 como sucesora de la popular Atari 2600. Presentaba capacidades avanzadas de gráficos y sonido, así como un diseño innovador de controlador que incluía un teclado y un joystick analógico. 
 				
-Sin embargo, debido a diversos problemas incluyendo su elevado precio y problemas de compatibilidad con los juegos antiguos de Atari, el 5200 no tuvo éxito y fue descontinuado en 1984.</text>        
+Sin embargo, debido a diversos problemas incluyendo su elevado precio y problemas de compatibilidad con los juegos antiguos de Atari, el 5200 no tuvo éxito y fue descontinuado en 1984.</text>
+			<text lang="gl">O Atari 5200 é unha consola de videoxogos que foi lanzada por Atari en 1982 como sucesora do popular Atari 2600. Presentaba capacidades avanzadas de gráficos e son, así como un innovador deseño de controlador que incluía un teclado e un joystick analógico.
+
+Non obstante, debido a varios problemas incluíndo o seu alto prezo e problemas de compatibilidade cos xogos antigos de Atari, o 5200 non tivo éxito e foi descontinuado en 1984.</text>        
 			<text lang="ca">L'Atari 5200 és una consola de videojocs que va ser llançada per Atari el 1982 com a successora de la popular Atari 2600. Presentava capacitats avançades de gràfics i so, així com un disseny innovador de controlador que incloïa un teclat i un joystick analògic. 
 				
 No obstant això, a causa de diversos problemes incloent-hi el seu elevat preu i problemes de compatibilitat amb els jocs antics d'Atari, el 5200 no va tenir èxit i va ser descontinuat el 1984.</text>        
@@ -37,6 +40,12 @@ System został wydany w momencie, gdy przemysł gier wideo przechodził kryzys, 
 			<text lang="ru">Atari 5200 - это игровая приставка второго поколения, выпущенная Atari в 1982 году. Она была разработана как преемник популярной Atari 2600 и предлагала улучшенную графику и игровой процесс. Система была выпущена в период спада видеоигровой индустрии, и несмотря на свои инновации, не смогла достичь такого же коммерческого успеха, как ее предшественник.</text>        
 			<text lang="zh">Atari 5200是Atari于1982年推出的第二代游戏机。它被设计为受欢迎的Atari 2600的后继者，具有更好的图形和玩法。该系统在游戏行业经历低谷的时期推出，尽管具有创新性，但未能达到其前身同样的商业成功。</text>        
 			<text lang="ja">Atari 5200は、1982年にAtari社によって発売された8ビットの家庭用ゲーム機です。Atari 2600に代わる次世代機種として発表され、Atari 2600と同様に、ROMカートリッジでゲームをプレイすることができます。Atari 5200は、Atari 2600よりも優れたグラフィックスとサウンドを提供し、コントローラーもより先進的で、より快適にゲームをプレイすることができます。しかし、販売が伸び悩んだため、わずか2年後に生産が中止されました。</text>      
+			<text lang="ar">أتاري 5200 هي وحدة تحكم لألعاب الفيديو تم إصدارها بواسطة أتاري في عام 1982 خلفًا لجهاز أتاري 2600 الشهير. تتميز بقدرات رسومات وصوت متقدمة، بالإضافة إلى تصميم مبتكر لوحدة التحكم يتضمن لوحة مفاتيح وعصا تحكم تناظرية.
+
+ومع ذلك، نظرًا لمشكلات مختلفة بما في ذلك السعر المرتفع ومشاكل التوافق مع ألعاب أتاري الأقدم، لم ينجح جهاز 5200 في النهاية وتم إيقافه في عام 1984.</text>
+			<text lang="he">Atari 5200 היא קונסולת משחקי וידאו אשר שוחררה על ידי Atari בשנת 1982 כיורשת של Atari 2600 הפופולרית. היא כללה יכולות גרפיקה וסאונד מתקדמות, כמו גם עיצוב בקר חדשני שכלל לוח מקשים וג'ויסטיק אנלוגי.
+
+עם זאת, עקב בעיות שונות כולל מחיר גבוה ותאימות למשחקי Atari ישנים יותר, ה-5200 בסופו של דבר לא הצליח והופסק ב-1984.</text>
 		</text>
 
 		<text name="system_name" extra="true">

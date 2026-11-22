@@ -1,0 +1,63 @@
+<!-- Project: https://github.com/TheXTech/TheXTech
+Batocera: https://wiki.batocera.org/systems:thextech -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>TheXTech</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Wohlstand released TheXTech in 2020 as an open-source port of the Super Mario Bros. X 1.3 engine. It brings the 2D platform game to modern systems.
+
+The engine supports community-made levels and episodes. In Batocera, it runs with a compatible game asset pack.</text>
+			<text lang="es">Wohlstand publicó TheXTech en 2020 como un port de código abierto del motor de Super Mario Bros. X 1.3. Permite jugar a este título de plataformas en 2D en sistemas modernos.
+
+El motor admite niveles y episodios creados por la comunidad. En Batocera se ejecuta con un paquete de recursos de juego compatible.</text>
+			<text lang="ca">Wohlstand va publicar TheXTech el 2020 com a port de codi obert del motor de Super Mario Bros. X 1.3. Permet jugar a aquest joc de plataformes en 2D en sistemes moderns.
+
+El motor admet nivells i episodis creats per la comunitat. A Batocera s’executa amb un paquet de recursos de joc compatible.</text>
+			<text lang="eu">Wohlstandek TheXTech 2020an argitaratu zuen, Super Mario Bros. X 1.3 motorraren kode irekiko ataka gisa. 2D plataformako jokoa sistema modernoetan jokatzeko aukera ematen du.
+
+Motorrak komunitateak sortutako mailak eta atalak onartzen ditu. Batoceran joko-baliabideen pakete bateragarri batekin exekutatzen da.</text>
+			<text lang="gl">Wohlstand publicou TheXTech en 2020 como un port de código aberto do motor de Super Mario Bros. X 1.3. Permite xogar a este título de plataformas en 2D en sistemas modernos.
+
+O motor admite niveis e episodios creados pola comunidade. En Batocera execútase cun paquete de recursos de xogo compatible.</text>
+			<text lang="fr">Wohlstand a publié TheXTech en 2020, un portage libre du moteur de Super Mario Bros. X 1.3. Il permet de jouer à ce jeu de plates-formes en 2D sur des systèmes modernes.
+
+Le moteur accepte les niveaux et les épisodes créés par la communauté. Sur Batocera, il s’exécute avec un pack de ressources de jeu compatible.</text>
+			<text lang="pt">Wohlstand lançou o TheXTech em 2020 como um port de código aberto do motor de Super Mario Bros. X 1.3. Permite jogar este título de plataformas em 2D em sistemas modernos.
+
+O motor suporta níveis e episódios criados pela comunidade. No Batocera, é executado com um pacote de recursos de jogo compatível.</text>
+			<text lang="it">Wohlstand ha pubblicato TheXTech nel 2020 come port open source del motore di Super Mario Bros. X 1.3. Permette di giocare a questo platform 2D sui sistemi moderni.
+
+Il motore supporta livelli ed episodi creati dalla comunità. Su Batocera funziona con un pacchetto di risorse di gioco compatibile.</text>
+			<text lang="de">Wohlstand veröffentlichte TheXTech 2020 als Open-Source-Portierung der Engine von Super Mario Bros. X 1.3. Damit läuft das 2D-Plattformspiel auf modernen Systemen.
+
+Die Engine unterstützt von der Community erstellte Level und Episoden. Unter Batocera läuft sie mit einem kompatiblen Paket aus Spieldateien.</text>
+			<text lang="pl">Wohlstand opublikował TheXTech w 2020 roku jako otwartoźródłowy port silnika Super Mario Bros. X 1.3. Umożliwia uruchomienie tej platformówki 2D na współczesnych systemach.
+
+Silnik obsługuje poziomy i epizody tworzone przez społeczność. W Batocerze działa z kompatybilnym pakietem zasobów gry.</text>
+			<text lang="ru">В 2020 году Wohlstand выпустил TheXTech, порт движка Super Mario Bros. X 1.3 с открытым исходным кодом. Он позволяет запускать этот двумерный платформер на современных системах.
+
+Движок поддерживает уровни и эпизоды, созданные сообществом. В Batocera он работает с совместимым пакетом игровых ресурсов.</text>
+			<text lang="zh">Wohlstand 于 2020 年发布了 TheXTech，这是 Super Mario Bros. X 1.3 引擎的开源移植版，让这款 2D 平台游戏可以在现代系统上运行。
+
+引擎支持社区制作的关卡和篇章。在 Batocera 中运行时需要兼容的游戏资源包。</text>
+			<text lang="ja">Wohlstandは2020年に、Super Mario Bros. X 1.3のエンジンをオープンソースで移植したTheXTechを公開しました。この2Dアクションゲームを現代のシステムで遊べます。
+
+コミュニティが制作したステージやエピソードに対応しています。Batoceraでは対応するゲーム素材パックを使って動作します。</text>
+			<text lang="ar">أصدر Wohlstand محرك TheXTech عام 2020 بوصفه نسخة منقولة مفتوحة المصدر لمحرك Super Mario Bros. X 1.3. ويتيح تشغيل لعبة المنصات ثنائية الأبعاد هذه على الأنظمة الحديثة.
+
+يدعم المحرك المستويات والحلقات التي يصنعها المجتمع. ويعمل في Batocera مع حزمة موارد لعبة متوافقة.</text>
+			<text lang="he">Wohlstand פרסם את TheXTech ב-2020 כהסבה בקוד פתוח של המנוע של Super Mario Bros. X 1.3. ההסבה מאפשרת לשחק במשחק הפלטפורמה הדו־ממדי במערכות מודרניות.
+
+המנוע תומך בשלבים ובפרקים שיצרה הקהילה. ב-Batocera הוא פועל עם חבילת משאבי משחק תואמת.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>274D83</color>
+			<colorEnd>567C49</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -1,0 +1,65 @@
+<!-- Model I photograph by Dave Jones, cropped and masked. The lettering was extracted from the monitor badge and recoloured for the theme.
+https://commons.wikimedia.org/wiki/File:Radio_Shack_Tandy_TRS-80_Model_I_System.JPG
+Image adaptations: https://creativecommons.org/licenses/by-sa/4.0/
+History: https://www.si.edu/object/nmah_334337 -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>TRS-80</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Tandy introduced the TRS-80 through Radio Shack in 1977. The first model, later known as the Model I, was an 8-bit personal computer with a Z80 processor.
+
+The original package included a monochrome monitor and a cassette recorder for loading and saving programs. BASIC was built in, so users could start programming as soon as they turned it on.</text>
+			<text lang="es">Tandy lanzó el TRS-80 a través de Radio Shack en 1977. El primer modelo, conocido más tarde como Model I, era un ordenador personal de 8 bits con procesador Z80.
+
+El equipo original incluía un monitor monocromo y una grabadora de casete para cargar y guardar programas. Con BASIC integrado, se podía empezar a programar nada más encenderlo.</text>
+			<text lang="ca">Tandy va llançar el TRS-80 a través de Radio Shack el 1977. El primer model, conegut més endavant com a Model I, era un ordinador personal de 8 bits amb processador Z80.
+
+L’equip original incloïa un monitor monocrom i una gravadora de casset per carregar i desar programes. Amb el BASIC integrat, es podia començar a programar tan bon punt s’engegava.</text>
+			<text lang="eu">Tandyk TRS-80 Radio Shacken bidez kaleratu zuen 1977an. Lehen modeloa, gero Model I izenez ezaguna, Z80 prozesadorea zuen 8 biteko ordenagailu pertsonala zen.
+
+Jatorrizko sortak monitore monokromoa eta programak kargatu eta gordetzeko kasete-grabagailua zekartzan. BASIC integratuta zegoenez, piztu bezain laster programa zitekeen.</text>
+			<text lang="gl">Tandy lanzou o TRS-80 a través de Radio Shack en 1977. O primeiro modelo, coñecido máis tarde como Model I, era un ordenador persoal de 8 bits con procesador Z80.
+
+O equipo orixinal incluía un monitor monocromo e unha gravadora de casete para cargar e gardar programas. Co BASIC integrado, podíase comezar a programar nada máis acendelo.</text>
+			<text lang="fr">Tandy a lancé le TRS-80 par l’intermédiaire de Radio Shack en 1977. Le premier modèle, baptisé plus tard Model I, était un ordinateur personnel 8 bits équipé d’un processeur Z80.
+
+L’ensemble d’origine comprenait un écran monochrome et un magnétophone à cassette pour charger et sauvegarder les programmes. Le BASIC intégré permettait de programmer dès l’allumage.</text>
+			<text lang="pt">A Tandy lançou o TRS-80 através da Radio Shack em 1977. O primeiro modelo, mais tarde conhecido como Model I, era um computador pessoal de 8 bits com processador Z80.
+
+O conjunto original incluía um monitor monocromático e um gravador de cassetes para carregar e guardar programas. Com BASIC integrado, era possível começar a programar assim que se ligava o computador.</text>
+			<text lang="it">Tandy lanciò il TRS-80 attraverso Radio Shack nel 1977. Il primo modello, poi noto come Model I, era un personal computer a 8 bit con processore Z80.
+
+La dotazione originale comprendeva un monitor monocromatico e un registratore a cassette per caricare e salvare i programmi. Il BASIC integrato permetteva di iniziare a programmare appena acceso.</text>
+			<text lang="de">Tandy brachte den TRS-80 1977 über Radio Shack auf den Markt. Das erste Modell, später als Model I bekannt, war ein 8-Bit-Personalcomputer mit Z80-Prozessor.
+
+Zum ursprünglichen Paket gehörten ein Monochrommonitor und ein Kassettenrekorder zum Laden und Speichern von Programmen. Dank integriertem BASIC konnte man direkt nach dem Einschalten programmieren.</text>
+			<text lang="pl">Tandy wprowadziło TRS-80 do sprzedaży przez sieć Radio Shack w 1977 roku. Pierwsza wersja, znana później jako Model I, była 8-bitowym komputerem osobistym z procesorem Z80.
+
+Oryginalny zestaw zawierał monitor monochromatyczny i magnetofon do wczytywania oraz zapisywania programów. Wbudowany BASIC umożliwiał programowanie zaraz po włączeniu.</text>
+			<text lang="ru">Tandy выпустила TRS-80 через сеть Radio Shack в 1977 году. Первая модель, позже получившая название Model I, была 8-битным персональным компьютером с процессором Z80.
+
+В исходный комплект входили монохромный монитор и кассетный магнитофон для загрузки и сохранения программ. Встроенный BASIC позволял начать программировать сразу после включения.</text>
+			<text lang="zh">坦迪于 1977 年通过 Radio Shack 推出了 TRS-80。首款机型后来称为 Model I，是一台搭载 Z80 处理器的 8 位个人电脑。
+
+原套装包含单色显示器和用于加载及保存程序的盒式磁带机。内置 BASIC，开机后即可编程。</text>
+			<text lang="ja">タンディは1977年にラジオシャックを通じてTRS-80を発売しました。後にModel Iと呼ばれる初代機は、Z80を搭載した8ビットパソコンです。
+
+当初のセットには単色モニターと、プログラムの読み込みや保存に使うカセットレコーダーが含まれていました。BASICを内蔵し、電源を入れるとすぐにプログラミングできました。</text>
+			<text lang="ar">طرحت تاندي حاسوب TRS-80 عبر متاجر Radio Shack عام 1977. وكان الطراز الأول، الذي عُرف لاحقًا باسم Model I، حاسوبًا شخصيًا بثمانية بتات مزودًا بمعالج Z80.
+
+تضمنت الحزمة الأصلية شاشة أحادية اللون ومسجل كاسيت لتحميل البرامج وحفظها. وأتاح BASIC المدمج البدء بالبرمجة فور تشغيل الجهاز.</text>
+			<text lang="he">טנדי השיקה את TRS-80 דרך רשת Radio Shack ב-1977. הדגם הראשון, שנודע לימים בשם Model I, היה מחשב אישי של 8 סיביות עם מעבד Z80.
+
+הערכה המקורית כללה צג חד-צבעי ורשמקול קלטות לטעינה ולשמירה של תוכנות. BASIC היה מובנה, כך שהיה אפשר להתחיל לתכנת מיד עם ההפעלה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>68746B</color>
+			<colorEnd>25282B</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Gaelco</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Gaelco was a Spanish video game developer known for arcade releases such as World Rally and the cooperative shooter Biomechanical Toy.</text>
+			<text lang="es">Gaelco fue un desarrollador de videojuegos español conocido por lanzamientos arcade como World Rally y el shooter cooperativo Biomechanical Toy.</text>
+			<text lang="ca">Gaelco va ser un desenvolupador de videojocs espanyol conegut per llançaments d'arcade com World Rally i el shooter cooperatiu Biomechanical Toy.</text>
+			<text lang="eu">Gaelco bideojokoen garatzaile espainiarra izan zen, besteak beste, World Rally eta Biomechanical Toy shooter kooperatiboarekin ezaguna.</text>
+			<text lang="gl">Gaelco foi un desenvolvedor de videoxogos español coñecido por lanzamentos de arcade como World Rally e o xogo de disparos cooperativo Biomechanical Toy.</text>
+			<text lang="fr">Gaelco était un développeur de jeux vidéo espagnol connu pour ses sorties d'arcade telles que World Rally et le jeu de tir coopératif Biomechanical Toy.</text>
+			<text lang="pt">Gaelco foi um desenvolvedor espanhol de videogames conhecido por lançamentos de arcade como World Rally e o jogo de tiro cooperativo Biomechanical Toy.</text>
+			<text lang="it">Gaelco era uno sviluppatore di videogiochi spagnolo noto per le versioni arcade come World Rally e lo sparatutto cooperativo Biomechanical Toy.</text>
+			<text lang="de">Gaelco war ein spanischer Videospielentwickler, der für Arcade-Veröffentlichungen wie World Rally und den kooperativen Shooter Biomechanical Toy bekannt war.</text>
+			<text lang="pl">Gaelco był hiszpańskim twórcą gier wideo znanym z gier zręcznościowych, takich jak World Rally i kooperacyjna strzelanka Biomechanical Toy.</text>
+			<text lang="ru">Gaelco был испанским разработчиком видеоигр, известным такими игровыми автоматами, как World Rally и кооперативный шутер Biomechanical Toy.</text>
+			<text lang="zh">Gaelco 是一家西班牙视频游戏开发商，以《世界拉力赛》和《生物力学玩具》等街机游戏而闻名。</text>
+			<text lang="ja">Gaelco は、World Rally や協力型シューティング ゲーム Biomechanical Toy などのアーケード リリースで知られるスペインのビデオ ゲーム開発者です。</text>
+			<text lang="ar">Gaelco كان مطور ألعاب فيديو إسبانيًا معروفًا بإصدارات الآركيد مثل World Rally ولعبة إطلاق النار التعاونية Biomechanical Toy.</text>
+			<text lang="he">Gaelco הייתה מפתחת משחקי וידאו ספרדית שידועה במהדורות ארקייד כמו World Rally והמשחק היורה השיתופי Biomechanical Toy.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>339900</color>
+			<colorEnd>85C266</colorEnd>
+		</image>
 	</view>
 </theme>

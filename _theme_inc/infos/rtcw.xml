@@ -1,0 +1,63 @@
+<!-- Cover artwork cropped from the Steam library image. Logo and system art reused from the theme’s iortcw assets.
+https://store.steampowered.com/app/9010/Return_to_Castle_Wolfenstein/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Return to Castle Wolfenstein</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Return to Castle Wolfenstein is a first-person action game released in 2001. During the Second World War, agent B. J. Blazkowicz investigates a secret project that combines military experiments with the occult.
+
+Batocera runs it with iortcw, an open-source port that adapts the game to modern systems. It requires the original game data.</text>
+			<text lang="es">Return to Castle Wolfenstein es un juego de acción en primera persona publicado en 2001. Durante la Segunda Guerra Mundial, el agente B. J. Blazkowicz investiga un proyecto secreto que combina experimentos militares y ocultismo.
+
+Batocera lo ejecuta con iortcw, un port de código abierto que adapta el juego a sistemas modernos. Requiere los datos originales del juego.</text>
+			<text lang="ca">Return to Castle Wolfenstein és un joc d’acció en primera persona publicat el 2001. Durant la Segona Guerra Mundial, l’agent B. J. Blazkowicz investiga un projecte secret que combina experiments militars i ocultisme.
+
+Batocera l’executa amb iortcw, un port de codi obert que adapta el joc a sistemes moderns. Requereix les dades originals del joc.</text>
+			<text lang="eu">Return to Castle Wolfenstein 2001ean argitaratutako lehen pertsonako akzio-jokoa da. Bigarren Mundu Gerran, B. J. Blazkowicz agenteak esperimentu militarrak eta ezkutismoa uztartzen dituen proiektu sekretu bat ikertzen du.
+
+Batocerak iortcw bidez exekutatzen du. Kode irekiko ataka horrek jokoa sistema modernoetara egokitzen du eta jatorrizko jokoaren datuak behar ditu.</text>
+			<text lang="gl">Return to Castle Wolfenstein é un xogo de acción en primeira persoa publicado en 2001. Durante a Segunda Guerra Mundial, o axente B. J. Blazkowicz investiga un proxecto secreto que combina experimentos militares e ocultismo.
+
+Batocera execútao con iortcw, unha adaptación de código aberto para sistemas modernos. Precisa os datos orixinais do xogo.</text>
+			<text lang="fr">Return to Castle Wolfenstein est un jeu d’action à la première personne sorti en 2001. Durant la Seconde Guerre mondiale, l’agent B. J. Blazkowicz enquête sur un projet secret mêlant expériences militaires et occultisme.
+
+Batocera le lance avec iortcw, un port open source qui adapte le jeu aux systèmes modernes. Il nécessite les données du jeu original.</text>
+			<text lang="pt">Return to Castle Wolfenstein é um jogo de ação na primeira pessoa lançado em 2001. Durante a Segunda Guerra Mundial, o agente B. J. Blazkowicz investiga um projeto secreto que combina experiências militares e ocultismo.
+
+O Batocera executa-o com o iortcw, um port de código aberto que adapta o jogo a sistemas modernos. Requer os dados originais do jogo.</text>
+			<text lang="it">Return to Castle Wolfenstein è un gioco d’azione in prima persona uscito nel 2001. Durante la seconda guerra mondiale, l’agente B. J. Blazkowicz indaga su un progetto segreto che unisce esperimenti militari e occultismo.
+
+Batocera lo esegue con iortcw, un port open source che adatta il gioco ai sistemi moderni. Richiede i dati originali del gioco.</text>
+			<text lang="de">Return to Castle Wolfenstein ist ein Ego-Actionspiel aus dem Jahr 2001. Im Zweiten Weltkrieg untersucht Agent B. J. Blazkowicz ein Geheimprojekt, das militärische Experimente mit Okkultismus verbindet.
+
+Batocera startet das Spiel mit iortcw, einer Open-Source-Portierung für moderne Systeme. Sie benötigt die Originalspieldaten.</text>
+			<text lang="pl">Return to Castle Wolfenstein to pierwszoosobowa gra akcji wydana w 2001 roku. Podczas II wojny światowej agent B. J. Blazkowicz bada tajny projekt łączący wojskowe eksperymenty z okultyzmem.
+
+Batocera uruchamia grę przez iortcw, otwartoźródłowy port dostosowany do współczesnych systemów. Wymaga on oryginalnych danych gry.</text>
+			<text lang="ru">Return to Castle Wolfenstein — экшен от первого лица, выпущенный в 2001 году. Во время Второй мировой войны агент Би Джей Бласковиц расследует тайный проект, объединяющий военные эксперименты и оккультизм.
+
+Batocera запускает игру через iortcw, порт с открытым исходным кодом для современных систем. Для работы нужны оригинальные данные игры.</text>
+			<text lang="zh">《Return to Castle Wolfenstein》是一款于 2001 年推出的第一人称动作游戏。第二次世界大战期间，特工 B. J. Blazkowicz 调查一个结合军事试验与神秘学的秘密项目。
+
+Batocera 通过开源移植版 iortcw 在现代系统上运行游戏。它需要原版游戏数据。</text>
+			<text lang="ja">Return to Castle Wolfensteinは2001年に発売された一人称視点のアクションゲームです。第二次世界大戦中、諜報員B. J. ブラスコヴィッチは軍事実験とオカルトを結びつけた秘密計画を調査します。
+
+Batoceraでは、現代のシステム向けのオープンソース移植版iortcwで動作します。オリジナルのゲームデータが必要です。</text>
+			<text lang="ar">Return to Castle Wolfenstein لعبة أكشن بمنظور الشخص الأول صدرت عام 2001. أثناء الحرب العالمية الثانية، يحقق العميل بي جي بلازكوفيتش في مشروع سري يجمع بين التجارب العسكرية وعلوم السحر.
+
+تشغّل Batocera اللعبة باستخدام iortcw، وهو إصدار مفتوح المصدر يكيّفها مع الأنظمة الحديثة. ويتطلب بيانات اللعبة الأصلية.</text>
+			<text lang="he">Return to Castle Wolfenstein הוא משחק פעולה בגוף ראשון שיצא ב-2001. במהלך מלחמת העולם השנייה, הסוכן בי ג׳יי בלאזקוביץ׳ חוקר פרויקט סודי שמשלב ניסויים צבאיים ותורת הנסתר.
+
+Batocera מפעילה את המשחק באמצעות iortcw, פורט בקוד פתוח שמתאים אותו למערכות מודרניות. הוא דורש את נתוני המשחק המקוריים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>301E1C</color>
+			<colorEnd>9A1D11</colorEnd>
+		</image>
+	</view>
+</theme>

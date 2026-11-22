@@ -1,0 +1,63 @@
+<!-- Hardware photo published by GameTank. Resized and cropped for this theme.
+https://gametank.zone/img/gametank-angle-01.png -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>GameTank is an open-source 8-bit console designed by Clyde Shaffer, with a 65C02 processor and cartridge-based games.
+
+A second 65C02 handles audio, while a dedicated blitter moves graphics. The project publishes hardware schematics, development tools and an emulator.</text>
+			<text lang="es">GameTank es una consola de 8 bits de hardware abierto diseñada por Clyde Shaffer, con un procesador 65C02 y juegos en cartucho.
+
+Un segundo 65C02 se encarga del sonido y un blitter dedicado mueve los gráficos. El proyecto publica los esquemas del hardware, herramientas de desarrollo y un emulador.</text>
+			<text lang="ca">GameTank és una consola de 8 bits de maquinari obert dissenyada per Clyde Shaffer, amb un processador 65C02 i jocs en cartutx.
+
+Un segon 65C02 s’encarrega del so i un blitter dedicat mou els gràfics. El projecte publica els esquemes del maquinari, eines de desenvolupament i un emulador.</text>
+			<text lang="eu">GameTank Clyde Shafferrek diseinatutako hardware irekiko 8 biteko kontsola da. 65C02 prozesadorea du eta kartutxoak erabiltzen ditu.
+
+Bigarren 65C02 prozesadoreak soinua kudeatzen du, eta blitter dedikatu batek grafikoak mugitzen ditu. Proiektuak hardwarearen eskemak, garapen-tresnak eta emuladore bat argitaratzen ditu.</text>
+			<text lang="fr">GameTank est une console open source à 8 bits conçue par Clyde Shaffer, avec un processeur 65C02 et des jeux basés sur une cartouche.
+
+Un second 65C02 gère le son, tandis qu’un blitter dédié déplace les graphismes. Le projet publie les schémas du matériel, des outils de développement et un émulateur.</text>
+			<text lang="pt">GameTank é uma consola de 8 bits de código aberto projetada por Clyde Shaffer, com um processador 65C02 e jogos baseados em cartuchos.
+
+Um segundo 65C02 trata do áudio e um blitter dedicado move os gráficos. O projeto publica os esquemas do hardware, ferramentas de desenvolvimento e um emulador.</text>
+			<text lang="it">GameTank è una console open source a 8 bit progettata da Clyde Shaffer, con un processore 65C02 e giochi basati su cartucce.
+
+Un secondo 65C02 gestisce l’audio, mentre un blitter dedicato sposta la grafica. Il progetto pubblica gli schemi hardware, strumenti di sviluppo e un emulatore.</text>
+			<text lang="ja">GameTankは、Clyde Shafferが設計したオープンソースの8ビットゲーム機です。65C02プロセッサーを搭載し、カートリッジ式のゲームに対応します。
+
+もう1基の65C02が音声を担当し、専用のブリッターが画像データを転送します。プロジェクトはハードウェアの回路図、開発ツール、エミュレーターを公開しています。</text>
+			<text lang="de">GameTank ist eine 8-Bit-Konsole mit Open-Source, die von Clyde Shaffer entwickelt wurde und mit einem 65C02-Prozessor und Kartuschen-basierten Spielen ausgestattet ist.
+
+Ein zweiter 65C02 verarbeitet den Ton, ein eigener Blitter bewegt die Grafikdaten. Das Projekt veröffentlicht die Schaltpläne, Entwicklungswerkzeuge und einen Emulator.</text>
+			<text lang="ar">GameTank منصة ألعاب مفتوحة المصدر بتصميم من كلايد شافر. تعمل بمعالج 65C02 ذي 8 بت وتستخدم خراطيش الألعاب.
+
+يتولى معالج 65C02 ثانٍ معالجة الصوت، بينما تنقل وحدة Blitter مخصصة بيانات الرسوم. ينشر المشروع مخططات العتاد وأدوات التطوير ومحاكيًا.</text>
+			<text lang="he">GameTank היא קונסולת משחקים פתוחה בת 8 סיביות שתכנן קלייד שאפר. היא משתמשת במעבד 65C02 ובמחסניות משחק.
+
+מעבד 65C02 נוסף מטפל בצליל, ויחידת Blitter ייעודית מעבירה נתוני גרפיקה. המיזם מפרסם את תרשימי החומרה, כלי פיתוח ואמולטור.</text>
+			<text lang="ru">GameTank - это 8-битовая консоль с открытым исходным кодом, разработанная Клайдом Шаффером, с процессором 65C02 и игрой на основе картриджа.
+
+Второй процессор 65C02 отвечает за звук, а специальный блиттер перемещает графические данные. Проект публикует схемы устройства, инструменты разработки и эмулятор.</text>
+			<text lang="pl">GameTank to otwarta konsola 8-bitowa zaprojektowana przez Clyde’a Shaffera. Ma procesor 65C02 i korzysta z kartridży z grami.
+
+Drugi procesor 65C02 odpowiada za dźwięk, a dedykowany blitter przenosi dane graficzne. Projekt udostępnia schematy sprzętu, narzędzia programistyczne i emulator.</text>
+			<text lang="zh">GameTank 是 Clyde Shaffer 设计的开源 8 位游戏机，配备 65C02 处理器，使用游戏卡带。
+
+第二颗 65C02 负责音频，专用图形传输电路负责搬运图像数据。项目公开硬件原理图、开发工具和模拟器。</text>
+			<text lang="gl">GameTank é unha consola de 8 bits de hardware aberto deseñada por Clyde Shaffer, cun procesador 65C02 e xogos en cartucho.
+
+Un segundo 65C02 encárgase do son e un blitter dedicado move os gráficos. O proxecto publica os esquemas do hardware, ferramentas de desenvolvemento e un emulador.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text>GameTank</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>14244A</color>
+			<colorEnd>3563A5</colorEnd>
+		</image>
+	</view>
+</theme>

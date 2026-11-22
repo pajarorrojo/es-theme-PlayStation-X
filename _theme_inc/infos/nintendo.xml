@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Nintendo</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Nintendo developed arcade titles such as Donkey Kong and went on to create home consoles and handhelds. Its game series include Super Mario, The Legend of Zelda and Metroid.</text>
+			<text lang="es">Nintendo desarrolló títulos arcade como Donkey Kong y luego creó consolas domésticas y portátiles. Sus series de juegos incluyen Super Mario, The Legend of Zelda y Metroid.</text>
+			<text lang="ca">Nintendo va desenvolupar títols arcade com Donkey Kong i va passar a crear consoles domèstiques i portàtils. La seva sèrie de jocs inclou Super Mario, The Legend of Zelda i Metroid.</text>
+			<text lang="eu">Nintendo-k Donkey Kong bezalako arcade tituluak garatu zituen eta etxeko kontsolak eta eskuko ordenagailuak sortu zituen. Bere joko-serieak Super Mario, The Legend of Zelda eta Metroid dira.</text>
+			<text lang="gl">Nintendo desenvolveu títulos arcade como Donkey Kong e pasou a crear consolas e dispositivos portátiles domésticos. A súa serie de xogos inclúe Super Mario, The Legend of Zelda e Metroid.</text>
+			<text lang="fr">Nintendo a développé des titres d'arcade tels que Donkey Kong et a ensuite créé des consoles de salon et des ordinateurs de poche. Ses séries de jeux incluent Super Mario, The Legend of Zelda et Metroid.</text>
+			<text lang="pt">A Nintendo desenvolveu títulos de arcade como Donkey Kong e passou a criar consoles domésticos e portáteis. Suas séries de jogos incluem Super Mario, The Legend of Zelda e Metroid.</text>
+			<text lang="it">Nintendo ha sviluppato titoli arcade come Donkey Kong e ha continuato a creare console domestiche e portatili. Le sue serie di giochi includono Super Mario, The Legend of Zelda e Metroid.</text>
+			<text lang="de">Nintendo entwickelte Arcade-Titel wie Donkey Kong und stellte anschließend Heimkonsolen und Handhelds her. Zu seinen Spieleserien gehören Super Mario, The Legend of Zelda und Metroid.</text>
+			<text lang="pl">Nintendo opracowało tytuły zręcznościowe, takie jak Donkey Kong, a następnie stworzyło konsole domowe i urządzenia przenośne. Seria gier obejmuje Super Mario, The Legend of Zelda i Metroid.</text>
+			<text lang="ru">Nintendo разработала аркадные игры, такие как Donkey Kong, а затем приступила к созданию домашних консолей и портативных устройств. В серию игр входят Super Mario, The Legend of Zelda и Metroid.</text>
+			<text lang="zh">任天堂开发了《大金刚》等街机游戏，并继续开发家用游戏机和手持设备。其游戏系列包括《超级马里奥》、《塞尔达传说》和《银河战士》。</text>
+			<text lang="ja">任天堂はドンキーコングなどのアーケード タイトルを開発し、家庭用ゲーム機や携帯ゲーム機も開発しました。ゲームシリーズにはスーパーマリオ、ゼルダの伝説、メトロイドなどがあります。</text>
+			<text lang="ar">طورت Nintendo عناوين آركيد مثل Donkey Kong واستمرت في إنشاء وحدات تحكم منزلية وأجهزة محمولة. وتشمل سلسلة ألعابها سوبر ماريو، وأسطورة زيلدا، وميترويد.</text>
+			<text lang="he">נינטנדו פיתחה כותרי ארקייד כמו דונקי קונג והמשיכה ליצור קונסולות ביתיות ומחשבי כף יד. סדרות המשחקים שלה כוללות את Super Mario, The Legend of Zelda ו- Metroid.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E60012</color>
+			<colorEnd>FFFFFF</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Kaneko</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Kaneko developed Japanese arcade games across racing, action and fighting genres. Its releases include the Gals Panic and Shogun Warriors series.</text>
+			<text lang="es">Kaneko desarrolló juegos arcade japoneses en los géneros de carreras, acción y lucha. Sus lanzamientos incluyen las series Gals Panic y Shogun Warriors.</text>
+			<text lang="ca">Kaneko va desenvolupar jocs arcade japonesos en gèneres de carreres, acció i lluita. Els seus llançaments inclouen les sèries Gals Panic i Shogun Warriors.</text>
+			<text lang="eu">Kanekok Japoniako arcade jokoak garatu zituen lasterketa, ekintza eta borroka generoetan zehar. Bere argitalpenen artean, Gals Panic eta Shogun Warriors serieak daude.</text>
+			<text lang="gl">Kaneko desenvolveu xogos de arcade xaponeses en xéneros de carreiras, acción e loita. Os seus lanzamentos inclúen as series Gals Panic e Shogun Warriors.</text>
+			<text lang="fr">Kaneko a développé des jeux d'arcade japonais dans les genres de course, d'action et de combat. Ses sorties incluent les séries Gals Panic et Shogun Warriors.</text>
+			<text lang="pt">Kaneko desenvolveu jogos de arcade japoneses nos gêneros de corrida, ação e luta. Seus lançamentos incluem as séries Gals Panic e Shogun Warriors.</text>
+			<text lang="it">Kaneko ha sviluppato giochi arcade giapponesi nei generi di corse, azione e combattimento. Le sue uscite includono le serie Gals Panic e Shogun Warriors.</text>
+			<text lang="de">Kaneko entwickelte japanische Arcade-Spiele in den Genres Rennsport, Action und Kampf. Zu seinen Veröffentlichungen gehören die Serien Gals Panic und Shogun Warriors.</text>
+			<text lang="pl">Kaneko stworzyło japońskie gry zręcznościowe z gatunków wyścigowych, akcji i walki. Wśród jego wydań znajdują się serie Gals Panic i Shogun Warriors.</text>
+			<text lang="ru">Канеко разработал японские аркадные игры в жанрах гонок, боевиков и файтингов. В число его релизов входят серии Gals Panic и Shogun Warriors.</text>
+			<text lang="zh">Kaneko 开发了赛车、动作和格斗类型的日本街机游戏。其发行的作品包括《Gals Panic》和《Shogun Warriors》系列。</text>
+			<text lang="ja">金子氏は、レース、アクション、格闘のジャンルにわたる日本のアーケード ゲームを開発しました。 『ギャルズパニック』『将軍無双』シリーズなどをリリース。</text>
+			<text lang="ar">طورت Kaneko ألعاب أركيد يابانية عبر أنواع السباق والحركة والقتال. تشمل إصداراتها سلسلة Gals Panic وShogun Warriors.</text>
+			<text lang="he">Kaneko פיתחה משחקי ארקייד יפניים על פני ז'אנרים מרוצים, אקשן ולחימה. המהדורות שלה כוללות את סדרת Gals Panic ו-Shogun Warriors.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F80000</color>
+			<colorEnd>FB6666</colorEnd>
+		</image>
 	</view>
 </theme>

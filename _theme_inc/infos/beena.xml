@@ -1,0 +1,31 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Advanced Pico Beena</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>The Advanced Pico Beena is an educational console released by Sega Toys in Japan in 2005. The successor to the Sega Pico uses a stylus and interactive picture-book cartridges.</text>
+			<text lang="es">Advanced Pico Beena es una consola educativa que Sega Toys lanzó en Japón en 2005. La sucesora de Sega Pico utiliza un lápiz y cartuchos interactivos con forma de libro ilustrado.</text>
+			<text lang="ca">Advanced Pico Beena és una consola educativa que Sega Toys va llançar al Japó el 2005. La successora de Sega Pico utilitza un llapis i cartutxos interactius en forma de llibre il·lustrat.</text>
+			<text lang="eu">Advanced Pico Beena Sega Toysek 2005ean Japonian kaleratutako hezkuntza-kontsola da. Sega Picoren ondorengoak arkatza eta liburu ilustratu itxurako kartutxo interaktiboak erabiltzen ditu.</text>
+			<text lang="gl">Advanced Pico Beena é unha consola educativa que Sega Toys lanzou no Xapón en 2005. A sucesora da Sega Pico usa un lapis e cartuchos interactivos en forma de libro ilustrado.</text>
+			<text lang="fr">L’Advanced Pico Beena est une console éducative lancée par Sega Toys au Japon en 2005. Elle succède à la Sega Pico et utilise un stylet et des cartouches interactives en forme de livres illustrés.</text>
+			<text lang="pt">A Advanced Pico Beena é uma consola educativa lançada pela Sega Toys no Japão em 2005. A sucessora da Sega Pico usa uma caneta e cartuchos interativos em forma de livro ilustrado.</text>
+			<text lang="it">L’Advanced Pico Beena è una console educativa lanciata da Sega Toys in Giappone nel 2005. Erede del Sega Pico, utilizza uno stilo e cartucce interattive a forma di libro illustrato.</text>
+			<text lang="de">Der Advanced Pico Beena ist eine Lernkonsole, die Sega Toys 2005 in Japan veröffentlichte. Der Nachfolger des Sega Pico verwendet einen Eingabestift und interaktive Module in Bilderbuchform.</text>
+			<text lang="pl">Advanced Pico Beena to konsola edukacyjna wydana przez Sega Toys w Japonii w 2005 roku. Następczyni Sega Pico korzysta z rysika i interaktywnych kartridży w formie ilustrowanych książek.</text>
+			<text lang="ru">Advanced Pico Beena — образовательная консоль, выпущенная Sega Toys в Японии в 2005 году. Преемница Sega Pico использует стилус и интерактивные картриджи в виде книжек с картинками.</text>
+			<text lang="zh">Advanced Pico Beena 是世嘉玩具于 2005 年在日本推出的教育游戏机。作为 Sega Pico 的后继机型，它使用触控笔和绘本式互动卡带。</text>
+			<text lang="ja">アドバンスピコ・ビーナは、セガトイズが2005年に日本で発売した知育ゲーム機です。セガ・ピコの後継機で、タッチペンと絵本型のインタラクティブなカートリッジを使います。</text>
+			<text lang="ar">Advanced Pico Beena جهاز ألعاب تعليمي أطلقته Sega Toys في اليابان عام 2005. وهو خليفة Sega Pico ويستخدم قلمًا وخراطيش تفاعلية على شكل كتب مصوّرة.</text>
+			<text lang="he">Advanced Pico Beena היא קונסולת משחקים חינוכית שהשיקה Sega Toys ביפן ב-2005. היא ממשיכת דרכה של Sega Pico ומשתמשת בעט ובמחסניות אינטראקטיביות בצורת ספרי תמונות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>16A7B6</color>
+			<colorEnd>FFCA52</colorEnd>
+		</image>
+	</view>
+</theme>

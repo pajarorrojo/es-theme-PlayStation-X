@@ -3,7 +3,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme>
    <formatVersion>7</formatVersion>
-   <view name="grid">
+   <view name="grid, gamecarousel">
 
       <imagegrid name="gamegrid">
          <imageSource>${subset.grid-origin}</imageSource>
@@ -172,6 +172,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
          <text name="system-name" if="${system.manufacturer} == 'Collections'">
             <text>${theme.systemName}</text>
+            <text region="us">{game:system} == &apos;megadrive&apos; ? &apos;Genesis&apos; : (${theme.systemName})</text>
             <fontSize>0.023</fontSize>
             <fontSize tinyScreen="true">0.032</fontSize>
             <forceUppercase tinyScreen="true">true</forceUppercase>
@@ -224,6 +225,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
          <text name="system-name" if="${system.manufacturer} == 'Collections'">
             <text>${theme.systemName}</text>
+            <text region="us">{game:system} == &apos;megadrive&apos; ? &apos;Genesis&apos; : (${theme.systemName})</text>
             <fontSize>0.023</fontSize>
             <fontSize tinyScreen="true">0.032</fontSize>
             <forceUppercase tinyScreen="true">true</forceUppercase>
@@ -645,7 +647,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
    </view>
 
 
-   <view name="grid"  ifSubset="main-origin:none, game-video:background|oversize|inside|off|default">
+   <view name="grid, gamecarousel"  ifSubset="main-origin:none, game-video:background|oversize|inside|off|default">
 
       <stackpanel name="gamename-grid">
          <size>0.9 0.06</size>
@@ -673,7 +675,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 
 
-   <view name="grid"  ifSubset="game-description:no">
+   <view name="grid, gamecarousel"  ifSubset="game-description:no">
 
       <stackpanel name="gamename-grid">
          <y>0.16</y>
@@ -693,7 +695,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    </view>
 
-   <view name="grid"  ifSubset="info-bar:NO">
+   <view name="grid, gamecarousel"  ifSubset="info-bar:NO">
       <text name="gamedesc-grid">
          <y>0.225</y>
       </text>

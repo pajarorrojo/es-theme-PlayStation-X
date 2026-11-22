@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Coleco</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Coleco was an American toy and electronics company best known in video games for the ColecoVision console and its Adam home computer.</text>
+			<text lang="es">Coleco era una empresa estadounidense de juguetes y electrónica más conocida en los videojuegos por la consola ColecoVision y su computadora doméstica Adam.</text>
+			<text lang="ca">Coleco era una empresa nord-americana de joguines i electrònica més coneguda en videojocs per la consola ColecoVision i el seu ordinador domèstic Adam.</text>
+			<text lang="eu">Coleco Jostailu eta elektronika konpainia estatubatuar bat izan zen, bideo-jokoetan ezagunena ColecoVision kontsolarentzat eta bere Adam etxeko ordenagailuarentzat.</text>
+			<text lang="gl">Coleco foi unha empresa estadounidense de xoguetes e electrónica máis coñecida en videoxogos para a consola ColecoVision e o seu ordenador doméstico Adam.</text>
+			<text lang="fr">Coleco était une société américaine de jouets et d'électronique surtout connue dans le domaine des jeux vidéo pour la console ColecoVision et son ordinateur personnel Adam.</text>
+			<text lang="pt">Coleco era uma empresa americana de brinquedos e eletrônicos mais conhecida em videogames pelo console ColecoVision e seu computador doméstico Adam.</text>
+			<text lang="it">Coleco era un'azienda americana di giocattoli ed elettronica meglio conosciuta nei videogiochi per la console ColecoVision e il suo home computer Adam.</text>
+			<text lang="de">Coleco war ein amerikanisches Spielzeug- und Elektronikunternehmen, das vor allem für Videospiele für die ColecoVision-Konsole und seinen Adam-Heimcomputer bekannt war.</text>
+			<text lang="pl">Coleco była amerykańską firmą zajmującą się zabawkami i elektroniką, najbardziej znaną z gier wideo na konsolę ColecoVision i komputer domowy Adam.</text>
+			<text lang="ru">Coleco — американская компания по производству игрушек и электроники, наиболее известная в видеоиграх благодаря консоли ColecoVision и домашнему компьютеру Adam.</text>
+			<text lang="zh">Coleco 是一家美国玩具和电子公司，以其 ColecoVision 游戏机及其 Adam 家用电脑而闻名于视频游戏领域。</text>
+			<text lang="ja">コレコは、ColecoVision コンソールとその Adam ホーム コンピューターのビデオ ゲームで最もよく知られているアメリカの玩具およびエレクトロニクス企業です。</text>
+			<text lang="ar">Coleco كانت شركة ألعاب وإلكترونيات أمريكية اشتهرت في ألعاب الفيديو لوحدة التحكم ColecoVision وكمبيوتر Adam المنزلي الخاص بها.</text>
+			<text lang="he">Coleco הייתה חברת צעצועים ואלקטרוניקה אמריקאית הידועה ביותר במשחקי וידאו עבור קונסולת ColecoVision והמחשב הביתי של אדם.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F04B25</color>
+			<colorEnd>275496</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -1,0 +1,62 @@
+<!-- Application icon from CatacombGL: https://github.com/ArnoAnsems/CatacombGL/blob/master/res/win/CatacombGL.ico -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>CatacombGL</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>CatacombGL is an OpenGL source port for four fantasy first-person action games originally released for DOS.
+
+It supports Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) and The Catacomb Apocalypse (1993). The port requires the original data files for each game.</text>
+			<text lang="es">CatacombGL es un port con gráficos OpenGL para cuatro juegos de acción y fantasía en primera persona publicados originalmente para DOS.
+
+Es compatible con Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) y The Catacomb Apocalypse (1993). El port necesita los archivos de datos originales de cada juego.</text>
+			<text lang="ca">CatacombGL és un port amb gràfics OpenGL per a quatre jocs d’acció i fantasia en primera persona publicats originalment per a DOS.
+
+És compatible amb Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) i The Catacomb Apocalypse (1993). El port necessita els fitxers de dades originals de cada joc.</text>
+			<text lang="eu">CatacombGL DOSerako argitaratutako lehen pertsonako fantasiazko lau akzio-jokotarako OpenGL grafikoak dituen ataka da.
+
+Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) eta The Catacomb Apocalypse (1993) onartzen ditu. Joko bakoitzaren jatorrizko datu-fitxategiak behar ditu.</text>
+			<text lang="gl">CatacombGL é unha adaptación con gráficos OpenGL para catro xogos de acción e fantasía en primeira persoa publicados orixinalmente para DOS.
+
+É compatible con Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) e The Catacomb Apocalypse (1993). A adaptación precisa os ficheiros de datos orixinais de cada xogo.</text>
+			<text lang="fr">CatacombGL est un port OpenGL de quatre jeux d’action fantastique à la première personne parus à l’origine sous DOS.
+
+Il prend en charge Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) et The Catacomb Apocalypse (1993). Le port nécessite les fichiers de données originaux de chaque jeu.</text>
+			<text lang="pt">O CatacombGL é um port com gráficos OpenGL para quatro jogos de ação e fantasia na primeira pessoa, lançados originalmente para DOS.
+
+É compatível com Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) e The Catacomb Apocalypse (1993). O port necessita dos ficheiros de dados originais de cada jogo.</text>
+			<text lang="it">CatacombGL è un port con grafica OpenGL per quattro giochi d’azione fantasy in prima persona pubblicati originariamente per DOS.
+
+Supporta Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) e The Catacomb Apocalypse (1993). Il port richiede i file di dati originali di ciascun gioco.</text>
+			<text lang="de">CatacombGL ist eine Portierung mit OpenGL-Grafik für vier Fantasy-Actionspiele aus der Ego-Perspektive, die ursprünglich für DOS erschienen.
+
+Sie unterstützt Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) und The Catacomb Apocalypse (1993). Die Portierung benötigt die Originaldateien des jeweiligen Spiels.</text>
+			<text lang="pl">CatacombGL to port z grafiką OpenGL obsługujący cztery pierwszoosobowe gry akcji fantasy wydane pierwotnie na DOS.
+
+Obsługuje Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) i The Catacomb Apocalypse (1993). Port wymaga oryginalnych plików danych każdej gry.</text>
+			<text lang="ru">CatacombGL — порт с графикой OpenGL для четырёх фэнтезийных экшенов от первого лица, изначально выпущенных для DOS.
+
+Он поддерживает Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) и The Catacomb Apocalypse (1993). Для запуска каждой игры нужны её оригинальные файлы данных.</text>
+			<text lang="zh">CatacombGL 是一个采用 OpenGL 图形的移植版，可运行四款最初为 DOS 发布的第一人称奇幻动作游戏。
+
+它支持《Catacomb 3D》（1991）、《The Catacomb Abyss》（1992）、《The Catacomb Armageddon》（1992）和《The Catacomb Apocalypse》（1993）。运行时需要各游戏的原版数据文件。</text>
+			<text lang="ja">CatacombGL は、DOS 向けに発売された4本の一人称視点ファンタジーアクションゲームを OpenGL で描画する移植版です。
+
+Catacomb 3D（1991年）、The Catacomb Abyss（1992年）、The Catacomb Armageddon（1992年）、The Catacomb Apocalypse（1993年）に対応しています。各ゲームのオリジナルデータが必要です。</text>
+			<text lang="ar">CatacombGL إصدار يستخدم رسوم OpenGL لتشغيل أربع ألعاب أكشن خيالية بمنظور الشخص الأول صدرت أصلاً لنظام DOS.
+
+يدعم Catacomb 3D ‏(1991) وThe Catacomb Abyss ‏(1992) وThe Catacomb Armageddon ‏(1992) وThe Catacomb Apocalypse ‏(1993). يحتاج إلى ملفات البيانات الأصلية لكل لعبة.</text>
+			<text lang="he">CatacombGL הוא פורט עם גרפיקת OpenGL לארבעה משחקי פעולה ופנטזיה בגוף ראשון שיצאו במקור ל-DOS.
+
+הוא תומך ב-Catacomb 3D ‏(1991), ‏The Catacomb Abyss ‏(1992), ‏The Catacomb Armageddon ‏(1992) ו-The Catacomb Apocalypse ‏(1993). להפעלה נדרשים קובצי הנתונים המקוריים של כל משחק.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>213D46</color>
+			<colorEnd>C78348</colorEnd>
+		</image>
+	</view>
+</theme>

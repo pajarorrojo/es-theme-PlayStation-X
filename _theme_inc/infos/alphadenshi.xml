@@ -8,7 +8,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Began as a developer of arcade games and is best known for their library of Neo Geo titles, produced in partnership with SNK. Most notable among these are their fighting games and, in particular, the World Heroes series.</text>
-			<text lang="es,gl">Comenzó como desarrollador de juegos de arcade y es muy conocido por su biblioteca de títulos de Neo Geo, producidos en asociación con SNK. Entre ellos, los más notables son sus juegos de lucha y, en particular, la serie World Heroes.</text>
+			<text lang="es">Comenzó como desarrollador de juegos de arcade y es muy conocido por su biblioteca de títulos de Neo Geo, producidos en asociación con SNK. Entre ellos, los más notables son sus juegos de lucha y, en particular, la serie World Heroes.</text>
+			<text lang="gl">Comezou como desenvolvedor de xogos de arcade e é moi coñecido pola súa biblioteca de títulos Neo Geo, producidos en asociación con SNK. Entre eles, os máis destacados son os seus xogos de loita e, en particular, a serie World Heroes.</text>
 			<text lang="ca"> Va començar com a desenvolupador de jocs d'arcade i és més conegut per la seva biblioteca de títols de Neo Geo, produïts en associació amb SNK. Entre ells, els més notables són els seus jocs de lluita i, en particular, la sèrie World Heroes.</text>
 			<text lang="eu">Arkade-joko garatzaile bezala hasi zen, eta SNKrekin elkartu zen Neo Geo joko-titulu liburutegiaren osatzaile moduan ezaguna. Haien artean, borondatezkoenak borrokarako jokoak dira, bereziki World Heroes seriea.</text>
 			<text lang="pt">Começou como desenvolvedora de jogos de arcade e é mais conhecida por sua biblioteca de títulos Neo Geo, produzida em parceria com a SNK. O mais notável entre eles são seus jogos de luta e, em particular, a série World Heroes.</text>
@@ -20,10 +21,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="zh">起初作为街机游戏开发商，以其与SNK合作制作的Neo Geo游戏库最为著名。其中最著名的是他们的格斗游戏，尤其是《世界英雄》系列。</text>
 			<text lang="ja">アーケードゲームの開発者として始まり、SNKとのパートナーシップによって制作された Neo Geoタイトルのライブラリが最もよく知られています。これらの中で最も注目されるのは、格闘ゲームであり、特に「ワールドヒーローズ」シリーズです。</text>
 
+			<text lang="ar">بدأ كمطور لألعاب الآركيد واشتهر بمكتبته التي تحتوي على عناوين Neo Geo، والتي تم إنتاجها بالشراكة مع SNK. ومن أبرز هذه الألعاب ألعابهم القتالية، وعلى وجه الخصوص، سلسلة أبطال العالم.</text>
+			<text lang="he">התחילו כמפתחים של משחקי ארקייד וידועים בעיקר בזכות ספריית הכותרים שלהם ב-Neo Geo, שהופקה בשיתוף עם SNK. הבולטים שבהם הם משחקי הלחימה שלהם ובמיוחד סדרת גיבורי העולם.</text>
 		</text>	
 		
 		<text name="system_name" extra="true">
 			<text>Alpha Denshi</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0004</color>
+			<colorEnd>FF6668</colorEnd>
+		</image>
 	</view>
 </theme>

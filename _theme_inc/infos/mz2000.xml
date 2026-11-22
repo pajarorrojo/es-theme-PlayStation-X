@@ -1,0 +1,65 @@
+<!-- Hardware photo by Darklanlan, cropped and masked for the theme. The wordmark
+and emblem were isolated from the badge in the same photo.
+https://commons.wikimedia.org/wiki/File:Sharp_MZ-2000.jpg
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sharp MZ-2000</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sharp released the MZ-2000 in Japan in 1982 as the successor to the MZ-80B. This 8-bit computer combined a green monochrome monitor, a keyboard and a cassette drive in a single case.
+
+At startup, a small program in ROM let users load BASIC or other software from cassette. Optional hardware added floppy disk support and enabled colour graphics on an external monitor.</text>
+			<text lang="es">Sharp lanzó el MZ-2000 en Japón en 1982 como sucesor del MZ-80B. Este ordenador de 8 bits reunía en una sola carcasa un monitor monocromo verde, el teclado y una unidad de casete.
+
+Al encenderlo, un pequeño programa en ROM permitía cargar BASIC u otro software desde casete. Las ampliaciones opcionales añadían soporte para disquetes y permitían mostrar gráficos en color en un monitor externo.</text>
+			<text lang="ca">Sharp va llançar l’MZ-2000 al Japó el 1982 com a successor de l’MZ-80B. Aquest ordinador de 8 bits integrava un monitor monocrom verd, un teclat i una unitat de casset a la mateixa carcassa.
+
+En engegar-lo, un petit programa en ROM permetia carregar BASIC o altres programes des de casset. Les ampliacions opcionals afegien compatibilitat amb disquets i permetien mostrar gràfics en color en un monitor extern.</text>
+			<text lang="eu">Sharpek MZ-2000 ordenagailua Japonian kaleratu zuen 1982an, MZ-80Bren ondorengo gisa. 8 biteko ordenagailu hark monitore monokromo berdea, teklatua eta kasete-unitatea karkasa berean biltzen zituen.
+
+Piztean, ROMeko programa txiki batek BASIC edo beste software bat kasetetik kargatzeko aukera ematen zuen. Aukerako hedapenek disketeak erabiltzeko eta kanpoko monitore batean koloretako grafikoak bistaratzeko aukera ematen zuten.</text>
+			<text lang="gl">Sharp lanzou o MZ-2000 no Xapón en 1982 como sucesor do MZ-80B. Este ordenador de 8 bits reunía nunha mesma carcasa un monitor monocromo verde, o teclado e unha unidade de casete.
+
+Ao acendelo, un pequeno programa en ROM permitía cargar BASIC ou outro software desde casete. As ampliacións opcionais permitían usar disquetes e amosar gráficos en cor nun monitor externo.</text>
+			<text lang="fr">Sharp a lancé le MZ-2000 au Japon en 1982 pour succéder au MZ-80B. Cet ordinateur 8 bits intégrait un écran monochrome vert, un clavier et un lecteur de cassettes dans un même boîtier.
+
+Au démarrage, un petit programme en ROM permettait de charger le BASIC ou d’autres logiciels depuis une cassette. Des extensions optionnelles permettaient d’utiliser des disquettes et d’afficher des graphismes en couleur sur un moniteur externe.</text>
+			<text lang="pt">A Sharp lançou o MZ-2000 no Japão em 1982 como sucessor do MZ-80B. Este computador de 8 bits reunia um monitor monocromático verde, um teclado e uma unidade de cassetes na mesma caixa.
+
+Ao ligar o computador, um pequeno programa em ROM permitia carregar BASIC ou outro software a partir de cassete. As expansões opcionais permitiam usar disquetes e mostrar gráficos a cores num monitor externo.</text>
+			<text lang="it">Sharp lanciò l’MZ-2000 in Giappone nel 1982 come successore dell’MZ-80B. Questo computer a 8 bit integrava un monitor monocromatico verde, una tastiera e un lettore di cassette nello stesso case.
+
+All’avvio, un piccolo programma in ROM consentiva di caricare il BASIC o altri programmi da cassetta. Le espansioni opzionali aggiungevano il supporto per i floppy disk e permettevano di visualizzare grafica a colori su un monitor esterno.</text>
+			<text lang="de">Sharp brachte den MZ-2000 1982 in Japan als Nachfolger des MZ-80B auf den Markt. Der 8-Bit-Rechner vereinte einen grünen Monochrommonitor, eine Tastatur und ein Kassettenlaufwerk in einem Gehäuse.
+
+Beim Einschalten lud ein kleines ROM-Programm BASIC oder andere Software von Kassette. Optionale Erweiterungen unterstützten Disketten und ermöglichten Farbgrafik auf einem externen Monitor.</text>
+			<text lang="pl">Sharp wprowadził MZ-2000 na rynek japoński w 1982 roku jako następcę MZ-80B. Ten 8-bitowy komputer mieścił w jednej obudowie zielony monitor monochromatyczny, klawiaturę i napęd kasetowy.
+
+Po włączeniu niewielki program w pamięci ROM umożliwiał wczytanie BASIC-a lub innych programów z kasety. Opcjonalne rozszerzenia pozwalały korzystać z dyskietek i wyświetlać kolorową grafikę na monitorze zewnętrznym.</text>
+			<text lang="ru">Sharp выпустила MZ-2000 в Японии в 1982 году как преемника MZ-80B. В одном корпусе этого 8-битного компьютера размещались монохромный монитор с зелёным экраном, клавиатура и кассетный накопитель.
+
+При включении небольшая программа в ПЗУ позволяла загрузить BASIC или другое ПО с кассеты. Дополнительные модули обеспечивали работу с дискетами и вывод цветной графики на внешний монитор.</text>
+			<text lang="zh">夏普于 1982 年在日本推出 MZ-2000，作为 MZ-80B 的后继机型。这台 8 位电脑将绿色单色显示器、键盘和盒式磁带机集成在同一机箱内。
+
+开机后，ROM 中的小程序可从磁带加载 BASIC 或其他软件。选配扩展设备后，电脑可以使用软盘，并在外接显示器上显示彩色图形。</text>
+			<text lang="ja">シャープは1982年、MZ-80Bの後継機としてMZ-2000を日本で発売しました。緑色の単色ディスプレイ、キーボード、カセットデッキを一体化した8ビットパソコンです。
+
+起動時にはROM内の小さなプログラムを使い、カセットからBASICなどのソフトを読み込めました。オプションを追加すると、フロッピーディスクの利用や外部モニターへのカラーグラフィックス表示が可能でした。</text>
+			<text lang="ar">أطلقت شارب حاسوب MZ-2000 في اليابان عام 1982 خلفًا لطراز MZ-80B. جمع هذا الحاسوب ذو الثمانية بتات شاشة خضراء أحادية اللون ولوحة مفاتيح ووحدة أشرطة كاسيت في هيكل واحد.
+
+عند التشغيل، أتاح برنامج صغير في ذاكرة ROM تحميل BASIC أو برامج أخرى من شريط كاسيت. وأتاحت التوسعات الاختيارية استخدام الأقراص المرنة وعرض رسوم ملونة على شاشة خارجية.</text>
+			<text lang="he">שארפ השיקה את MZ-2000 ביפן ב-1982 כיורש של MZ-80B. מחשב 8 הסיביות שילב מסך חד-צבעי ירוק, מקלדת וכונן קלטות במארז אחד.
+
+בעת ההפעלה, תוכנית קטנה בזיכרון ROM אפשרה לטעון BASIC או תוכנות אחרות מקלטת. הרחבות אופציונליות אפשרו להשתמש בתקליטונים ולהציג גרפיקה צבעונית בצג חיצוני.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>354B42</color>
+			<colorEnd>21262C</colorEnd>
+		</image>
+	</view>
+</theme>

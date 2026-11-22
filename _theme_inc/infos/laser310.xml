@@ -8,11 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>An improved version of the Laser 200/210. Both computers are compatible with each other, for both software and hardware. Basically, it has an enhanced keyboard and more memory. This model was also sold worldwide, the most popular version being the VZ-300 from Dick Smith Electronics.</text>
-			<text lang="es,gl,ca,eu">Ordenador fabricado por Video Technology Ltd (Hong Kong) en 1984. Fue el último de una serie de cinco ordenadores de VTech (Laser 100, 110, 200, 210 y 310) que entraron en competencia directa con los ordenadores de Sinclair (ZX81 y ZX Spectrum).</text>
+			<text lang="es">Ordenador fabricado por Video Technology Ltd (Hong Kong) en 1984. Fue el último de una serie de cinco ordenadores de VTech (Laser 100, 110, 200, 210 y 310) que entraron en competencia directa con los ordenadores de Sinclair (ZX81 y ZX Spectrum).</text>
+			<text lang="gl">Computador fabricado por Video Technology Ltd (Hong Kong) en 1984. Foi o último dunha serie de cinco computadores VTech (Laser 100, 110, 200, 210 e 310) que entraron en competencia directa cos computadores Sinclair (ZX81 e ZX Spectrum).</text>
+			<text lang="ca">Ordinador fabricat per Video Technology Ltd (Hong Kong) el 1984. Va ser l'últim d'una sèrie de cinc ordinadors de VTech (Laser 100, 110, 200, 210 i 310) que van entrar en competència directa amb els ordinadors de Sinclair (ZX81 i ZX Spectrum).</text>
+			<text lang="eu">Video Technology Ltd.k (Hong Kong) egin zuen ordenagailua 1984. urtean. VTech-ko bost ordenagailu sorta batetako azkena izan zen (Laser 100, 110, 200, 210 eta 310) Sinclair-en ordenagailuekin (ZX81 eta ZX Spectrum) lehiaketa zuzenean sartu zirenak.</text>
+			<text lang="fr">Une version améliorée du Laser 200/210. Les deux ordinateurs sont compatibles entre eux, tant au niveau logiciel que matériel. Fondamentalement, il dispose d’un clavier amélioré et de plus de mémoire. Ce modèle a également été vendu dans le monde entier, la version la plus populaire étant le VZ-300 de Dick Smith Electronics.</text>
+			<text lang="pt">Uma versão melhorada do Laser 200/210. Ambos os computadores são compatíveis entre si, tanto para software quanto para hardware. Basicamente, possui um teclado aprimorado e mais memória. Este modelo também foi vendido em todo o mundo, sendo a versão mais popular o VZ-300 da Dick Smith Electronics.</text>
+			<text lang="it">Una versione migliorata del Laser 200/210. Entrambi i computer sono compatibili tra loro, sia a livello software che hardware. Fondamentalmente ha una tastiera migliorata e più memoria. Anche questo modello è stato venduto in tutto il mondo e la versione più popolare è stata il VZ-300 di Dick Smith Electronics.</text>
+			<text lang="de">Eine verbesserte Version des Laser 200/210. Beide Computer sind sowohl software- als auch hardwaremäßig miteinander kompatibel. Grundsätzlich verfügt es über eine verbesserte Tastatur und mehr Speicher. Auch dieses Modell wurde weltweit verkauft, wobei die beliebteste Version der VZ-300 von Dick Smith Electronics war.</text>
+			<text lang="pl">Ulepszona wersja Lasera 200/210. Obydwa komputery są ze sobą kompatybilne zarówno pod względem oprogramowania, jak i sprzętu. Zasadniczo ma ulepszoną klawiaturę i więcej pamięci. Model ten był także sprzedawany na całym świecie, najpopularniejszą wersją był VZ-300 firmy Dick Smith Electronics.</text>
+			<text lang="ru">Улучшенная версия Laser 200/210. Оба компьютера совместимы друг с другом как по программному, так и по аппаратному обеспечению. По сути, у него улучшенная клавиатура и больше памяти. Эта модель также продавалась по всему миру, самой популярной версией была VZ-300 от Dick Smith Electronics.</text>
+			<text lang="zh">Laser 200/210 的改进版本。两台计算机的软件和硬件都相互兼容。基本上，它有一个增强的键盘和更多的内存。该型号还在全球范围内销售，最受欢迎的版本是 Dick Smith Electronics 的 VZ-300。</text>
+			<text lang="ja">Laser 200/210 の改良版。どちらのコンピュータも、ソフトウェアとハ​​ードウェアの両方において相互に互換性があります。基本的には、強化されたキーボードとより多くのメモリを備えています。このモデルは世界中でも販売され、最も人気のあるバージョンは Dick Smith Electronics の VZ-300 でした。</text>
+			<text lang="ar">نسخة محسنة من الليزر 200/210. كلا الجهازين متوافقان مع بعضهما البعض، لكل من البرامج والأجهزة. في الأساس، يحتوي على لوحة مفاتيح محسنة وذاكرة أكبر. تم بيع هذا الطراز أيضًا في جميع أنحاء العالم، والإصدار الأكثر شيوعًا هو VZ-300 من شركة Dick Smith Electronics.</text>
+			<text lang="he">גרסה משופרת של הלייזר 200/210. שני המחשבים תואמים זה לזה, הן לתוכנה והן לחומרה. בעיקרון, יש לו מקלדת משופרת ויותר זיכרון. דגם זה נמכר גם ברחבי העולם, הגרסה הפופולרית ביותר היא ה-VZ-300 של דיק סמית' אלקטרוניקה.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>VTech Laser 310</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F88828</color>
+			<colorEnd>FBB87E</colorEnd>
+		</image>
 	</view>
 </theme>

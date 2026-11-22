@@ -4,6 +4,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
    <formatVersion>7</formatVersion>
 
+   <variables>
+      <psx.top-info.numbers>false</psx.top-info.numbers>
+      <psx.top-info.numbers ifSubset="top-info:default">true</psx.top-info.numbers>
+      <psx.top-info.numbers if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'" ifSubset="top-info:no-numbers">true</psx.top-info.numbers>
+   </variables>
 
    <!--BARRA DE INFORMACION SUPERIOR-->
 
@@ -56,8 +61,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.svg</path>
          <path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-logo.png</path>
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-logo.svg</path>
+			<path ifSubset="frontend:RetroAchievements">${themePath}/_theme_inc/images/frontend-logos/RA.png</path>
          <pos>0.009 0.012</pos>
+         <pos ifSubset="frontend:RetroAchievements">0.009 0.030</pos>
          <maxSize>0.096</maxSize>
+         <maxSize ifSubset="frontend:RetroAchievements">0.078</maxSize>
          <color>ffffff</color>
          <verticalAlignment>top</verticalAlignment>
          <alignment>left</alignment>
@@ -147,9 +155,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       <image name="trophy-picto" extra="static" onclick="cheevos">
          <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
          <pos>0.827 0.045</pos>
-         <pos ifSubset="aspect-ratio:4-3">0.885 0.05</pos>
-         <pos ifSubset="aspect-ratio:5-4">0.875 0.045</pos>
-         <pos ifSubset="aspect-ratio:3-2">0.895 0.055</pos>
+         <pos ifSubset="aspect-ratio:4-3">0.815 0.05</pos>
+         <pos ifSubset="aspect-ratio:4-3" tinyScreen="true" if="{psx.top-info.numbers} == true">0.865 0.05</pos>
+         <pos ifSubset="aspect-ratio:5-4">0.815 0.045</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.835 0.055</pos>
          <maxSize>0.044</maxSize>
          <maxSize ifSubset="aspect-ratio:4-3|3-2">0.034</maxSize>
          <color>ffffff</color>
@@ -157,6 +166,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <alignment>left</alignment>
          <linearSmooth>true</linearSmooth>
          <zIndex>99</zIndex>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.795 0.045</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.815 0.055</pos>
       </image>
 
       <image name="trophy-picto" extra="static" if="{system.cheevos} == true">
@@ -170,18 +181,22 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
    </view>
 
 
-   <view name="detailed, grid">
+   <view name="detailed, grid, gamecarousel">
 
       <image name="cheevos-picto, trophy-picto" extra="static" onclick="cheevos">
          <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
          <pos>0.827 0.045</pos>
-         <pos ifSubset="aspect-ratio:4-3">0.885 0.05</pos>
-         <pos ifSubset="aspect-ratio:5-4">0.875 0.045</pos>
-         <pos ifSubset="aspect-ratio:3-2">0.895 0.055</pos>
+         <pos ifSubset="aspect-ratio:4-3">0.815 0.05</pos>
+         <pos ifSubset="aspect-ratio:4-3" tinyScreen="true" if="{psx.top-info.numbers} == true">0.865 0.05</pos>
+         <pos ifSubset="aspect-ratio:5-4">0.815 0.045</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.915 0.055</pos>
          <maxSize>0.044</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3">0.034</maxSize>
          <verticalAlignment>top</verticalAlignment>
          <alignment>left</alignment>
          <linearSmooth>true</linearSmooth>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.795 0.045</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.895 0.055</pos>
       </image>
 
       <image name="cheevos-picto" if="{global.cheevos} == true">
@@ -359,7 +374,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    </view>
 
-   <view name="detailed, grid, system">
+   <view name="detailed, grid, system, gamecarousel">
 
       <image name="info-picto" extra="static">
          <path>${themePath}/_theme_inc/images/info-picto.svg</path>
@@ -400,7 +415,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <autoScrollDelay>0</autoScrollDelay>
       </text>
 
-      <image name="puntoazul-1" extra="static" ifSubset="top-info:default">
+      <image name="puntoazul-1" extra="static" if="{psx.top-info.numbers} == true">
          <path>${themePath}/_theme_inc/images/punto-azul.png</path>
          <pos>0.551 0.024</pos>
          <pos ifSubset="aspect-ratio:4-3|5-4">0.532 0.024</pos>
@@ -414,10 +429,15 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <saturation if="{global.netplay} == true">1</saturation>
       </image>
 
-      <text name="version" extra="static" ifSubset="top-info:default">
-         <text>v.43</text>
+      <text name="version" extra="static" if="{psx.top-info.numbers} == true">
+         <text>v.44</text>
+         <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes'">${ra.friends}</text>
+         <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following'">${ra.following}</text>
+         <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'">${ra.followers}</text>
          <pos>0.563 0.012</pos>
          <pos ifSubset="aspect-ratio:4-3|5-4">0.547 0.012</pos>
+         <pos tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; (({ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes') || ({ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following') || ({ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'))">0.566 0.012</pos>
+         <pos tinyScreen="false" ifSubset="aspect-ratio:4-3|5-4" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; (({ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes') || ({ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following') || ({ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'))">0.550 0.012</pos>
          <size>0.064 0.035</size>
          <color>ffffff</color>
          <fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
@@ -429,6 +449,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <glowOffset>3 2</glowOffset>
          <zIndex>99</zIndex>
          <backgroundColor>ff000000</backgroundColor>
+         <text tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes'">${ra.friends}</text>
+         <text tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following'">${ra.following}</text>
+         <text tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'">${ra.followers}</text>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; (({ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes') || ({ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following') || ({ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'))">0.566 0.012</pos>
+         <fontPath ifSubset="aspect-ratio:16-9|16-10" tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
       </text>
 
       <image name="puntoazul-2" extra="static">
@@ -443,6 +468,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <zIndex>99</zIndex>
          <saturation if="{global.cheevos} == false">0</saturation>
          <saturation if="{global.cheevos} == true">1</saturation>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.585 0.063</pos>
       </image>
 
       <image name="avatar" extra="static">
@@ -453,6 +479,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <maxSize>0.063 0.063</maxSize>
          <zIndex>99</zIndex>
          <linearSmooth>true</linearSmooth>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.605 0.039</pos>
       </image>
 
 
@@ -463,6 +490,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <maxSize>0.063 0.063</maxSize>
          <zIndex>99</zIndex>
          <linearSmooth>true</linearSmooth>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.605 0.035</pos>
        </webimage>
 
        <text name="username" extra="static">
@@ -489,15 +517,23 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <zIndex>99</zIndex>
          <singleLineScroll>true</singleLineScroll>
          <backgroundColor>ff000000</backgroundColor>
-         <fontSize ifSubset="aspect-ratio:4-3|5-4" tinyScreen="true">0.04</fontSize>
          <fontPath tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+         <size ifSubset="aspect-ratio:4-3|3-2|5-4" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'">0.145 0.04</size>
+         <fontSize tinyScreen="true">0.027</fontSize>
+         <fontSize ifSubset="aspect-ratio:4-3|3-2|5-4" tinyScreen="true">0.020</fontSize>
+         <size ifSubset="aspect-ratio:4-3|5-4" tinyScreen="true">0.3517 0.04</size>
+         <size ifSubset="aspect-ratio:3-2" tinyScreen="true">0.3896 0.04</size>
+         <size ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'">0.2757 0.04</size>
+         <fontSize ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.029</fontSize>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.660 0.05</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.670 0.05</pos>
       </text>
 
       <image name="users-picto" extra="static" if="{global.netplay} == false">
          <color>bbbbbb</color>
       </image>
 
-      <image name="star-picto" extra="static"  ifSubset="top-info:default">
+      <image name="star-picto" extra="static" if="{psx.top-info.numbers} == true">
          <path>${themePath}/_theme_inc/images/star-picto.png</path>
          <pos>0.856 0.054</pos>
          <pos ifSubset="aspect-ratio:16-10|5-3">0.86 0.054</pos>
@@ -508,18 +544,34 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <linearSmooth>true</linearSmooth>
          <zIndex>99</zIndex>
          <visible ifSubset="aspect-ratio:4-3|3-2|5-4">false</visible>
+         <visible ifSubset="aspect-ratio:4-3|3-2|5-4" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'">true</visible>
+         <saturation if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} == 'softcore'">0</saturation>
+
+         <pos ifSubset="aspect-ratio:4-3|3-2|5-4">0.835 0.054</pos>
+         <maxSize ifSubset="aspect-ratio:4-3|3-2|5-4">0.024</maxSize>
+         <pos ifSubset="aspect-ratio:4-3|5-4|3-2">0.855 0.054</pos>
+         <pos ifSubset="aspect-ratio:4-3">0.845 0.057</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.905 0.059</pos>
+         <pos ifSubset="aspect-ratio:4-3" tinyScreen="true">0.895 0.062</pos>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.855 0.056</pos>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.835 0.056</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.795 0.054</pos>
+         <pos ifSubset="aspect-ratio:3-2" tinyScreen="true">0.845 0.059</pos>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="true">0.856 0.059</pos>
       </image>
 
-      <text name="theme-release-year" extra="static" ifSubset="top-info:default">
+      <text name="psx-ra-points" extra="static" if="{psx.top-info.numbers} == true">
          <text>2026</text>
+         <text if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'">${ra.points.softcore}</text>
+         <text if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} == 'hardcore'">${ra.points.hardcore}</text>
          <pos>0.875 0.052</pos>
          <pos ifSubset="aspect-ratio:16-10">0.88 0.052</pos>
          <pos ifSubset="aspect-ratio:4-3|5-4">0.87 0.052</pos>
          <pos ifSubset="aspect-ratio:5-3">0.88 0.052</pos>
-         <size>0.048 0.035</size>
+         <size>0.055 0.035</size>
          <color>ffffff</color>
-         <fontPath>${themePath}/_theme_inc/fonts/SST Roman.ttf</fontPath>
-         <fontSize>0.025</fontSize>
+         <fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
+         <fontSize>0.027</fontSize>
          <fontSize ifSubset="aspect-ratio:4-3" tinyScreen="true">0.02</fontSize>
          <alignment>left</alignment>
          <glowColor>00000035</glowColor>
@@ -527,14 +579,100 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <glowOffset>3 2</glowOffset>
          <zIndex>99</zIndex>
          <visible ifSubset="aspect-ratio:4-3|3-2|5-4">false</visible>
+         <visible ifSubset="aspect-ratio:4-3|3-2|5-4" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'">true</visible>
          <backgroundColor>ff000000</backgroundColor>
+
+         <pos ifSubset="aspect-ratio:4-3|3-2|5-4">0.854 0.052</pos>
+         <size ifSubset="aspect-ratio:4-3|3-2|5-4">0.060 0.035</size>
+         <fontSize ifSubset="aspect-ratio:4-3|3-2|5-4">0.021</fontSize>
+         <fontSize ifSubset="aspect-ratio:4-3|3-2|5-4" tinyScreen="true">0.020</fontSize>
+         <pos ifSubset="aspect-ratio:4-3|5-4|3-2">0.874 0.052</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.927 0.052</pos>
+         <fontSize ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.027</fontSize>
+         <fontSize ifSubset="aspect-ratio:5-4" tinyScreen="false">0.028</fontSize>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.854 0.052</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.814 0.052</pos>
+         <pos ifSubset="aspect-ratio:3-2" tinyScreen="true">0.867 0.052</pos>
+         <fontPath tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+         <pos ifSubset="aspect-ratio:16-9" tinyScreen="true">0.875 0.052</pos>
+         <fontSize ifSubset="aspect-ratio:4-3">0.028</fontSize>
+         <fontSize ifSubset="aspect-ratio:4-3" tinyScreen="true">0.029</fontSize>
+         <pos ifSubset="aspect-ratio:4-3">0.864 0.052</pos>
+         <pos ifSubset="aspect-ratio:4-3" tinyScreen="true">0.917 0.052</pos>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="true">0.878 0.052</pos>
       </text>
+
+      <text name="psx-ra-rank" extra="static" if="{global.cheevos} == true &amp;&amp; {psx.top-info.numbers} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes' &amp;&amp; {subset.ra-points} != 'no'">
+         <text>${ra.rank}</text>
+         <opacity>0</opacity>
+         <pos>0.8575 0.052</pos>
+         <pos ifSubset="aspect-ratio:16-10">0.8615 0.052</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4">0.87 0.052</pos>
+         <pos ifSubset="aspect-ratio:5-3">0.8615 0.052</pos>
+         <size>0.074 0.035</size>
+         <fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
+         <fontSize>0.027</fontSize>
+         <fontSize ifSubset="aspect-ratio:4-3" tinyScreen="true">0.02</fontSize>
+         <color>ffffff</color>
+         <alignment>left</alignment>
+         <glowColor>00000035</glowColor>
+         <glowSize>1</glowSize>
+         <glowOffset>3 2</glowOffset>
+         <zIndex>99</zIndex>
+
+
+         <pos ifSubset="aspect-ratio:4-3|3-2|5-4">0.835 0.052</pos>
+         <size ifSubset="aspect-ratio:4-3|3-2|5-4">0.079 0.035</size>
+         <fontSize ifSubset="aspect-ratio:4-3|3-2|5-4">0.021</fontSize>
+         <fontSize ifSubset="aspect-ratio:4-3|3-2|5-4" tinyScreen="true">0.020</fontSize>
+         <pos ifSubset="aspect-ratio:4-3|5-4|3-2">0.855 0.052</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.910 0.052</pos>
+         <fontSize ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.027</fontSize>
+         <fontSize ifSubset="aspect-ratio:5-4" tinyScreen="false">0.028</fontSize>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="false">0.835 0.052</pos>
+         <pos ifSubset="aspect-ratio:3-2">0.795 0.052</pos>
+         <pos ifSubset="aspect-ratio:3-2" tinyScreen="true">0.850 0.052</pos>
+         <fontPath tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+         <pos ifSubset="aspect-ratio:16-9" tinyScreen="true">0.8575 0.050</pos>
+         <pos ifSubset="aspect-ratio:4-3">0.845 0.052</pos>
+         <pos ifSubset="aspect-ratio:4-3" tinyScreen="true">0.900 0.052</pos>
+         <fontSize ifSubset="aspect-ratio:4-3">0.028</fontSize>
+         <fontSize ifSubset="aspect-ratio:4-3" tinyScreen="true">0.029</fontSize>
+         <pos ifSubset="aspect-ratio:5-4" tinyScreen="true">0.856 0.052</pos>
+      </text>
+
+      <control name="star-picto" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes' &amp;&amp; {subset.ra-points} != 'no'">
+         <storyboard repeat="forever">
+            <animation property="opacity" from="1" to="0" begin="2000" duration="350" mode="easeOut" />
+            <animation property="offsetY" to="-0.02" begin="2000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="1" begin="5000" duration="350" mode="easeIn" />
+            <animation property="offsetY" to="0" begin="5000" duration="350" mode="easeOut" />
+         </storyboard>
+      </control>
+
+      <control name="psx-ra-points" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes' &amp;&amp; {subset.ra-points} != 'no'">
+         <storyboard repeat="forever">
+            <animation property="opacity" from="1" to="0" begin="2000" duration="350" mode="easeOut" />
+            <animation property="offsetY" to="-0.02" begin="2000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="1" begin="5000" duration="350" mode="easeIn" />
+            <animation property="offsetY" to="0" begin="5000" duration="350" mode="easeOut" />
+         </storyboard>
+      </control>
+
+      <control name="psx-ra-rank" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes' &amp;&amp; {subset.ra-points} != 'no'">
+         <storyboard repeat="forever">
+            <animation property="opacity" from="0" to="1" begin="2000" duration="350" mode="easeIn" />
+            <animation property="offsetY" from="0.02" begin="2000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="1" to="0" begin="5000" duration="350" mode="easeOut" />
+            <animation property="offsetY" to="0.02" begin="5000" duration="350" mode="easeIn" />
+         </storyboard>
+      </control>
 
       <image name="linea-guia-TEST-HOR" extra="static">
          <path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
          <pos>0 0.35</pos>
          <size>1 0.001</size>
-         <color>ff00ff00</color>
+         <color>ff00ff</color>
          <zIndex>0</zIndex>
          <visible>false</visible>
       </image>

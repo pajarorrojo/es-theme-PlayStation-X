@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Jaleco</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Jaleco published Japanese arcade and console games, including the Ninja JaJaMaru series and arcade titles such as City Connection and Rod Land.</text>
+			<text lang="es">Jaleco publicó juegos de consola y arcade japoneses, incluida la serie Ninja JaJaMaru y títulos de arcade como City Connection y Rod Land.</text>
+			<text lang="ca">Jaleco va publicar jocs d'arcade i consola japonesos, com ara la sèrie Ninja JaJaMaru i títols d'arcade com ara City Connection i Rod Land.</text>
+			<text lang="eu">Jalecok Japoniako arcade eta kontsola jokoak argitaratu zituen, besteak beste, Ninja JaJaMaru seriea eta arcade tituluak, hala nola City Connection eta Rod Land.</text>
+			<text lang="gl">Jaleco publicou xogos de arcade e consola xaponeses, incluíndo a serie Ninja JaJaMaru e títulos de arcade como City Connection e Rod Land.</text>
+			<text lang="fr">Jaleco a publié des jeux d'arcade et de console japonais, notamment la série Ninja JaJaMaru et des titres d'arcade tels que City Connection et Rod Land.</text>
+			<text lang="pt">Jaleco publicou jogos japoneses de arcade e console, incluindo a série Ninja JaJaMaru e títulos de arcade como City Connection e Rod Land.</text>
+			<text lang="it">Jaleco ha pubblicato giochi arcade e per console giapponesi, inclusa la serie Ninja JaJaMaru e titoli arcade come City Connection e Rod Land.</text>
+			<text lang="de">Jaleco veröffentlichte japanische Arcade- und Konsolenspiele, darunter die Ninja JaJaMaru-Serie und Arcade-Titel wie City Connection und Rod Land.</text>
+			<text lang="pl">Jaleco wydawało japońskie gry zręcznościowe i konsolowe, w tym serię Ninja JaJaMaru oraz tytuły zręcznościowe, takie jak City Connection i Rod Land.</text>
+			<text lang="ru">Jaleco издавала японские аркадные и консольные игры, в том числе серию Ninja JaJaMaru и аркадные игры, такие как City Connection и Rod Land.</text>
+			<text lang="zh">Jaleco 出版了日本街机和主机游戏，包括 Ninja JaJaMaru 系列以及街机游戏，例如 City Connection 和 Rod Land。</text>
+			<text lang="ja">ジャレコは、忍者じゃじゃ丸シリーズやシティ コネクションやロッド ランドなどのアーケード タイトルを含む、日本のアーケード ゲームやコンソール ゲームを出版しました。</text>
+			<text lang="ar">نشرت جاليكو ألعاب الأركيد ووحدات التحكم اليابانية، بما في ذلك سلسلة Ninja JaJaMaru وعناوين الأركيد مثل City Connection وRod Land.</text>
+			<text lang="he">Jaleco פרסמה משחקי ארקייד וקונסולות יפניים, כולל סדרת Ninja JaJaMaru וכותרי ארקייד כגון City Connection ו-Rod Land.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>246BBE</color>
+			<colorEnd>7CA6D8</colorEnd>
+		</image>
 	</view>
 </theme>

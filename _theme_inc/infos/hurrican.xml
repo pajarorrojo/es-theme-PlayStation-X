@@ -1,0 +1,63 @@
+<!-- Port: https://github.com/rsn8887/Hurrican
+Batocera: https://wiki.batocera.org/systems:hurrican -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Hurrican</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Hurrican is a free 2D action platformer released in 2007 by Poke53280 and inspired by the Turrican series. Its nine levels combine jumping and shooting with power-ups that help you advance.
+
+In Batocera, Hurrican is available as a standalone game through the Content Downloader.</text>
+			<text lang="es">Hurrican es un juego gratuito de acción y plataformas en 2D que Poke53280 publicó en 2007, inspirado en la saga Turrican. Sus nueve niveles combinan saltos y disparos con mejoras que ayudan a avanzar.
+
+En Batocera, Hurrican está disponible como juego independiente en el descargador de contenido.</text>
+			<text lang="ca">Hurrican és un joc gratuït d’acció i plataformes en 2D que Poke53280 va publicar el 2007, inspirat en la saga Turrican. Els nou nivells combinen salts i trets amb millores que ajuden a avançar.
+
+A Batocera, Hurrican està disponible com a joc independent al descarregador de contingut.</text>
+			<text lang="eu">Hurrican Poke53280k 2007an argitaratutako doako 2D akzio-plataforma jokoa da, Turrican sailean inspiratua. Bederatzi mailetan jauziak, tiroak eta aurrera egiten laguntzen duten hobekuntzak daude.
+
+Batoceran, Hurrican joko autonomo gisa eskuragarri dago edukia deskargatzeko tresnan.</text>
+			<text lang="gl">Hurrican é un xogo gratuíto de acción e plataformas en 2D que Poke53280 publicou en 2007, inspirado na saga Turrican. Os seus nove niveis combinan saltos e disparos con melloras que axudan a avanzar.
+
+En Batocera, Hurrican está dispoñible como xogo independente no descargador de contido.</text>
+			<text lang="fr">Hurrican est un jeu gratuit d’action et de plates-formes en 2D sorti en 2007 et créé par Poke53280, inspiré de la série Turrican. Ses neuf niveaux mêlent sauts, tirs et bonus de puissance.
+
+Dans Batocera, Hurrican est disponible comme jeu autonome dans le téléchargeur de contenu.</text>
+			<text lang="pt">Hurrican é um jogo gratuito de ação e plataformas em 2D lançado em 2007 pela Poke53280, inspirado na série Turrican. Os nove níveis combinam saltos e disparos com melhorias que ajudam a avançar.
+
+No Batocera, Hurrican está disponível como jogo autónomo no gestor de transferências de conteúdos.</text>
+			<text lang="it">Hurrican è un gioco gratuito d’azione e piattaforme in 2D pubblicato nel 2007 da Poke53280, ispirato alla serie Turrican. I suoi nove livelli combinano salti, combattimenti e potenziamenti.
+
+In Batocera, Hurrican è disponibile come gioco autonomo tramite lo strumento per scaricare contenuti.</text>
+			<text lang="de">Hurrican ist ein kostenloses 2D-Action-Plattformspiel von Poke53280 aus dem Jahr 2007, inspiriert von der Turrican-Reihe. Seine neun Level verbinden Sprünge und Schusswechsel mit einsammelbaren Extras.
+
+In Batocera ist Hurrican als eigenständiges Spiel über den Inhalts-Downloader verfügbar.</text>
+			<text lang="pl">Hurrican to darmowa platformowa gra akcji 2D wydana w 2007 roku przez Poke53280, inspirowana serią Turrican. Dziewięć poziomów łączy skakanie i strzelanie ze zbieraniem ulepszeń.
+
+W Batocerze Hurrican jest dostępny jako samodzielna gra w narzędziu do pobierania zawartości.</text>
+			<text lang="ru">Hurrican — бесплатный двумерный экшен-платформер, выпущенный Poke53280 в 2007 году по мотивам серии Turrican. Девять уровней сочетают прыжки, стрельбу и сбор усилений.
+
+В Batocera Hurrican доступен как самостоятельная игра через загрузчик контента.</text>
+			<text lang="zh">Hurrican 是 Poke53280 于 2007 年发布的免费 2D 动作平台游戏，灵感来自 Turrican 系列。九个关卡融合了跳跃、射击和道具强化。
+
+在 Batocera 中，可通过内容下载器获取独立游戏 Hurrican。</text>
+			<text lang="ja">Hurricanは、Poke53280が2007年に公開した無料の2Dアクションゲームです。Turricanシリーズに着想を得た全9ステージで、ジャンプや射撃、パワーアップを駆使して進みます。
+
+Batoceraでは、Hurricanを単体のゲームとしてコンテンツダウンローダーから入手できます。</text>
+			<text lang="ar">Hurrican لعبة منصات وحركة مجانية ثنائية الأبعاد أصدرتها Poke53280 عام 2007 واستوحتها من سلسلة Turrican. تجمع مستوياتها التسعة بين القفز والتصويب وعناصر التعزيز.
+
+تتوفر Hurrican في Batocera كلعبة مستقلة عبر أداة تنزيل المحتوى.</text>
+			<text lang="he">Hurrican הוא משחק פעולה ופלטפורמה דו־ממדי חינמי ש-Poke53280 הוציאה ב-2007 בהשראת סדרת Turrican. תשעת השלבים משלבים קפיצות, ירי ואיסוף שדרוגים.
+
+ב-Batocera אפשר להוריד את Hurrican כמשחק עצמאי דרך כלי הורדת התוכן.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>263D54</color>
+			<colorEnd>513344</colorEnd>
+		</image>
+	</view>
+</theme>

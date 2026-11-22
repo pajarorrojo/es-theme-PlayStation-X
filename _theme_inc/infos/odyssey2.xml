@@ -8,13 +8,25 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Magnavox Odyssey², also known as Philips Odyssey² is a second generation home video game console released in 1978. It was sold in Europe as the Philips Videopac G7000, in Brazil as the Philips Odyssey.</text>
-			<text lang="es,gl,ca,eu">Magnavox Odyssey², conocida también como Philips Odyssey² y Videopac G7000, es una videoconsola lanzada en 1978 y Sucesora de la Magnavox Odyssey, la primera videoconsola de la historia.</text>
+			<text lang="es">Magnavox Odyssey², conocida también como Philips Odyssey² y Videopac G7000, es una videoconsola lanzada en 1978 y Sucesora de la Magnavox Odyssey, la primera videoconsola de la historia.</text>
+			<text lang="gl">Magnavox Odyssey2, tamén coñecido como Philips Odyssey2 e Videopac G7000, é unha videoconsola lanzada en 1978 e sucesora da Magnavox Odyssey, a primeira videoconsola da historia.</text>
+			<text lang="ca">Magnavox Odyssey2, també coneguda com a Philips Odyssey2 i Videopac G7000, és una videoconsola llançada el 1978 i successora de la Magnavox Odyssey, la primera videoconsola de la història.</text>
+			<text lang="eu">Magnavox Odyssey2, Philips Odyssey2 eta Videopac G7000 izenarekin ere ezaguna, 1978an kaleratu zen bideo-kontsola bat da eta Magnavox Odysseyren ondorengoa, historiako lehen bideo-kontsola.</text>
 			<text lang="fr">Videopac est une console de jeux vidéo conçue par Magnavox, fabriquée par Philips et commercialisée à la fin des années 1970 et au début des années 1980 sous les marques Philips (Videopac/Odyssey).</text>
 			<text lang="pt">Foi um console de vídeo games bastante popular nos anos 70 e 80. O console foi criado em 1978 pela empresa Magnavox / Philips como evolução do console da Magnavox anterior, o Magnavox Odyssey.</text>
+			<text lang="it">La Magnavox Odyssey², nota anche come Philips Odyssey², è una console per videogiochi domestica di seconda generazione rilasciata nel 1978. È stata venduta in Europa come Philips Videopac G7000, in Brasile come Philips Odyssey.</text>
+			<text lang="de">Die Magnavox Odyssey², auch bekannt als Philips Odyssey², ist eine Heimvideospielkonsole der zweiten Generation, die 1978 auf den Markt kam. Sie wurde in Europa als Philips Videopac G7000 und in Brasilien als Philips Odyssey verkauft.</text>
+			<text lang="pl">Magnavox Odyssey², znana również jako Philips Odyssey² to domowa konsola do gier wideo drugiej generacji wydana w 1978 roku. W Europie była sprzedawana jako Philips Videopac G7000, w Brazylii jako Philips Odyssey.</text>
+			<text lang="ru">Magnavox Odyssey², также известная как Philips Odyssey², — это домашняя игровая консоль второго поколения, выпущенная в 1978 году. В Европе она продавалась как Philips Videopac G7000, а в Бразилии — как Philips Odyssey.</text>
+			<text lang="zh">Magnavox Odyssey²，也称为 Philips Odyssey²，是 1978 年发布的第二代家用视频游戏机。它在欧洲销售为 Philips Videopac G7000，在巴西销售为 Philips Odyssey。</text>
+			<text lang="ja">Magnavox Odyssey² (Philips Odyssey² としても知られる) は、1978 年に発売された第 2 世代の家庭用ビデオ ゲーム機です。ヨーロッパでは Philips Videopac G7000 として、ブラジルでは Philips Odyssey として販売されました。</text>
+			<text lang="ar">Magnavox Odyssey²، المعروف أيضًا باسم Philips Odyssey² هو جهاز ألعاب فيديو منزلي من الجيل الثاني تم إصداره في عام 1978. تم بيعه في أوروبا باسم Philips Videopac G7000، وفي البرازيل باسم Philips Odyssey.</text>
+			<text lang="he">Magnavox Odyssey², הידוע גם בשם Philips Odyssey² הוא קונסולת משחקי וידאו ביתית מהדור השני שיצאה בשנת 1978. היא נמכרה באירופה בשם Philips Videopac G7000, בברזיל בשם Philips Odyssey.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Odyssey²</text>
+			<text region="eu">Philips Videopac G7000</text>
 		</text>
 	</view>
 	<view name="system,detailed, grid">

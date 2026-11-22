@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Is an 8-bit home computer, one of the first highly successful mass-produced microcomputer products. It was introduced in 1977 by Jobs and was the first consumer product sold by Apple Computer, Inc.</text>
-			<text lang="es,gl,ca,eu">Apple II fue la primera serie de microcomputadoras de producción masiva hecha por la empresa Apple Computer. El Apple II tenía una arquitectura de 8 bits basada en el procesador 6502.</text>
+			<text lang="es">Apple II fue la primera serie de microcomputadoras de producción masiva hecha por la empresa Apple Computer. El Apple II tenía una arquitectura de 8 bits basada en el procesador 6502.</text>
+			<text lang="gl">Apple II foi a primeira serie de microcomputadores de produción masiva fabricados pola compañía Apple Computer. O Apple II tiña unha arquitectura de 8 bits baseada no procesador 6502.</text>
+			<text lang="ca">Apple II va ser la primera sèrie de microordinadors de producció masiva fabricats per l'empresa Apple Computer. L'Apple II tenia una arquitectura de 8 bits basada en el processador 6502.</text>
+			<text lang="eu">Apple II Apple Computer enpresak ekoiztutako lehen serie masiboetako mikroordenagailu izan zen. Apple II-k 8 biteko arkitektura zuen 6502 prozesadorean oinarritua.</text>
 			<text lang="fr">Apple II (parfois orthographié Apple ][ ou Apple //) est l'un des premiers ordinateurs personnels au monde fabriqué à grande échelle1. Conçu par Steve Wozniak, commercialisé le 10 juin 1977 par Apple.</text>
 			<text lang="pt">Foi um modelo de computador fabricado pela Apple Inc. no final da década de 70. O primeiro Apple II era equipado com um processador MOS Technology 6502 com um clock de 1 MHz e 4 kB de memória RAM.</text>
+			<text lang="it">È un computer domestico a 8 bit, uno dei primi microcomputer prodotti in serie di grande successo. È stato introdotto nel 1977 da Jobs ed è stato il primo prodotto di consumo venduto da Apple Computer, Inc.</text>
+			<text lang="de">Ist ein 8-Bit-Heimcomputer, eines der ersten äußerst erfolgreichen massenproduzierten Mikrocomputerprodukte. Es wurde 1977 von Jobs eingeführt und war das erste Verbraucherprodukt, das von Apple Computer, Inc. verkauft wurde.</text>
+			<text lang="pl">To 8-bitowy komputer domowy, jeden z pierwszych cieszących się dużym powodzeniem produktów mikrokomputerowych produkowanych masowo. Został wprowadzony w 1977 roku przez Jobsa i był pierwszym produktem konsumenckim sprzedawanym przez firmę Apple Computer, Inc.</text>
+			<text lang="ru">Это 8-битный домашний компьютер, один из первых весьма успешных микрокомпьютерных продуктов массового производства. Он был представлен Джобсом в 1977 году и стал первым потребительским продуктом, продаваемым Apple Computer, Inc.</text>
+			<text lang="zh">是一款8位家用计算机，是最早成功量产的微型计算机产品之一。它于 1977 年由乔布斯推出，是苹果电脑公司销售的第一款消费产品。</text>
+			<text lang="ja">8 ビットの家庭用コンピュータであり、最初の大量生産マイクロコンピュータ製品として非常に成功した製品の 1 つです。これは 1977 年にジョブズによって導入され、Apple Computer, Inc. によって販売された最初の消費者向け製品でした。</text>
+			<text lang="ar">هو كمبيوتر منزلي 8 بت، وهو أحد أول منتجات الحواسيب الصغيرة الناجحة للغاية والتي يتم إنتاجها بكميات كبيرة. تم تقديمه في عام 1977 بواسطة Jobs وكان أول منتج استهلاكي تم بيعه بواسطة شركة Apple Computer, Inc.</text>
+			<text lang="he">הוא מחשב ביתי של 8 סיביות, אחד ממוצרי המיקרו-מחשבים הראשונים המצליחים ביותר בייצור המוני. הוא הוצג בשנת 1977 על ידי ג'ובס והיה מוצר הצריכה הראשון שנמכר על ידי Apple Computer, Inc.</text>
 		</text>	
 
 		<text name="system_name" extra="true">

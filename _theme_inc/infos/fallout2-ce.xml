@@ -1,0 +1,62 @@
+<!-- Project: https://github.com/alexbatalov/fallout2-ce -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Fallout 2 Community Edition</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Fallout 2 is a post-apocalyptic role-playing game released in 1998. You play as the Chosen One, who searches for the Garden of Eden Creation Kit to save the village of Arroyo.
+
+Community Edition reimplements the engine for modern systems, preserves the original gameplay and adds bug fixes. It uses the data files from a copy of Fallout 2.</text>
+			<text lang="es">Fallout 2 es un juego de rol posapocalíptico publicado en 1998. En el papel del Elegido, buscas el Kit de Creación del Jardín del Edén para salvar la aldea de Arroyo.
+
+Community Edition reimplementa el motor para sistemas modernos, conserva la jugabilidad original y corrige errores. Utiliza los archivos de datos de una copia de Fallout 2.</text>
+			<text lang="ca">Fallout 2 és un joc de rol postapocalíptic publicat el 1998. En el paper de l’Escollit, busques el Kit de Creació del Jardí de l’Edèn per salvar el poblat d’Arroyo.
+
+Community Edition reimplementa el motor per a sistemes moderns, conserva la jugabilitat original i corregeix errors. Utilitza els fitxers de dades d’una còpia de Fallout 2.</text>
+			<text lang="eu">Fallout 2 1998an argitaratutako rol-joko postapokaliptikoa da. Hautatuaren rola hartuta, Edengo Lorategia Sortzeko Kita bilatzen duzu Arroyo herrixka salbatzeko.
+
+Community Editionek motorra sistema modernoetarako berrinplementatzen du, jatorrizko jokagarritasuna mantendu eta akatsak zuzentzen ditu. Fallout 2ren kopia bateko datu-fitxategiak erabiltzen ditu.</text>
+			<text lang="gl">Fallout 2 é un xogo de rol posapocalíptico publicado en 1998. No papel do Elixido, buscas o Kit de Creación do Xardín do Edén para salvar a aldea de Arroyo.
+
+Community Edition reimplementa o motor para sistemas modernos, conserva a xogabilidade orixinal e corrixe erros. Utiliza os ficheiros de datos dunha copia de Fallout 2.</text>
+			<text lang="fr">Fallout 2 est un jeu de rôle post-apocalyptique sorti en 1998. Vous incarnez l’Élu, à la recherche du Kit de création du jardin d’Éden pour sauver le village d’Arroyo.
+
+Community Edition réimplémente le moteur pour les systèmes modernes, conserve le gameplay d’origine et corrige des bugs. Elle utilise les fichiers de données d’une copie de Fallout 2.</text>
+			<text lang="pt">Fallout 2 é um jogo de interpretação de papéis pós-apocalíptico lançado em 1998. Na pele do Escolhido, procuras o Kit de Criação do Jardim do Éden para salvar a aldeia de Arroyo.
+
+A Community Edition reimplementa o motor para sistemas modernos, preserva a jogabilidade original e corrige erros. Utiliza os ficheiros de dados de uma cópia do Fallout 2.</text>
+			<text lang="it">Fallout 2 è un gioco di ruolo postapocalittico uscito nel 1998. Nei panni del Prescelto, cerchi il Kit di Creazione del Giardino dell’Eden per salvare il villaggio di Arroyo.
+
+Community Edition reimplementa il motore per i sistemi moderni, conserva la giocabilità originale e corregge alcuni bug. Utilizza i file di dati di una copia di Fallout 2.</text>
+			<text lang="de">Fallout 2 ist ein postapokalyptisches Rollenspiel aus dem Jahr 1998. Als Auserwählter suchst du das Garten-Eden-Erschaffungs-Kit, um das Dorf Arroyo zu retten.
+
+Die Community Edition implementiert die Engine für moderne Systeme neu, bewahrt das ursprüngliche Spielprinzip und behebt Fehler. Sie nutzt die Datendateien einer Kopie von Fallout 2.</text>
+			<text lang="pl">Fallout 2 to postapokaliptyczna gra fabularna wydana w 1998 roku. Jako Wybraniec szukasz Zestawu Kreacji Edenu, aby ocalić wioskę Arroyo.
+
+Community Edition odtwarza silnik na potrzeby współczesnych systemów, zachowuje oryginalną rozgrywkę i poprawia błędy. Korzysta z plików danych kopii Fallout 2.</text>
+			<text lang="ru">Fallout 2 — постапокалиптическая ролевая игра, вышедшая в 1998 году. В роли Избранного вы ищете ГЭКК, чтобы спасти деревню Арройо.
+
+Community Edition воссоздаёт движок для современных систем, сохраняет исходный игровой процесс и исправляет ошибки. Она использует файлы данных из копии Fallout 2.</text>
+			<text lang="zh">《辐射 2》是一款于 1998 年发行的末世角色扮演游戏。玩家扮演天选之人，寻找伊甸园创造工具包，以拯救阿罗由村。
+
+Community Edition 为现代系统重新实现了引擎，保留原版玩法并修复错误。它使用《辐射 2》游戏副本中的数据文件。</text>
+			<text lang="ja">『Fallout 2』は1998年に発売された終末世界を舞台とするRPGです。プレイヤーは選ばれし者となり、アロヨの村を救うためにG.E.C.K.を探します。
+
+Community Editionは現代のシステム向けにエンジンを再実装し、原作のゲーム性を保ちながら不具合を修正しています。動作には『Fallout 2』のゲームデータを使用します。</text>
+			<text lang="ar">Fallout 2 لعبة تقمّص أدوار تدور في عالم ما بعد الكارثة وصدرت عام 1998. تلعب بدور المختار الذي يبحث عن عدة إنشاء جنة عدن لإنقاذ قرية أرويو.
+
+تعيد Community Edition بناء المحرك للأنظمة الحديثة، وتحافظ على أسلوب اللعب الأصلي وتصلح الأخطاء. وتستخدم ملفات البيانات من نسخة من Fallout 2.</text>
+			<text lang="he">Fallout 2 הוא משחק תפקידים פוסט־אפוקליפטי שיצא ב-1998. בתור הנבחר, מחפשים את ערכת יצירת גן העדן כדי להציל את הכפר ארויו.
+
+Community Edition מממשת מחדש את המנוע למערכות מודרניות, שומרת על המשחקיות המקורית ומתקנת תקלות. היא משתמשת בקובצי הנתונים מעותק של Fallout 2.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4B3B27</color>
+			<colorEnd>252A20</colorEnd>
+		</image>
+	</view>
+</theme>

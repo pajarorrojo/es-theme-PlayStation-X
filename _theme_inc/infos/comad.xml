@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>COMAD</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Comad was a South Korean arcade developer whose catalogue included action and puzzle games. Its releases include the Gals Panic-style Fantasia games.</text>
+			<text lang="es">Comad era un desarrollador de arcade de Corea del Sur cuyo catálogo incluía juegos de acción y rompecabezas. Sus lanzamientos incluyen los juegos Fantasia al estilo Gals Panic.</text>
+			<text lang="ca">Comad va ser un desenvolupador d'arcades de Corea del Sud el catàleg del qual incloïa jocs d'acció i trencaclosques. Els seus llançaments inclouen els jocs Fantasia d'estil Gals Panic.</text>
+			<text lang="eu">Comad Hego Koreako arcade garatzaile bat izan zen eta bere katalogoan akzio eta puzzle jokoak zeuden. Bere bertsioen artean, Gals Panic estiloko Fantasia jokoak daude.</text>
+			<text lang="gl">Comad foi un desarrollador de arcade surcoreano cuxo catálogo incluía xogos de acción e crebacabezas. Os seus lanzamentos inclúen os xogos Fantasia ao estilo Gals Panic.</text>
+			<text lang="fr">Comad était un développeur d'arcade sud-coréen dont le catalogue comprenait des jeux d'action et de réflexion. Ses sorties incluent les jeux Fantasia de style Gals Panic.</text>
+			<text lang="pt">Comad foi um desenvolvedor de arcade sul-coreano cujo catálogo incluía jogos de ação e quebra-cabeças. Seus lançamentos incluem os jogos Fantasia no estilo Gals Panic.</text>
+			<text lang="it">Comad era uno sviluppatore di sale giochi sudcoreano il cui catalogo includeva giochi d'azione e puzzle. Le sue uscite includono i giochi Fantasia in stile Gals Panic.</text>
+			<text lang="de">Comad war ein südkoreanischer Arcade-Entwickler, dessen Katalog Action- und Puzzlespiele umfasste. Zu seinen Veröffentlichungen gehören die Fantasia-Spiele im Gals Panic-Stil.</text>
+			<text lang="pl">Comad był południowokoreańskim producentem gier arkadowych, którego katalog obejmował gry akcji i logiczne. Wśród jego wydań znajdują się gry Fantasia w stylu Gals Panic.</text>
+			<text lang="ru">Comad — южнокорейский разработчик игровых автоматов, в каталоге которого были игры-боевики и экшены. В число его выпусков входят игры Fantasia в стиле Gals Panic.</text>
+			<text lang="zh">Comad 是一家韩国街机开发商，其产品包括动作和益智游戏。其发行的游戏包括 Gals Panic 风格的 Fantasia 游戏。</text>
+			<text lang="ja">Comad は韓国のアーケード デベロッパーで、そのカタログにはアクション ゲームやパズル ゲームが含まれていました。そのリリースには、ガルズ パニック スタイルのファンタジア ゲームが含まれます。</text>
+			<text lang="ar">كان Comad أحد مطوري ألعاب الآركيد في كوريا الجنوبية والذي تضمن كتالوجه ألعاب الحركة والألغاز. تتضمن إصداراتها ألعاب Fantasia بأسلوب Gals Panic.</text>
+			<text lang="he">קומאד היה מפתח ארקייד דרום קוריאני שהקטלוג שלו כלל משחקי פעולה ופאזלים. המהדורות שלו כוללות את משחקי Fantasia בסגנון Gals Panic.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>14A83B</color>
+			<colorEnd>72CB89</colorEnd>
+		</image>
 	</view>
 </theme>

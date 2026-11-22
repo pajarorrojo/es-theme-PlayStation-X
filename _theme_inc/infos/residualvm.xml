@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Residual VM</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>ResidualVM reimplemented engines for 3D adventure games such as Grim Fandango. The project later merged into ScummVM.</text>
+			<text lang="es">ResidualVM reimplementó motores para juegos de aventuras en 3D como Grim Fandango. Posteriormente, el proyecto se fusionó con ScummVM.</text>
+			<text lang="ca">ResidualVM va reimplementar motors per a jocs d'aventures en 3D com ara Grim Fandango. El projecte es va fusionar més tard amb ScummVM.</text>
+			<text lang="eu">ResidualVM-k Grim Fandango bezalako 3D abentura jokoetarako motorrak berriro ezarri zituen. Proiektua ScummVM-n batu zen geroago.</text>
+			<text lang="gl">ResidualVM volveu implementar motores para xogos de aventuras en 3D como Grim Fandango. O proxecto fusionouse máis tarde en ScummVM.</text>
+			<text lang="fr">ResidualVM a réimplémenté les moteurs pour les jeux d'aventure 3D tels que Grim Fandango. Le projet a ensuite fusionné avec ScummVM.</text>
+			<text lang="pt">Mecanismos reimplementados do ResidualVM para jogos de aventura 3D, como Grim Fandango. O projeto posteriormente se fundiu com o ScummVM.</text>
+			<text lang="it">Motori reimplementati da ResidualVM per giochi di avventura 3D come Grim Fandango. Il progetto è successivamente confluito in ScummVM.</text>
+			<text lang="de">ResidualVM hat Engines für 3D-Abenteuerspiele wie Grim Fandango neu implementiert. Das Projekt fusionierte später mit ScummVM.</text>
+			<text lang="pl">ResidualVM ponownie zaimplementował silniki dla gier przygodowych 3D, takich jak Grim Fandango. Projekt później połączył się z ScummVM.</text>
+			<text lang="ru">ResidualVM переработала движки для приключенческих 3D-игр, таких как Grim Fandango. Позже проект объединился в ScummVM.</text>
+			<text lang="zh">ResidualVM 重新实现了 Grim Fandango 等 3D 冒险游戏的引擎。该项目后来并入 ScummVM。</text>
+			<text lang="ja">ResidualVM は、Grim Fandango などの 3D アドベンチャー ゲーム用のエンジンを再実装しました。このプロジェクトは後に ScummVM に統合されました。</text>
+			<text lang="ar">تم إعادة تشغيل محركات ResidualVM لألعاب المغامرات ثلاثية الأبعاد مثل Grim Fandango. تم دمج المشروع لاحقًا في ScummVM.</text>
+			<text lang="he">ResidualVM הטמיעה מחדש מנועים עבור משחקי הרפתקאות תלת מימד כגון Grim Fandango. הפרויקט התמזג מאוחר יותר לתוך ScummVM.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>DBBD3B</color>
+			<colorEnd>9A5F1B</colorEnd>
+		</image>
 	</view>
 </theme>

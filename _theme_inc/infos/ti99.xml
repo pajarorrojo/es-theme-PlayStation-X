@@ -8,14 +8,39 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The TI-99/4 and TI-99/4A were home computers released by Texas Instruments in 1979 and 1981, respectively. Based on the Texas Instruments TMS9900 microprocessor originally used in minicomputers, the TI-99/4 was the first 16-bit home computer, and the associated video display controller provided color graphics and sprite support that was among the best of its era. </text>
-			<text lang="es,gl,ca,eu">El microordenador Texas Instruments TI-99/4A salió a la venta en los Estados Unidos en junio de 1981. Fue muy popular en la década de los 80.
+			<text lang="es">El microordenador Texas Instruments TI-99/4A salió a la venta en los Estados Unidos en junio de 1981. Fue muy popular en la década de los 80.
 
 La serie de microordenadores TI-99/4 a la que pertenecía la TI-99/4A fue la primera serie de ordenadores personales de 16 bits.
 			</text>
+			<text lang="gl">O microordenador Texas Instruments TI-99/4A foi vendido nos Estados Unidos en xuño de 1981. Foi moi popular nos anos 80.
+
+A serie de microordenadores TI-99/4 á que pertencía o TI-99/4A foi a primeira serie de computadores persoais de 16 bits.</text>
+			<text lang="ca">El microordinador Texas Instruments TI-99/4A va sortir a la venda als Estats Units el juny de 1981. Va ser molt popular en els anys 80.
+
+La sèrie de microordinadors TI-99/4 a la qual pertanyia el TI-99/4A va ser la primera sèrie d'ordinadors personals de 16 bits.</text>
+			<text lang="eu">Texas Instruments TI-99/4A mikroordenagailuak salgai jarri ziren Estatu Batuetan 1981eko ekainean. 1980ko hamarkadan oso ezaguna zen.
+
+TI-99/4a izan zen IT-99/4 mikroordenagailuen seriea 16 biteko ordenagailu pertsonalen lehen seriea izan zen.</text>
+			<text lang="fr">Les TI-99/4 et TI-99/4A étaient des ordinateurs personnels commercialisés par Texas Instruments en 1979 et 1981, respectivement. Basée sur le microprocesseur Texas Instruments TMS9900 utilisé à l'origine dans les mini-ordinateurs, la TI-99/4 était le premier ordinateur domestique 16 bits, et le contrôleur d'affichage vidéo associé fournissait des graphiques couleur et une prise en charge des sprites parmi les meilleurs de son époque.</text>
+			<text lang="pt">A TI-99/4 e a TI-99/4A foram computadores domésticos lançados pela Texas Instruments em 1979 e 1981, respectivamente. Baseado no microprocessador Texas Instruments TMS9900 originalmente usado em minicomputadores, o TI-99/4 foi o primeiro computador doméstico de 16 bits, e o controlador de vídeo associado forneceu gráficos coloridos e suporte a sprites que estavam entre os melhores de sua época.</text>
+			<text lang="it">Il TI-99/4 e il TI-99/4A erano computer domestici rilasciati da Texas Instruments rispettivamente nel 1979 e nel 1981. Basato sul microprocessore TMS9900 di Texas Instruments originariamente utilizzato nei minicomputer, il TI-99/4 è stato il primo computer domestico a 16 bit e il controller del display video associato forniva grafica a colori e supporto sprite tra i migliori della sua epoca.</text>
+			<text lang="de">Der TI-99/4 und der TI-99/4A waren Heimcomputer, die 1979 bzw. 1981 von Texas Instruments herausgebracht wurden. Basierend auf dem Mikroprozessor TMS9900 von Texas Instruments, der ursprünglich in Minicomputern verwendet wurde, war der TI-99/4 der erste 16-Bit-Heimcomputer, und der zugehörige Videoanzeige-Controller bot Farbgrafiken und Sprite-Unterstützung, die zu den besten seiner Zeit zählte.</text>
+			<text lang="pl">TI-99/4 i TI-99/4A były komputerami domowymi wydanymi przez firmę Texas Instruments odpowiednio w latach 1979 i 1981. Oparty na mikroprocesorze TMS9900 firmy Texas Instruments, pierwotnie używanym w minikomputerach, TI-99/4 był pierwszym 16-bitowym komputerem domowym, a powiązany z nim kontroler wyświetlania wideo zapewniał kolorową grafikę i obsługę ikonek, co należało do najlepszych w swojej epoce.</text>
+			<text lang="ru">TI-99/4 и TI-99/4A — домашние компьютеры, выпущенные компанией Texas Instruments в 1979 и 1981 годах соответственно. Основанный на микропроцессоре Texas Instruments TMS9900, первоначально использовавшемся в миникомпьютерах, TI-99/4 был первым 16-битным домашним компьютером, а связанный с ним контроллер видеодисплея обеспечивал цветную графику и поддержку спрайтов, которые были одними из лучших для своего времени.</text>
+			<text lang="zh">TI-99/4和TI-99/4A是德州仪器公司分别于1979年和1981年发布的家用电脑。 TI-99/4 基于最初用于小型计算机的 Texas Instruments TMS9900 微处理器，是第一台 16 位家用计算机，相关视频显示控制器提供了当时最好的彩色图形和精灵支持。</text>
+			<text lang="ja">TI-99/4 と TI-99/4A は、それぞれ 1979 年と 1981 年にテキサス インスツルメンツによって発売されたホーム コンピュータです。 TI-99/4 は、もともとミニコンピュータで使用されていた Texas Instruments TMS9900 マイクロプロセッサをベースにした最初の 16 ビット ホーム コンピュータで、関連するビデオ ディスプレイ コントローラは、当時最高のカラー グラフィックスとスプライトのサポートを提供しました。</text>
+			<text lang="ar">كان TI-99/4 وTI-99/4A عبارة عن أجهزة كمبيوتر منزلية أصدرتها شركة Texas Instruments في عامي 1979 و1981 على التوالي. استنادًا إلى المعالج الدقيق Texas Instruments TMS9900 المستخدم أصلاً في أجهزة الكمبيوتر الصغيرة، كان TI-99/4 أول كمبيوتر منزلي 16 بت، وكانت وحدة التحكم في عرض الفيديو المرتبطة به توفر رسومات ملونة ودعمًا للصور المتحركة كان من بين أفضل ما في عصره.</text>
+			<text lang="he">ה-TI-99/4 ו-TI-99/4A היו מחשבים ביתיים ששוחררו על ידי Texas Instruments ב-1979 וב-1981, בהתאמה. בהתבסס על המיקרו-מעבד Texas Instruments TMS9900 ששימש במקור במחשבי מיני, ה-TI-99/4 היה המחשב הביתי הראשון של 16 סיביות, ובקר תצוגת הווידאו המשויך סיפק גרפיקה צבעונית ותמיכה ב-sprite שהייתה מהטובות בתקופתו.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>TI-99</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Future Pinball</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Future Pinball is a Windows pinball simulator and editor for creating and playing community-made 3D tables.</text>
+			<text lang="es">Future Pinball es un simulador y editor de pinball de Windows para crear y jugar mesas 3D creadas por la comunidad.</text>
+			<text lang="ca">Future Pinball és un simulador i editor de pinball de Windows per crear i jugar taules 3D fetes per la comunitat.</text>
+			<text lang="eu">Future Pinball Windows-eko pinball simulatzaile eta editorea da komunitateak egindako 3D taulak sortzeko eta jolasteko.</text>
+			<text lang="gl">Future Pinball é un simulador e editor de pinball de Windows para crear e xogar táboas 3D feitas pola comunidade.</text>
+			<text lang="fr">Future Pinball est un simulateur et éditeur de flipper Windows permettant de créer et de jouer à des tables 3D créées par la communauté.</text>
+			<text lang="pt">Future Pinball é um simulador e editor de pinball do Windows para criar e jogar mesas 3D feitas pela comunidade.</text>
+			<text lang="it">Future Pinball è un simulatore ed editor di flipper Windows per creare e giocare a tavoli 3D creati dalla comunità.</text>
+			<text lang="de">Future Pinball ist ein Windows-Flippersimulator und -Editor zum Erstellen und Spielen von von der Community erstellten 3D-Tischen.</text>
+			<text lang="pl">Future Pinball to symulator i edytor pinballa dla systemu Windows, służący do tworzenia i grania w stoły 3D stworzone przez społeczność.</text>
+			<text lang="ru">Future Pinball — это симулятор и редактор пинбола для Windows, предназначенный для создания и игры в 3D-столы, созданные сообществом.</text>
+			<text lang="zh">Future Pinball 是一个 Windows 弹球模拟器和编辑器，用于创建和玩社区制作的 3D 桌子。</text>
+			<text lang="ja">Future Pinball は、コミュニティが作成した 3D テーブルを作成してプレイするための Windows ピンボール シミュレーターおよびエディターです。</text>
+			<text lang="ar">Future Pinball عبارة عن محاكي ومحرر لعبة الكرة والدبابيس لنظام التشغيل Windows لإنشاء وتشغيل الجداول ثلاثية الأبعاد التي أنشأها المجتمع.</text>
+			<text lang="he">Future Pinball הוא סימולטור ועורך פינבול של Windows ליצירה ומשחק של שולחנות תלת מימד מתוצרת קהילה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>A56A27</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

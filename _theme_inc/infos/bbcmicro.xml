@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The BBC Micro is a series of microcomputers and associated peripherals designed and built by Acorn Computers in 1981 for The British Broadcasting Corporation (BBC).</text>
-			<text lang="es,gl,ca,eu">El BBC Micro, conocido cariñosamente como el Beeb, fue uno de los primeros ordenadores domésticos. Fue diseñado y construido en 1981 por Acorn Computers para la British Broadcasting Corporation (BBC).</text>
+			<text lang="es">El BBC Micro, conocido cariñosamente como el Beeb, fue uno de los primeros ordenadores domésticos. Fue diseñado y construido en 1981 por Acorn Computers para la British Broadcasting Corporation (BBC).</text>
+			<text lang="gl">A BBC Micro, coñecida como o Beeb, foi un dos primeiros ordenadores domésticos. Foi deseñado e construído en 1981 por Acorn Computers para a BBC.</text>
+			<text lang="ca">El BBC Micro, conegut affectuadament com el Beeb, va ser un dels primers ordinadors domèstics. Va ser dissenyat i construït el 1981 per Acorn Computers per a la British Broadcasting Corporation (BBC).</text>
+			<text lang="eu">BBC Micro, maitasunez Beeb bezala ezaguna, lehenengo etxeko ordenagailuetako bat izan zen. 1981ean diseinatu eta eraiki zuen Acorn Computers-ek British Broadcasting Corporation (BBC) enpresarentzat.</text>
+			<text lang="fr">Le BBC Micro est une série de micro-ordinateurs et de périphériques associés conçus et construits par Acorn Computers en 1981 pour la British Broadcasting Corporation (BBC).</text>
+			<text lang="pt">O BBC Micro é uma série de microcomputadores e periféricos associados projetados e construídos pela Acorn Computers em 1981 para a British Broadcasting Corporation (BBC).</text>
+			<text lang="it">BBC Micro è una serie di microcomputer e periferiche associate progettati e costruiti da Acorn Computers nel 1981 per The British Broadcasting Corporation (BBC).</text>
+			<text lang="de">Der BBC Micro ist eine Reihe von Mikrocomputern und zugehörigen Peripheriegeräten, die 1981 von Acorn Computers für die British Broadcasting Corporation (BBC) entwickelt und gebaut wurden.</text>
+			<text lang="pl">BBC Micro to seria mikrokomputerów i powiązanych urządzeń peryferyjnych zaprojektowanych i zbudowanych przez Acorn Computers w 1981 roku dla The British Broadcasting Corporation (BBC).</text>
+			<text lang="ru">BBC Micro — это серия микрокомпьютеров и сопутствующих периферийных устройств, разработанных и изготовленных компанией Acorn Computers в 1981 году для Британской радиовещательной корпорации (BBC).</text>
+			<text lang="zh">BBC Micro 是 Acorn Computers 于 1981 年为英国广播公司 (BBC) 设计和制造的一系列微型计算机及相关外围设备。</text>
+			<text lang="ja">BBC Micro は、1981 年に英国放送協会 (BBC) のために Acorn Computers によって設計および製造された一連のマイクロコンピューターおよび関連周辺機器です。</text>
+			<text lang="ar">بي بي سي مايكرو عبارة عن سلسلة من أجهزة الكمبيوتر الصغيرة والأجهزة الطرفية المرتبطة بها تم تصميمها وبناؤها بواسطة Acorn Computers في عام 1981 لصالح هيئة الإذاعة البريطانية (BBC).</text>
+			<text lang="he">ה-BBC Micro היא סדרה של מיקרו מחשבים וציוד היקפי נלווה שתוכננה ונבנתה על ידי Acorn Computers בשנת 1981 עבור תאגיד השידור הבריטי (BBC).</text>
 		</text>
 
 		<text name="system_name" extra="true">

@@ -8,11 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>A two-pane file manager, similar to Norton/Midnight commander, useful to manage all the /userdata files on your Batocera system.</text>
-			<text lang="es,gl,ca,eu">Un administrador de archivos de dos paneles, similar a Norton/Midnight Commander, útil para administrar todos los archivos ubicados en la carpeta /userdata de su sistema Batocera</text>
+			<text lang="es">Un administrador de archivos de dos paneles, similar a Norton/Midnight Commander, útil para administrar todos los archivos ubicados en la carpeta /userdata de su sistema Batocera</text>
+			<text lang="gl">Un administrador de arquivos de dous paneis, similar a Norton/Midnight Commander, útil para xestionar todos os arquivos situados na carpeta /datas do seu sistema Batocera</text>
+			<text lang="ca">Un administrador d'arxius de dos panells, similar a Norton/Midnight Commander, útil per gestionar tots els arxius ubicats en la carpeta /datà utilitzada del seu sistema Batocera</text>
+			<text lang="eu">Norton/Midnight Commander antzeko bi paneleko fitxategi kudeatzailea, zure Batocera sistemako karpetan dauden fitxategi guztiak kudeatzeko erabilgarria</text>
+			<text lang="fr">Un gestionnaire de fichiers à deux volets, similaire à Norton/Midnight Commander, utile pour gérer tous les fichiers /userdata sur votre système Batocera.</text>
+			<text lang="pt">Um gerenciador de arquivos de dois painéis, semelhante ao Norton/Midnight Commander, útil para gerenciar todos os arquivos /userdata em seu sistema Batocera.</text>
+			<text lang="it">Un file manager a due riquadri, simile a Norton/Midnight Commander, utile per gestire tutti i file /userdata sul tuo sistema Batocera.</text>
+			<text lang="de">Ein Dateimanager mit zwei Fenstern, ähnlich dem Norton/Midnight Commander, nützlich zum Verwalten aller /userdata-Dateien auf Ihrem Batocera-System.</text>
+			<text lang="pl">Dwupanelowy menedżer plików, podobny do Norton/Midnight Commander, przydatny do zarządzania wszystkimi plikami /userdata w systemie Batocera.</text>
+			<text lang="ru">Двухпанельный файловый менеджер, похожий на Norton/Midnight Commander, полезный для управления всеми файлами /userdata в вашей системе Batocera.</text>
+			<text lang="zh">两窗格文件管理器，类似于 Norton/Midnight Commander，可用于管理 Batocera 系统上的所有 /userdata 文件。</text>
+			<text lang="ja">Norton/Midnight コマンダーに似た 2 ペインのファイル マネージャー。Batocera システム上のすべての /userdata ファイルを管理するのに便利です。</text>
+			<text lang="ar">مدير ملفات مكون من جزأين، يشبه Norton/Midnight Commander، وهو مفيد لإدارة جميع ملفات /userdata الموجودة على نظام Batocera الخاص بك.</text>
+			<text lang="he">מנהל קבצים דו-חלוניות, בדומה ל-Norton/Midnight commander, שימושי לניהול כל קבצי /userdata במערכת Batocera שלך.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>OD-Commander</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F88808</color>
+			<colorEnd>FBB86B</colorEnd>
+		</image>
 	</view>
 </theme>

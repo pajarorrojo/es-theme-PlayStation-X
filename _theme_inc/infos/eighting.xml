@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>Eighting</text>
 		</text>
 		
+		<text name="system_description" extra="true">
+			<text>Eighting, associated with the Raizing label in arcades, developed shoot-'em-ups such as Battle Garegga and fighting games such as the Bloody Roar series.</text>
+			<text lang="es">Eighting, asociado con el sello Raizing en salas de juegos, desarrolló juegos de disparos como Battle Garegga y juegos de lucha como la serie Bloody Roar.</text>
+			<text lang="ca">Eighting, associat amb el segell Raizing a les salas recreatives, va desenvolupar shoot-em-ups com Battle Garegga i jocs de lluita com la sèrie Bloody Roar.</text>
+			<text lang="eu">Eighting-ek, arkupeetan Raizing zigiluarekin lotuta, Battle Garegga bezalako tiroak garatu zituen eta Bloody Roar seriea bezalako borroka jokoak garatu zituen.</text>
+			<text lang="gl">Eighting, asociado co selo Raizing en salas recreativas, desenvolveu tiroteos como Battle Garegga e xogos de loita como a serie Bloody Roar.</text>
+			<text lang="fr">Eighting, associé au label Raizing dans les salles d'arcade, a développé des shoot-'em-ups comme Battle Garegga et des jeux de combat comme la série Bloody Roar.</text>
+			<text lang="pt">Eighting, associada ao selo Raizing nos fliperamas, desenvolveu jogos de tiro como Battle Garegga e jogos de luta como a série Bloody Roar.</text>
+			<text lang="it">Eighting, associato all'etichetta Raizing nelle sale giochi, ha sviluppato sparatutto come Battle Garegga e giochi di combattimento come la serie Bloody Roar.</text>
+			<text lang="de">Eighting, in Spielhallen mit dem Label Raizing verbunden, entwickelte Shoot'em-Ups wie Battle Garegga und Kampfspiele wie die Bloody Roar-Serie.</text>
+			<text lang="pl">Eighting, związany z wytwórnią Raizing w salonach gier, stworzył strzelanki, takie jak Battle Garegga i gry walki, takie jak seria Bloody Roar.</text>
+			<text lang="ru">Eighting, связанная с лейблом Raizing в сфере игровых автоматов, разработала стрелялки, такие как Battle Garegga, и файтинги, такие как серия Bloody Roar.</text>
+			<text lang="zh">Augusting 与街机游戏中的 Raizing 标签相关，开发了 Battle Garegga 等射击游戏和 Bloody Roar 系列等格斗游戏。</text>
+			<text lang="ja">エイティングはアーケードのレイジング レーベルと提携し、バトル ガレッガなどのシューティング ゲームやブラッディ ロア シリーズなどの格闘ゲームを開発しました。</text>
+			<text lang="ar">قامت شركة Eighting، المرتبطة بعلامة Raising في الأروقة، بتطوير ألعاب إطلاق النار مثل Battle Garegga وألعاب القتال مثل سلسلة Bloody Roar.</text>
+			<text lang="he">Eighting, המזוהה עם הלייבל Raizing ב-arcades, פיתחה שוט-'em-ups כמו Battle Garegga ומשחקי לחימה כמו סדרת Bloody Roar.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FDB813</color>
+			<colorEnd>FED471</colorEnd>
+		</image>
 	</view>
 </theme>

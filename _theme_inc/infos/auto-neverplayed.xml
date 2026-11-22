@@ -8,11 +8,35 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		
 		<text name="system_name" extra="true">
-			<text lang="es,gl">Nunca Jugado</text>
+			<text lang="es">Nunca Jugado</text>
+			<text lang="gl">Sen xogar</text>
 			<text lang="fr">Jamais Joué</text>
 			<text lang="pt">Nunca Joguei</text>
 		</text>
 
 
+		<text name="system_description" extra="true">
+			<text>An automatic collection of games you haven’t played yet. A game leaves the collection after you launch it for the first time.</text>
+			<text lang="es">Colección automática de juegos que todavía no has jugado. Cada juego sale de la colección cuando lo abres por primera vez.</text>
+			<text lang="ca">Col·lecció automàtica de jocs als quals encara no has jugat. Cada joc surt de la col·lecció quan l’obres per primera vegada.</text>
+			<text lang="eu">Oraindik jokatu ez dituzun jokoen bilduma automatikoa. Joko bakoitza bildumatik kentzen da lehen aldiz abiarazten duzunean.</text>
+			<text lang="gl">Colección automática de xogos aos que aínda non xogaches. Cada xogo sae da colección cando o abres por primeira vez.</text>
+			<text lang="fr">Collection automatique des jeux auxquels vous n’avez pas encore joué. Chaque jeu quitte la collection dès son premier lancement.</text>
+			<text lang="pt">Coleção automática de jogos que ainda não jogaste. Cada jogo sai da coleção quando o inicias pela primeira vez.</text>
+			<text lang="it">Raccolta automatica dei giochi a cui non hai ancora giocato. Ogni gioco esce dalla raccolta al primo avvio.</text>
+			<text lang="de">Automatische Sammlung der Spiele, die du noch nicht gespielt hast. Sobald du ein Spiel zum ersten Mal startest, verschwindet es aus der Sammlung.</text>
+			<text lang="pl">Automatyczna kolekcja gier, w które jeszcze nie grałeś. Gra znika z kolekcji po pierwszym uruchomieniu.</text>
+			<text lang="ru">Автоматическая подборка игр, в которые вы ещё не играли. Игра исчезает из подборки после первого запуска.</text>
+			<text lang="zh">自动收录尚未玩过的游戏。首次启动游戏后，它将从此合集移除。</text>
+			<text lang="ja">まだ遊んでいないゲームを自動でまとめるコレクションです。ゲームを初めて起動すると、このコレクションから外れます。</text>
+			<text lang="ar">مجموعة تلقائية للألعاب التي لم تلعبها بعد. تُزال اللعبة من المجموعة بعد تشغيلها للمرة الأولى.</text>
+			<text lang="he">אוסף אוטומטי של משחקים שעדיין לא שיחקת בהם. משחק יוצא מהאוסף אחרי שמפעילים אותו בפעם הראשונה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
 	</view>
 </theme>

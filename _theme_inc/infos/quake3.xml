@@ -1,0 +1,55 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Quake III Arena</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Quake III Arena is a fast-paced first-person shooter released by id Software in 1999. Designed around arena combat, it supports matches against other players or computer-controlled opponents.
+
+Batocera runs the game with ioquake3 or vkQuake3. The latter uses Vulkan. Both ports require the original game data.</text>
+			<text lang="es">Quake III Arena es un juego de disparos en primera persona de ritmo rápido que id Software lanzó en 1999. Se centra en los combates en arena y permite disputar partidas contra otros jugadores o contra bots.
+
+Batocera ejecuta el juego con ioquake3 o vkQuake3. Este último utiliza Vulkan. Ambos ports necesitan los datos originales del juego.</text>
+			<text lang="ca">Quake III Arena és un joc de trets en primera persona de ritme ràpid que id Software va llançar el 1999. Se centra en els combats en arena i permet jugar contra altres jugadors o contra bots.
+
+Batocera executa el joc amb ioquake3 o vkQuake3. Aquest últim utilitza Vulkan. Tots dos ports necessiten les dades originals del joc.</text>
+			<text lang="eu">Quake III Arena id Softwarek 1999an kaleratutako lehen pertsonako tiro-joko bizkorra da. Arenako borroketan oinarritzen da, eta beste jokalarien edo boten aurka joka daiteke.
+
+Batocerak ioquake3 edo vkQuake3 bidez exekutatzen du jokoa. Azken horrek Vulkan erabiltzen du. Bi atakek jatorrizko jokoaren datuak behar dituzte.</text>
+			<text lang="gl">Quake III Arena é un xogo rápido de disparos en primeira persoa que id Software lanzou en 1999. Céntrase nos combates en arena e permite xogar contra outras persoas ou contra bots.
+
+Batocera executa o xogo con ioquake3 ou vkQuake3. Este último usa Vulkan. Ambas as adaptacións precisan os datos orixinais do xogo.</text>
+			<text lang="fr">Quake III Arena est un jeu de tir à la première personne au rythme rapide, publié par id Software en 1999. Axé sur les combats en arène, il permet d’affronter d’autres joueurs ou des bots.
+
+Batocera lance le jeu avec ioquake3 ou vkQuake3. Ce dernier utilise Vulkan. Les deux ports nécessitent les données du jeu original.</text>
+			<text lang="pt">Quake III Arena é um jogo de tiro na primeira pessoa de ritmo rápido que a id Software lançou em 1999. Centra-se em combates em arena e permite jogar contra outros jogadores ou bots.
+
+O Batocera executa o jogo com ioquake3 ou vkQuake3. O segundo utiliza Vulkan. Ambos os ports precisam dos dados originais do jogo.</text>
+			<text lang="it">Quake III Arena è uno sparatutto frenetico in prima persona pubblicato da id Software nel 1999. È incentrato sugli scontri in arena e consente di affrontare altri giocatori o bot.
+
+Batocera esegue il gioco con ioquake3 o vkQuake3. Quest’ultimo usa Vulkan. Entrambi i port richiedono i dati originali del gioco.</text>
+			<text lang="de">Quake III Arena ist ein temporeicher Ego-Shooter, den id Software 1999 veröffentlichte. Im Mittelpunkt stehen Arenakämpfe gegen andere Spieler oder Bots.
+
+Batocera startet das Spiel mit ioquake3 oder vkQuake3. Letzteres verwendet Vulkan. Beide Portierungen benötigen die Originalspieldaten.</text>
+			<text lang="pl">Quake III Arena to szybka strzelanka pierwszoosobowa wydana przez id Software w 1999 roku. Koncentruje się na walkach na arenie z innymi graczami lub botami.
+
+Batocera uruchamia grę za pomocą ioquake3 lub vkQuake3. Ten drugi silnik korzysta z Vulkan. Oba porty wymagają oryginalnych danych gry.</text>
+			<text lang="ru">Quake III Arena — динамичный шутер от первого лица, выпущенный id Software в 1999 году. В основе игры — сражения на арене против других игроков или ботов.
+
+Batocera запускает игру через ioquake3 или vkQuake3. Второй движок использует Vulkan. Оба порта требуют оригинальные данные игры.</text>
+			<text lang="zh">《Quake III Arena》是 id Software 于 1999 年推出的快节奏第一人称射击游戏。游戏以竞技场对战为核心，可与其他玩家或电脑对手交战。
+
+Batocera 可通过 ioquake3 或 vkQuake3 运行游戏，后者使用 Vulkan。两个移植版均需要原版游戏数据。</text>
+			<text lang="ja">Quake III Arenaは、id Softwareが1999年に発売したテンポの速い一人称視点シューティングゲームです。アリーナでの戦闘が中心で、ほかのプレイヤーやボットと対戦できます。
+
+Batoceraではioquake3またはvkQuake3で起動します。後者はVulkanを使用します。どちらの移植版にもオリジナルのゲームデータが必要です。</text>
+			<text lang="ar">Quake III Arena لعبة تصويب سريعة من منظور الشخص الأول أصدرتها id Software عام 1999. تركز على القتال في الساحات ضد لاعبين آخرين أو خصوم يتحكم بهم الحاسوب.
+
+تشغّل Batocera اللعبة عبر ioquake3 أو vkQuake3. يستخدم المحرك الثاني Vulkan. ويحتاج كلاهما إلى بيانات اللعبة الأصلية.</text>
+			<text lang="he">Quake III Arena הוא משחק יריות מהיר בגוף ראשון שהוציאה id Software ב-1999. המשחק מתמקד בקרבות בזירה מול שחקנים אחרים או יריבים הנשלטים בידי המחשב.
+
+Batocera מפעילה את המשחק באמצעות ioquake3 או vkQuake3. המנוע השני משתמש ב-Vulkan. שני הפורטים דורשים את נתוני המשחק המקוריים.</text>
+		</text>
+	</view>
+</theme>

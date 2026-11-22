@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <!-- Ignore data generated for another account or by an older addon. -->
+    <ra.points.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.points.ready>
+    <ra.rank.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.rank.ready>
+    <ra.friends.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.friends.ready>
+    <ra.following.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.following.ready>
+    <ra.followers.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.followers.ready>
+  </variables>
+</theme>

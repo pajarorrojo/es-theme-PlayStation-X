@@ -1,0 +1,35 @@
+<!-- Theme by pajarorrojo
+https://github.com/pajarorrojo/es-theme-PlayStation-X 
+-->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>An automatic collection of games compatible with a trackball. Roll the ball to move a cursor or character in any direction.</text>
+			<text lang="es">Colección automática de juegos compatibles con trackball. Gira la bola con la mano para mover un cursor o un personaje en cualquier dirección.</text>
+			<text lang="ca">Col·lecció automàtica de jocs compatibles amb trackball. Fes girar la bola amb la mà per moure un cursor o un personatge en qualsevol direcció.</text>
+			<text lang="eu">Trackballarekin bateragarriak diren jokoen bilduma automatikoa. Biratu bola eskuz kurtsorea edo pertsonaia edozein norabidetan mugitzeko.</text>
+			<text lang="gl">Colección automática de xogos compatibles con trackball. Xira a bóla coa man para mover un cursor ou un personaxe en calquera dirección.</text>
+			<text lang="fr">Collection automatique de jeux compatibles avec un trackball. Faites rouler la boule pour déplacer un curseur ou un personnage dans toutes les directions.</text>
+			<text lang="pt">Coleção automática de jogos compatíveis com trackball. Roda a bola com a mão para mover um cursor ou uma personagem em qualquer direção.</text>
+			<text lang="it">Raccolta automatica di giochi compatibili con la trackball. Fai rotolare la sfera per muovere un cursore o un personaggio in qualsiasi direzione.</text>
+			<text lang="de">Automatische Sammlung von Spielen mit Trackball-Unterstützung. Durch Drehen der Kugel bewegst du einen Cursor oder eine Spielfigur in jede Richtung.</text>
+			<text lang="pl">Automatyczna kolekcja gier obsługujących trackball. Obracaj kulkę, aby poruszać kursorem lub postacią w dowolnym kierunku.</text>
+			<text lang="ru">Автоматическая подборка игр с поддержкой трекбола. Вращайте шар рукой, чтобы перемещать курсор или персонажа в любом направлении.</text>
+			<text lang="zh">自动收录支持轨迹球的游戏。用手滚动球体，可以向任意方向移动光标或角色。</text>
+			<text lang="ja">トラックボール対応ゲームの自動コレクションです。ボールを手で転がすと、カーソルやキャラクターを任意の方向に動かせます。</text>
+			<text lang="ar">مجموعة تلقائية من الألعاب المتوافقة مع كرة التتبع. حرّك الكرة بيدك لتوجيه المؤشر أو الشخصية في أي اتجاه.</text>
+			<text lang="he">אוסף אוטומטי של משחקים שתומכים בכדור עקיבה. מגלגלים את הכדור ביד כדי להזיז סמן או דמות לכל כיוון.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text lang="es">Juegos con trackball</text>
+			<text lang="gl">Xogos con trackball</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
+	</view>
+</theme>

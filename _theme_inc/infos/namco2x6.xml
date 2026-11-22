@@ -1,0 +1,55 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Namco System 246/256</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Namco introduced the System 246 arcade platform in 2000, using Sony PlayStation 2 hardware as its basis. The System 256 was a later revision of the platform.
+
+Games for the System 246 include Ridge Racer V: Arcade Battle and Tekken 4. Tekken 5 is one of the best-known releases for the System 256.</text>
+			<text lang="es">Namco presentó la placa recreativa System 246 en 2000, con hardware basado en la PlayStation 2 de Sony. System 256 fue una revisión posterior de la plataforma.
+
+Entre los juegos de System 246 destacan Ridge Racer V: Arcade Battle y Tekken 4. Tekken 5 es uno de los títulos más conocidos de System 256.</text>
+			<text lang="ca">Namco va presentar la placa recreativa System 246 el 2000, amb maquinari basat en la PlayStation 2 de Sony. System 256 va ser una revisió posterior de la plataforma.
+
+Entre els jocs de System 246 destaquen Ridge Racer V: Arcade Battle i Tekken 4. Tekken 5 és un dels títols més coneguts de System 256.</text>
+			<text lang="eu">Namcok System 246 arcade-plaka aurkeztu zuen 2000n, Sonyren PlayStation 2 hardwarean oinarrituta. System 256 plataformaren ondorengo berrikuspena izan zen.
+
+System 246ko jokoen artean Ridge Racer V: Arcade Battle eta Tekken 4 nabarmentzen dira. Tekken 5 System 256ko titulu ezagunenetako bat da.</text>
+			<text lang="gl">Namco presentou a placa recreativa System 246 no ano 2000, con hardware baseado na PlayStation 2 de Sony. System 256 foi unha revisión posterior da plataforma.
+
+Entre os xogos de System 246 destacan Ridge Racer V: Arcade Battle e Tekken 4. Tekken 5 é un dos títulos máis coñecidos de System 256.</text>
+			<text lang="fr">Namco a présenté la carte d’arcade System 246 en 2000, sur la base du matériel de la PlayStation 2 de Sony. Le System 256 est une révision ultérieure de la plateforme.
+
+Ridge Racer V: Arcade Battle et Tekken 4 figurent parmi les jeux du System 246. Tekken 5 est l’un des titres les plus connus du System 256.</text>
+			<text lang="pt">A Namco apresentou a placa arcade System 246 em 2000, com hardware baseado na PlayStation 2 da Sony. A System 256 foi uma revisão posterior da plataforma.
+
+Entre os jogos da System 246 destacam-se Ridge Racer V: Arcade Battle e Tekken 4. Tekken 5 é um dos títulos mais conhecidos da System 256.</text>
+			<text lang="it">Namco presentò la scheda arcade System 246 nel 2000, basandosi sull’hardware della PlayStation 2 di Sony. System 256 fu una revisione successiva della piattaforma.
+
+Tra i giochi per System 246 spiccano Ridge Racer V: Arcade Battle e Tekken 4. Tekken 5 è uno dei titoli più noti per System 256.</text>
+			<text lang="de">Namco stellte die Arcade-Plattform System 246 im Jahr 2000 vor. Sie basierte auf der Hardware der PlayStation 2 von Sony. Das System 256 war eine spätere Überarbeitung der Plattform.
+
+Zu den Spielen für System 246 zählen Ridge Racer V: Arcade Battle und Tekken 4. Tekken 5 gehört zu den bekanntesten Titeln für System 256.</text>
+			<text lang="pl">Namco zaprezentowało platformę arcade System 246 w 2000 roku. Jej sprzęt oparto na konsoli PlayStation 2 firmy Sony. System 256 był późniejszą wersją tej platformy.
+
+Wśród gier na System 246 znalazły się Ridge Racer V: Arcade Battle i Tekken 4. Tekken 5 to jeden z najbardziej znanych tytułów na System 256.</text>
+			<text lang="ru">Namco представила аркадную платформу System 246 в 2000 году. Она была основана на аппаратной части Sony PlayStation 2. System 256 стала более поздней ревизией платформы.
+
+На System 246 вышли Ridge Racer V: Arcade Battle и Tekken 4. Один из наиболее известных релизов для System 256 — Tekken 5.</text>
+			<text lang="zh">Namco 于 2000 年推出基于 Sony PlayStation 2 硬件的街机平台 System 246。System 256 是该平台的后续修订版。
+
+System 246 的代表游戏包括《Ridge Racer V: Arcade Battle》和《Tekken 4》。《Tekken 5》是 System 256 最知名的作品之一。</text>
+			<text lang="ja">ナムコは2000年に、ソニーのPlayStation 2のハードウェアをベースにしたアーケード基板System 246を発表しました。System 256はその後継となる改良版です。
+
+System 246の代表作には『Ridge Racer V: Arcade Battle』や『鉄拳4』があります。『鉄拳5』はSystem 256の代表作の一つです。</text>
+			<text lang="ar">قدّمت Namco لوحة الأركيد System 246 عام 2000 اعتمادًا على عتاد Sony PlayStation 2. وكان System 256 مراجعة لاحقة للمنصة.
+
+من أبرز ألعاب System 246 لعبتا Ridge Racer V: Arcade Battle وTekken 4. وتعدّ Tekken 5 من أشهر ألعاب System 256.</text>
+			<text lang="he">Namco הציגה את פלטפורמת הארקייד System 246 בשנת 2000, על בסיס החומרה של Sony PlayStation 2. ה-System 256 היה גרסה מאוחרת יותר של הפלטפורמה.
+
+בין המשחקים ל-System 246 אפשר למצוא את Ridge Racer V: Arcade Battle ואת Tekken 4. ‏Tekken 5 הוא אחד המשחקים הידועים ביותר ל-System 256.</text>
+		</text>
+	</view>
+</theme>

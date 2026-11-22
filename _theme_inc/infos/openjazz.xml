@@ -1,0 +1,64 @@
+<!-- Cover artwork by Epic Games, cropped from the Jazz Jackrabbit Collection image published on GOG.
+https://www.gog.com/en/game/jazz_jackrabbit_collection
+https://images.gog-statics.com/de05d7c19090e21087b7875326e53eb59a7fbcd51315e88f1ef869b0036759cd.jpg -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Jazz Jackrabbit</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Jazz Jackrabbit is a fast-paced 2D platform game released by Epic MegaGames for DOS in 1994. Jazz travels between planets to rescue Princess Eva Earlong from Devan Shell.
+
+OpenJazz is an open-source reimplementation of the game’s engine, originally developed by Alister Thomson. It runs on modern systems and requires the original game data.</text>
+			<text lang="es">Jazz Jackrabbit es un juego de plataformas 2D de ritmo rápido que Epic MegaGames publicó para DOS en 1994. Jazz viaja de planeta en planeta para rescatar a la princesa Eva Earlong de Devan Shell.
+
+OpenJazz es una reimplementación de código abierto del motor, iniciada por Alister Thomson. Funciona en sistemas modernos y necesita los archivos de datos del juego original.</text>
+			<text lang="ca">Jazz Jackrabbit és un joc de plataformes 2D de ritme ràpid que Epic MegaGames va publicar per a DOS el 1994. Jazz viatja de planeta en planeta per rescatar la princesa Eva Earlong de Devan Shell.
+
+OpenJazz és una reimplementació de codi obert del motor, iniciada per Alister Thomson. Funciona en sistemes moderns i necessita els fitxers de dades del joc original.</text>
+			<text lang="eu">Jazz Jackrabbit Epic MegaGamesek 1994an DOSerako argitaratutako 2D plataforma-joko azkarra da. Jazz planetaz planeta dabil Eva Earlong printzesa Devan Shellen eskuetatik askatzeko.
+
+OpenJazz jokoaren motorraren kode irekiko berrinplementazioa da, Alister Thomsonek abiatua. Sistema modernoetan dabil eta jatorrizko jokoaren datu-fitxategiak behar ditu.</text>
+			<text lang="gl">Jazz Jackrabbit é un xogo de plataformas 2D de ritmo rápido que Epic MegaGames publicou para DOS en 1994. Jazz viaxa de planeta en planeta para rescatar a princesa Eva Earlong de Devan Shell.
+
+OpenJazz é unha reimplementación de código aberto do motor, iniciada por Alister Thomson. Funciona en sistemas modernos e precisa os ficheiros de datos do xogo orixinal.</text>
+			<text lang="fr">Jazz Jackrabbit est un jeu de plates-formes 2D au rythme rapide, publié par Epic MegaGames sous DOS en 1994. Jazz voyage de planète en planète pour sauver la princesse Eva Earlong des griffes de Devan Shell.
+
+OpenJazz est une réimplémentation open source du moteur, lancée par Alister Thomson. Elle fonctionne sur les systèmes modernes et nécessite les fichiers de données du jeu original.</text>
+			<text lang="pt">Jazz Jackrabbit é um jogo de plataformas 2D de ritmo rápido que a Epic MegaGames lançou para DOS em 1994. Jazz viaja de planeta em planeta para salvar a princesa Eva Earlong de Devan Shell.
+
+O OpenJazz é uma reimplementação de código aberto do motor, iniciada por Alister Thomson. Funciona em sistemas modernos e requer os ficheiros de dados do jogo original.</text>
+			<text lang="it">Jazz Jackrabbit è un platform 2D dal ritmo veloce pubblicato da Epic MegaGames per DOS nel 1994. Jazz viaggia da un pianeta all’altro per salvare la principessa Eva Earlong da Devan Shell.
+
+OpenJazz è una reimplementazione open source del motore, avviata da Alister Thomson. Funziona sui sistemi moderni e richiede i file di dati del gioco originale.</text>
+			<text lang="de">Jazz Jackrabbit ist ein temporeiches 2D-Jump-and-Run, das Epic MegaGames 1994 für DOS veröffentlichte. Jazz reist von Planet zu Planet, um Prinzessin Eva Earlong aus den Fängen von Devan Shell zu retten.
+
+OpenJazz ist eine quelloffene Neuimplementierung der Spiel-Engine, die Alister Thomson ins Leben rief. Sie läuft auf modernen Systemen und benötigt die Originalspieldaten.</text>
+			<text lang="pl">Jazz Jackrabbit to szybka platformówka 2D wydana przez Epic MegaGames na DOS w 1994 roku. Jazz podróżuje między planetami, aby uratować księżniczkę Evę Earlong z rąk Devana Shella.
+
+OpenJazz to otwartoźródłowa reimplementacja silnika, zapoczątkowana przez Alistera Thomsona. Działa na współczesnych systemach i wymaga oryginalnych plików gry.</text>
+			<text lang="ru">Jazz Jackrabbit — динамичный двумерный платформер, выпущенный Epic MegaGames для DOS в 1994 году. Джазз путешествует между планетами, чтобы спасти принцессу Еву Эрлонг из рук Девана Шелла.
+
+OpenJazz — новая реализация игрового движка с открытым исходным кодом, разработку которой начал Алистер Томсон. Она работает на современных системах и требует оригинальные файлы игры.</text>
+			<text lang="zh">《Jazz Jackrabbit》是 Epic MegaGames 于 1994 年在 DOS 平台发行的快节奏 2D 平台游戏。Jazz 穿梭于各个星球，试图从 Devan Shell 手中救出 Eva Earlong 公主。
+
+OpenJazz 是由 Alister Thomson 发起的开源引擎重实现。它可在现代系统上运行，并需要原版游戏数据文件。</text>
+			<text lang="ja">Jazz Jackrabbitは、Epic MegaGamesが1994年にDOS向けに発売したテンポの速い2Dアクションゲームです。主人公のジャズは、Devan ShellにさらわれたEva Earlong姫を救うため、惑星を巡ります。
+
+OpenJazzは、Alister Thomsonが開発を始めたオープンソースのエンジン再実装です。現代のシステムで動作し、オリジナルのゲームデータが必要です。</text>
+			<text lang="ar">Jazz Jackrabbit لعبة منصات سريعة ثنائية الأبعاد أصدرتها Epic MegaGames لنظام DOS عام 1994. يتنقل Jazz بين الكواكب لإنقاذ الأميرة Eva Earlong من Devan Shell.
+
+OpenJazz إعادة تنفيذ مفتوحة المصدر لمحرك اللعبة بدأها Alister Thomson. تعمل على الأنظمة الحديثة وتحتاج إلى ملفات البيانات الأصلية للعبة.</text>
+			<text lang="he">Jazz Jackrabbit הוא משחק פלטפורמה דו־ממדי מהיר שהוציאה Epic MegaGames ל-DOS ב-1994. ג׳אז עובר בין כוכבי לכת כדי להציל את הנסיכה אווה ארלונג מידיו של דוואן של.
+
+OpenJazz הוא מימוש מחדש בקוד פתוח של מנוע המשחק, שיזם אליסטר תומסון. הוא פועל במערכות מודרניות ודורש את קובצי הנתונים של המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>48277A</color>
+			<colorEnd>78D421</colorEnd>
+		</image>
+	</view>
+</theme>

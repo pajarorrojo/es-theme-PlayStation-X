@@ -7,7 +7,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 			<text>Sports videogames is a genre that simulates the practice of sports. Most sports have been recreated with a videogame, including team sports, track and field, extreme sports, and combat sports.</text>
-			<text lang="es,gl">Videojuegos que simulan las reglas y el terreno de juego tradicionales. Casi todos los deportes conocidos han sido recreados en un videojuego, incluyendo deportes de equipo, atletismo, deportes extremos y deportes de combate.</text>
+			<text lang="es">Videojuegos que simulan las reglas y el terreno de juego tradicionales. Casi todos los deportes conocidos han sido recreados en un videojuego, incluyendo deportes de equipo, atletismo, deportes extremos y deportes de combate.</text>
+			<text lang="gl">Xogos de vídeo que simulam as regras e o campo de xogo tradicional. Case todos os deportes coñecidos foron recreados nun videoxogo, incluíndo deportes de equipo, atletismo, deportes extremos e deportes de combate.</text>
 			<text lang="ca">Els videojocs esportius són un gènere que simula la pràctica de esports. La majoria dels esports han estat recreats en un videojoc, incloent esports d'equip, atletisme, esports extremos i esports de combat.</text>
 			<text lang="eu">Kirol joko bideoak kirola praktikatzeari ohikoak dira. Kirol asko bideojoko batean erreproduziatu dira, talde kirolak, atletismoa, kirol ekstremoak eta borroka kirolak barne.</text>
 			<text lang="fr">Les jeux vidéo de sport est un genre qui simule la pratique des sports. La plupart des sports ont été recréés avec un jeu, y compris les sports d'équipe, l'athlétisme, les sports extrêmes et les sports de combat.</text>
@@ -18,6 +19,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">Спортивные видеоигры - это жанр, который имитирует практику спорта. Большинство видов спорта были воссозданы в игре, включая командные виды спорта, легкую атлетику, экстремальные виды спорта и боевые виды спорта.</text>
 			<text lang="zh">体育电子游戏是一种模拟运动实践的游戏类型。大多数体育项目都已经在电子游戏中重现，包括团队运动、田径、极限运动和格斗运动。</text>
 			<text lang="ja">スポーツビデオゲームはスポーツの実践を模擬するジャンルです。チームスポーツ、陸上競技、エクストリームスポーツ、格闘スポーツなど、ほとんどのスポーツがビデオゲームで再現されています。</text>
+			<text lang="ar">ألعاب الفيديو الرياضية هي نوع يحاكي ممارسة الألعاب الرياضية. تم إعادة إنشاء معظم الألعاب الرياضية باستخدام ألعاب الفيديو، بما في ذلك الرياضات الجماعية، وسباقات المضمار والميدان، والرياضات المتطرفة، والرياضات القتالية.</text>
+			<text lang="he">משחקי וידאו ספורט הוא ז'אנר המדמה תרגול ספורט. רוב ענפי הספורט שוחזרו עם משחק וידאו, כולל ספורט קבוצתי, ספורט אתגרי, ספורט אתגרי וספורט לחימה.</text>
 		</text>
 
 	</view>

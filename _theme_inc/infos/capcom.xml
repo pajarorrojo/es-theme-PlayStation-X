@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Capcom Classics</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Capcom's arcade catalogue spans action, fighting and platform games. It includes Street Fighter, Final Fight and many other titles for the company's CPS hardware.</text>
+			<text lang="es">El catálogo de arcade de Capcom abarca juegos de acción, lucha y plataformas. Incluye Street Fighter, Final Fight y muchos otros títulos para el hardware CPS de la compañía.</text>
+			<text lang="ca">El catàleg arcade de Capcom inclou jocs d'acció, lluita i plataformes. Inclou Street Fighter, Final Fight i molts altres títols per al maquinari CPS de la companyia.</text>
+			<text lang="eu">Capcom-en arcade katalogoak ekintza, borroka eta plataforma jokoak barne hartzen ditu. Street Fighter, Final Fight eta konpainiaren CPS hardwarerako beste hainbat titulu biltzen ditu.</text>
+			<text lang="gl">O catálogo arcade de Capcom abarca xogos de acción, loita e plataformas. Inclúe Street Fighter, Final Fight e moitos outros títulos para o hardware CPS da compañía.</text>
+			<text lang="fr">Le catalogue d'arcade de Capcom couvre les jeux d'action, de combat et de plateforme. Il comprend Street Fighter, Final Fight et de nombreux autres titres pour le matériel CPS de la société.</text>
+			<text lang="pt">O catálogo arcade da Capcom abrange jogos de ação, luta e plataforma. Inclui Street Fighter, Final Fight e muitos outros títulos para o hardware CPS da empresa.</text>
+			<text lang="it">Il catalogo arcade di Capcom spazia da giochi d'azione, di combattimento e di piattaforma. Include Street Fighter, Final Fight e molti altri titoli per l'hardware CPS dell'azienda.</text>
+			<text lang="de">Der Arcade-Katalog von Capcom umfasst Action-, Kampf- und Plattformspiele. Es umfasst Street Fighter, Final Fight und viele andere Titel für die CPS-Hardware des Unternehmens.</text>
+			<text lang="pl">Katalog gier arkadowych Capcom obejmuje gry akcji, bijatyki i platformówki. Obejmuje Street Fighter, Final Fight i wiele innych tytułów na sprzęt CPS firmy.</text>
+			<text lang="ru">Каталог аркадных игр Capcom включает в себя экшн, файтинги и платформеры. В него входят Street Fighter, Final Fight и многие другие игры для оборудования CPS компании.</text>
+			<text lang="zh">Capcom 的街机游戏涵盖动作、格斗和平台游戏。它包括《街头霸王》、《Final Fight》以及许多其他适用于该公司 CPS 硬件的游戏。</text>
+			<text lang="ja">カプコンのアーケード カタログは、アクション、格闘、プラットフォーム ゲームに及びます。これには、ストリートファイター、ファイナルファイト、および同社の CPS ハードウェア用の他の多くのタイトルが含まれます。</text>
+			<text lang="ar">يشمل كتالوج الآركيد الخاص بشركة Capcom ألعاب الحركة والقتال والمنصة. وهي تتضمن Street Fighter وFinal Fight والعديد من العناوين الأخرى لأجهزة CPS الخاصة بالشركة.</text>
+			<text lang="he">קטלוג הארקייד של Capcom משתרע על פני משחקי פעולה, לחימה ופלטפורמה. הוא כולל Street Fighter, Final Fight וכותרים רבים אחרים עבור חומרת ה-CPS של החברה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFD522</color>
+			<colorEnd>194A9F</colorEnd>
+		</image>
 	</view>
 </theme>

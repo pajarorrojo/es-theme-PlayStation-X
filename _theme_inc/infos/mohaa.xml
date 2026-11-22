@@ -1,0 +1,64 @@
+<!-- Game artwork and wordmark published by GOG:
+https://www.gog.com/en/game/medal_of_honor_allied_assault_war_chest
+Port emblem: https://github.com/openmoh/openmohaa/blob/HEAD/docs/assets/favicon.png -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Medal of Honor: Allied Assault</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Medal of Honor: Allied Assault is a first-person shooter developed by 2015, Inc. and published by Electronic Arts in 2002. Its Second World War campaign includes the Normandy landings at Omaha Beach.
+
+OpenMoHAA is an open-source reimplementation of the game engine for modern systems. It requires the original game data and also supports the Spearhead and Breakthrough expansions.</text>
+			<text lang="es">Medal of Honor: Allied Assault es un juego de disparos en primera persona desarrollado por 2015, Inc. y publicado por Electronic Arts en 2002. Su campaña ambientada en la Segunda Guerra Mundial incluye el desembarco de Normandía en la playa de Omaha.
+
+OpenMoHAA es una reimplementación de código abierto del motor para sistemas modernos. Necesita los datos originales del juego y también admite las expansiones Spearhead y Breakthrough.</text>
+			<text lang="ca">Medal of Honor: Allied Assault és un joc de trets en primera persona desenvolupat per 2015, Inc. i publicat per Electronic Arts el 2002. La campanya, ambientada en la Segona Guerra Mundial, inclou el desembarcament de Normandia a la platja d’Omaha.
+
+OpenMoHAA és una reimplementació de codi obert del motor per a sistemes moderns. Necessita les dades originals del joc i també admet les expansions Spearhead i Breakthrough.</text>
+			<text lang="eu">Medal of Honor: Allied Assault 2015, Inc. enpresak garatu eta Electronic Artsek 2002an argitaratutako lehen pertsonako tiro-jokoa da. Bigarren Mundu Gerran girotutako kanpainak Normandiako lehorreratzea jasotzen du, Omaha hondartzan.
+
+OpenMoHAA jokoaren motorraren kode irekiko berrinplementazioa da, sistema modernoetarako egina. Jatorrizko jokoaren datuak behar ditu, eta Spearhead eta Breakthrough hedapenak ere onartzen ditu.</text>
+			<text lang="gl">Medal of Honor: Allied Assault é un xogo de disparos en primeira persoa desenvolvido por 2015, Inc. e publicado por Electronic Arts en 2002. A súa campaña, ambientada na Segunda Guerra Mundial, inclúe o desembarco de Normandía na praia de Omaha.
+
+OpenMoHAA é unha reimplementación de código aberto do motor para sistemas modernos. Precisa os datos orixinais do xogo e tamén admite as expansións Spearhead e Breakthrough.</text>
+			<text lang="fr">Medal of Honor: Allied Assault est un jeu de tir à la première personne développé par 2015, Inc. et publié par Electronic Arts en 2002. Sa campagne, située durant la Seconde Guerre mondiale, comprend le débarquement de Normandie à Omaha Beach.
+
+OpenMoHAA est une réimplémentation open source du moteur pour les systèmes modernes. Elle nécessite les données du jeu original et prend également en charge les extensions Spearhead et Breakthrough.</text>
+			<text lang="pt">Medal of Honor: Allied Assault é um jogo de tiro na primeira pessoa desenvolvido pela 2015, Inc. e publicado pela Electronic Arts em 2002. A campanha, passada na Segunda Guerra Mundial, inclui o desembarque da Normandia na praia de Omaha.
+
+O OpenMoHAA é uma reimplementação de código aberto do motor para sistemas modernos. Requer os dados originais do jogo e também suporta as expansões Spearhead e Breakthrough.</text>
+			<text lang="it">Medal of Honor: Allied Assault è uno sparatutto in prima persona sviluppato da 2015, Inc. e pubblicato da Electronic Arts nel 2002. La campagna, ambientata nella seconda guerra mondiale, include lo sbarco in Normandia a Omaha Beach.
+
+OpenMoHAA è una reimplementazione open source del motore per i sistemi moderni. Richiede i dati originali del gioco e supporta anche le espansioni Spearhead e Breakthrough.</text>
+			<text lang="de">Medal of Honor: Allied Assault ist ein Ego-Shooter von 2015, Inc., den Electronic Arts 2002 veröffentlichte. Die Kampagne spielt im Zweiten Weltkrieg und umfasst die Landung in der Normandie am Omaha Beach.
+
+OpenMoHAA ist eine quelloffene Neuimplementierung der Engine für moderne Systeme. Sie benötigt die Originalspieldaten und unterstützt auch die Erweiterungen Spearhead und Breakthrough.</text>
+			<text lang="pl">Medal of Honor: Allied Assault to pierwszoosobowa strzelanka stworzona przez 2015, Inc. i wydana przez Electronic Arts w 2002 roku. Kampania osadzona w realiach II wojny światowej obejmuje lądowanie w Normandii na plaży Omaha.
+
+OpenMoHAA to otwartoźródłowa reimplementacja silnika na współczesne systemy. Wymaga oryginalnych danych gry i obsługuje również dodatki Spearhead oraz Breakthrough.</text>
+			<text lang="ru">Medal of Honor: Allied Assault — шутер от первого лица, разработанный 2015, Inc. и выпущенный Electronic Arts в 2002 году. Кампания посвящена Второй мировой войне и включает высадку в Нормандии на пляже Омаха.
+
+OpenMoHAA — открытая реализация движка для современных систем. Она требует оригинальные данные игры и поддерживает дополнения Spearhead и Breakthrough.</text>
+			<text lang="zh">《Medal of Honor: Allied Assault》是由 2015, Inc. 开发、Electronic Arts 于 2002 年发行的第一人称射击游戏。游戏以第二次世界大战为背景，战役包括在奥马哈海滩进行的诺曼底登陆。
+
+OpenMoHAA 是面向现代系统的开源引擎重实现。它需要原版游戏数据，并支持资料片《Spearhead》和《Breakthrough》。</text>
+			<text lang="ja">Medal of Honor: Allied Assaultは、2015, Inc.が開発し、Electronic Artsが2002年に発売したファーストパーソン・シューティングゲームです。第二次世界大戦を舞台とするキャンペーンには、オマハ・ビーチへのノルマンディー上陸が含まれます。
+
+OpenMoHAAは、現代のシステム向けにゲームエンジンを再実装したオープンソースプロジェクトです。オリジナルのゲームデータを必要とし、SpearheadとBreakthroughの拡張版にも対応します。</text>
+			<text lang="ar">Medal of Honor: Allied Assault لعبة تصويب من منظور الشخص الأول طورتها 2015, Inc. ونشرتها Electronic Arts عام 2002. تدور حملتها خلال الحرب العالمية الثانية وتشمل إنزال نورماندي على شاطئ أوماها.
+
+OpenMoHAA إعادة تنفيذ مفتوحة المصدر لمحرك اللعبة على الأنظمة الحديثة. يتطلب بيانات اللعبة الأصلية ويدعم أيضًا توسعتي Spearhead وBreakthrough.</text>
+			<text lang="he">Medal of Honor: Allied Assault הוא משחק יריות בגוף ראשון שפיתחה 2015, Inc. והפיצה Electronic Arts ב-2002. המערכה מתרחשת במלחמת העולם השנייה וכוללת את הנחיתה בנורמנדי בחוף אומהה.
+
+OpenMoHAA הוא מימוש מחדש בקוד פתוח של המנוע למערכות מודרניות. הוא דורש את נתוני המשחק המקורי ותומך גם בהרחבות Spearhead ו-Breakthrough.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>1C3048</color>
+			<colorEnd>B19A72</colorEnd>
+		</image>
+	</view>
+</theme>

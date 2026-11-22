@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>显示游戏描述</theme.gameDescription>
     <carouselViewName>水平旋转木马</carouselViewName>
     <ps4StylelViewName>PS4 风格</ps4StylelViewName>
-    <ps5StylelViewName>PS5 风格</ps5StylelViewName>
+    <ps5StylelViewName>PS5 网格</ps5StylelViewName>
+    <ps5ClassicViewName>PS5 风格</ps5ClassicViewName>
     <theme.mainImage>特色图片</theme.mainImage>    
     <theme.gridImage>旋转木马或网格图像</theme.gridImage>
     <fullGridlViewName>完整网格</fullGridlViewName>
     <theme.gamesplash-type>游戏加载屏幕</theme.gamesplash-type>
+    <theme.splashStyle>加载界面样式</theme.splashStyle>
     <image-full-size>全屏图像</image-full-size>
     <theme.nav-sounds>导航声音</theme.nav-sounds>
     <singlelViewName>逐场比赛</singlelViewName>
@@ -110,6 +112,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.thumbnail-type>游戏盒子类型(优先)</theme.thumbnail-type>
     <theme.showlogo>显示游戏徽标</theme.showlogo>
     <theme.topinfoarea>热门信息区域</theme.topinfoarea>
+    <theme.showrapoints>显示 RetroAchievements 积分</theme.showrapoints>
+    <theme.showrarank>显示 RetroAchievements 排名</theme.showrarank>
+		<theme.showrafriends>显示 RetroAchievements 关注关系</theme.showrafriends>
+		<theme.ra.mutual>互相关注</theme.ra.mutual>
+		<theme.ra.following>正在关注</theme.ra.following>
+		<theme.ra.followers>关注者</theme.ra.followers>
+		<theme.ra.refresh>RetroAchievements 更新</theme.ra.refresh>
+		<theme.ra.refresh.auto>自动重新加载</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>仅通知</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>检测到 RetroAchievements 数据变化。请刷新游戏列表。</theme.ra.refresh.notice>
+    <theme.rapointsupdating>检测到 RetroAchievements 发生变化…正在更新数据</theme.rapointsupdating>
+    <theme.rapointssetup>参阅 README 以启用</theme.rapointssetup>
+		<theme.hide_ra_setup>隐藏此消息</theme.hide_ra_setup>
     <theme.clean>干净/最小</theme.clean>
     <theme.region>区域</theme.region>
     <theme.europe>欧洲</theme.europe>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>TAITO</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Taito developed and published arcade games including Space Invaders, Bubble Bobble and Darius. Its catalogue covers shooters, platform games and many other genres.</text>
+			<text lang="es">Taito desarrolló y publicó juegos arcade, incluidos Space Invaders, Bubble Bobble y Darius. Su catálogo abarca shooters, juegos de plataformas y muchos otros géneros.</text>
+			<text lang="ca">Taito va desenvolupar i va publicar jocs d'arcade com Space Invaders, Bubble Bobble i Darius. El seu catàleg inclou shooters, jocs de plataformes i molts altres gèneres.</text>
+			<text lang="eu">Taitok arcade jokoak garatu eta argitaratu zituen, besteak beste, Space Invaders, Bubble Bobble eta Darius. Bere katalogoak shooters, plataforma-jokoak eta beste hainbat genero biltzen ditu.</text>
+			<text lang="gl">Taito desenvolveu e publicou xogos de arcade, incluíndo Space Invaders, Bubble Bobble e Darius. O seu catálogo abrangue shooters, xogos de plataformas e moitos outros xéneros.</text>
+			<text lang="fr">Taito a développé et publié des jeux d'arcade, notamment Space Invaders, Bubble Bobble et Darius. Son catalogue couvre des jeux de tir, des jeux de plateforme et bien d'autres genres.</text>
+			<text lang="pt">A Taito desenvolveu e publicou jogos de arcade, incluindo Space Invaders, Bubble Bobble e Darius. Seu catálogo abrange jogos de tiro, jogos de plataforma e muitos outros gêneros.</text>
+			<text lang="it">Taito ha sviluppato e pubblicato giochi arcade tra cui Space Invaders, Bubble Bobble e Darius. Il suo catalogo comprende sparatutto, giochi di piattaforma e molti altri generi.</text>
+			<text lang="de">Taito entwickelte und veröffentlichte Arcade-Spiele wie Space Invaders, Bubble Bobble und Darius. Der Katalog umfasst Shooter, Plattformspiele und viele andere Genres.</text>
+			<text lang="pl">Taito opracował i opublikował gry zręcznościowe, w tym Space Invaders, Bubble Bobble i Darius. W jej katalogu znajdują się strzelanki, gry platformowe i wiele innych gatunków.</text>
+			<text lang="ru">Тайто разработал и опубликовал аркадные игры, включая Space Invaders, Bubble Bobble и Darius. В его каталоге представлены шутеры, платформеры и многие другие жанры.</text>
+			<text lang="zh">Taito 开发并发行了《太空侵略者》、《泡泡龙》和《大流士》等街机游戏。其目录涵盖射击游戏、平台游戏和许多其他类型。</text>
+			<text lang="ja">タイトーは、スペースインベーダー、バブルボブル、ダライアスなどのアーケードゲームを開発、発行しました。そのカタログには、シューティング ゲーム、プラットフォーム ゲーム、その他多くのジャンルが含まれています。</text>
+			<text lang="ar">قام تايتو بتطوير ونشر ألعاب الأركيد بما في ذلك Space Invaders وBubble Bobble وDarius. يغطي كتالوجها ألعاب الرماية وألعاب المنصات والعديد من الأنواع الأخرى.</text>
+			<text lang="he">Taito פיתח ופרסם משחקי ארקייד כולל Space Invaders, Bubble Bobble ו-Darius. הקטלוג שלה מכסה יריות, משחקי פלטפורמה וז'אנרים רבים אחרים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>110F10</color>
+			<colorEnd>EE3825</colorEnd>
+		</image>
 	</view>
 </theme>

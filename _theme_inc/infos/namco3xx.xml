@@ -1,0 +1,31 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>Namco 3xx groups arcade games for the PlayStation 3-based Namco System 357 and 369 boards.</text>
+			<text lang="es">Namco 3xx agrupa juegos recreativos para las placas Namco System 357 y 369, basadas en PlayStation 3.</text>
+			<text lang="ca">Namco 3xx agrupa jocs recreatius per a les plaques Namco System 357 i 369, basades en PlayStation 3.</text>
+			<text lang="eu">Namco 3xx bildumak PlayStation 3n oinarritutako Namco System 357 eta 369 plaketarako arcade-jokoak biltzen ditu.</text>
+			<text lang="fr">Namco 3xx regroupe des jeux d'arcade pour les cartes Namco System 357 et 369 basées sur la PlayStation 3.</text>
+			<text lang="pt">Namco 3xx agrupa jogos de arcade para os placas Namco System 357 e 369 baseadas na PlayStation 3.</text>
+			<text lang="it">Namco 3xx raggruppa giochi arcade per il sistema Namco 357 e 369 basati su PlayStation 3.</text>
+			<text lang="ja">Namco 3xxは,PlayStation 3ベースのnamco System 357と369ボードのアーケードゲームをグループ化している.</text>
+			<text lang="de">Namco 3xx gruppiert Arcade-Spiele für das PlayStation 3-basierte Namco System 357 und 369 Boards.</text>
+			<text lang="ar">Namco 3xx مجموعة ألعاب أركاد لـ PlayStation 3 على أساس Namco System 357 و 369 لوحات.</text>
+			<text lang="he">Namco 3xx קבוצה משחקי ארקייד עבור מערכת Namco 357 ו-369 של PlayStation 3.</text>
+			<text lang="ru">Namco 3xx группирует аркадные игры для платформы Namco System 357 и 369 на базе PlayStation 3.</text>
+			<text lang="pl">Namco 3xx skupia gry arcade dla PlayStation 3 na podstawie Namco System 357 i 369 tablic.</text>
+			<text lang="zh">纳姆科3xx集成了基于PlayStation3的纳姆科系统357和369板的游戏游戏.</text>
+			<text lang="gl">Namco 3xx agrupa xogos recreativos para as placas Namco System 357 e 369, baseadas na PlayStation 3.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text>Namco 3xx</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>DA202A</color>
+			<colorEnd>F6A21D</colorEnd>
+		</image>
+	</view>
+</theme>

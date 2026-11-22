@@ -6,13 +6,30 @@
 		
 		<text name="system_description" extra="true">
 			<text>Palm, Inc. is a hardware and software manufacturing company founded in 1992. It was absorbed by U.S. Robotics Corp. 1995. In June 1997 Palm became a subsidiary of 3Com.</text>
-			<text lang="es,gl,ca,eu">Palm, Inc. es una empresa de fabricación de hardware y software fundada en 1992. Fue absorbida por U.S. Robotics Corp. 1995. En junio de 1997 Palm se convirtió en una subsidiaria de 3Com.</text>
+			<text lang="es">Palm, Inc. es una empresa de fabricación de hardware y software fundada en 1992. Fue absorbida por U.S. Robotics Corp. 1995. En junio de 1997 Palm se convirtió en una subsidiaria de 3Com.</text>
+			<text lang="gl">Palm, Inc. é unha empresa de fabricación de hardware e software fundada en 1992. Foi absorbida polos Estados Unidos. Robotics Corp. 1995. En xuño de 1997 Palm converteuse nunha filial de 3Com.</text>
+			<text lang="ca">Palm, Inc. és una empresa de fabricació d'hardware i software fundada el 1992. Va ser absorbida pels EUA. Robotics Corp. 1995. El juny de 1997 Palm es va convertir en una filial de 3Com.</text>
+			<text lang="eu">Palm, Inc. 1992an sortutako hardware eta software fabrikazio enpresa da. Estatu Batuek hartu zuten. Robotikako korporazioa. 1995ean. 1997ko ekainean, Palm 3Com-en enpresa-kide bihurtu zen.</text>
 			<text lang="fr">Palm, Inc. est une société de fabrication de matériel informatique et de logiciels fondée en 1992. Elle a été absorbée par la société américaine Robotics Corp. 1995. En juin 1997, Palm devient une filiale de 3Com.</text>
 			<text lang="pt">Palm, Inc. é uma empresa de fabricação de hardware e software fundada em 1992. Foi absorvida pela U.S. Robotics Corp. em 1995. Em junho de 1997, a Palm tornou-se uma subsidiária de 3Com.</text>
+			<text lang="it">Palm, Inc. è un'azienda produttrice di hardware e software fondata nel 1992. È stata assorbita dalla U.S. Robotics Corp. nel 1995. Nel giugno 1997 Palm è diventata una filiale di 3Com.</text>
+			<text lang="de">Palm, Inc. ist ein 1992 gegründetes Unternehmen zur Herstellung von Hardware und Software. Es wurde 1995 von U.S. Robotics Corp. übernommen. Im Juni 1997 wurde Palm eine Tochtergesellschaft von 3Com.</text>
+			<text lang="pl">Palm, Inc. to firma produkująca sprzęt i oprogramowanie, założona w 1992 roku. W 1995 roku została wchłonięta przez firmę U.S. Robotics Corp. W czerwcu 1997 Palm stała się spółką zależną firmy 3Com.</text>
+			<text lang="ru">Palm, Inc. — компания по производству аппаратного и программного обеспечения, основанная в 1992 году. В 1995 году она была поглощена U.S. Robotics Corp. В июне 1997 года Palm стала дочерней компанией 3Com.</text>
+			<text lang="zh">Palm, Inc.是一家成立于1992年的硬件和软件制造公司。1995年被U.S. Robotics Corp吸收。1997年6月Palm成为3Com的子公司。</text>
+			<text lang="ja">Palm, Inc. は、1992 年に設立されたハードウェアおよびソフトウェアの製造会社です。1995 年に U.S. Robotics Corp. に吸収されました。1997 年 6 月に、Palm は 3Com の子会社になりました。</text>
+			<text lang="ar">هي شركة لتصنيع الأجهزة والبرمجيات تأسست في عام 1992. وقد استحوذت عليها شركة US Robotics Corp. في عام 1995. وفي يونيو 1997، أصبحت شركة Palm شركة تابعة لشركة 3Com.</text>
+			<text lang="he">Palm, Inc. היא חברה לייצור חומרה ותוכנה שנוסדה בשנת 1992. היא נקלטה על ידי U.S. Robotics Corp. 1995. ביוני 1997 הפכה פאלם לחברה בת של 3Com.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Palm</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>280878</color>
+			<colorEnd>6868A8</colorEnd>
+		</image>
 	</view>
 </theme>

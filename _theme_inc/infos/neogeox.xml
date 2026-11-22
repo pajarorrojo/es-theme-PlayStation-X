@@ -8,16 +8,39 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	
 		<text name="system_description" extra="true">
 			<text>Neo Geo is a family of video game hardware developed by SNK. On the market from 1990 to 2004, the brand originated with the release of an arcade system, the MVS and its home console counterpart, the Neo Geo AES.</text>
-			<text lang="es,gl,ca,eu">Neo-Geo es el nombre de un sistema de 16 bits basado en cartuchos para arcades así como videoconsolas para el hogar lanzado en 1990 por la compañía de videojuegos japonesa SNK. La tecnología del sistema ofrecía unos gráficos 2D, y una calidad de sonido muy superiores a la que ofrecían otros sistemas caseros de su época. 
+			<text lang="es">Neo-Geo es el nombre de un sistema de 16 bits basado en cartuchos para arcades así como videoconsolas para el hogar lanzado en 1990 por la compañía de videojuegos japonesa SNK. La tecnología del sistema ofrecía unos gráficos 2D, y una calidad de sonido muy superiores a la que ofrecían otros sistemas caseros de su época. 
 
 En un principio el sistema Neo-Geo se creó como plataforma para máquinas recreativas, más tarde también estaba disponible como videoconsola doméstica a un precio demasiado elevado para muchos, 700 dólares, y entre 200 y 1000 dólares por cartucho. 
 			</text>
+			<text lang="gl">Neo-Geo é o nome dun sistema de 16 bits baseado en cartuchos para arcades así como consolas de vídeo domésticas lanzado en 1990 pola compañía xaponesa de videoxogos SNK. A tecnoloxía do sistema ofrecía gráficos en 2D e unha calidade sonora moi superior á que ofrecían outros sistemas caseiros da súa época.
+
+No principio o sistema Neo-Geo foi creado como plataforma para máquinas recreativas, máis tarde tamén estaba dispoñible como consola de vídeo doméstica a un prezo demasiado alto para moitos, 700 dólares, e entre 200 e 1000 dólares por cartucho.</text>
+			<text lang="ca">Neo-Geo és el nom d'un sistema de 16 bits basat en cartuchos per a arcades així com videoconsoles per al llar llançat el 1990 per la companyia japonesa de videojocs SNK. La tecnologia del sistema va oferir gràfics 2D, i una qualitat sonora molt superior a la d'altres sistemes caseros de l'època.
+
+Inicialment el sistema Neo-Geo es va crear com a plataforma per a màquines recreatives, més tard també era disponible com a videoconsola domèstica a un preu massa alt per a molts, 700 dòlars, i entre 200 i 1000 dòlars per cartuix.</text>
+			<text lang="eu">Neo-Geo 1990ean SNK bideojoko konpainia japoniarrak kaleratu zuen 16 biteko sistema bat da. Sistemaren teknologiak 2D grafikoak eskaintzen zituen, eta bere garaiko beste etxeko sistemek baino askoz ere hobea zen soinu kalitatea.
+
+Hasieran Neo-Geo sistema aisialdiko makinetarako plataforma gisa sortu zen, geroago etxeko bideo-konsola gisa ere eskuragarri izan zen prezio altua izateko askorentzat, 700 dolar, eta 200 eta 1000 dolar artean kartuxe bakoitzeko.</text>
 			<text lang="fr">La Neo-Geo est un système de jeux vidéo pour borne d'arcade compatible JAMMA destiné aux salles d'arcade et créé par la société japonaise SNK en 1990.</text>
 			<text lang="pt">Neo Geo é uma família da hardware de videogames desenvolvido pela SNK. A marca originou-se com a liberação de um sistema arcade, o Neo Geo MVS e sua contraparte de console doméstico, o Neo Geo AES.</text>
+			<text lang="it">Neo Geo è una famiglia di hardware per videogiochi sviluppata da SNK. Sul mercato dal 1990 al 2004, il marchio ha avuto origine con il rilascio di un sistema arcade, l'MVS e della sua controparte per console domestica, il Neo Geo AES.</text>
+			<text lang="de">Neo Geo ist eine Familie von Videospiel-Hardware, die von SNK entwickelt wurde. Die Marke, die von 1990 bis 2004 auf dem Markt war, entstand mit der Veröffentlichung eines Arcade-Systems, des MVS, und seines Heimkonsolen-Pendants, des Neo Geo AES.</text>
+			<text lang="pl">Neo Geo to rodzina sprzętu do gier wideo opracowana przez SNK. Marka istniała na rynku od 1990 do 2004 roku wraz z wypuszczeniem systemu arcade MVS oraz jego odpowiednika na konsolę domową Neo Geo AES.</text>
+			<text lang="ru">Neo Geo — семейство оборудования для видеоигр, разработанное SNK. На рынке с 1990 по 2004 год бренд появился с выпуском аркадной системы MVS и ее аналога для домашней консоли Neo Geo AES.</text>
+			<text lang="zh">Neo Geo 是 SNK 开发的视频游戏硬件系列。从 1990 年到 2004 年在市场上，该品牌起源于街机系统 MVS 及其家用游戏机对应产品 Neo Geo AES 的发布。</text>
+			<text lang="ja">Neo Geo は、SNK が開発したビデオ ゲーム ハードウェアのファミリーです。 1990 年から 2004 年にかけて市場に投入されたこのブランドは、アーケード システムである MVS とその家庭用コンソール版である Neo Geo AES のリリースから始まりました。</text>
+			<text lang="ar">Neo Geo هي عائلة من أجهزة ألعاب الفيديو التي طورتها SNK. في السوق من عام 1990 إلى عام 2004، نشأت العلامة التجارية مع إصدار نظام أركيد، MVS ونظيره في وحدة التحكم الرئيسية، Neo Geo AES.</text>
+			<text lang="he">Neo Geo היא משפחה של חומרת משחקי וידאו שפותחה על ידי SNK. בשוק משנת 1990 עד 2004, מקורו של המותג עם שחרורו של מערכת ארקייד, ה-MVS ומקבילו לקונסולות הביתיות, ה-Neo Geo AES.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Neo-Geo X</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E7CB5D</color>
+			<colorEnd>CBAA13</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Commodore VIC-20</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>The Commodore VIC-20 is an 8-bit home computer introduced in 1980. It features built-in BASIC, cartridge support and the VIC chip for color graphics and sound.</text>
+			<text lang="es">El Commodore VIC-20 es una computadora doméstica de 8 bits introducida en 1980. Cuenta con BASIC incorporado, soporte para cartuchos y el chip VIC para gráficos y sonido en color.</text>
+			<text lang="ca">El Commodore VIC-20 és un ordinador domèstic de 8 bits introduït l'any 1980. Compta amb BASIC integrat, suport de cartutx i el xip VIC per a gràfics i so en color.</text>
+			<text lang="eu">Commodore VIC-20 1980an aurkeztutako 8 biteko etxeko ordenagailua da. BASIC integratua, kartutxoen euskarria eta kolore grafikoetarako eta soinurako VIC txipa ditu.</text>
+			<text lang="gl">O Commodore VIC-20 é un ordenador doméstico de 8 bits introducido en 1980. Conta con BASIC incorporado, soporte para cartuchos e chip VIC para gráficos en cor e son.</text>
+			<text lang="fr">Le Commodore VIC-20 est un ordinateur domestique 8 bits introduit en 1980. Il intègre le BASIC, la prise en charge des cartouches et la puce VIC pour les graphiques couleur et le son.</text>
+			<text lang="pt">O Commodore VIC-20 é um computador doméstico de 8 bits lançado em 1980. Possui BASIC integrado, suporte a cartucho e chip VIC para gráficos coloridos e som.</text>
+			<text lang="it">Il Commodore VIC-20 è un computer domestico a 8 bit introdotto nel 1980. È dotato di BASIC integrato, supporto per cartucce e chip VIC per grafica a colori e suono.</text>
+			<text lang="de">Der Commodore VIC-20 ist ein 1980 eingeführter 8-Bit-Heimcomputer. Er verfügt über integriertes BASIC, Kassettenunterstützung und den VIC-Chip für Farbgrafiken und Sound.</text>
+			<text lang="pl">Commodore VIC-20 to 8-bitowy komputer domowy wprowadzony na rynek w 1980 roku. Posiada wbudowany BASIC, obsługę kartridży i chip VIC zapewniający kolorową grafikę i dźwięk.</text>
+			<text lang="ru">Commodore VIC-20 — это 8-битный домашний компьютер, представленный в 1980 году. Он оснащен встроенным BASIC, поддержкой картриджей и чипом VIC для цветной графики и звука.</text>
+			<text lang="zh">Commodore VIC-20 是 1980 年推出的 8 位家用计算机。它具有内置 BASIC、盒式支持以及用于彩色图形和声音的 VIC 芯片。</text>
+			<text lang="ja">Commodore VIC-20 は、1980 年に発売された 8 ビット ホーム コンピュータです。内蔵 BASIC、カートリッジ サポート、カラー グラフィックスとサウンド用の VIC チップを備えています。</text>
+			<text lang="ar">جهاز Commodore VIC-20 هو جهاز كمبيوتر منزلي 8 بت تم طرحه في عام 1980. وهو يتميز بميزة BASIC المدمجة ودعم الخرطوشة وشريحة VIC للرسومات الملونة والصوت.</text>
+			<text lang="he">ה-Commodore VIC-20 הוא מחשב ביתי של 8 סיביות שהוצג בשנת 1980. הוא כולל BASIC מובנה, תמיכה במחסניות ושבב VIC עבור גרפיקה וסאונד צבעוניים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F05522</color>
+			<colorEnd>61A53C</colorEnd>
+		</image>
 	</view>
 </theme>

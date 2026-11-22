@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>NEO GEO</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>The Neo Geo Multi Video System is SNK's cartridge-based arcade platform. Multi-slot cabinets could offer several games, including entries in The King of Fighters and Metal Slug.</text>
+			<text lang="es">Neo Geo Multi Video System es la plataforma arcade basada en cartuchos de SNK. Los gabinetes de múltiples tragamonedas podrían ofrecer varios juegos, incluidas entradas de The King of Fighters y Metal Slug.</text>
+			<text lang="ca">El Neo Geo Multi Video System és la plataforma arcade basada en cartutxos de SNK. Els armaris de múltiples ranures podrien oferir diversos jocs, incloses entrades a The King of Fighters i Metal Slug.</text>
+			<text lang="eu">Neo Geo Multi Video System SNK-ren kartutxoetan oinarritutako arcade plataforma da. Zirrikitu anitzeko armairuek hainbat joko eskain ditzakete, The King of Fighters eta Metal Slug-en sarrerak barne.</text>
+			<text lang="gl">O Neo Geo Multi Video System é a plataforma arcade baseada en cartuchos de SNK. Os armarios con varias ranuras poderían ofrecer varios xogos, incluíndo entradas en The King of Fighters e Metal Slug.</text>
+			<text lang="fr">Le système vidéo Neo Geo Multi est la plate-forme d'arcade à cartouche de SNK. Les armoires multi-slots pourraient proposer plusieurs jeux, notamment des entrées dans The King of Fighters et Metal Slug.</text>
+			<text lang="pt">O Neo Geo Multi Video System é a plataforma de arcade baseada em cartucho da SNK. Os gabinetes multi-slot podem oferecer vários jogos, incluindo entradas em The King of Fighters e Metal Slug.</text>
+			<text lang="it">Il Neo Geo Multi Video System è la piattaforma arcade basata su cartucce di SNK. I cabinati multi-slot potrebbero offrire diversi giochi, inclusi i capitoli di The King of Fighters e Metal Slug.</text>
+			<text lang="de">Das Neo Geo Multi Video System ist die kassettenbasierte Arcade-Plattform von SNK. Multi-Slot-Schränke könnten mehrere Spiele anbieten, darunter Einträge in The King of Fighters und Metal Slug.</text>
+			<text lang="pl">Neo Geo Multi Video System to platforma zręcznościowa firmy SNK oparta na kartridżach. Szafy wieloslotowe mogłyby oferować kilka gier, w tym wpisy w The King of Fighters i Metal Slug.</text>
+			<text lang="ru">Мультивидеосистема Neo Geo — это аркадная платформа SNK на базе картриджей. В многослотовых шкафах можно разместить несколько игр, в том числе игры «The King of Fighters» и «Metal Slug».</text>
+			<text lang="zh">Neo Geo 多视频系统是 SNK 的基于卡带的街机平台。多槽机柜可以提供多种游戏，包括《拳皇》和《合金弹头》中的游戏。</text>
+			<text lang="ja">Neo Geo Multi Video System は、SNK のカートリッジベースのアーケード プラットフォームです。マルチスロット キャビネットでは、ザ キング オブ ファイターズやメタル スラッグのエントリを含むいくつかのゲームを提供できます。</text>
+			<text lang="ar">نظام Neo Geo Multi Video System هو نظام أركيد قائم على الخرطوشة من SNK. يمكن أن توفر الخزانات متعددة الفتحات العديد من الألعاب، بما في ذلك الإدخالات في The King of Fighters وMetal Slug.</text>
+			<text lang="he">Neo Geo Multi Video System היא פלטפורמת הארקייד המבוססת על מחסניות של SNK. ארונות מרובי חריצים יכולים להציע מספר משחקים, כולל ערכים ב-The King of Fighters ו- Metal Slug.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E7CB5D</color>
+			<colorEnd>CBAA13</colorEnd>
+		</image>
 	</view>
 </theme>

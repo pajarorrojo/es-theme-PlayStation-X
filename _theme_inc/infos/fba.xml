@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Is an emulator of arcade games, that is, it takes the program code, graphics data, etc., from an original arcade game and emulates the hardware to make the game run in it's original form.</text>
-			<text lang="es,gl,ca,eu">Es un emulador de juegos de arcade, es decir, toma el código del programa, los datos gráficos, etc. de un juego de arcade original y emula el hardware para hacer que el juego se ejecute en su forma original.</text>
+			<text lang="es">Es un emulador de juegos de arcade, es decir, toma el código del programa, los datos gráficos, etc. de un juego de arcade original y emula el hardware para hacer que el juego se ejecute en su forma original.</text>
+			<text lang="gl">É un emulador de xogos de arcade, é dicir, toma o código do programa, os datos gráficos, etc. dun xogo de arcade orixinal e emula o hardware para facer que o xogo se execute na súa forma orixinal.</text>
+			<text lang="ca">És un emulador de jocs d'arcade, és a dir, pren el codi del programa, les dades gràfiques, etc. d'un joc d'arcade original i emula el hardware per fer que el joc es executi en la seva forma original.</text>
+			<text lang="eu">Arcade jokoen emulatzaile bat da, hau da, jatorrizko arcade joko baten programaren kodea, datu grafikoak, etab. hartzen ditu eta hardwarea emulatu du jokoa bere jatorrizko forman exekutatzeko.</text>
 			<text lang="fr">Final Burn Alpha est un émulateur de jeu vidéo d'arcade basé sur l'émulateur Final Burn, qui émule différents systèmes tel que le MVS, le CPS1 et CPS2, le System 16, System 18, X Board, Y Board de SEGA, etc.</text>
 			<text lang="pt">O FinalBurn Alpha é um emulador de código aberto das placas Capcom modelos CPS-1, 2 e 3, além de outras placas de arcade como a do SNK Neo-Geo, Toaplan, Cave e várias outras.</text>
+			<text lang="it">È un emulatore di giochi arcade, ovvero prende il codice del programma, i dati grafici, ecc. da un gioco arcade originale ed emula l'hardware per far funzionare il gioco nella sua forma originale.</text>
+			<text lang="de">Ist ein Emulator von Arcade-Spielen, das heißt, er übernimmt den Programmcode, die Grafikdaten usw. eines ursprünglichen Arcade-Spiels und emuliert die Hardware, damit das Spiel in seiner ursprünglichen Form läuft.</text>
+			<text lang="pl">Jest emulatorem gier zręcznościowych, to znaczy pobiera kod programu, dane graficzne itp. z oryginalnej gry zręcznościowej i emuluje sprzęt, aby gra działała w oryginalnej formie.</text>
+			<text lang="ru">Это эмулятор аркадных игр, то есть он берет программный код, графические данные и т. д. из оригинальной аркадной игры и эмулирует оборудование, чтобы игра работала в исходном виде.</text>
+			<text lang="zh">是街机游戏的模拟器，即它从原始街机游戏中获取程序代码、图形数据等并模拟硬件，使游戏以其原始形式运行。</text>
+			<text lang="ja">アーケード ゲームのエミュレータです。つまり、オリジナルのアーケード ゲームからプログラム コードやグラフィック データなどを取得し、ハードウェアをエミュレートしてゲームをオリジナルの形式で実行します。</text>
+			<text lang="ar">هو محاكي لألعاب الآركيد، أي أنه يأخذ رمز البرنامج وبيانات الرسومات وما إلى ذلك من لعبة الآركيد الأصلية ويحاكي الأجهزة لجعل اللعبة تعمل في شكلها الأصلي.</text>
+			<text lang="he">האם אמולטור של משחקי ארקייד, כלומר לוקח את קוד התוכנית, נתוני גרפיקה וכו', ממשחק ארקייד מקורי ומדמה את החומרה כדי לגרום למשחק לרוץ בצורתו המקורית.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>FB Alpha</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>CF8A61</color>
+			<colorEnd>E2B9A0</colorEnd>
+		</image>
 	</view>
 </theme>

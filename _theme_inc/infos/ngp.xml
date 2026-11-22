@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Neo Geo Pocket is a monochrome handheld game console released by SNK. It was the company's first handheld system and is part of the Neo Geo family. It debuted in Japan in late 1998.</text>
-			<text lang="es,gl,ca,eu">Neo Geo Pocket es una consola portátil de SNK. Fue lanzada en Japón hacia 1998, y descontinuada en 1999, para dar paso a la Neo Geo Pocket Color, debido a las bajas ventas del sistema monocromo.</text>
+			<text lang="es">Neo Geo Pocket es una consola portátil de SNK. Fue lanzada en Japón hacia 1998, y descontinuada en 1999, para dar paso a la Neo Geo Pocket Color, debido a las bajas ventas del sistema monocromo.</text>
+			<text lang="gl">Neo Geo Pocket é unha consola portátil de SNK. Foi lanzado en Xapón por volta de 1998, e descontinuado en 1999, para dar paso ao Neo Geo Pocket Color, debido ás baixas vendas do sistema monocromo.</text>
+			<text lang="ca">Neo Geo Pocket és una consola portàtil de SNK. Va ser llançada al Japó cap al 1998, i va ser descontinuada el 1999, per donar lloc al Neo Geo Pocket Color, a causa de les baixes vendes del sistema monocrom.</text>
+			<text lang="eu">Neo Geo Pocket SNKren kontsola eramangarria da. Japonian 1998 inguruan kaleratu zuten, eta 1999an bertan behera utzi zuten Neo Geo Pocket Color-i bidea emateko, monochrome sistemaren salmenta baxuak direla eta.</text>
 			<text lang="fr">Neo-Geo Pocket est la première console portable de SNK. Elle est sortie au Japon fin 1998, et a été arrêtée en 1999, à cause de ventes plus faibles que prévu pour la Neo-Geo Pocket monochrome.</text>
 			<text lang="pt">É um console de videogame portátil que foi lançado pela SNK no Japão, em 28 de novembro de 1998, para combater o Game Boy da Nintendo, no entanto foi fabricado por pouco tempo (pouco mais de 1 ano).</text>
+			<text lang="it">Neo Geo Pocket è una console di gioco portatile monocromatica rilasciata da SNK. È stato il primo sistema portatile dell'azienda e fa parte della famiglia Neo Geo. Ha debuttato in Giappone alla fine del 1998.</text>
+			<text lang="de">Das Neo Geo Pocket ist eine monochrome Handheld-Spielekonsole von SNK. Es war das erste Handheld-System des Unternehmens und gehört zur Neo Geo-Familie. Es kam Ende 1998 in Japan auf den Markt.</text>
+			<text lang="pl">Neo Geo Pocket to monochromatyczna przenośna konsola do gier wydana przez SNK. Był to pierwszy przenośny system firmy i należy do rodziny Neo Geo. Zadebiutował w Japonii pod koniec 1998 roku.</text>
+			<text lang="ru">Neo Geo Pocket — монохромная портативная игровая консоль, выпущенная компанией SNK. Это была первая портативная система компании, входящая в семейство Neo Geo. Он дебютировал в Японии в конце 1998 года.</text>
+			<text lang="zh">Neo Geo Pocket 是 SNK 推出的一款单色手持游戏机。它是该公司的第一款手持式系统，属于 Neo Geo 系列的一部分。该剧于1998年底在日本首映。</text>
+			<text lang="ja">ネオジオポケットはSNKから発売されたモノクロの携帯ゲーム機です。これは同社初のハンドヘルド システムであり、Neo Geo ファミリーの一部です。日本では1998年末にデビューしました。</text>
+			<text lang="ar">Neo Geo Pocket عبارة عن وحدة تحكم ألعاب محمولة أحادية اللون تم إصدارها بواسطة SNK. لقد كان أول نظام محمول للشركة وهو جزء من عائلة Neo Geo. ظهرت لأول مرة في اليابان في أواخر عام 1998.</text>
+			<text lang="he">ה-Neo Geo Pocket היא קונסולת משחקי כף יד מונוכרום שהופצה על ידי SNK. זו הייתה מערכת היד הראשונה של החברה והיא חלק ממשפחת Neo Geo. היא הופיעה לראשונה ביפן בסוף 1998.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

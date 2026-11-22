@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Namco System 22</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Namco System 22 is a 3D arcade platform associated with texture-mapped polygon games such as Ridge Racer. Super System 22 extended the hardware for later releases.</text>
+			<text lang="es">Namco System 22 es una plataforma arcade 3D asociada con juegos de polígonos con mapas de texturas como Ridge Racer. Super System 22 amplió el hardware para versiones posteriores.</text>
+			<text lang="ca">Namco System 22 és una plataforma arcade en 3D associada a jocs de polígons amb mapes de textures com Ridge Racer. Super System 22 va ampliar el maquinari per a versions posteriors.</text>
+			<text lang="eu">Namco System 22 testura mapatutako poligono jokoekin lotutako 3D arcade plataforma bat da, Ridge Racer bezalakoak. Super System 22-k hardwarea hedatu zuen geroagoko bertsioetarako.</text>
+			<text lang="gl">Namco System 22 é unha plataforma arcade 3D asociada a xogos de polígonos con mapas de texturas como Ridge Racer. Super System 22 estendeu o hardware para versións posteriores.</text>
+			<text lang="fr">Namco System 22 est une plateforme d'arcade 3D associée à des jeux de polygones à texture mappée tels que Ridge Racer. Super System 22 a étendu le matériel pour les versions ultérieures.</text>
+			<text lang="pt">Namco System 22 é uma plataforma de arcade 3D associada a jogos poligonais mapeados em textura, como Ridge Racer. Super System 22 estendeu o hardware para versões posteriores.</text>
+			<text lang="it">Namco System 22 è una piattaforma arcade 3D associata a giochi poligonali con mappatura delle texture come Ridge Racer. Super System 22 ha esteso l'hardware per le versioni successive.</text>
+			<text lang="de">Namco System 22 ist eine 3D-Arcade-Plattform, die mit Textur-Mapping-Polygonspielen wie Ridge Racer verbunden ist. Super System 22 erweiterte die Hardware für spätere Versionen.</text>
+			<text lang="pl">Namco System 22 to trójwymiarowa platforma zręcznościowa powiązana z grami wielokątnymi z mapami tekstur, takimi jak Ridge Racer. Super System 22 rozszerzył sprzęt o późniejsze wydania.</text>
+			<text lang="ru">Namco System 22 — это аркадная 3D-платформа, связанная с полигональными играми с текстурами, такими как Ridge Racer. Super System 22 расширила аппаратное обеспечение для более поздних выпусков.</text>
+			<text lang="zh">Namco System 22 是一个与纹理映射多边形游戏（例如 Ridge Racer）相关的 3D 街机平台。 Super System 22 为以后的版本扩展了硬件。</text>
+			<text lang="ja">Namco System 22 は、Ridge Racer などのテクスチャ マップされたポリゴン ゲームに関連する 3D アーケード プラットフォームです。スーパー システム 22 は、後のリリースに向けてハードウェアを拡張しました。</text>
+			<text lang="ar">Namco System 22 عبارة عن منصة أركيد ثلاثية الأبعاد مرتبطة بألعاب المضلع المعينة للنسيج مثل Ridge Racer. قام Super System 22 بتوسيع الأجهزة للإصدارات اللاحقة.</text>
+			<text lang="he">Namco System 22 היא פלטפורמת ארקייד תלת מימדית הקשורה למשחקי מצולע ממופי טקסטורה כגון Ridge Racer. Super System 22 הרחיבה את החומרה עבור מהדורות מאוחרות יותר.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>A51E23</color>
+			<colorEnd>C9787B</colorEnd>
+		</image>
 	</view>
 </theme>

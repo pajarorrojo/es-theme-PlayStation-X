@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Video System Co.</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Video System was a Japanese arcade developer known for Aero Fighters, also called Sonic Wings in Japan, and for the Super Formula racing games.</text>
+			<text lang="es">Video System era un desarrollador de arcade japonés conocido por Aero Fighters, también llamado Sonic Wings en Japón, y por los juegos de carreras Super Formula.</text>
+			<text lang="ca">Video System va ser un desenvolupador d'arcades japonès conegut pels Aero Fighters, també anomenats Sonic Wings al Japó, i pels jocs de carreres Super Formula.</text>
+			<text lang="eu">Video System japoniar arcade garatzaile bat izan zen, Aero Fighters, Japonian Sonic Wings ere deitua, eta Super Formula lasterketa jokoetarako ezaguna.</text>
+			<text lang="gl">Video System foi un programador de arcade xaponés coñecido por Aero Fighters, tamén chamado Sonic Wings en Xapón, e polos xogos de carreiras Super Formula.</text>
+			<text lang="fr">Video System était un développeur d'arcade japonais connu pour Aero Fighters, également appelé Sonic Wings au Japon, et pour les jeux de course Super Formula.</text>
+			<text lang="pt">Video System foi um desenvolvedor de arcade japonês conhecido por Aero Fighters, também chamado de Sonic Wings no Japão, e pelos jogos de corrida Super Formula.</text>
+			<text lang="it">Video System era uno sviluppatore arcade giapponese noto per Aero Fighters, chiamato anche Sonic Wings in Giappone, e per i giochi di corse Super Formula.</text>
+			<text lang="de">Video System war ein japanischer Arcade-Entwickler, der für Aero Fighters, in Japan auch Sonic Wings genannt, und für die Super Formula-Rennspiele bekannt war.</text>
+			<text lang="pl">Video System to japoński twórca gier zręcznościowych znany z gier Aero Fighters, w Japonii zwanych także Sonic Wings, oraz gier wyścigowych Super Formula.</text>
+			<text lang="ru">Video System — японский разработчик игровых автоматов, известный своими играми Aero Fighters, также называемыми в Японии Sonic Wings, и гоночными играми Super Formula.</text>
+			<text lang="zh">Video System 是一家日本街机开发商，以 Aero Fighters（在日本也称为 Sonic Wings）和 Super Formula 赛车游戏而闻名。</text>
+			<text lang="ja">Video System は、エアロ ファイターズ (日本ではソニック ウイングスとも呼ばれます) やスーパー フォーミュラ レーシング ゲームで知られる日本のアーケード デベロッパーです。</text>
+			<text lang="ar">نظام الفيديو كان مطور أركيد يابانيًا معروفًا بـ Aero Fighters، ويُسمى أيضًا Sonic Wings في اليابان، ولألعاب سباقات Super Formula.</text>
+			<text lang="he">וידאו סיסטם היה מפתח ארקייד יפני הידוע בזכות Aero Fighters, שנקראת ביפן גם Sonic Wings, ובזכות משחקי המירוצים Super Formula.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>009BFD</colorEnd>
+		</image>
 	</view>
 </theme>

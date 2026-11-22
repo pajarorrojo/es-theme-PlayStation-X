@@ -1,0 +1,63 @@
+<!-- CV1000-B photograph, CA-01301, CAVE PCB Database, background removed for the theme.
+https://pcb.cavedb.com/mushihimesama-futari-pcb/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>CAVE CV1000</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>CAVE CV1000, also known as CAVE SH-3, is a family of arcade boards introduced in 2004 with Mushihimesama. CAVE used the platform for most of its arcade releases through 2012.
+
+The platform included the CV1000-B and CV1000-D revisions. Its catalogue of shoot ’em ups includes Mushihimesama Futari, Deathsmiles and DoDonPachi SaiDaiOuJou.</text>
+			<text lang="es">CAVE CV1000, también conocida como CAVE SH-3, es una familia de placas arcade que debutó en 2004 con Mushihimesama. CAVE usó esta plataforma en la mayoría de sus lanzamientos para recreativas hasta 2012.
+
+La plataforma tuvo las revisiones CV1000-B y CV1000-D. Su catálogo de shoot ’em ups incluye Mushihimesama Futari, Deathsmiles y DoDonPachi SaiDaiOuJou.</text>
+			<text lang="ca">CAVE CV1000, també coneguda com a CAVE SH-3, és una família de plaques arcade que va debutar el 2004 amb Mushihimesama. CAVE va utilitzar aquesta plataforma en la majoria dels seus llançaments per a recreatives fins al 2012.
+
+La plataforma va tenir les revisions CV1000-B i CV1000-D. El seu catàleg de shoot ’em ups inclou Mushihimesama Futari, Deathsmiles i DoDonPachi SaiDaiOuJou.</text>
+			<text lang="eu">CAVE CV1000, CAVE SH-3 izenez ere ezaguna, 2004an Mushihimesamarekin estreinatu zen arcade plaken familia da. CAVEk plataforma hori erabili zuen 2012ra arteko arcade joko gehienetan.
+
+Plataformak CV1000-B eta CV1000-D bertsioak izan zituen. Shoot ’em up katalogoan Mushihimesama Futari, Deathsmiles eta DoDonPachi SaiDaiOuJou daude.</text>
+			<text lang="gl">CAVE CV1000, tamén coñecida como CAVE SH-3, é unha familia de placas arcade que debutou en 2004 con Mushihimesama. CAVE usou esta plataforma na maioría dos seus lanzamentos para recreativas ata 2012.
+
+A plataforma tivo as revisións CV1000-B e CV1000-D. O seu catálogo de shoot ’em ups inclúe Mushihimesama Futari, Deathsmiles e DoDonPachi SaiDaiOuJou.</text>
+			<text lang="fr">La CAVE CV1000, aussi appelée CAVE SH-3, est une famille de cartes d’arcade apparue en 2004 avec Mushihimesama. CAVE a utilisé cette plateforme pour la plupart de ses sorties en arcade jusqu’en 2012.
+
+La plateforme a connu les révisions CV1000-B et CV1000-D. Son catalogue de shoot ’em ups comprend Mushihimesama Futari, Deathsmiles et DoDonPachi SaiDaiOuJou.</text>
+			<text lang="pt">A CAVE CV1000, também conhecida como CAVE SH-3, é uma família de placas arcade que estreou em 2004 com Mushihimesama. A CAVE utilizou esta plataforma na maioria dos seus lançamentos arcade até 2012.
+
+A plataforma teve as revisões CV1000-B e CV1000-D. O seu catálogo de shoot ’em ups inclui Mushihimesama Futari, Deathsmiles e DoDonPachi SaiDaiOuJou.</text>
+			<text lang="it">CAVE CV1000, nota anche come CAVE SH-3, è una famiglia di schede arcade che debuttò nel 2004 con Mushihimesama. CAVE la usò per la maggior parte delle sue uscite arcade fino al 2012.
+
+La piattaforma ebbe le revisioni CV1000-B e CV1000-D. Il suo catalogo di sparatutto include Mushihimesama Futari, Deathsmiles e DoDonPachi SaiDaiOuJou.</text>
+			<text lang="de">CAVE CV1000, auch CAVE SH-3 genannt, ist eine Familie von Arcade-Platinen, die 2004 mit Mushihimesama debütierte. CAVE nutzte die Plattform bis 2012 für den Großteil seiner Arcade-Veröffentlichungen.
+
+Die Plattform umfasste die Revisionen CV1000-B und CV1000-D. Zu ihren Shoot ’em ups zählen Mushihimesama Futari, Deathsmiles und DoDonPachi SaiDaiOuJou.</text>
+			<text lang="pl">CAVE CV1000, znana też jako CAVE SH-3, to rodzina płyt arcade, która zadebiutowała w 2004 roku wraz z Mushihimesama. CAVE korzystało z tej platformy w większości swoich gier arcade do 2012 roku.
+
+Platforma miała wersje CV1000-B i CV1000-D. Wśród jej strzelanek znalazły się Mushihimesama Futari, Deathsmiles i DoDonPachi SaiDaiOuJou.</text>
+			<text lang="ru">CAVE CV1000, также известная как CAVE SH-3, — семейство аркадных плат, дебютировавшее в 2004 году с Mushihimesama. До 2012 года CAVE использовала эту платформу для большинства своих аркадных релизов.
+
+Платформа выпускалась в версиях CV1000-B и CV1000-D. Среди её скролл-шутеров — Mushihimesama Futari, Deathsmiles и DoDonPachi SaiDaiOuJou.</text>
+			<text lang="zh">CAVE CV1000 又称 CAVE SH-3，是一系列街机主板，随《Mushihimesama》于 2004 年首次亮相。直到 2012 年，CAVE 大多数街机作品均采用这一平台。
+
+该平台包括 CV1000-B 和 CV1000-D 两种版本。射击游戏阵容包括《Mushihimesama Futari》《Deathsmiles》和《DoDonPachi SaiDaiOuJou》。</text>
+			<text lang="ja">CAVE CV1000は、CAVE SH-3とも呼ばれるアーケード基板シリーズで、2004年に『虫姫さま』で初登場しました。ケイブは2012年まで、アーケード作品の大半にこの基板を使用しました。
+
+基板にはCV1000-BとCV1000-Dのバージョンがあり、『虫姫さまふたり』『デススマイルズ』『怒首領蜂最大往生』などのシューティングゲームが登場しました。</text>
+			<text lang="ar">CAVE CV1000، المعروفة أيضًا باسم CAVE SH-3، عائلة من لوحات الأركيد ظهرت عام 2004 مع لعبة Mushihimesama. استخدمت CAVE هذه المنصة في معظم إصداراتها للأركيد حتى عام 2012.
+
+شملت المنصة نسختي CV1000-B وCV1000-D. ومن ألعاب التصويب التي صدرت عليها Mushihimesama Futari وDeathsmiles وDoDonPachi SaiDaiOuJou.</text>
+			<text lang="he">CAVE CV1000, הידועה גם בשם CAVE SH-3, היא משפחת לוחות ארקייד שהופיעה לראשונה ב-2004 עם Mushihimesama. חברת CAVE השתמשה בפלטפורמה ברוב משחקי הארקייד שהוציאה עד 2012.
+
+הפלטפורמה כללה את הגרסאות CV1000-B ו-CV1000-D. בין משחקי היריות שיצאו עבורה היו Mushihimesama Futari, ‏Deathsmiles ו-DoDonPachi SaiDaiOuJou.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>112B24</color>
+			<colorEnd>254339</colorEnd>
+		</image>
+	</view>
+</theme>

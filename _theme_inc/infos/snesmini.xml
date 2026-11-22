@@ -8,18 +8,43 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Is a 16-bit home video game console developed by Nintendo that was released in 1990 in Japan and South Korea, 1991 in North America, 1992 in Europe and Australasia (Oceania), and 1993 in South America.</text>
-			<text lang="es,gl,ca,eu">La Super Nintendo Entertainment System, conocida popularmente como la Super Nintendo en Europa, Super Famicom en Japón y también nombrada oficialmente de forma abreviada como la Super NES o SNES en América.
+			<text lang="es">La Super Nintendo Entertainment System, conocida popularmente como la Super Nintendo en Europa, Super Famicom en Japón y también nombrada oficialmente de forma abreviada como la Super NES o SNES en América.
 
 Segunda videoconsola de sobremesa de Nintendo y la sucesora de Nintendo Entertainment System (NES) en América y Europa. Mantuvo una gran rivalidad en todo el mundo con la SEGA Mega Drive (o SEGA Genesis) durante la era de 16 bits.
 			</text>
+			<text lang="gl">O Super Nintendo Entertainment System, coñecido popularmente como o Super Nintendo en Europa, Super Famicom en Xapón e tamén oficialmente nomeado de forma abreviada como o Super NES ou SNES en América.
+
+Segunda videoconsola de sobremesa de Nintendo e sucesora do Nintendo Entertainment System (NES) en América e Europa. Mantivo unha gran rivalidade en todo o mundo co SEGA Mega Drive (ou SEGA Genesis) durante a era de 16 bits.</text>
+			<text lang="ca">El Super Nintendo Entertainment System, conegut popularment com el Super Nintendo a Europa, Super Famicom al Japó i també nomenat oficialment de forma abreviada com el Super NES o SNES a Amèrica.
+
+Segona videoconsola de sobremesa de Nintendo i el successor del Nintendo Entertainment System (NES) a Amèrica i Europa. Va mantenir una gran rivalitat a tot el món amb el SEGA Mega Drive (o SEGA Genesis) durant l'era de 16 bits.</text>
+			<text lang="eu">Super Nintendo Entertainment System, Europan Super Nintendo bezala ezaguna, Japonian Super Famicom bezala eta Ameriketan ere izen laburrez Super NES edo SNES bezala izendatua.
+
+Nintendo-ren bigarren mahai gaineko bideo kontsola eta Nintendo Entertainment System (NES) -en ondorengoa Ameriketan eta Europan. SEGA Mega Drive-rekin (edo SEGA Genesis) lehiaketa handia mantendu zuen 16 biteko aroan.</text>
 			<text lang="fr">Super Nintendo Entertainment System, ou Super Famicom (スーパーファミコン?) au Japon, est une console de jeux vidéo 16 bits du constructeur japonais Nintendo commercialisée à partir de août 1991.</text>
 			<text lang="pt">O SNES é o segundo home console da Nintendo. O console apresentou gráficos avançados e recursos de som em comparação com outros consoles na época. Considerado um dos melhores consoles da história.</text>
+			<text lang="it">È una console per videogiochi domestica a 16 bit sviluppata da Nintendo e rilasciata nel 1990 in Giappone e Corea del Sud, nel 1991 in Nord America, nel 1992 in Europa e Australasia (Oceania) e nel 1993 in Sud America.</text>
+			<text lang="de">Ist eine von Nintendo entwickelte 16-Bit-Heimvideospielkonsole, die 1990 in Japan und Südkorea, 1991 in Nordamerika, 1992 in Europa und Australasien (Ozeanien) und 1993 in Südamerika veröffentlicht wurde.</text>
+			<text lang="pl">To 16-bitowa domowa konsola do gier wideo opracowana przez Nintendo, która została wydana w 1990 roku w Japonii i Korei Południowej, 1991 w Ameryce Północnej, 1992 w Europie i Australazji (Oceania) oraz 1993 w Ameryce Południowej.</text>
+			<text lang="ru">— это 16-битная домашняя игровая консоль, разработанная Nintendo и выпущенная в 1990 году в Японии и Южной Корее, в 1991 году в Северной Америке, в 1992 году в Европе и Австралазии (Океания) и в 1993 году в Южной Америке.</text>
+			<text lang="zh">是任天堂开发的一款16位家庭视频游戏机，于1990年在日本和韩国发布，1991年在北美发布，1992年在欧洲和澳大利亚（大洋洲）发布，1993年在南美发布。</text>
+			<text lang="ja">は、任天堂によって開発され、1990 年に日本と韓国、1991 年に北米、1992 年にヨーロッパとオーストラリア (オセアニア)、1993 年に南米で発売された 16 ビットの家庭用ゲーム機です。</text>
+			<text lang="ar">هي وحدة تحكم لألعاب الفيديو المنزلية 16 بت تم تطويرها بواسطة نينتندو وتم إصدارها في عام 1990 في اليابان وكوريا الجنوبية، و1991 في أمريكا الشمالية، و1992 في أوروبا وأستراليا (أوقيانوسيا)، و1993 في أمريكا الجنوبية.</text>
+			<text lang="he">היא קונסולת משחקי וידאו ביתית של 16 סיביות שפותחה על ידי נינטנדו שיצאה בשנת 1990 ביפן ודרום קוריאה, 1991 בצפון אמריקה, 1992 באירופה ובאוסטרליה (אוקיאניה), ו-1993 בדרום אמריקה.</text>
 		</text>
 	
 
 		<text name="system_name" extra="true">
 			<text>Super Nintendo Mini</text>
+			<text region="jp">Nintendo Classic Mini: Super Famicom</text>
+			<text region="us">Super NES Classic Edition</text>
 		</text>
 
 		</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0000</color>
+			<colorEnd>444444</colorEnd>
+		</image>
+	</view>
 </theme>

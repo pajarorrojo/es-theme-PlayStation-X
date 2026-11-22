@@ -1,0 +1,62 @@
+<!-- Batocera: https://wiki.batocera.org/systems:superbroswar -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Super Mario War</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Super Mario War is an open-source fan game inspired by Super Mario Bros. Up to four players compete in platform arenas, jumping on their opponents to score points.
+
+Batocera groups Super Mario War under Ports. Its game files are available through the Content Downloader.</text>
+			<text lang="es">Super Mario War es un juego de código abierto creado por aficionados e inspirado en Super Mario Bros. Hasta cuatro jugadores compiten en escenarios de plataformas y ganan puntos al saltar sobre sus rivales.
+
+Batocera agrupa Super Mario War en Ports. Los archivos del juego están disponibles en el descargador de contenido.</text>
+			<text lang="ca">Super Mario War és un joc de codi obert creat per aficionats i inspirat en Super Mario Bros. Fins a quatre jugadors competeixen en escenaris de plataformes i guanyen punts saltant sobre els rivals.
+
+Batocera agrupa Super Mario War a Ports. Els fitxers del joc estan disponibles al descarregador de contingut.</text>
+			<text lang="eu">Super Mario War zaleek sortutako kode irekiko jokoa da, Super Mario Bros. jokoan inspiratua. Lau jokalari arte lehia daitezke plataforma-eremuetan, aurkarien gainera jauzi eginda puntuak lortzeko.
+
+Batocerak Super Mario War Ports atalean biltzen du. Jokoaren fitxategiak edukia deskargatzeko tresnan daude.</text>
+			<text lang="gl">Super Mario War é un xogo de código aberto creado por afeccionados e inspirado en Super Mario Bros. Ata catro xogadores compiten en escenarios de plataformas e gañan puntos ao saltar sobre os rivais.
+
+Batocera agrupa Super Mario War en Ports. Os ficheiros do xogo están dispoñibles no descargador de contido.</text>
+			<text lang="fr">Super Mario War est un jeu libre créé par des fans et inspiré de Super Mario Bros. Jusqu’à quatre joueurs s’affrontent dans des arènes de plates-formes et marquent des points en sautant sur leurs adversaires.
+
+Batocera classe Super Mario War dans la catégorie Ports. Les fichiers du jeu sont disponibles dans le téléchargeur de contenu.</text>
+			<text lang="pt">Super Mario War é um jogo de código aberto criado por fãs e inspirado em Super Mario Bros. Até quatro jogadores competem em arenas de plataformas e ganham pontos ao saltar sobre os adversários.
+
+O Batocera agrupa Super Mario War em Ports. Os ficheiros do jogo estão disponíveis no gestor de transferências de conteúdos.</text>
+			<text lang="it">Super Mario War è un gioco open source creato da appassionati e ispirato a Super Mario Bros. Fino a quattro giocatori si sfidano in arene a piattaforme e segnano punti saltando sugli avversari.
+
+Batocera raggruppa Super Mario War nella categoria Ports. I file del gioco sono disponibili nello strumento per scaricare contenuti.</text>
+			<text lang="de">Super Mario War ist ein Open-Source-Fanspiel nach dem Vorbild von Super Mario Bros. Bis zu vier Spieler treten in Plattformarenen gegeneinander an und sammeln Punkte, indem sie auf ihre Gegner springen.
+
+Batocera führt Super Mario War in der Kategorie Ports. Die Spieldateien sind über den Inhalts-Downloader verfügbar.</text>
+			<text lang="pl">Super Mario War to otwartoźródłowa gra fanowska inspirowana Super Mario Bros. Na platformowych arenach rywalizuje do czterech graczy, zdobywając punkty za skakanie na przeciwników.
+
+Batocera umieszcza Super Mario War w kategorii Ports. Pliki gry są dostępne w narzędziu do pobierania zawartości.</text>
+			<text lang="ru">Super Mario War — фанатская игра с открытым исходным кодом, вдохновлённая Super Mario Bros. До четырёх игроков соревнуются на аренах с платформами и получают очки, прыгая на соперников.
+
+В Batocera Super Mario War находится в разделе Ports. Файлы игры доступны через загрузчик контента.</text>
+			<text lang="zh">Super Mario War 是一款受《超级马力欧兄弟》启发、由爱好者制作的开源游戏。最多四名玩家可以在平台竞技场中对战，踩到对手即可得分。
+
+Batocera 将 Super Mario War 归入 Ports 分类。可通过内容下载器获取游戏文件。</text>
+			<text lang="ja">Super Mario Warは『スーパーマリオブラザーズ』に着想を得た、ファン制作のオープンソースゲームです。最大4人が足場のあるステージで対戦し、相手を踏んで得点を競います。
+
+BatoceraではSuper Mario WarはPortsに分類されます。ゲームファイルはコンテンツダウンローダーから入手できます。</text>
+			<text lang="ar">Super Mario War لعبة مفتوحة المصدر صنعها المعجبون واستلهموها من Super Mario Bros. يتنافس ما يصل إلى أربعة لاعبين في ساحات منصات ويكسبون النقاط بالقفز على الخصوم.
+
+يضع Batocera لعبة Super Mario War ضمن فئة Ports. تتوفر ملفات اللعبة عبر أداة تنزيل المحتوى.</text>
+			<text lang="he">Super Mario War הוא משחק מעריצים בקוד פתוח בהשראת Super Mario Bros. עד ארבעה שחקנים מתחרים בזירות פלטפורמה וצוברים נקודות בקפיצה על היריבים.
+
+Batocera משייכת את Super Mario War לקטגוריית Ports. קובצי המשחק זמינים דרך כלי הורדת התוכן.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>B53B30</color>
+			<colorEnd>315B98</colorEnd>
+		</image>
+	</view>
+</theme>

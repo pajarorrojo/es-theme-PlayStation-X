@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Megaplay</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Mega Play is a Sega arcade system derived from Mega Drive hardware. It adapted selected console games for coin-operated play, with arcade-specific changes.</text>
+			<text lang="es">Mega Play es un sistema arcade de Sega derivado del hardware Mega Drive. Adaptó juegos de consola seleccionados para jugar con monedas, con cambios específicos de arcade.</text>
+			<text lang="ca">Mega Play és un sistema arcade de Sega derivat del maquinari Mega Drive. Va adaptar jocs de consola seleccionats per al joc amb monedes, amb canvis específics de l'arcade.</text>
+			<text lang="eu">Mega Play Mega Drive hardwaretik eratorritako Sega arcade sistema bat da. Hautatutako kontsola jokoak txanpon bidezko jolaserako egokitu zituen, arcade-aldaketa zehatzekin.</text>
+			<text lang="gl">Mega Play é un sistema arcade de Sega derivado do hardware Mega Drive. Adaptou xogos de consola seleccionados para o xogo con moedas, con cambios específicos de arcade.</text>
+			<text lang="fr">Mega Play est un système d'arcade Sega dérivé du matériel Mega Drive. Il a adapté certains jeux de console pour le jeu à pièces, avec des modifications spécifiques à l'arcade.</text>
+			<text lang="pt">Mega Play é um sistema de arcade da Sega derivado do hardware Mega Drive. Ele adaptou jogos de console selecionados para jogos operados por moedas, com alterações específicas para arcade.</text>
+			<text lang="it">Mega Play è un sistema arcade Sega derivato dall'hardware Mega Drive. Ha adattato giochi per console selezionati per il gioco a gettoni, con modifiche specifiche per arcade.</text>
+			<text lang="de">Mega Play ist ein Sega-Arcade-System, das auf Mega Drive-Hardware basiert. Es adaptierte ausgewählte Konsolenspiele für das münzbetriebene Spielen, mit Arcade-spezifischen Änderungen.</text>
+			<text lang="pl">Mega Play to system zręcznościowy firmy Sega wywodzący się ze sprzętu Mega Drive. Przystosował wybrane gry konsolowe do gry na monety, wprowadzając zmiany specyficzne dla salonów gier.</text>
+			<text lang="ru">Mega Play — аркадная система Sega, созданная на базе оборудования Mega Drive. Он адаптировал избранные консольные игры для монетной игры с изменениями, специфичными для аркад.</text>
+			<text lang="zh">Mega Play 是源自 Mega Drive 硬件的世嘉街机系统。它将选定的控制台游戏改编为投币式游戏，并进行了特定于街机的更改。</text>
+			<text lang="ja">Mega Play は、メガドライブから派生したセガのアーケード システムです。アーケード固有の変更を加えて、選択されたコンソール ゲームをコイン式プレイに適合させました。</text>
+			<text lang="ar">Mega Play هو نظام Sega arcade مشتق من أجهزة Mega Drive. لقد قامت بتكييف ألعاب وحدة تحكم مختارة للعب بالعملة المعدنية، مع تغييرات خاصة بالآركيد.</text>
+			<text lang="he">Mega Play היא מערכת ארקייד של Sega המופקת מחומרת Mega Drive. הוא התאים משחקי קונסולה נבחרים למשחק המופעל על מטבעות, עם שינויים ספציפיים לארקייד.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>EF00EB</colorEnd>
+		</image>
 	</view>
 </theme>

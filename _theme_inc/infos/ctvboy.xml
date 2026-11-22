@@ -1,0 +1,66 @@
+<!-- Console photograph by Nomancam. Resized for the console image and composited for the system background.
+https://commons.wikimedia.org/wiki/File:Compact_Vision_TV_Boy,_Gakken_01.png
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Logo vector by Talkkaris, public domain.
+https://commons.wikimedia.org/wiki/File:Gakken_Compact_Vision_TV_Boy_Logo.svg -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Compact Vision TV Boy</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Gakken released the Compact Vision TV Boy in Japan in 1983. The home console connects to a television and has a joystick and fire button built into its case.
+
+Each game cartridge contains its own processor. Gakken published six games for the system, including Excite Invader and Robotan Wars.</text>
+			<text lang="es">Gakken lanzó la Compact Vision TV Boy en Japón en 1983. Esta consola doméstica se conecta al televisor y lleva una palanca de control y un botón de disparo integrados en la carcasa.
+
+Cada cartucho incorpora su propio procesador. Gakken publicó seis juegos para el sistema, entre ellos Excite Invader y Robotan Wars.</text>
+			<text lang="ca">Gakken va llançar la Compact Vision TV Boy al Japó el 1983. La consola domèstica es connecta al televisor i porta una palanca de control i un botó de tret integrats a la carcassa.
+
+Cada cartutx incorpora el seu propi processador. Gakken va publicar sis jocs per al sistema, entre els quals Excite Invader i Robotan Wars.</text>
+			<text lang="eu">Gakkenek Compact Vision TV Boy Japonian kaleratu zuen 1983an. Etxeko kontsola telebistara konektatzen da, eta aginte-palanka eta tiro-botoia karkasan bertan ditu.
+
+Kartutxo bakoitzak bere prozesadorea du. Gakkenek sei joko argitaratu zituen sistemarako, besteak beste Excite Invader eta Robotan Wars.</text>
+			<text lang="gl">Gakken lanzou a Compact Vision TV Boy no Xapón en 1983. A consola doméstica conéctase ao televisor e leva unha panca de control e un botón de disparo integrados na carcasa.
+
+Cada cartucho incorpora o seu propio procesador. Gakken publicou seis xogos para o sistema, entre eles Excite Invader e Robotan Wars.</text>
+			<text lang="fr">Gakken a lancé la Compact Vision TV Boy au Japon en 1983. Cette console de salon se branche sur un téléviseur et intègre un manche directionnel et un bouton de tir dans son boîtier.
+
+Chaque cartouche possède son propre processeur. Gakken a publié six jeux pour la console, dont Excite Invader et Robotan Wars.</text>
+			<text lang="pt">A Gakken lançou a Compact Vision TV Boy no Japão em 1983. A consola doméstica liga-se ao televisor e tem um joystick e um botão de disparo integrados na caixa.
+
+Cada cartucho inclui o seu próprio processador. A Gakken publicou seis jogos para o sistema, entre eles Excite Invader e Robotan Wars.</text>
+			<text lang="it">Gakken lanciò la Compact Vision TV Boy in Giappone nel 1983. La console domestica si collega al televisore e integra nella scocca un joystick e un pulsante di fuoco.
+
+Ogni cartuccia contiene il proprio processore. Gakken pubblicò sei giochi per il sistema, tra cui Excite Invader e Robotan Wars.</text>
+			<text lang="de">Gakken brachte die Compact Vision TV Boy 1983 in Japan auf den Markt. Die Heimkonsole wird an einen Fernseher angeschlossen und hat einen Joystick und eine Feuertaste im Gehäuse.
+
+Jedes Spielmodul enthält seinen eigenen Prozessor. Gakken veröffentlichte sechs Spiele für das System, darunter Excite Invader und Robotan Wars.</text>
+			<text lang="pl">Gakken wprowadził konsolę Compact Vision TV Boy na rynek japoński w 1983 roku. Konsolę podłącza się do telewizora, a joystick i przycisk strzału są wbudowane w obudowę.
+
+Każdy kartridż zawiera własny procesor. Gakken wydał sześć gier na tę konsolę, w tym Excite Invader i Robotan Wars.</text>
+			<text lang="ru">Компания Gakken выпустила Compact Vision TV Boy в Японии в 1983 году. Эта домашняя приставка подключается к телевизору, а джойстик и кнопка стрельбы встроены в корпус.
+
+В каждом картридже есть собственный процессор. Gakken издала шесть игр для системы, в том числе Excite Invader и Robotan Wars.</text>
+			<text lang="zh">Gakken 于 1983 年在日本推出 Compact Vision TV Boy。这款家用游戏机连接电视使用，机身集成了摇杆和射击按钮。
+
+每盒游戏卡带都内置独立的处理器。Gakken 为该主机发行了六款游戏，包括《Excite Invader》和《Robotan Wars》。</text>
+			<text lang="ja">学研は1983年に日本で「コンパクトビジョン TVボーイ」を発売しました。テレビに接続する家庭用ゲーム機で、本体にジョイスティックと発射ボタンを備えています。
+
+各ゲームカートリッジには独自のプロセッサーが入っています。学研は『エキサイトインベーダー』や『ロボタンウォーズ』など、全6本のゲームを発売しました。</text>
+			<text lang="ar">أطلقت Gakken جهاز Compact Vision TV Boy في اليابان عام 1983. يتصل الجهاز المنزلي بالتلفاز ويضم عصا تحكم وزر إطلاق مدمجين في هيكله.
+
+تحتوي كل خرطوشة ألعاب على معالجها الخاص. نشرت Gakken ست ألعاب للجهاز، منها Excite Invader وRobotan Wars.</text>
+			<text lang="he">חברת Gakken השיקה את Compact Vision TV Boy ביפן בשנת 1983. הקונסולה הביתית מתחברת לטלוויזיה וכוללת ג׳ויסטיק וכפתור ירי המובנים בגוף המכשיר.
+
+כל מחסנית משחק מכילה מעבד משלה. Gakken פרסמה שישה משחקים למערכת, ובהם Excite Invader ו-Robotan Wars.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>162A48</color>
+			<colorEnd>42679D</colorEnd>
+		</image>
+	</view>
+</theme>

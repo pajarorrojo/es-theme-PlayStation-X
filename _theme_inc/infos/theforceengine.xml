@@ -1,0 +1,65 @@
+<!-- Cover composed with existing theme assets based on the Dark Forces promotional art.
+https://store.steampowered.com/app/32400/
+System emblem and PS3 icon: https://github.com/TheForceEngine/TheForceEngine/blob/master/TheForceEngine/UI_Images/TFE_TitleLogo.png
+Port documentation: https://wiki.batocera.org/systems:theforceengine -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>The Force Engine</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>LucasArts released Star Wars: Dark Forces in 1995. In this first-person shooter, Kyle Katarn works for the Rebel Alliance and investigates the Empire’s Dark Trooper project.
+
+The Force Engine recreates the Jedi Engine for modern systems and adds features such as widescreen rendering and mouse look. The Batocera port uses the original game data.</text>
+			<text lang="es">LucasArts publicó Star Wars: Dark Forces en 1995. En este juego de disparos en primera persona, Kyle Katarn trabaja para la Alianza Rebelde e investiga el proyecto Dark Trooper del Imperio.
+
+The Force Engine recrea el motor Jedi para sistemas modernos y añade funciones como el modo panorámico y el control de la cámara con el ratón. El port de Batocera utiliza los datos del juego original.</text>
+			<text lang="ca">LucasArts va publicar Star Wars: Dark Forces el 1995. En aquest joc de trets en primera persona, Kyle Katarn treballa per a l’Aliança Rebel i investiga el projecte Dark Trooper de l’Imperi.
+
+The Force Engine recrea el motor Jedi per a sistemes moderns i afegeix mode panoràmic i control de la càmera amb el ratolí. El port de Batocera utilitza les dades del joc original.</text>
+			<text lang="eu">LucasArtsek Star Wars: Dark Forces argitaratu zuen 1995ean. Lehen pertsonako tiro-joko honetan, Kyle Katarnek Aliantza Errebeldearentzat lan egiten du eta Inperioaren Dark Trooper proiektua ikertzen du.
+
+The Force Enginek Jedi motorra sistema modernoetarako birsortzen du, eta pantaila zabala eta sagu bidezko kamera-kontrola gehitzen ditu. Batocerako atakak jatorrizko jokoaren datuak erabiltzen ditu.</text>
+			<text lang="gl">LucasArts publicou Star Wars: Dark Forces en 1995. Neste xogo de disparos en primeira persoa, Kyle Katarn traballa para a Alianza Rebelde e investiga o proxecto Dark Trooper do Imperio.
+
+The Force Engine recrea o motor Jedi para sistemas modernos e engade modo panorámico e control da cámara co rato. O port de Batocera utiliza os datos do xogo orixinal.</text>
+			<text lang="fr">LucasArts a sorti Star Wars: Dark Forces en 1995. Dans ce jeu de tir à la première personne, Kyle Katarn travaille pour l’Alliance rebelle et enquête sur le projet Dark Trooper de l’Empire.
+
+The Force Engine recrée le moteur Jedi pour les systèmes modernes et ajoute notamment un affichage panoramique et la visée à la souris. Le portage Batocera utilise les données du jeu d’origine.</text>
+			<text lang="pt">A LucasArts lançou Star Wars: Dark Forces em 1995. Neste jogo de tiros na primeira pessoa, Kyle Katarn trabalha para a Aliança Rebelde e investiga o projeto Dark Trooper do Império.
+
+The Force Engine recria o motor Jedi para sistemas modernos e acrescenta ecrã panorâmico e controlo da câmara com o rato. O port do Batocera usa os dados do jogo original.</text>
+			<text lang="it">LucasArts pubblicò Star Wars: Dark Forces nel 1995. In questo sparatutto in prima persona, Kyle Katarn lavora per l’Alleanza Ribelle e indaga sul progetto Dark Trooper dell’Impero.
+
+The Force Engine ricrea il motore Jedi per i sistemi moderni e aggiunge la modalità panoramica e il controllo della visuale con il mouse. Il port di Batocera usa i dati del gioco originale.</text>
+			<text lang="de">LucasArts veröffentlichte Star Wars: Dark Forces 1995. In diesem Ego-Shooter arbeitet Kyle Katarn für die Rebellenallianz und untersucht das Dark-Trooper-Projekt des Imperiums.
+
+The Force Engine bildet die Jedi-Engine für moderne Systeme nach und ergänzt Breitbilddarstellung und freie Maussteuerung der Sicht. Die Batocera-Portierung verwendet die Originalspieldaten.</text>
+			<text lang="pl">LucasArts wydało Star Wars: Dark Forces w 1995 roku. W tej strzelance pierwszoosobowej Kyle Katarn pracuje dla Sojuszu Rebeliantów i bada imperialny projekt Dark Trooper.
+
+The Force Engine odtwarza silnik Jedi na współczesnych systemach, dodając tryb panoramiczny i sterowanie widokiem za pomocą myszy. Port dla Batocery korzysta z danych oryginalnej gry.</text>
+			<text lang="ru">LucasArts выпустила Star Wars: Dark Forces в 1995 году. В этом шутере от первого лица Кайл Катарн работает на Альянс повстанцев и расследует имперский проект Dark Trooper.
+
+The Force Engine воссоздаёт движок Jedi для современных систем и добавляет широкоформатный режим и управление взглядом мышью. Порт для Batocera использует данные оригинальной игры.</text>
+			<text lang="zh">LucasArts 于 1995 年发行了《星球大战：黑暗力量》。在这款第一人称射击游戏中，凯尔·卡塔恩为义军同盟效力，调查帝国的黑暗士兵计划。
+
+The Force Engine 为现代系统重建了 Jedi 引擎，并加入宽屏显示和鼠标视角控制。Batocera 移植版使用原版游戏数据。</text>
+			<text lang="ja">LucasArtsは1995年に『Star Wars: Dark Forces』を発売しました。反乱同盟軍に協力するカイル・カターンが、帝国のダーク・トルーパー計画を調査する一人称シューティングです。
+
+The Force EngineはJedi Engineを現代の環境向けに再実装し、ワイド画面やマウスによる視点操作を追加しています。Batocera版では原作のゲームデータを使用します。</text>
+			<text lang="ar">أصدرت LucasArts لعبة Star Wars: Dark Forces عام 1995. في لعبة التصويب من منظور الشخص الأول هذه، يعمل كايل كاتارن لصالح تحالف المتمردين ويحقق في مشروع Dark Trooper الإمبراطوري.
+
+يعيد The Force Engine بناء محرك Jedi للأنظمة الحديثة ويضيف العرض العريض والتحكم في زاوية الرؤية بالفأرة. وتستخدم نسخة Batocera بيانات اللعبة الأصلية.</text>
+			<text lang="he">לוקאסארטס הוציאה את Star Wars: Dark Forces ב-1995. במשחק היריות מגוף ראשון קייל קאטארן עובד עבור ברית המורדים וחוקר את מיזם ה-Dark Trooper של האימפריה.
+
+The Force Engine משחזר את מנוע Jedi למערכות מודרניות ומוסיף תצוגה רחבה ושליטה במבט בעזרת העכבר. ההסבה ל-Batocera משתמשת בנתוני המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>142E2B</color>
+			<colorEnd>652713</colorEnd>
+		</image>
+	</view>
+</theme>

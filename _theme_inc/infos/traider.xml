@@ -1,0 +1,31 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>The open-source TRX engine runs the first three Tomb Raider games from their original game files.</text>
+			<text lang="es">El motor de código abierto TRX ejecuta los tres primeros Tomb Raider a partir de los archivos originales de los juegos.</text>
+			<text lang="ca">El motor de codi obert TRX executa els tres primers jocs de Tomb Raider a partir dels fitxers originals.</text>
+			<text lang="eu">Kode irekiko TRX motorrak Tomb Raider saileko lehen hiru jokoak exekutatzen ditu, jatorrizko fitxategiak erabiliz.</text>
+			<text lang="fr">Le moteur TRX open source exploite les trois premiers jeux Tomb Raider à partir de leurs fichiers de jeu originaux.</text>
+			<text lang="pt">O motor open-source TRX executa os três primeiros jogos do Tomb Raider a partir de seus arquivos originais.</text>
+			<text lang="it">Il motore open source TRX esegue i primi tre giochi di Tomb Raider dai file di gioco originali.</text>
+			<text lang="ja">オープンソースのTRXエンジンは 最初の3つのゲームをオリジナルのゲームファイルから実行します</text>
+			<text lang="de">Die Open-Source-TRX-Engine läuft die ersten drei Tomb Raider-Spiele aus ihren ursprünglichen Spieldateien.</text>
+			<text lang="ar">محرك TRX مفتوح المصدر يعمل على ألعاب Tomb Raider الثلاثة الأولى من ملفات اللعبة الأصلية.</text>
+			<text lang="he">מנועי TRX עם קוד פתוח מפעילים את שלושת המשחקים הראשונים של Tomb Raider מתוך קבצי המשחקים המקוריים שלהם.</text>
+			<text lang="ru">Открытый код TRX работает на первых трех играх Tomb Raider из их оригинальных файлов.</text>
+			<text lang="pl">Otwarty silnik TRX uruchamia trzy gry Tomb Raider z oryginalnych plików.</text>
+			<text lang="zh">开源TRX引擎从原始游戏文件中运行了前三款Tomb Raider游戏.</text>
+			<text lang="gl">O motor de código aberto TRX executa os tres primeiros xogos de Tomb Raider a partir dos ficheiros orixinais.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text>Tomb Raider I, II &amp; III</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>7B401E</color>
+			<colorEnd>D3AD67</colorEnd>
+		</image>
+	</view>
+</theme>

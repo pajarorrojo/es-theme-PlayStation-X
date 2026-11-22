@@ -9,6 +9,23 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Flash Player</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Adobe Flash was used for browser games and interactive animations. This collection brings together compatible Flash titles distributed as SWF files.</text>
+			<text lang="es">Adobe Flash se utilizó para juegos de navegador y animaciones interactivas. Esta colección reúne títulos Flash compatibles distribuidos como archivos SWF.</text>
+			<text lang="ca">Adobe Flash es va utilitzar per a jocs de navegador i animacions interactives. Aquesta col·lecció reuneix títols Flash compatibles distribuïts com a fitxers SWF.</text>
+			<text lang="eu">Adobe Flash arakatzaile-jokoetarako eta animazio interaktiboetarako erabili zen. Bilduma honek SWF fitxategi gisa banatutako Flash titulu bateragarriak biltzen ditu.</text>
+			<text lang="gl">Adobe Flash utilizouse para xogos de navegador e animacións interactivas. Esta colección reúne títulos Flash compatibles distribuídos como ficheiros SWF.</text>
+			<text lang="fr">Adobe Flash a été utilisé pour les jeux par navigateur et les animations interactives. Cette collection rassemble des titres Flash compatibles distribués sous forme de fichiers SWF.</text>
+			<text lang="pt">Adobe Flash foi usado para jogos de navegador e animações interativas. Esta coleção reúne títulos Flash compatíveis distribuídos como arquivos SWF.</text>
+			<text lang="it">Adobe Flash è stato utilizzato per giochi browser e animazioni interattive. Questa raccolta riunisce titoli Flash compatibili distribuiti come file SWF.</text>
+			<text lang="de">Für Browserspiele und interaktive Animationen wurde Adobe Flash verwendet. Diese Sammlung vereint kompatible Flash-Titel, die als SWF-Dateien verteilt werden.</text>
+			<text lang="pl">W grach przeglądarkowych i interaktywnych animacjach wykorzystano Adobe Flash. Ta kolekcja zawiera kompatybilne tytuły Flash dystrybuowane jako pliki SWF.</text>
+			<text lang="ru">Adobe Flash использовался для браузерных игр и интерактивной анимации. В этой коллекции собраны совместимые Flash-заголовки, распространяемые в виде SWF-файлов.</text>
+			<text lang="zh">Adobe Flash 用于浏览器游戏和交互式动画。该集合汇集了以 SWF 文件形式分发的兼容 Flash 标题。</text>
+			<text lang="ja">Adobe Flash はブラウザ ゲームやインタラクティブ アニメーションに使用されていました。このコレクションには、SWF ファイルとして配布された互換性のある Flash タイトルがまとめられています。</text>
+			<text lang="ar">تم استخدام Adobe Flash لألعاب المتصفح والرسوم المتحركة التفاعلية. تجمع هذه المجموعة عناوين Flash المتوافقة الموزعة كملفات SWF.</text>
+			<text lang="he">Adobe Flash שימש למשחקי דפדפן ואנימציות אינטראקטיביות. אוסף זה מאגד כותרות פלאש תואמות המופצות כקובצי SWF.</text>
+		</text>
 	</view>
 	<view name="system,detailed, grid">
 		<image name="linea-inferior" extra="static">

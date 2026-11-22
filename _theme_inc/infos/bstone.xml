@@ -1,0 +1,61 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Blake Stone</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Blake Stone: Aliens of Gold is a science-fiction first-person shooter made by JAM Productions and published by Apogee Software for DOS in 1993. It uses a modified Wolfenstein 3D engine.
+
+BStone is an unofficial source port that runs Aliens of Gold and its 1994 follow-up, Blake Stone: Planet Strike. It uses the original game data and adds support for modern controls and widescreen displays.</text>
+			<text lang="es">Blake Stone: Aliens of Gold es un juego de disparos de ciencia ficción en primera persona, desarrollado por JAM Productions y publicado por Apogee Software para DOS en 1993. Utiliza una versión modificada del motor de Wolfenstein 3D.
+
+BStone es un port no oficial del código fuente que ejecuta Aliens of Gold y su secuela de 1994, Blake Stone: Planet Strike. Usa los datos originales de los juegos y añade compatibilidad con controles modernos y pantallas panorámicas.</text>
+			<text lang="ca">Blake Stone: Aliens of Gold és un joc de trets de ciència-ficció en primera persona, desenvolupat per JAM Productions i publicat per Apogee Software per a DOS el 1993. Utilitza una versió modificada del motor de Wolfenstein 3D.
+
+BStone és un port no oficial del codi font que executa Aliens of Gold i la seva seqüela de 1994, Blake Stone: Planet Strike. Fa servir les dades originals dels jocs i és compatible amb controls moderns i pantalles panoràmiques.</text>
+			<text lang="eu">Blake Stone: Aliens of Gold zientzia-fikziozko lehen pertsonako tiro-jokoa da. JAM Productionsek garatu zuen eta Apogee Softwarek 1993an argitaratu zuen DOSerako. Wolfenstein 3Dren motor aldatu bat erabiltzen du.
+
+BStone iturburu-kodean oinarritutako ataka ez-ofiziala da, Aliens of Gold eta 1994ko haren jarraipena, Blake Stone: Planet Strike, exekutatzeko. Jatorrizko jokoen datuak erabiltzen ditu, eta kontrol eta pantaila panoramiko modernoak onartzen ditu.</text>
+			<text lang="gl">Blake Stone: Aliens of Gold é un xogo de disparos de ciencia ficción en primeira persoa, desenvolvido por JAM Productions e publicado por Apogee Software para DOS en 1993. Usa unha versión modificada do motor de Wolfenstein 3D.
+
+BStone é unha adaptación non oficial do código fonte que executa Aliens of Gold e a súa secuela de 1994, Blake Stone: Planet Strike. Usa os datos orixinais dos xogos e admite controis modernos e pantallas panorámicas.</text>
+			<text lang="fr">Blake Stone: Aliens of Gold est un jeu de tir de science-fiction à la première personne, développé par JAM Productions et publié par Apogee Software sur DOS en 1993. Il utilise une version modifiée du moteur de Wolfenstein 3D.
+
+BStone est un port non officiel qui fait tourner Aliens of Gold et sa suite de 1994, Blake Stone: Planet Strike. Il utilise les données originales des jeux et prend en charge les commandes modernes et les écrans larges.</text>
+			<text lang="pt">Blake Stone: Aliens of Gold é um jogo de tiro de ficção científica na primeira pessoa, desenvolvido pela JAM Productions e publicado pela Apogee Software para DOS em 1993. Usa uma versão modificada do motor de Wolfenstein 3D.
+
+O BStone é um port não oficial que executa Aliens of Gold e a sua sequela de 1994, Blake Stone: Planet Strike. Usa os dados originais dos jogos e suporta controlos modernos e ecrãs panorâmicos.</text>
+			<text lang="it">Blake Stone: Aliens of Gold è uno sparatutto fantascientifico in prima persona, sviluppato da JAM Productions e pubblicato da Apogee Software per DOS nel 1993. Usa una versione modificata del motore di Wolfenstein 3D.
+
+BStone è un port non ufficiale che esegue Aliens of Gold e il suo seguito del 1994, Blake Stone: Planet Strike. Usa i dati originali dei giochi e supporta controlli moderni e schermi panoramici.</text>
+			<text lang="de">Blake Stone: Aliens of Gold ist ein Science-Fiction-Ego-Shooter von JAM Productions, den Apogee Software 1993 für DOS veröffentlichte. Er nutzt eine modifizierte Version der Wolfenstein-3D-Engine.
+
+BStone ist eine inoffizielle Portierung für Aliens of Gold und den Nachfolger Blake Stone: Planet Strike von 1994. Sie nutzt die Originalspieldaten und unterstützt moderne Eingabegeräte und Breitbildanzeigen.</text>
+			<text lang="pl">Blake Stone: Aliens of Gold to pierwszoosobowa strzelanka science fiction, opracowana przez JAM Productions i wydana przez Apogee Software na DOS w 1993 roku. Wykorzystuje zmodyfikowany silnik Wolfenstein 3D.
+
+BStone to nieoficjalny port uruchamiający Aliens of Gold i jego kontynuację z 1994 roku, Blake Stone: Planet Strike. Korzysta z oryginalnych danych gier i obsługuje nowoczesne sterowanie oraz panoramiczne ekrany.</text>
+			<text lang="ru">Blake Stone: Aliens of Gold — научно-фантастический шутер от первого лица, разработанный JAM Productions и выпущенный Apogee Software для DOS в 1993 году. В игре используется модифицированный движок Wolfenstein 3D.
+
+BStone — неофициальный порт для запуска Aliens of Gold и продолжения 1994 года, Blake Stone: Planet Strike. Он использует оригинальные данные игр и поддерживает современные устройства управления и широкоэкранный режим.</text>
+			<text lang="zh">《Blake Stone: Aliens of Gold》是一款科幻第一人称射击游戏，由 JAM Productions 开发，Apogee Software 于 1993 年在 DOS 平台发行。它使用修改过的 Wolfenstein 3D 引擎。
+
+BStone 是一个非官方移植版，可运行《Aliens of Gold》和 1994 年的续作《Blake Stone: Planet Strike》。它使用原始游戏数据，并支持现代控制方式和宽屏显示。</text>
+			<text lang="ja">Blake Stone: Aliens of Gold は、JAM Productions が開発し、Apogee Software が1993年にDOS向けに発売したSFファーストパーソン・シューティングゲームです。改良された Wolfenstein 3D エンジンを使用しています。
+
+BStone は Aliens of Gold と1994年の続編 Blake Stone: Planet Strike に対応する非公式の移植版です。オリジナルのゲームデータを使い、現代的な操作環境やワイド画面に対応します。</text>
+			<text lang="ar">Blake Stone: Aliens of Gold لعبة تصويب من منظور الشخص الأول بطابع الخيال العلمي. طورتها JAM Productions ونشرتها Apogee Software لنظام DOS عام 1993. تستخدم نسخة معدلة من محرك Wolfenstein 3D.
+
+BStone إصدار غير رسمي يشغّل Aliens of Gold وتكملتها الصادرة عام 1994، Blake Stone: Planet Strike. يستخدم بيانات اللعبتين الأصليتين ويدعم وسائل التحكم الحديثة والشاشات العريضة.</text>
+			<text lang="he">Blake Stone: Aliens of Gold הוא משחק יריות מדע בדיוני בגוף ראשון שפיתחה JAM Productions והפיצה Apogee Software ל-DOS ב-1993. הוא משתמש בגרסה מותאמת של מנוע Wolfenstein 3D.
+
+BStone הוא הסבה לא רשמית שמפעילה את Aliens of Gold ואת משחק ההמשך מ-1994, Blake Stone: Planet Strike. היא משתמשת בנתוני המשחקים המקוריים ותומכת באמצעי שליטה מודרניים ובמסכים רחבים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>283E91</color>
+			<colorEnd>FFE23B</colorEnd>
+		</image>
+	</view>
+</theme>

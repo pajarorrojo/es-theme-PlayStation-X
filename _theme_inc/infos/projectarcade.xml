@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>ProjectArcade</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>ProjectArcade groups titles under a custom theme collection for browsing from the system menu.</text>
+			<text lang="es">ProjectArcade agrupa títulos en una colección de temas personalizados para navegar desde el menú del sistema.</text>
+			<text lang="ca">ProjectArcade agrupa els títols sota una col·lecció de temes personalitzats per navegar des del menú del sistema.</text>
+			<text lang="eu">ProjectArcade-k gai-bilduma pertsonalizatu baten azpian biltzen ditu tituluak sistemaren menutik arakatzeko.</text>
+			<text lang="gl">ProjectArcade agrupa os títulos nunha colección de temas personalizados para navegar desde o menú do sistema.</text>
+			<text lang="fr">ProjectArcade regroupe les titres sous une collection de thèmes personnalisés pour une navigation à partir du menu système.</text>
+			<text lang="pt">O ProjectArcade agrupa títulos em uma coleção de temas personalizados para navegação no menu do sistema.</text>
+			<text lang="it">ProjectArcade raggruppa i titoli in una raccolta di temi personalizzati per la navigazione dal menu di sistema.</text>
+			<text lang="de">ProjectArcade gruppiert Titel unter einer benutzerdefinierten Themensammlung zum Durchsuchen über das Systemmenü.</text>
+			<text lang="pl">ProjectArcade grupuje tytuły w ramach niestandardowej kolekcji motywów do przeglądania z menu systemowego.</text>
+			<text lang="ru">ProjectArcade группирует заголовки в собственную коллекцию тем для просмотра из системного меню.</text>
+			<text lang="zh">ProjectArcade 将标题分组到自定义主题集合下，以便从系统菜单进行浏览。</text>
+			<text lang="ja">ProjectArcade は、システム メニューから参照できるように、カスタム テーマ コレクションの下にタイトルをグループ化します。</text>
+			<text lang="ar">يقوم ProjectArcade بتجميع العناوين ضمن مجموعة سمات مخصصة للتصفح من قائمة النظام.</text>
+			<text lang="he">ProjectArcade מקבץ כותרות תחת אוסף ערכות נושא מותאם אישית לגלישה מתפריט המערכת.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0828B8</color>
+			<colorEnd>6B7ED4</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Toaplan</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Toaplan was a Japanese arcade developer known for scrolling shooters such as Truxton, Zero Wing and Batsugun.</text>
+			<text lang="es">Toaplan era un desarrollador de arcade japonés conocido por shooters de desplazamiento como Truxton, Zero Wing y Batsugun.</text>
+			<text lang="ca">Toaplan va ser un desenvolupador d'arcades japonès conegut per shooters de desplaçament com Truxton, Zero Wing i Batsugun.</text>
+			<text lang="eu">Toaplan japoniar arcade garatzaile bat izan zen, Truxton, Zero Wing eta Batsugun bezalako scrolling shooterengatik ezaguna.</text>
+			<text lang="gl">Toaplan foi un creador de arcade xaponés coñecido por tiradores de desprazamento como Truxton, Zero Wing e Batsugun.</text>
+			<text lang="fr">Toaplan était un développeur d'arcade japonais connu pour ses jeux de tir à défilement tels que Truxton, Zero Wing et Batsgun.</text>
+			<text lang="pt">Toaplan foi um desenvolvedor de arcade japonês conhecido por jogos de tiro como Truxton, Zero Wing e Batsugun.</text>
+			<text lang="it">Toaplan era uno sviluppatore arcade giapponese noto per gli sparatutto a scorrimento come Truxton, Zero Wing e Batsugun.</text>
+			<text lang="de">Toaplan war ein japanischer Arcade-Entwickler, der für Scroll-Shooter wie Truxton, Zero Wing und Batsugun bekannt war.</text>
+			<text lang="pl">Toaplan był japońskim twórcą gier zręcznościowych znanym z przewijanych strzelanek, takich jak Truxton, Zero Wing i Batsugun.</text>
+			<text lang="ru">Toaplan — японский разработчик игровых автоматов, известный своими скролл-шутерами, такими как Truxton, Zero Wing и Batsugun.</text>
+			<text lang="zh">Toaplan 是一家日本街机开发商，以《Truxton》、《零翼》和《Batsugun》等卷轴射击游戏而闻名。</text>
+			<text lang="ja">Toaplan は、Truxton、Zero Wing、Batsugun などのスクロール シューティング ゲームで知られる日本のアーケード デベロッパーです。</text>
+			<text lang="ar">Toaplan كان مطور ألعاب أركيد يابانيًا معروفًا بتمرير الرماة مثل Truxton وZero Wing وBatsugun.</text>
+			<text lang="he">Toaplan היה מפתח ארקייד יפני הידוע בגלילת יריות כמו Truxton, Zero Wing ובאטסוגון.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>855700</color>
+			<colorEnd>F0B900</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Acorn Electron was a budget version of the BBC Micro educational/home computer introduced by Acorn Computers Ltd on 25 August 1983. It had 32 kilobytes of RAM, and its ROM includes BBC BASIC v2 along with its operating system. </text>
-			<text lang="es,gl,ca,eu">El Acorn Electron fue un ordenador doméstico diseñado y comercializado por Acorn Computers en 1983 como una versión barata de su BBC Micro. Tenía 32 kilobytes de RAM, y su ROM incluía BBC BASIC v2 junto con su sistema operativo.</text>
+			<text lang="es">El Acorn Electron fue un ordenador doméstico diseñado y comercializado por Acorn Computers en 1983 como una versión barata de su BBC Micro. Tenía 32 kilobytes de RAM, y su ROM incluía BBC BASIC v2 junto con su sistema operativo.</text>
+			<text lang="gl">O Acorn Electron foi un ordenador doméstico deseñado e comercializado por Acorn Computers en 1983 como unha versión barata do seu BBC Micro. Tiña 32 kilobytes de RAM, e o seu ROM incluía BBC BASIC v2 xunto co seu sistema operativo.</text>
+			<text lang="ca">L'Acorn Electron va ser un ordinador domèstic dissenyat i comercialitzat per Acorn Computers el 1983 com una versió barata del seu BBC Micro. Tenia 32 kilobytes de RAM, i la seva ROM incloïa BBC BASIC v2 juntament amb el seu sistema operatiu.</text>
+			<text lang="eu">Acorn Electron 1983an Acorn Computers-ek diseinatu eta merkaturatu zuen etxeko ordenagailua izan zen BBC Microaren bertsio merke gisa. 32 kilobytes RAM zituen, eta bere ROMak BBC BASIC v2 barne zuen bere sistema eragilearekin batera.</text>
+			<text lang="fr">L'Acorn Electron était une version économique de l'ordinateur éducatif/familial BBC Micro introduit par Acorn Computers Ltd le 25 août 1983. Il disposait de 32 kilo-octets de RAM et sa ROM comprend BBC BASIC v2 ainsi que son système d'exploitation.</text>
+			<text lang="pt">O Acorn Electron era uma versão econômica do computador educacional/doméstico BBC Micro introduzido pela Acorn Computers Ltd em 25 de agosto de 1983. Ele tinha 32 kilobytes de RAM e sua ROM inclui BBC BASIC v2 junto com seu sistema operacional.</text>
+			<text lang="it">L'Acorn Electron era una versione economica del computer educativo/domestico BBC Micro introdotto da Acorn Computers Ltd il 25 agosto 1983. Aveva 32 kilobyte di RAM e la sua ROM include BBC BASIC v2 insieme al suo sistema operativo.</text>
+			<text lang="de">Der Acorn Electron war eine preisgünstige Version des BBC Micro-Schul-/Heimcomputers, der am 25. August 1983 von Acorn Computers Ltd eingeführt wurde. Er verfügte über 32 Kilobyte RAM und sein ROM enthält BBC BASIC v2 zusammen mit seinem Betriebssystem.</text>
+			<text lang="pl">Acorn Electron był budżetową wersją komputera edukacyjnego/domowego BBC Micro wprowadzonego przez Acorn Computers Ltd 25 sierpnia 1983 roku. Miał 32 kilobajty pamięci RAM, a jego pamięć ROM zawiera BBC BASIC v2 wraz z systemem operacyjnym.</text>
+			<text lang="ru">Acorn Electron — бюджетная версия образовательного/домашнего компьютера BBC Micro, представленная компанией Acorn Computers Ltd 25 августа 1983 года. Он имел 32 килобайта оперативной памяти, а его ПЗУ включает BBC BASIC v2 вместе с операционной системой.</text>
+			<text lang="zh">Acorn Electron 是 Acorn Computers Ltd 于 1983 年 8 月 25 日推出的 BBC Micro 教育/家用计算机的廉价版本。它有 32 KB RAM，其 ROM 包括 BBC BASIC v2 及其操作系统。</text>
+			<text lang="ja">Acorn Electron は、1983 年 8 月 25 日に Acorn Computers Ltd によって導入された BBC Micro 教育用/家庭用コンピュータの廉価版でした。これには 32 キロバイトの RAM が搭載されており、その ROM にはオペレーティング システムとともに BBC BASIC v2 が含まれています。</text>
+			<text lang="ar">كان Acorn Electron عبارة عن نسخة اقتصادية من جهاز الكمبيوتر التعليمي/المنزلي BBC Micro الذي قدمته شركة Acorn Computers Ltd في 25 أغسطس 1983. وكان يحتوي على 32 كيلو بايت من ذاكرة الوصول العشوائي، ويتضمن ROM الخاص به BBC BASIC v2 إلى جانب نظام التشغيل الخاص به.</text>
+			<text lang="he">ה-Acorn Electron היה גרסה תקציבית של המחשב החינוכי/ביתי של BBC Micro שהוצג על ידי Acorn Computers Ltd ב-25 באוגוסט 1983. היו לו 32 קילובייט של זיכרון RAM, וה-ROM שלו כולל BBC BASIC v2 יחד עם מערכת ההפעלה שלו.</text>
 		</text>
 
 		<text name="system_name" extra="true">

@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Thomson TO8 is a home computer introduced by French company Thomson SA in 1986. It replaces its predecessor, the Thomson TO7/70 while remaining essentially fully compatible.</text>
-			<text lang="es,gl,ca,eu">Thomson TO8 es una computadora hogareña introducida por la compañía francesa Thomson SA en 1986. Sustituye a su predecesora, la Thomson TO7 / 70, y sigue siendo esencialmente totalmente compatible.</text>
+			<text lang="es">Thomson TO8 es una computadora hogareña introducida por la compañía francesa Thomson SA en 1986. Sustituye a su predecesora, la Thomson TO7 / 70, y sigue siendo esencialmente totalmente compatible.</text>
+			<text lang="gl">O Thomson TO8 é un ordenador doméstico introducido pola empresa francesa Thomson SA en 1986. Substitúe ao seu predecesor, o Thomson TO7/70, e segue sendo esencialmente totalmente compatible.</text>
+			<text lang="ca">Thomson TO8 és un ordinador domèstic introduït per la companyia francesa Thomson SA el 1986. Substitueix al seu predecessor, el Thomson TO7/70, i segueix sent essencialment totalment compatible.</text>
+			<text lang="eu">Thomson TO8 etxeko ordenagailua da, Thomson SA konpainia frantsesak 1986an sartu zuena. Aurrekoa, Thomson TO7/70a ordezten du, eta funtsean guztiz bateragarria izaten jarraitzen du.</text>
 			<text lang="fr">Thomson TO8 est un ordinateur créé par la SIMIV ; commercialisé en France en septembre 1986, il remplace le Thomson TO7/70 avec lequel il reste essentiellement compatible. En 1986, le Thomson TO8 seul était vendu 2 990 FF.</text>
 			<text  lang="pt">O Thomson TO8 é um computador caseiro produzido pela empresa francesa Thomson SA em 1986. Substituiu seu antecessor, o Thomson TO7/70 enquanto continuou totalmente compatível.</text>
+			<text lang="it">Il Thomson TO8 è un computer domestico introdotto dalla società francese Thomson SA nel 1986. Sostituisce il suo predecessore, il Thomson TO7/70, pur rimanendo sostanzialmente completamente compatibile.</text>
+			<text lang="de">Der Thomson TO8 ist ein Heimcomputer, der 1986 von der französischen Firma Thomson SA eingeführt wurde. Er ersetzt seinen Vorgänger, den Thomson TO7/70, bleibt aber im Wesentlichen voll kompatibel.</text>
+			<text lang="pl">Thomson TO8 to komputer domowy wprowadzony na rynek przez francuską firmę Thomson SA w 1986 roku. Zastępuje swojego poprzednika, Thomson TO7/70, pozostając przy tym zasadniczo w pełni kompatybilny.</text>
+			<text lang="ru">Thomson TO8 — домашний компьютер, представленный французской компанией Thomson SA в 1986 году. Он заменяет своего предшественника Thomson TO7/70, оставаясь при этом практически полностью совместимым.</text>
+			<text lang="zh">Thomson TO8 是法国 Thomson SA 公司于 1986 年推出的一款家用电脑。它取代了其前身 Thomson TO7/70，同时保持基本完全兼容。</text>
+			<text lang="ja">Thomson TO8 は、1986 年にフランスの Thomson SA によって導入された家庭用コンピュータです。本質的に完全な互換性を維持しながら、その前身である Thomson TO7/70 を置き換えます。</text>
+			<text lang="ar">Thomson TO8 هو كمبيوتر منزلي قدمته شركة Thomson SA الفرنسية في عام 1986. وهو يحل محل سابقه، Thomson TO7/70 بينما يظل متوافقًا بشكل أساسي تمامًا.</text>
+			<text lang="he">Thomson TO8 הוא מחשב ביתי שהוצג על ידי חברת Thomson SA הצרפתית בשנת 1986. הוא מחליף את קודמו, Thomson TO7/70 תוך שהוא נשאר תואם באופן מלא.</text>
 		</text>
 						
 		<text name="system_name" extra="true">
@@ -18,4 +29,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		</text>
 	</view>
 
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
+	</view>
 </theme>

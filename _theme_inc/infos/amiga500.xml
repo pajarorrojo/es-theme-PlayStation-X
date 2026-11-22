@@ -8,10 +8,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>The Commodore Amiga 500 was a personal computer released in 1987 by Commodore International. It was a popular machine for gaming and multimedia, featuring advanced graphics and sound capabilities for its time. It had a Motorola 68000 CPU and came with 512 KB of RAM, expandable up to 9 MB.</text>
-			<text lang="es,gl">El Commodore Amiga 500 es un ordenador personal de la gama Commodore Amiga, que fue lanzado en 1987 destinado hacía el mercado doméstico y del videojuego. El precio inicial, sin monitor, en Estados Unidos fue de $595,95 dólares.
+			<text lang="es">El Commodore Amiga 500 es un ordenador personal de la gama Commodore Amiga, que fue lanzado en 1987 destinado hacía el mercado doméstico y del videojuego. El precio inicial, sin monitor, en Estados Unidos fue de $595,95 dólares.
 
 Ha sido el modelo de la gama con mayores ventas, con un éxito remarcable en Europa, donde dominó el mercado del videojuego para ordenadores, rivalizando con las videoconsolas SEGA Megadrive y Super Nintendo. 
 			</text>
+			<text lang="gl">O Commodore Amiga 500 é un ordenador persoal da gama Commodore Amiga, que foi lanzado en 1987 destinado ao mercado doméstico e do videoxogo. O prezo inicial, sen monitor, nos Estados Unidos foi de $595,95 dólares.
+
+Foi o modelo da gama con máis vendas, cun éxito notable en Europa, onde dominou o mercado do videoxogo para computadores, rivalizando coas videoconsolas SEGA Megadrive e Super Nintendo.</text>
 			<text lang="ca">El Commodore Amiga 500 és un ordinador personal de la gamma Commodore Amiga, que va ser llançat el 1987 destinat cap al mercat domèstic i del videojoc. El preu inicial, sense monitor, als Estats Units va ser de 595,95 dòlars.</text>        
 			<text lang="eu">Commodore Amiga 500 komputagailua Commodore Amiga gamma pertsonal bat da, 1987an abiatua zen etxeko eta bideo-joko merkatuarentzat. Monitorik gabe, prezio hasieran, Estatu Batuetan, 595,95 dolar izan zen.</text>        
 			<text lang="fr">Le Commodore Amiga 500 était un ordinateur personnel sorti en 1987 par Commodore International. Il était populaire pour les jeux et le multimédia, offrant des capacités graphiques et sonores avancées pour son époque. Il était équipé d'un processeur Motorola 68000 et venait avec 512 Ko de RAM, extensible jusqu'à 9 Mo.</text>        
@@ -22,6 +25,8 @@ Ha sido el modelo de la gama con mayores ventas, con un éxito remarcable en Eur
 			<text lang="ru">Commodore Amiga 500 - это популярный домашний компьютер, выпущенный на рынок в 1987 году. Он имел передовое оборудование по сравнению с конкурирующими устройствами, в том числе специализированный звуковой и графический процессоры, что позволяло отображать 32-битную графику и стереозвук. Компьютер был популярен среди игроков и энтузиастов графики и мультимедиа.</text>        
 			<text lang="zh">Commodore Amiga 500是一款流行的家用电脑，于1987年推出。相较于竞争对手的设备，它拥有先进的硬件配置，包括专门的音频和图形处理器，可以显示32位图形和立体声音频。该计算机在游戏玩家和多媒体爱好者中很受欢迎。</text>        
 			<text lang="ja">Commodore Amiga 500は、1987年に発売された人気の家庭用コンピューターです。専用の音声・グラフィックプロセッサーを搭載しており、32ビットグラフィックとステレオ音声を表示することができました。このコンピューターは、ゲームプレイヤーやマルチメディア愛好家に人気がありました。</text>    
+			<text lang="ar">كومودور أميغا 500 هو جهاز كمبيوتر شخصي تم إصداره في عام 1987 من قبل شركة كومودور إنترناشيونال. لقد كانت آلة شائعة للألعاب والوسائط المتعددة، وتتميز بقدرات رسومية وصوتية متقدمة في وقتها. كان يحتوي على وحدة المعالجة المركزية Motorola 68000 ويأتي مع 512 كيلو بايت من ذاكرة الوصول العشوائي (RAM) قابلة للتوسيع حتى 9 ميجا بايت.</text>
+			<text lang="he">ה-Commodore Amiga 500 היה מחשב אישי שיצא בשנת 1987 על ידי Commodore International. זה היה מכונה פופולרית למשחקים ומולטימדיה, עם יכולות גרפיקה וסאונד מתקדמות לתקופתה. היה לו מעבד מוטורולה 68000 והגיע עם 512 KB של זיכרון RAM, הניתן להרחבה עד 9 MB.</text>
 		</text>
 
 		<text name="system_name" extra="true">

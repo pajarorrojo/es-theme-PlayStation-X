@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Irem</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Irem developed arcade and home games including R-Type, Moon Patrol and In the Hunt. This collection groups titles associated with the Japanese company.</text>
+			<text lang="es">Irem desarrolló juegos arcade y domésticos, incluidos R-Type, Moon Patrol e In the Hunt. Esta colección agrupa títulos asociados a la empresa japonesa.</text>
+			<text lang="ca">Irem va desenvolupar jocs arcade i domèstics com R-Type, Moon Patrol i In the Hunt. Aquesta col·lecció agrupa títols associats a l'empresa japonesa.</text>
+			<text lang="eu">Irem-ek arcade eta etxeko jokoak garatu zituen, besteak beste, R-Type, Moon Patrol eta In the Hunt. Bilduma honek Japoniako konpainiarekin lotutako izenburuak biltzen ditu.</text>
+			<text lang="gl">Irem desenvolveu xogos arcade e domésticos, incluíndo R-Type, Moon Patrol e In the Hunt. Esta colección agrupa títulos asociados á compañía xaponesa.</text>
+			<text lang="fr">Irem a développé des jeux d'arcade et à domicile, notamment R-Type, Moon Patrol et In the Hunt. Cette collection regroupe les titres associés à la société japonaise.</text>
+			<text lang="pt">Irem desenvolveu jogos arcade e caseiros, incluindo R-Type, Moon Patrol e In the Hunt. Esta coleção agrupa títulos associados à empresa japonesa.</text>
+			<text lang="it">Irem ha sviluppato giochi arcade e casalinghi tra cui R-Type, Moon Patrol e In the Hunt. Questa raccolta raggruppa titoli associati all'azienda giapponese.</text>
+			<text lang="de">Irem entwickelte Arcade- und Heimspiele, darunter R-Type, Moon Patrol und In the Hunt. Diese Sammlung umfasst Titel, die mit dem japanischen Unternehmen in Verbindung stehen.</text>
+			<text lang="pl">Irem stworzył gry zręcznościowe i gry domowe, w tym R-Type, Moon Patrol i In the Hunt. Kolekcja ta grupuje tytuły kojarzone z japońską firmą.</text>
+			<text lang="ru">Ирем разработала аркадные и домашние игры, включая R-Type, Moon Patrol и In the Hunt. В этой коллекции собраны названия, связанные с японской компанией.</text>
+			<text lang="zh">Irem 开发了街机和家庭游戏，包括 R-Type、Moon Patrol 和 In the Hunt。该集合对与这家日本公司相关的标题进行了分组。</text>
+			<text lang="ja">アイレムは、『R-TYPE』、『Moon Patrol』、『In the Hunt』などのアーケード ゲームと家庭用ゲームを開発しました。このコレクションは、日本企業に関連するタイトルをグループ化しています。</text>
+			<text lang="ar">طور Irem ألعاب الأركيد والألعاب المنزلية بما في ذلك R-Type وMoon Patrol وIn the Hunt. تجمع هذه المجموعة العناوين المرتبطة بالشركة اليابانية.</text>
+			<text lang="he">Irem פיתחה משחקי ארקייד ומשחקי בית כולל R-Type, Moon Patrol ו-In the Hunt. אוסף זה מקבץ כותרים הקשורים לחברה היפנית.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F0394A</color>
+			<colorEnd>4349A6</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Cinematronics</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Cinematronics was an American arcade manufacturer known for vector games such as Space Wars and for distributing the LaserDisc game Dragon's Lair.</text>
+			<text lang="es">Cinematronics era un fabricante de arcade estadounidense conocido por juegos vectoriales como Space Wars y por distribuir el juego LaserDisc Dragon's Lair.</text>
+			<text lang="ca">Cinematronics va ser un fabricant d'arcades nord-americà conegut per jocs vectorials com Space Wars i per distribuir el joc LaserDisc Dragon's Lair.</text>
+			<text lang="eu">Cinematronics estatubatuar arcade fabrikatzaile bat izan zen, Space Wars bezalako joko bektorialengatik eta LaserDisc Dragon's Lair jokoa banatzeagatik ezaguna.</text>
+			<text lang="gl">Cinematronics foi un fabricante de arcade estadounidense coñecido por xogos vectoriais como Space Wars e por distribuír o xogo LaserDisc Dragon's Lair.</text>
+			<text lang="fr">Cinematronics était un fabricant d'arcade américain connu pour ses jeux vectoriels tels que Space Wars et pour la distribution du jeu LaserDisc Dragon's Lair.</text>
+			<text lang="pt">Cinematronics era um fabricante americano de arcade conhecido por jogos vetoriais como Space Wars e por distribuir o jogo LaserDisc Dragon's Lair.</text>
+			<text lang="it">Cinematronics era un produttore di sale giochi americano noto per giochi vettoriali come Space Wars e per la distribuzione del gioco LaserDisc Dragon's Lair.</text>
+			<text lang="de">Cinematronics war ein amerikanischer Arcade-Hersteller, der für Vektorspiele wie Space Wars und den Vertrieb des LaserDisc-Spiels Dragon's Lair bekannt war.</text>
+			<text lang="pl">Cinematronics był amerykańskim producentem gier arkadowych znanym z gier wektorowych, takich jak Space Wars oraz z dystrybucji gry Dragon's Lair na LaserDisc.</text>
+			<text lang="ru">Cinematronics была американским производителем игровых автоматов, известным векторными играми, такими как Space Wars, и распространением игры Dragon's Lair на лазерных дисках.</text>
+			<text lang="zh">Cinematronics 是一家美国街机制造商，以《太空战争》等矢量游戏和发行激光光盘游戏《龙穴》而闻名。</text>
+			<text lang="ja">Cinematronics は、Space Wars などのベクター ゲームやレーザーディスク ゲーム Dragon's Lair の配布で知られるアメリカのアーケード メーカーです。</text>
+			<text lang="ar">Cinematronics كانت شركة تصنيع أركيد أمريكية معروفة بألعاب المتجهات مثل Space Wars ولتوزيع لعبة LaserDisc Dragon's Lair.</text>
+			<text lang="he">סינמטרוניקס הייתה יצרנית ארקייד אמריקאית הידועה בזכות משחקי וקטור כמו מלחמות החלל ובהפצת משחק הלייזר-דיסק "מאורת הדרקון".</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>EF00EB</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Fairchild Channel F, short for "Channel Fun", was the first programmable ROM cartridge–based video game console, and the first console to use a microprocessor. 
 				
 It was released by Fairchild Camera and Instrument in November 1976 across North America at a retail price of US$169.95 </text>
-			<text lang="es,gl">Fairchild Channel F es una consola de videojuegos publicada por Fairchild Semiconductor en agosto de 1976, su precio de ventas fue de $169.95. 
+			<text lang="es">Fairchild Channel F es una consola de videojuegos publicada por Fairchild Semiconductor en agosto de 1976, su precio de ventas fue de $169.95. 
 				
 Inicialmente fue conocida como VES (Sistema de Entretenimiento de Video), pero cuando se lanzó el Atari VCS, el año siguiente, se le cambió el nombre a Fairchild. Fue la primera videoconsola con un microprocesador y que utilizara cartuchos, o ROMs.</text>
+			<text lang="gl">Fairchild Channel F é unha consola de videoxogos publicada por Fairchild Semiconductor en agosto de 1976, o seu prezo de venda foi de $169.95.
+
+Inicialmente era coñecida como VES (Sistema de Entretenimento de Vídeo), pero cando se lanzou o Atari VCS, no ano seguinte, cambiou o nome a Fairchild. Foi a primeira videoconsola con microprocesador que usaba cartuchos, ou ROMs.</text>
 			<text lang="ca">Fairchild Channel F és una consola de videojocs publicada per Fairchild Semiconductor el mes d'agost de 1976. El seu preu de venda va ser de 169,95 dòlars. 
 				
 Inicialment va ser coneguda com VES (Sistema d'Entreteniment de Vídeo), però quan es va llançar l'Atari VCS, l'any següent, se li va canviar el nom a Fairchild. Va ser la primera videoconsola amb un microprocessador i que utilitzava cartutxos, o ROMs.</text>        
@@ -37,6 +40,12 @@ Była to pierwsza konsola wykorzystująca kartridże ROM do przechowywania gier,
 			<text lang="ru">Fairchild Channel F - это игровая приставка, выпущенная в 1976 году компанией Fairchild Semiconductor. Она была первой игровой приставкой, использующей сменные картриджи. Несмотря на короткий срок службы, она имела значительное влияние на игровую индустрию.</text>        
 			<text lang="zh">Fairchild Channel F是由Fairchild Semiconductor于1976年推出的游戏机。它是第一台使用可更换游戏卡带的游戏机。尽管它的寿命很短，但在游戏行业产生了重大影响。</text>        
 			<text lang="ja">フェアチャイルドチャンネルFは、Fairchild Semiconductorによって1976年に発売されたビデオゲーム機です。交換可能なカートリッジを使用する最初のビデオゲーム機でした。短い寿命でしたが、ビデオゲーム産業に重要な影響を与えました。</text>   
+			<text lang="ar">كانت قناة Fairchild Channel F، وهي اختصار لـ "Channel Fun"، أول وحدة تحكم لألعاب الفيديو تعتمد على خرطوشة ROM قابلة للبرمجة، وأول وحدة تحكم تستخدم معالجًا دقيقًا.
+
+تم إصداره بواسطة Fairchild Camera and Instrument في نوفمبر 1976 عبر أمريكا الشمالية بسعر التجزئة 169.95 دولارًا أمريكيًا.</text>
+			<text lang="he">ערוץ Fairchild F, קיצור של "Channel Fun", היה קונסולת משחקי הווידאו הראשונה המבוססת על מחסניות ROM הניתנות לתכנות, והקונסולה הראשונה שהשתמשה במיקרו-מעבד.
+
+הוא שוחרר על ידי Fairchild Camera and Instrument בנובמבר 1976 ברחבי צפון אמריקה במחיר קמעונאי של 169.95 דולר ארה"ב</text>
 		</text>
 
 		<text name="system_name" extra="true">

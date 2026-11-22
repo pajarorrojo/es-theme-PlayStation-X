@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SEGA</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Sega developed arcade and home video games and released systems including the Master System, Mega Drive and Dreamcast. Its catalogue includes Sonic the Hedgehog and Virtua Fighter.</text>
+			<text lang="es">Sega desarrolló videojuegos domésticos y de arcade y lanzó sistemas como Master System, Mega Drive y Dreamcast. Su catálogo incluye Sonic the Hedgehog y Virtua Fighter.</text>
+			<text lang="ca">Sega va desenvolupar videojocs arcade i domèstics i va llançar sistemes com el Master System, Mega Drive i Dreamcast. El seu catàleg inclou Sonic the Hedgehog i Virtua Fighter.</text>
+			<text lang="eu">Segak arcade eta etxeko bideojokoak garatu zituen eta Master System, Mega Drive eta Dreamcast sistemak kaleratu zituen. Bere katalogoan Sonic the Hedgehog eta Virtua Fighter daude.</text>
+			<text lang="gl">Sega desenvolveu videoxogos arcade e domésticos e lanzou sistemas como Master System, Mega Drive e Dreamcast. O seu catálogo inclúe Sonic the Hedgehog e Virtua Fighter.</text>
+			<text lang="fr">Sega a développé des jeux vidéo d'arcade et de salon et a publié des systèmes tels que Master System, Mega Drive et Dreamcast. Son catalogue comprend Sonic the Hedgehog et Virtua Fighter.</text>
+			<text lang="pt">A Sega desenvolveu videogames domésticos e de arcade e lançou sistemas como Master System, Mega Drive e Dreamcast. Seu catálogo inclui Sonic the Hedgehog e Virtua Fighter.</text>
+			<text lang="it">Sega ha sviluppato videogiochi arcade e domestici e ha rilasciato sistemi tra cui Master System, Mega Drive e Dreamcast. Il suo catalogo include Sonic the Hedgehog e Virtua Fighter.</text>
+			<text lang="de">Sega entwickelte Arcade- und Heimvideospiele und veröffentlichte Systeme wie das Master System, Mega Drive und Dreamcast. Der Katalog umfasst Sonic the Hedgehog und Virtua Fighter.</text>
+			<text lang="pl">Sega opracowała gry zręcznościowe i domowe oraz wypuściła systemy, w tym Master System, Mega Drive i Dreamcast. W jego katalogu znajdują się Sonic the Hedgehog i Virtua Fighter.</text>
+			<text lang="ru">Sega разработала аркадные и домашние видеоигры, а также выпустила такие системы, как Master System, Mega Drive и Dreamcast. В его каталог входят Sonic the Hedgehog и Virtua Fighter.</text>
+			<text lang="zh">世嘉开发了街机和家庭视频游戏，并发布了包括 Master System、Mega Drive 和 Dreamcast 在内的系统。其目录包括《刺猬索尼克》和《VR战士》。</text>
+			<text lang="ja">セガはアーケード ゲームや家庭用ビデオ ゲームを開発し、マスター システム、メガ ドライブ、ドリームキャストなどのシステムをリリースしました。カタログにはソニック・ザ・ヘッジホッグやバーチャファイターが含まれています。</text>
+			<text lang="ar">طورت Sega ألعاب الفيديو المنزلية وألعاب الفيديو وأصدرت أنظمة بما في ذلك Master System وMega Drive وDreamcast. يتضمن كتالوجها Sonic the Hedgehog وVirtua Fighter.</text>
+			<text lang="he">Sega פיתחה משחקי ארקייד ווידאו ביתיים והוציאה מערכות כולל ה-Master System, Mega Drive ו-Dreamcast. הקטלוג שלה כולל את סוניק הקיפוד ו-Virtua Fighter.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0060AE</color>
+			<colorEnd>FFFFFF</colorEnd>
+		</image>
 	</view>
 </theme>

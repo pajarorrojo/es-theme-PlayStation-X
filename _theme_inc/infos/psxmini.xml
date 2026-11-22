@@ -9,16 +9,39 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>Is a home video game console developed by Sony Computer Entertainment. The console was the first of the PlayStation lineup of home video game consoles as part of the fifth generation of video game consoles.</text>
-			<text lang="es,gl,ca,eu">PlayStation oficialmente abreviada como PS1 o PSX es la primera videoconsola de Sony. Lanzada el 3 de diciembre de 1994 en Japón, el 9 de septiembre de 1995 en Estados Unidos y el 29 de septiembre de 1995 en Europa. Se considera la videoconsola más exitosa de la quinta generación tanto en ventas como en popularidad.
+			<text lang="es">PlayStation oficialmente abreviada como PS1 o PSX es la primera videoconsola de Sony. Lanzada el 3 de diciembre de 1994 en Japón, el 9 de septiembre de 1995 en Estados Unidos y el 29 de septiembre de 1995 en Europa. Se considera la videoconsola más exitosa de la quinta generación tanto en ventas como en popularidad.
 
 Tuvo gran éxito al implantar el CD-ROM a pesar de que otras compañías ya lo habían hecho. A finales de los 80, Nintendo acordó con Sony desarrollar para Super Nintendo un perférico que cargara juegos en disco. Finalmente, Nintendo y Sony no llegaron a un acuerdo y esta última decidió lanzar la consola que todos conocemos. Se estima que Sony pudo vender 105 millones de unidades en diez años.
 			</text>
+			<text lang="gl">PlayStation oficialmente abreviada como PS1 ou PSX é a primeira videoconsola de Sony. Lanzado o 3 de decembro de 1994 en Xapón, o 9 de setembro de 1995 nos Estados Unidos e o 29 de setembro de 1995 na Europa. Considérase a consola de vídeo máis exitosa da quinta xeración tanto en vendas como en popularidade.
+
+Foi moi exitoso en implantar o CD-ROM a pesar de que outras compañías xa o fixeron. A finais dos 80, Nintendo acordou con Sony desenvolver para Super Nintendo un perféreo que cargue xogos en disco. Finalmente, Nintendo e Sony non chegaron a un acordo e esta última decidiu lanzar a consola que todos coñecemos. Estima-se que Sony puido vender 105 millóns de unidades en dez anos.</text>
+			<text lang="ca">PlayStation oficialment abreviat com PS1 o PSX és la primera videoconsola de Sony. Va ser llançada el 3 de desembre de 1994 al Japó, el 9 de setembre de 1995 als Estats Units i el 29 de setembre de 1995 a Europa. Es considera la videoconsola més exitosa de la cinquena generació tant en vendes com en popularitat.
+
+Va tenir gran èxit en implementar el CD-ROM tot i que altres empreses ja ho havien fet. A finals dels anys 80, Nintendo va acordar amb Sony desenvolupar per a Super Nintendo un perfèric que carregés jocs en disc. Finalment, Nintendo i Sony no van arribar a un acord i l'última va decidir llançar la consola que tots coneixem. Es calcula que Sony va poder vendre 105 milions d'unitats en deu anys.</text>
+			<text lang="eu">PlayStation, PS1 edo PSX bezala laburbiltzen dena, Sony-ren lehen bideo kontsola da. 1994ko abenduaren 3an kaleratu zen Japonian, 1995eko irailaren 9an Estatu Batuetan eta 1995eko irailaren 29an Europan. Bosgarren belaunaldiko bideo-kontsol arrakastatsuena da, bai salmentetan eta bai popularitatean.
+
+Arrakasta handia izan zuen CD-ROMa inplementatzean beste enpresa batzuek egin zuten arren. 80ko hamarkadaren amaieran, Nintendo Sony-rekin ados jarri zen Super Nintendorentzat diskoan jokoak kargatzen zituen perfektu bat garatzeko. Azkenean, Nintendo eta Sony-k ez zuten adostasunik lortu eta azkenak erabaki zuen denok ezagutzen dugun kontsola kaleratzea. Sony-k 105 milioi unitate sal ditzakeela uste da hamar urtean.</text>
 			<text lang="fr">La PlayStation (プレイステーション) est une console de jeux vidéo de cinquième génération, produite par Sony Computer Entertainment à partir de 1994. Première machine de la gamme PlayStation.</text>
 			<text lang="pt">Foi o primeiro console de vídeo game fabricado pela Sony, desde o seu lançamento vendeu mais de 100 milhões de unidades. Ocupa a posição de segundo console de mesa mais vendido de todos os tempos.</text>
+			<text lang="it">È una console per videogiochi domestica sviluppata da Sony Computer Entertainment. La console è stata la prima della gamma PlayStation di console per videogiochi domestiche come parte della quinta generazione di console per videogiochi.</text>
+			<text lang="de">Ist eine von Sony Computer Entertainment entwickelte Heimvideospielkonsole. Die Konsole war die erste der PlayStation-Heimvideospielkonsolen als Teil der fünften Generation von Videospielkonsolen.</text>
+			<text lang="pl">To domowa konsola do gier wideo opracowana przez Sony Computer Entertainment. Konsola była pierwszą z linii domowych konsol do gier wideo PlayStation i należała do piątej generacji konsol do gier wideo.</text>
+			<text lang="ru">— домашняя игровая консоль, разработанная Sony Computer Entertainment. Консоль была первой в линейке домашних игровых консолей PlayStation как часть игровых консолей пятого поколения.</text>
+			<text lang="zh">是由索尼电脑娱乐公司开发的家用视频游戏机。该游戏机是 PlayStation 系列家庭视频游戏机中的第一款，属于第五代视频游戏机的一部分。</text>
+			<text lang="ja">ソニー・コンピュータエンタテインメントが開発した家庭用ゲーム機です。このコンソールは、第 5 世代のビデオ ゲーム コンソールの一部として、家庭用ビデオ ゲーム コンソールの PlayStation ラインナップの最初のものでした。</text>
+			<text lang="ar">هي وحدة تحكم لألعاب الفيديو المنزلية تم تطويرها بواسطة شركة Sony Computer Entertainment. كانت وحدة التحكم هي الأولى في تشكيلة PlayStation من وحدات تحكم ألعاب الفيديو المنزلية كجزء من الجيل الخامس من وحدات تحكم ألعاب الفيديو.</text>
+			<text lang="he">היא קונסולת משחקי וידאו ביתית שפותחה על ידי Sony Computer Entertainment. הקונסולה הייתה הראשונה בליין קונסולות משחקי הווידאו הביתיות של פלייסטיישן כחלק מהדור החמישי של קונסולות משחקי הווידאו.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>PlayStation Mini</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F2001A</color>
+			<colorEnd>00AD9E</colorEnd>
+		</image>
 	</view>
 </theme>

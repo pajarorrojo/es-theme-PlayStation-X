@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>NMK</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>NMK was a Japanese arcade developer known for vertically scrolling shoot-'em-ups. Its games include Thunder Dragon and Macross arcade adaptations.</text>
+			<text lang="es">NMK era un desarrollador de juegos arcade japonés conocido por sus juegos de disparos con desplazamiento vertical. Sus juegos incluyen adaptaciones arcade de Thunder Dragon y Macross.</text>
+			<text lang="ca">NMK va ser un desenvolupador d'arcades japonès conegut pels shoot-'em-ups de desplaçament vertical. Els seus jocs inclouen adaptacions arcade Thunder Dragon i Macross.</text>
+			<text lang="eu">NMK japoniar arcade garatzaile bat izan zen, shoot-'em-up-ak bertikalki korritzeagatik ezaguna. Bere jokoen artean Thunder Dragon eta Macross arcade egokitzapenak daude.</text>
+			<text lang="gl">NMK foi un programador de arcade xaponés coñecido por disparar verticalmente. Os seus xogos inclúen adaptacións arcade Thunder Dragon e Macross.</text>
+			<text lang="fr">NMK était un développeur d'arcade japonais connu pour ses shoot-'em-ups à défilement vertical. Ses jeux incluent des adaptations d'arcade Thunder Dragon et Macross.</text>
+			<text lang="pt">NMK foi um desenvolvedor de arcade japonês conhecido por jogos de tiro com rolagem vertical. Seus jogos incluem adaptações de arcade Thunder Dragon e Macross.</text>
+			<text lang="it">NMK era uno sviluppatore arcade giapponese noto per gli sparatutto a scorrimento verticale. I suoi giochi includono adattamenti arcade di Thunder Dragon e Macross.</text>
+			<text lang="de">NMK war ein japanischer Arcade-Entwickler, der für vertikal scrollende Shoot'em-Ups bekannt war. Zu den Spielen gehören Arcade-Adaptionen von Thunder Dragon und Macross.</text>
+			<text lang="pl">NMK to japoński producent gier arkadowych znany z strzelanek z przewijaniem w pionie. Jej gry obejmują adaptacje arkadowe Thunder Dragon i Macross.</text>
+			<text lang="ru">NMK — японский разработчик игровых автоматов, известный своими стрелялками с вертикальной прокруткой. Его игры включают аркадные адаптации Thunder Dragon и Macross.</text>
+			<text lang="zh">NMK 是一家日本街机开发商，以垂直滚动射击游戏而闻名。其游戏包括《雷霆龙》和《超时空要塞》街机改编游戏。</text>
+			<text lang="ja">NMK は、垂直スクロール シューティングで知られる日本のアーケード デベロッパーです。同社のゲームには、サンダー ドラゴンやマクロスのアーケード版が含まれます。</text>
+			<text lang="ar">NMK كان مطورًا يابانيًا لألعاب الآركيد معروفًا بتمرير ألعاب إطلاق النار عموديًا. تشمل ألعابها تعديلات Thunder Dragon و Macross arcade.</text>
+			<text lang="he">NMK היה מפתח ארקייד יפני שנודע בגלילה אנכית ב-Shoot-em-ups. המשחקים שלו כוללים עיבודי ארקייד של Thunder Dragon ו-Macross.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>00FF00</color>
+			<colorEnd>FF0000</colorEnd>
+		</image>
 	</view>
 </theme>

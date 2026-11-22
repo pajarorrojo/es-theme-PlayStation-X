@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>TyrQuake</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>TyrQuake is a Quake source port focused on the original game and compatible content. It uses the game's data files to provide its levels and assets.</text>
+			<text lang="es">TyrQuake es un puerto fuente de Quake centrado en el juego original y el contenido compatible. Utiliza los archivos de datos del juego para proporcionar sus niveles y activos.</text>
+			<text lang="ca">TyrQuake és un port font de Quake centrat en el joc original i el contingut compatible. Utilitza els fitxers de dades del joc per proporcionar els seus nivells i actius.</text>
+			<text lang="eu">TyrQuake jatorrizko jokoan eta eduki bateragarrira bideratuta dagoen Quake iturburuko ataka da. Jokoaren datu-fitxategiak erabiltzen ditu bere mailak eta aktiboak eskaintzeko.</text>
+			<text lang="gl">TyrQuake é un porto fonte de Quake centrado no xogo orixinal e contido compatible. Usa os ficheiros de datos do xogo para proporcionar os seus niveis e activos.</text>
+			<text lang="fr">TyrQuake est un port source de Quake axé sur le jeu original et le contenu compatible. Il utilise les fichiers de données du jeu pour fournir ses niveaux et ses ressources.</text>
+			<text lang="pt">TyrQuake é uma porta fonte do Quake focada no jogo original e conteúdo compatível. Ele usa os arquivos de dados do jogo para fornecer seus níveis e recursos.</text>
+			<text lang="it">TyrQuake è un port sorgente di Quake incentrato sul gioco originale e sui contenuti compatibili. Utilizza i file di dati del gioco per fornire i suoi livelli e risorse.</text>
+			<text lang="de">TyrQuake ist ein Quake-Quellport, der sich auf das Originalspiel und kompatible Inhalte konzentriert. Es verwendet die Datendateien des Spiels, um seine Levels und Assets bereitzustellen.</text>
+			<text lang="pl">TyrQuake to port źródłowy Quake skupiający się na oryginalnej grze i kompatybilnej zawartości. Wykorzystuje pliki danych gry, aby zapewnić poziomy i zasoby.</text>
+			<text lang="ru">TyrQuake — это порт исходного кода Quake, ориентированный на оригинальную игру и совместимый контент. Он использует файлы данных игры для предоставления своих уровней и ресурсов.</text>
+			<text lang="zh">TyrQuake 是一个专注于原始游戏和兼容内容的 Quake 源端口。它使用游戏的数据文件来提供其级别和资产。</text>
+			<text lang="ja">TyrQuake は、オリジナルのゲームと互換性のあるコンテンツに焦点を当てた Quake ソース ポートです。ゲームのデータ ファイルを使用して、レベルとアセットを提供します。</text>
+			<text lang="ar">TyrQuake هو منفذ مصدر Quake يركز على اللعبة الأصلية والمحتوى المتوافق. يستخدم ملفات بيانات اللعبة لتوفير مستوياتها وأصولها.</text>
+			<text lang="he">TyrQuake הוא יציאת מקור Quake המתמקדת במשחק המקורי ובתוכן תואם. הוא משתמש בקבצי הנתונים של המשחק כדי לספק את הרמות והנכסים שלו.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>985828</color>
+			<colorEnd>C8A888</colorEnd>
+		</image>
 	</view>
 </theme>

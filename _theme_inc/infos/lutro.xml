@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Lutro is an experimental lua game framework for libretro following the LÖVE API.</text>
-			<text lang="es,gl,ca,eu">Lutro es un motor lua experimental basado en la arquitectura libretro usando la LÖVE API como referencia.</text>
+			<text lang="es">Lutro es un motor lua experimental basado en la arquitectura libretro usando la LÖVE API como referencia.</text>
+			<text lang="gl">Lutro é un motor lua experimental baseado na arquitectura libretrea usando a API LÖVE como referencia.</text>
+			<text lang="ca">Lutro és un motor lua experimental basat en l'arquitectura libretro utilitzant l'API LÖVE com a referència.</text>
+			<text lang="eu">Lutro LÖVE APIa erreferentzia gisa erabiliz libretro arkitekturan oinarritutako luaren motor esperimentala da.</text>
 			<text lang="fr">Lutro est un framework de jeu lua expérimental pour libretro suivant l'API LÖVE.</text>
 			<text lang="pt">Lutro é uma engine lua experimental baseada na arquitetura libretro usando a LÖVE API como referência.</text>
+			<text lang="it">Lutro è un framework di gioco lua sperimentale per libretro che segue l'API LÖVE.</text>
+			<text lang="de">Lutro ist ein experimentelles Lua-Spiel-Framework für Libretro, das der LÖVE-API folgt.</text>
+			<text lang="pl">Lutro to eksperymentalny framework do gry Lua dla libretro oparty na API LÖVE.</text>
+			<text lang="ru">Lutro — это экспериментальная игровая среда Lua для libretro, основанная на LÖVE API.</text>
+			<text lang="zh">Lutro 是一个遵循 LÖVE API 的 libretro 实验性 lua 游戏框架。</text>
+			<text lang="ja">Lutro は、LÖVE API に続く libretro 用の実験的な lua ゲーム フレームワークです。</text>
+			<text lang="ar">Lutro هو إطار لعبة Lua تجريبي لـ libretro يتبع LÖVE API.</text>
+			<text lang="he">Lutro הוא מסגרת משחק ניסיונית של lua עבור libretro בעקבות ה-API של LÖVE.</text>
 		</text>
 
 		<text name="system_name" extra="true">

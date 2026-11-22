@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>Mostrar descripciones de juegos</theme.gameDescription>
     <carouselViewName>Carrusel horizontal</carouselViewName>
     <ps4StylelViewName>Estilo PS4</ps4StylelViewName>
-    <ps5StylelViewName>Estilo PS5</ps5StylelViewName>
+    <ps5StylelViewName>Cuadrícula PS5</ps5StylelViewName>
+    <ps5ClassicViewName>Estilo PS5</ps5ClassicViewName>
     <theme.mainImage>Imagen Destacada</theme.mainImage>
 		<theme.gridImage>Imagen del carrusel o cuadrícula</theme.gridImage>
     <fullGridlViewName>Cuadrícula ampliada</fullGridlViewName>
     <theme.gamesplash-type>Pantalla de carga de juegos</theme.gamesplash-type>
+    <theme.splashStyle>Estilo de la pantalla de carga</theme.splashStyle>
 		<image-full-size>Imagen a pantalla completa</image-full-size>
     <theme.nav-sounds>Sonidos de navegación</theme.nav-sounds>
     <singlelViewName>Juego a juego</singlelViewName>
@@ -107,6 +109,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.thumbnail-type>Tipo de caja de juego (prioridad)</theme.thumbnail-type>
 		<theme.showlogo>Mostrar logo del juego</theme.showlogo>
 		<theme.topinfoarea>Area superior de información</theme.topinfoarea>
+		<theme.showrapoints>Mostrar puntos RetroAchievements</theme.showrapoints>
+		<theme.showrarank>Mostrar ranking RetroAchievements</theme.showrarank>
+		<theme.showrafriends>Mostrar contactos RetroAchievements</theme.showrafriends>
+		<theme.ra.mutual>Mutuos</theme.ra.mutual>
+		<theme.ra.following>Siguiendo</theme.ra.following>
+		<theme.ra.followers>Seguidores</theme.ra.followers>
+		<theme.ra.refresh>Actualización de RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh.auto>Recarga automática</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>Solo aviso</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>Cambios detectados en RetroAchievements. Actualiza la lista de juegos.</theme.ra.refresh.notice>
+		<theme.rapointsupdating>Cambios detectados en RetroAchievements… actualizando datos</theme.rapointsupdating>
+		<theme.rapointssetup>Consultar "README" para activar</theme.rapointssetup>
+		<theme.hide_ra_setup>Ocultar este mensaje</theme.hide_ra_setup>
 		<theme.clean>Limpio / Mínimo</theme.clean>
 		<theme.region>Región</theme.region>
 		<theme.europe>Europa</theme.europe>

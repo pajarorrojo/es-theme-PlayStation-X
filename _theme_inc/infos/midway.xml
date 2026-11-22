@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Midway</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Midway was an American arcade developer and publisher. Its catalogue includes NBA Jam, Mortal Kombat and titles originally released under the Bally Midway name.</text>
+			<text lang="es">Midway fue un desarrollador y editor de juegos arcade estadounidense. Su catálogo incluye NBA Jam, Mortal Kombat y títulos lanzados originalmente bajo el nombre Bally Midway.</text>
+			<text lang="ca">Midway va ser un desenvolupador i editor d'arcades nord-americà. El seu catàleg inclou NBA Jam, Mortal Kombat i títols publicats originalment amb el nom de Bally Midway.</text>
+			<text lang="eu">Midway arcade garatzaile eta argitaratzaile estatubatuarra izan zen. Bere katalogoak NBA Jam, Mortal Kombat eta jatorriz Bally Midway izenarekin kaleratutako tituluak biltzen ditu.</text>
+			<text lang="gl">Midway foi un desarrollador e editor de arcade estadounidense. O seu catálogo inclúe NBA Jam, Mortal Kombat e títulos publicados orixinalmente baixo o nome de Bally Midway.</text>
+			<text lang="fr">Midway était un développeur et éditeur d'arcade américain. Son catalogue comprend NBA Jam, Mortal Kombat et des titres initialement sortis sous le nom de Bally Midway.</text>
+			<text lang="pt">Midway foi uma desenvolvedora e editora de arcade americana. Seu catálogo inclui NBA Jam, Mortal Kombat e títulos originalmente lançados sob o nome Bally Midway.</text>
+			<text lang="it">Midway era uno sviluppatore ed editore di sale giochi americano. Il suo catalogo include NBA Jam, Mortal Kombat e titoli originariamente pubblicati sotto il nome Bally Midway.</text>
+			<text lang="de">Midway war ein amerikanischer Arcade-Entwickler und -Verleger. Der Katalog umfasst NBA Jam, Mortal Kombat und Titel, die ursprünglich unter dem Namen Bally Midway veröffentlicht wurden.</text>
+			<text lang="pl">Midway był amerykańskim twórcą i wydawcą gier arkadowych. W jej katalogu znajdują się NBA Jam, Mortal Kombat oraz tytuły wydane oryginalnie pod nazwą Bally Midway.</text>
+			<text lang="ru">Midway — американский разработчик и издатель игровых автоматов. В его каталог входят NBA Jam, Mortal Kombat и игры, первоначально выпущенные под названием Bally Midway.</text>
+			<text lang="zh">Midway 是一家美国街机开发商和发行商。其目录包括《NBA Jam》、《真人快打》以及最初以 Bally Midway 名义发行的游戏。</text>
+			<text lang="ja">Midway はアメリカのアーケード開発者およびパブリッシャーです。そのカタログには、NBA Jam、Mortal Kombat、および元々 Bally Midway 名でリリースされたタイトルが含まれています。</text>
+			<text lang="ar">كان Midway مطورًا وناشرًا أمريكيًا لألعاب الأركيد. يتضمن كتالوجها NBA Jam وMortal Kombat والعناوين التي تم إصدارها في الأصل تحت اسم Bally Midway.</text>
+			<text lang="he">מידוויי היה מפתח ומו"ל ארקייד אמריקאי. הקטלוג שלה כולל NBA Jam, Mortal Kombat וכותרים שיצאו במקור תחת השם Bally Midway.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D63647</color>
+			<colorEnd>E68691</colorEnd>
+		</image>
 	</view>
 </theme>

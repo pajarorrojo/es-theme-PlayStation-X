@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Incredible Tech</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Incredible Technologies is an American arcade developer known for Golden Tee Golf and other games built around physical controls such as trackballs.</text>
+			<text lang="es">Incredible Technologies es un desarrollador de arcade estadounidense conocido por Golden Tee Golf y otros juegos creados en torno a controles físicos como trackballs.</text>
+			<text lang="ca">Incredible Technologies és un desenvolupador d'arcades nord-americà conegut per Golden Tee Golf i altres jocs basats en controls físics com ara trackballs.</text>
+			<text lang="eu">Incredible Technologies arcade garatzaile estatubatuarra da Golden Tee Golf eta kontrol fisikoen inguruan eraikitako beste joko batzuengatik ezaguna, hala nola trackballs.</text>
+			<text lang="gl">Incredible Technologies é un programador de arcade estadounidense coñecido por Golden Tee Golf e outros xogos construídos en torno a controis físicos como trackballs.</text>
+			<text lang="fr">Incredible Technologies est un développeur d'arcade américain connu pour Golden Tee Golf et d'autres jeux construits autour de commandes physiques telles que des trackballs.</text>
+			<text lang="pt">Incredible Technologies é uma desenvolvedora de arcade americana conhecida por Golden Tee Golf e outros jogos construídos em torno de controles físicos, como trackballs.</text>
+			<text lang="it">Incredible Technologies è uno sviluppatore di sale giochi americano noto per Golden Tee Golf e altri giochi basati su controlli fisici come trackball.</text>
+			<text lang="de">Incredible Technologies ist ein amerikanischer Arcade-Entwickler, der für Golden Tee Golf und andere Spiele bekannt ist, die auf physischen Steuerungen wie Trackballs basieren.</text>
+			<text lang="pl">Incredible Technologies to amerykański twórca gier zręcznościowych znany z Golden Tee Golf i innych gier opartych na fizycznym sterowaniu, takim jak trackballe.</text>
+			<text lang="ru">Incredible Technologies — американский разработчик игровых автоматов, известный благодаря Golden Tee Golf и другим играм, основанным на физическом управлении, например трекболах.</text>
+			<text lang="zh">Incredible Technologies 是一家美国街机开发商，以 Golden Tee Golf 和其他围绕轨迹球等物理控制构建的游戏而闻名。</text>
+			<text lang="ja">Incredible Technologies は、Golden Tee Golf やトラックボールなどの物理的コントロールを中心に構築されたその他のゲームで知られるアメリカのアーケード デベロッパーです。</text>
+			<text lang="ar">Incredible Technologies هو مطور أركيد أمريكي معروف بـ Golden Tee Golf وألعاب أخرى مبنية على عناصر تحكم مادية مثل كرات التتبع.</text>
+			<text lang="he">Incredible Technologies הוא מפתח ארקייד אמריקאי הידוע בגולדן טי גולף ובמשחקים אחרים שנבנו סביב פקדים פיזיים כמו כדורי עקיבה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>AD6B0E</color>
+			<colorEnd>F6E707</colorEnd>
+		</image>
 	</view>
 </theme>

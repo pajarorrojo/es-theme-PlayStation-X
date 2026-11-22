@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Nintendo Game Boy is a portable game console released in 1989. It was the first handheld console with a grayscale screen and became a commercial success by offering a wide variety of games, including classics like Super Mario Land and Tetris.
 
 The console had several updates, including the Game Boy Color and the Game Boy Advance, but the original remains one of the most iconic handheld consoles of all time.</text>        
-			<text lang="es,gl">La Game Boy de Nintendo es una consola de juegos portátil lanzada en 1989. Fue la primera consola portátil con una pantalla en escala de grises y se convirtió en un éxito comercial al ofrecer una amplia variedad de juegos, incluyendo clásicos como Super Mario Land o Tetris.
+			<text lang="es">La Game Boy de Nintendo es una consola de juegos portátil lanzada en 1989. Fue la primera consola portátil con una pantalla en escala de grises y se convirtió en un éxito comercial al ofrecer una amplia variedad de juegos, incluyendo clásicos como Super Mario Land o Tetris.
 
 La consola tuvo varias actualizaciones, incluyendo la Game Boy Color y la Game Boy Advance, pero la original sigue siendo una de las consolas portátiles más icónicas de todos los tiempos.</text>
+			<text lang="gl">O Game Boy de Nintendo é unha consola de xogos portátiles lanzada en 1989. Foi a primeira consola portátil con pantalla en escala de grises e converteuse nun éxito comercial ao ofrecer unha ampla variedade de xogos, incluíndo clásicos como Super Mario Land ou Tetris.
+
+A consola tivo varias actualizacións, incluíndo o Game Boy Color e o Game Boy Advance, pero a orixinal segue sendo unha das consolas portátiles máis icónicas de todos os tempos.</text>
 			<text lang="ca">La Game Boy de Nintendo és una consola de jocs portàtil llançada el 1989. Va ser la primera consola portàtil amb una pantalla en escala de grisos i es va convertir en un èxit comercial en oferir una àmplia varietat de jocs, incloent clàssics com Super Mario Land o Tetris.
 
 La consola va tenir diverses actualitzacions, incloent la Game Boy Color i la Game Boy Advance, però la original segueix sent una de les consoles portàtils més icòniques de tots els temps.</text>        
@@ -43,11 +46,18 @@ Konsola doczekała się kilku aktualizacji, w tym Game Boy Color i Game Boy Adva
 			<text lang="ja">任天堂のゲームボーイは、1989年に発売された携帯型ゲーム機です。グレースケールの画面を持つ初めての携帯ゲーム機として商業的に成功し、スーパーマリオランドやテトリスなどのクラシックゲームを含む広範なゲームを提供しました。
 
 ゲームボーイカラー、ゲームボーイアドバンスなど、いくつかのバージョンがリリースされましたが、オリジナルは今でも最も象徴的な携帯型ゲーム機の1つです。</text> 
+			<text lang="ar">Nintendo Game Boy عبارة عن وحدة تحكم ألعاب محمولة تم إصدارها في عام 1989. وكانت أول وحدة تحكم محمولة بشاشة ذات تدرج رمادي وحققت نجاحًا تجاريًا من خلال تقديم مجموعة واسعة من الألعاب، بما في ذلك الألعاب الكلاسيكية مثل Super Mario Land وTetris.
+
+حصلت وحدة التحكم على العديد من التحديثات، بما في ذلك Game Boy Color وGame Boy Advance، لكن النسخة الأصلية تظل واحدة من أكثر وحدات التحكم المحمولة شهرة على الإطلاق.</text>
+			<text lang="he">ה-Nintendo Game Boy היא קונסולת משחקים ניידת שיצאה בשנת 1989. זו הייתה הקונסולה הידנית הראשונה עם מסך בגווני אפור והפכה להצלחה מסחרית על ידי הצעת מגוון רחב של משחקים, כולל קלאסיקות כמו Super Mario Land ו-Tetris.
+
+לקונסולה היו מספר עדכונים, כולל ה-Game Boy Color וה-Game Boy Advance, אך הקונסולות המקוריות נותרו אחת מקונסולות היד האייקוניות ביותר בכל הזמנים.</text>
 		</text>		
 
 		<text name="system_name" extra="true">
 			<text>Game Boy (2 Players)</text>
-			<text lang="es,gl">Game Boy (2 Jugadores)</text>
+			<text lang="es">Game Boy (2 Jugadores)</text>
+			<text lang="gl">Game Boy (2 xogadores)</text>
 			<text lang="ca">Game Boy (2 Jugadors)</text>
 			<text lang="eu">Game Boy (2 Jokalari)</text>
 			<text lang="fr">Game Boy (2 Joueurs)</text>

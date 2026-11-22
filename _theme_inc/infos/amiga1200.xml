@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Is Commodore International's third-generation Amiga computer, aimed at the home computer market. It was launched on October 21, 1992, at a base price of £399 in the United Kingdom.</text>
-			<text lang="es,gl,ca,eu">A1200 utiliza una CPU CISC Motorola MC68EC020. Es notorio que como el 68000, el 68EC020 tiene un bus de expansión de 24-bits, lo que limita a un máximo de 16 Megabytes la memoria direccionable directamente.</text>
+			<text lang="es">A1200 utiliza una CPU CISC Motorola MC68EC020. Es notorio que como el 68000, el 68EC020 tiene un bus de expansión de 24-bits, lo que limita a un máximo de 16 Megabytes la memoria direccionable directamente.</text>
+			<text lang="gl">A1200 utiliza un CPU CISC Motorola MC68EC020. É notorio que como o 68000, o 68EC020 ten un bus de expansión de 24 bits, limitando ao máximo a memoria direccionable directamente a 16 Megabytes.</text>
+			<text lang="ca">L'A1200 utilitza un CPU CISC Motorola MC68EC020. És notable que com el 68000, el 68EC020 té un bus d'expansió de 24-bits, limitant a un màxim de 16 Megabytes la memòria dirigible directament.</text>
+			<text lang="eu">A1200k Motorola MC68EC020 CISC CPU bat erabiltzen du. Ohargarria da 68000 bezala, 68EC020k 24 biteko hedapen-bus bat duela, zuzenean bideragarri den memoria gehienez 16 Megabytes-era mugatzen duena.</text>
 			<text lang="fr">Amiga 1200, ou A1200, était l'ordinateur Amiga de troisième génération de Commodore International, destiné au marché familial. il sortit en octobre 1992, au prix de 399 £ au Royaume-Uni et 599 $ aux États-Unis.</text>
 			<text lang="pt">Commodore Amiga é uma família de computadores de 16/32 bits fabricados pela empresa canadense Commodore Business Machines nos anos 80 e 90. Ficaram famosos pelos recursos muito a frente dos rivais IBM-PC.</text>
+			<text lang="it">È il computer Amiga di terza generazione di Commodore International, rivolto al mercato dei computer domestici. È stato lanciato il 21 ottobre 1992 al prezzo base di £ 399 nel Regno Unito.</text>
+			<text lang="de">Ist der Amiga-Computer der dritten Generation von Commodore International, der auf den Heimcomputermarkt ausgerichtet ist. Es wurde am 21. Oktober 1992 zu einem Grundpreis von 399 £ im Vereinigten Königreich eingeführt.</text>
+			<text lang="pl">Jest to komputer Amiga trzeciej generacji firmy Commodore International, przeznaczony na rynek komputerów domowych. Został wprowadzony na rynek 21 października 1992 roku w cenie bazowej 399 funtów w Wielkiej Brytanii.</text>
+			<text lang="ru">Компьютер Amiga третьего поколения от Commodore International, предназначенный для рынка домашних компьютеров. Он был запущен 21 октября 1992 года по базовой цене 399 фунтов стерлингов в Великобритании.</text>
+			<text lang="zh">是Commodore International的第三代Amiga电脑，瞄准家用电脑市场。它于 1992 年 10 月 21 日在英国推出，基本价格为 399 英镑。</text>
+			<text lang="ja">Commodore International の第 3 世代 Amiga コンピュータで、家庭用コンピュータ市場をターゲットとしています。 1992 年 10 月 21 日に英国での基本価格 £399 で発売されました。</text>
+			<text lang="ar">هو كمبيوتر أميغا من الجيل الثالث لشركة كومودور إنترناشيونال، ويستهدف سوق أجهزة الكمبيوتر المنزلية. تم إطلاقه في 21 أكتوبر 1992 بسعر أساسي قدره 399 جنيهًا إسترلينيًا في المملكة المتحدة.</text>
+			<text lang="he">הוא מחשב אמיגה מהדור השלישי של קומודור אינטרנשיונל, המיועד לשוק המחשבים הביתיים. הוא הושק ב-21 באוקטובר 1992, במחיר בסיס של 399 פאונד בבריטניה.</text>
 		</text>		
 		
 		<text name="system_name" extra="true">

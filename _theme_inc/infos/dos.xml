@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>DOS, which stands for Disk Operating System or disk operating system, is an acronym for several closely related operating systems that dominated the IBM-compatible PC market between 1981 and 1995.</text>
-			<text lang="es,gl,ca,eu">El DOS, la sigla para el sistema operativo de disco o el sistema operativo en disco es un acrónimo para varios sistemas operativos íntimamente relacionados que dominaron el mercado para compatibilidad IBM PC entre 1981 y 1995.</text>
+			<text lang="es">El DOS, la sigla para el sistema operativo de disco o el sistema operativo en disco es un acrónimo para varios sistemas operativos íntimamente relacionados que dominaron el mercado para compatibilidad IBM PC entre 1981 y 1995.</text>
+			<text lang="gl">DOS, abreviado para o sistema operativo de disco ou o sistema operativo en disco é un acrónimo para varios sistemas operativos intimamente relacionados que dominaron o mercado para compatibilidade IBM PC entre 1981 e 1995.</text>
+			<text lang="ca">DOS, sigla per sistema operatiu de disc o sistema operatiu en disc és un acrònim per a diversos sistemes operatius íntimament relacionats que dominaren el mercat per a la compatibilitat IBM PC entre 1981 i 1995.</text>
+			<text lang="eu">DOS, diskoaren sistema eragilea edo diskoan dagoen sistema eragilea 1981 eta 1995 artean IBM PCren bateragarritasunerako merkatuan nagusitu ziren hainbat sistema eragile elkarrengandik hurbil.</text>
 			<text lang="fr">DOS, acronyme de Disk Operating System ou de système d’exploitation de disques, est un acronyme pour plusieurs systèmes d’exploitation étroitement liés qui ont dominé le marché des PC compatibles IBM entre 1981 et 1995.</text>
 			<text lang="pt">O DOS, sigla para Disk Operating System ou sistema operacional em disco é um acrónimo para vários sistemas operativos intimamente relacionados que dominaram o mercado para compatíveis IBM PC entre 1981 e 1995.</text>
+			<text lang="it">DOS, che sta per Disk Operating System o sistema operativo del disco, è l'acronimo di diversi sistemi operativi strettamente correlati che hanno dominato il mercato dei PC compatibili con IBM tra il 1981 e il 1995.</text>
+			<text lang="de">DOS, das für Disk Operating System oder Disk Operating System steht, ist ein Akronym für mehrere eng verwandte Betriebssysteme, die zwischen 1981 und 1995 den IBM-kompatiblen PC-Markt dominierten.</text>
+			<text lang="pl">DOS, czyli Disk Operating System lub dyskowy system operacyjny, to akronim kilku blisko spokrewnionych systemów operacyjnych, które dominowały na rynku komputerów PC kompatybilnych z IBM w latach 1981–1995.</text>
+			<text lang="ru">DOS, что означает Disk Operating System или дисковая операционная система, является аббревиатурой нескольких тесно связанных операционных систем, которые доминировали на рынке IBM-совместимых ПК в период с 1981 по 1995 год.</text>
+			<text lang="zh">DOS 代表 Disk Operating System 或磁盘操作系统，是几个密切相关的操作系统的缩写，这些操作系统在 1981 年至 1995 年间主导了 IBM 兼容 PC 市场。</text>
+			<text lang="ja">DOS は Disk Operating System またはディスク オペレーティング システムの略で、1981 年から 1995 年にかけて IBM 互換 PC 市場を支配していた、密接に関連したいくつかのオペレーティング システムの頭字語です。</text>
+			<text lang="ar">DOS، الذي يرمز إلى نظام تشغيل القرص أو نظام تشغيل القرص، هو اختصار للعديد من أنظمة التشغيل ذات الصلة الوثيقة التي سيطرت على سوق أجهزة الكمبيوتر المتوافقة مع IBM بين عامي 1981 و1995.</text>
+			<text lang="he">DOS, ראשי תיבות של Disk Operating System או Disk Operating System, הוא ראשי תיבות של כמה מערכות הפעלה קרובות ששלטו בשוק המחשבים התואמים ל-IBM בין השנים 1981 ו-1995.</text>
 		</text>		
 
 		<text name="system_name" extra="true">
 			<text>DOS</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>18B8D8</color>
+			<colorEnd>F80808</colorEnd>
+		</image>
 	</view>
 </theme>

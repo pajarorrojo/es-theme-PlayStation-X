@@ -8,11 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>The Super Cassette Vision is a home video game console made by Epoch Co. and released in Japan on July 17, 1984, and in Europe, specifically France, later in 1984. A successor to the Cassette Vision, it competed with Nintendo's Family Computer and SEGA's SG-1000 line in Japan. </text>
-			<text lang="es,gl,ca,eu">Super Cassette Vision es una consola de videojuegos hecha por Epoch Co. y lanzada en Japón el 17 de julio de 1984, y en Europa, específicamente en Francia, más tarde en 1984. Sucesor de Cassette Vision, compitió con la Family Computer de Nintendo y el SG-1000 de SEGA en Japón. </text>
+			<text lang="es">Super Cassette Vision es una consola de videojuegos hecha por Epoch Co. y lanzada en Japón el 17 de julio de 1984, y en Europa, específicamente en Francia, más tarde en 1984. Sucesor de Cassette Vision, compitió con la Family Computer de Nintendo y el SG-1000 de SEGA en Japón. </text>
+			<text lang="gl">Super Cassette Vision é unha consola de videoxogos feita por Epoch Co. e lanzada en Xapón o 17 de xullo de 1984, e en Europa, especificamente en Francia, máis tarde en 1984. Succesor de Cassette Vision, compitiu co Family Computer de Nintendo e o SG-1000 de SEGA en Xapón.</text>
+			<text lang="ca">Super Cassette Vision és una consola de videojocs fabricada per Epoch Co. i llançada al Japó el 17 de juliol de 1984, i a Europa, específicament a França, més tard en 1984. Succesor de Cassette Vision, va competir amb el Family Computer de Nintendo i el SG-1000 de SEGA al Japó.</text>
+			<text lang="eu">Super Cassette Vision Epoch Co.k egindako bideo-jokoen kontsola da eta Japonian 1984ko uztailaren 17an kaleratu zen, eta Europan, zehazki Frantzian, geroago 1984an. Cassette Vision-en ondorengoa, Nintendo-ren Family Computer eta SEGA-ren SG-1000arekin lehiatu zen Japonian.</text>
+			<text lang="fr">La Super Cassette Vision est une console de jeu vidéo domestique fabriquée par Epoch Co. et sortie au Japon le 17 juillet 1984, et en Europe, plus précisément en France, plus tard en 1984. Successeur de la Cassette Vision, elle rivalisait avec l'ordinateur familial de Nintendo et la gamme SG-1000 de SEGA au Japon.</text>
+			<text lang="pt">O Super Cassette Vision é um console de videogame doméstico fabricado pela Epoch Co. e lançado no Japão em 17 de julho de 1984, e na Europa, especificamente na França, no final de 1984. Sucessor do Cassette Vision, ele competiu com o Family Computer da Nintendo e a linha SG-1000 da SEGA no Japão.</text>
+			<text lang="it">La Super Cassette Vision è una console per videogiochi domestica prodotta da Epoch Co. e rilasciata in Giappone il 17 luglio 1984 e in Europa, in particolare in Francia, più tardi nel 1984. Successore della Cassette Vision, competeva con il Family Computer di Nintendo e la linea SG-1000 di SEGA in Giappone.</text>
+			<text lang="de">Die Super Cassette Vision ist eine Heimvideospielkonsole von Epoch Co., die am 17. Juli 1984 in Japan und später im Jahr 1984 in Europa, insbesondere Frankreich, auf den Markt kam. Als Nachfolger der Cassette Vision konkurrierte sie mit Nintendos Family Computer und der SG-1000-Reihe von SEGA in Japan.</text>
+			<text lang="pl">Super Cassette Vision to domowa konsola do gier wideo wyprodukowana przez firmę Epoch Co. i wydana w Japonii 17 lipca 1984 r., a w Europie, zwłaszcza we Francji, później w 1984 r. Następczyni Cassette Vision, konkurowała z komputerami rodzinnymi Nintendo i linią SG-1000 firmy SEGA w Japonii.</text>
+			<text lang="ru">Super Cassette Vision — домашняя игровая консоль, произведенная компанией Epoch Co. и выпущенная в Японии 17 июля 1984 года, а в Европе, особенно во Франции, позже в 1984 году. Будучи преемницей Cassette Vision, она конкурировала с семейным компьютером Nintendo и линейкой SEGA SG-1000 в Японии.</text>
+			<text lang="zh">Super Cassette Vision 是 Epoch Co. 制造的一款家用视频游戏机，于 1984 年 7 月 17 日在日本发布，并于 1984 年晚些时候在欧洲，特别是法国发布。它是 Cassette Vision 的后继产品，在日本与任天堂的家庭电脑和 SEGA 的 SG-1000 系列竞争。</text>
+			<text lang="ja">スーパーカセットビジョンは、エポック社製の家庭用ビデオゲーム機で、1984年7月17日に日本で発売され、1984年後半にヨーロッパ、特にフランスで発売されました。カセットビジョンの後継機で、日本では任天堂のファミリーコンピュータやSEGAのSG-1000シリーズと競合しました。</text>
+			<text lang="ar">Super Cassette Vision عبارة عن وحدة تحكم لألعاب الفيديو منزلية صنعتها شركة Epoch وتم إصدارها في اليابان في 17 يوليو 1984، وفي أوروبا، وتحديدًا فرنسا، في وقت لاحق من عام 1984. وهي خليفة لـ Cassette Vision، وتنافست مع Family Computer من Nintendo وخط SG-1000 من SEGA في اليابان.</text>
+			<text lang="he">ה-Super Cassette Vision היא קונסולת משחקי וידאו ביתית שיוצרה על ידי Epoch Co. ושוחררה ביפן ב-17 ביולי 1984, ובאירופה, במיוחד בצרפת, מאוחר יותר בשנת 1984. יורשת ה-Casset Vision, היא התחרתה עם המחשב המשפחתי של נינטנדו וקו ה-SG-1000 של SEGA ביפן.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Super Cassette Vision</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FEF80D</color>
+			<colorEnd>F5EFAB</colorEnd>
+		</image>
 	</view>
 </theme>

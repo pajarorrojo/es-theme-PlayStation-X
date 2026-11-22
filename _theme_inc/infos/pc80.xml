@@ -1,0 +1,64 @@
+<!-- Hardware photo, resized and cut out: https://commons.wikimedia.org/wiki/File:NEC_PC-8001.png
+Badge cropped from a photo by Darklanlan: https://commons.wikimedia.org/wiki/File:PC-8001_keyboard.jpg
+Both photos are CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>NEC PC-8001</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>NEC launched the PC-8001 in Japan in September 1979. Its 8-bit μPD780C processor was compatible with the Z80, and its ROM included Microsoft N-BASIC.
+
+The computer had an integrated keyboard and supported external peripherals such as a monitor, a cassette recorder, a printer and floppy disk drives.</text>
+			<text lang="es">NEC lanzó el PC-8001 en Japón en septiembre de 1979. Su procesador μPD780C de 8 bits era compatible con el Z80 y la ROM incluía Microsoft N-BASIC.
+
+El ordenador tenía teclado integrado y admitía periféricos externos como un monitor, un grabador de casetes, una impresora y unidades de disquete.</text>
+			<text lang="ca">NEC va llançar el PC-8001 al Japó el setembre de 1979. El processador μPD780C de 8 bits era compatible amb el Z80 i la ROM incloïa Microsoft N-BASIC.
+
+L’ordinador tenia teclat integrat i admetia perifèrics externs com un monitor, un gravador de cassets, una impressora i unitats de disquet.</text>
+			<text lang="eu">NECek PC-8001 Japonian merkaturatu zuen 1979ko irailean. Haren 8 biteko μPD780C prozesadorea Z80arekin bateragarria zen, eta ROMan Microsoft N-BASIC zekarren.
+
+Ordenagailuak teklatu integratua zuen eta kanpoko periferikoak onartzen zituen, hala nola monitorea, kasete-grabagailua, inprimagailua eta diskete-unitateak.</text>
+			<text lang="gl">NEC lanzou o PC-8001 no Xapón en setembro de 1979. O seu procesador μPD780C de 8 bits era compatible co Z80 e a ROM incluía Microsoft N-BASIC.
+
+O ordenador tiña teclado integrado e admitía periféricos externos como un monitor, un gravador de casetes, unha impresora e unidades de disquetes.</text>
+			<text lang="fr">NEC a lancé le PC-8001 au Japon en septembre 1979. Son processeur μPD780C 8 bits était compatible avec le Z80 et sa ROM contenait Microsoft N-BASIC.
+
+L’ordinateur avait un clavier intégré et acceptait des périphériques externes comme un moniteur, un magnétophone à cassettes, une imprimante et des lecteurs de disquettes.</text>
+			<text lang="pt">A NEC lançou o PC-8001 no Japão em setembro de 1979. O processador μPD780C de 8 bits era compatível com o Z80 e a ROM incluía o Microsoft N-BASIC.
+
+O computador tinha um teclado integrado e suportava periféricos externos como monitor, gravador de cassetes, impressora e unidades de disquetes.</text>
+			<text lang="it">NEC lanciò il PC-8001 in Giappone nel settembre 1979. Il processore μPD780C a 8 bit era compatibile con lo Z80 e la ROM includeva Microsoft N-BASIC.
+
+Il computer aveva una tastiera integrata e supportava periferiche esterne come monitor, registratore a cassette, stampante e unità per floppy disk.</text>
+			<text lang="de">NEC brachte den PC-8001 im September 1979 in Japan auf den Markt. Sein 8-Bit-Prozessor μPD780C war Z80-kompatibel und das ROM enthielt Microsoft N-BASIC.
+
+Der Computer hatte eine eingebaute Tastatur und unterstützte externe Geräte wie einen Monitor, einen Kassettenrekorder, einen Drucker und Diskettenlaufwerke.</text>
+			<text lang="pl">NEC wprowadziło PC-8001 na rynek japoński we wrześniu 1979 roku. Jego 8-bitowy procesor μPD780C był zgodny z Z80, a pamięć ROM zawierała Microsoft N-BASIC.
+
+Komputer miał wbudowaną klawiaturę i obsługiwał urządzenia zewnętrzne, takie jak monitor, magnetofon kasetowy, drukarka i stacje dyskietek.</text>
+			<text lang="ru">NEC выпустила PC-8001 в Японии в сентябре 1979 года. Его 8-разрядный процессор μPD780C был совместим с Z80, а в ПЗУ находился Microsoft N-BASIC.
+
+Компьютер имел встроенную клавиатуру и поддерживал внешние устройства: монитор, кассетный магнитофон, принтер и дисководы.</text>
+			<text lang="zh">NEC 于 1979 年 9 月在日本推出 PC-8001。其 8 位 μPD780C 处理器与 Z80 兼容，ROM 内置 Microsoft N-BASIC。
+
+电脑配有内置键盘，并支持显示器、盒式磁带录音机、打印机和软盘驱动器等外部设备。</text>
+			<text lang="ja">NECは1979年9月に日本でPC-8001を発売しました。8ビットのμPD780CはZ80互換で、ROMにはMicrosoftのN-BASICが搭載されていました。
+
+キーボードを内蔵し、ディスプレイ、カセットレコーダー、プリンター、フロッピーディスクドライブなどの周辺機器を接続できました。</text>
+			<text lang="ar">أطلقت NEC الحاسوب PC-8001 في اليابان في سبتمبر 1979. كان معالجه μPD780C ذو 8 بت متوافقًا مع Z80، وتضمنت ذاكرة ROM لغة Microsoft N-BASIC.
+
+ضم الحاسوب لوحة مفاتيح مدمجة ودعم أجهزة طرفية خارجية مثل الشاشة ومسجل الكاسيت والطابعة ومحركات الأقراص المرنة.</text>
+			<text lang="he">NEC השיקה את PC-8001 ביפן בספטמבר 1979. מעבד ה-μPD780C בן 8 הסיביות היה תואם ל-Z80, וזיכרון ה-ROM כלל את Microsoft N-BASIC.
+
+המחשב כלל מקלדת מובנית ותמך בהתקנים חיצוניים כגון צג, רשמקול קלטות, מדפסת וכונני תקליטונים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E5D8B8</color>
+			<colorEnd>99846D</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Psikyo</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Psikyo was a Japanese arcade developer known for scrolling shooters such as Gunbird, Sengoku Ace and Strikers 1945.</text>
+			<text lang="es">Psikyo era un desarrollador de arcade japonés conocido por shooters de desplazamiento como Gunbird, Sengoku Ace y Strikers 1945.</text>
+			<text lang="ca">Psikyo va ser un desenvolupador d'arcades japonès conegut per shooters de desplaçament com Gunbird, Sengoku Ace i Strikers 1945.</text>
+			<text lang="eu">Psikyo japoniar arcade garatzaile bat izan zen, Gunbird, Sengoku Ace eta Strikers 1945 bezalako scrolling shooterengatik ezaguna.</text>
+			<text lang="gl">Psikyo foi un programador de arcade xaponés coñecido por tiradores de desprazamento como Gunbird, Sengoku Ace e Strikers 1945.</text>
+			<text lang="fr">Psikyo était un développeur d'arcade japonais connu pour ses jeux de tir à défilement tels que Gunbird, Sengoku Ace et Strikers 1945.</text>
+			<text lang="pt">Psikyo foi um desenvolvedor de arcade japonês conhecido por jogos de tiro como Gunbird, Sengoku Ace e Strikers 1945.</text>
+			<text lang="it">Psikyo era uno sviluppatore arcade giapponese noto per gli sparatutto a scorrimento come Gunbird, Sengoku Ace e Strikers 1945.</text>
+			<text lang="de">Psikyo war ein japanischer Arcade-Entwickler, der für Scroll-Shooter wie Gunbird, Sengoku Ace und Strikers 1945 bekannt war.</text>
+			<text lang="pl">Psikyo był japońskim twórcą gier zręcznościowych znanym z przewijanych strzelanek, takich jak Gunbird, Sengoku Ace i Strikers 1945.</text>
+			<text lang="ru">Psikyo — японский разработчик игровых автоматов, известный своими скролл-шутерами, такими как Gunbird, Sengoku Ace и Strikers 1945.</text>
+			<text lang="zh">Psikyo 是一家日本街机开发商，以《Gunbird》、《Sengoku Ace》和《Strikers 1945》等卷轴射击游戏而闻名。</text>
+			<text lang="ja">Psikyo は、ガンバード、戦国エース、ストライカーズ 1945 などのスクロール シューティング ゲームで知られる日本のアーケード デベロッパーです。</text>
+			<text lang="ar">كان Psikyo أحد مطوري ألعاب الآركيد اليابانيين المعروفين بألعاب الرماة التمريرية مثل Gunbird وSengoku Ace وStrikers 1945.</text>
+			<text lang="he">Psikyo היה מפתח ארקייד יפני הידוע בגלילת יריות כמו Gunbird, Sengoku Ace ו-Strikers 1945.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF2100</color>
+			<colorEnd>FF7A66</colorEnd>
+		</image>
 	</view>
 </theme>

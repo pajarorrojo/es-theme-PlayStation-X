@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Steam</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Steam is Valve's PC game distribution platform. This collection gives you access to Steam titles configured to launch from the frontend.</text>
+			<text lang="es">Steam es la plataforma de distribución de juegos para PC de Valve. Esta colección le brinda acceso a títulos de Steam configurados para iniciarse desde la interfaz.</text>
+			<text lang="ca">Steam és la plataforma de distribució de jocs per a PC de Valve. Aquesta col·lecció us permet accedir als títols de Steam configurats per llançar-se des de la interfície.</text>
+			<text lang="eu">Steam Valve-ren PC jokoen banaketa plataforma da. Bilduma honek frontend-etik abiarazteko konfiguratutako Steam tituluetarako sarbidea ematen dizu.</text>
+			<text lang="gl">Steam é a plataforma de distribución de xogos para PC de Valve. Esta colección dáche acceso a títulos de Steam configurados para lanzar desde a interface.</text>
+			<text lang="fr">Steam est la plateforme de distribution de jeux PC de Valve. Cette collection vous donne accès aux titres Steam configurés pour être lancés depuis le frontend.</text>
+			<text lang="pt">Steam é a plataforma de distribuição de jogos para PC da Valve. Esta coleção dá acesso a títulos Steam configurados para serem lançados no frontend.</text>
+			<text lang="it">Steam è la piattaforma di distribuzione di giochi per PC di Valve. Questa raccolta ti dà accesso ai titoli Steam configurati per l'avvio dal frontend.</text>
+			<text lang="de">Steam ist Valves Vertriebsplattform für PC-Spiele. Mit dieser Sammlung erhalten Sie Zugriff auf Steam-Titel, die für den Start über das Frontend konfiguriert sind.</text>
+			<text lang="pl">Steam to platforma dystrybucji gier na PC firmy Valve. Ta kolekcja zapewnia dostęp do tytułów Steam skonfigurowanych do uruchamiania z poziomu interfejsu użytkownika.</text>
+			<text lang="ru">Steam — платформа распространения компьютерных игр Valve. Эта коллекция дает вам доступ к играм Steam, настроенным для запуска из внешнего интерфейса.</text>
+			<text lang="zh">Steam是Valve的PC游戏发行平台。该集合让您可以访问配置为从前端启动的 Steam 游戏。</text>
+			<text lang="ja">Steam は Valve の PC ゲーム配信プラットフォームです。このコレクションを使用すると、フロントエンドから起動するように設定された Steam タイトルにアクセスできます。</text>
+			<text lang="ar">Steam هي منصة توزيع ألعاب الكمبيوتر الشخصي الخاصة بشركة Valve. تتيح لك هذه المجموعة الوصول إلى عناوين Steam التي تم تكوينها للتشغيل من الواجهة الأمامية.</text>
+			<text lang="he">Steam היא פלטפורמת הפצת משחקי המחשב של Valve. אוסף זה נותן לך גישה לכותרי Steam המוגדרים להפעלה מהחזית.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>171A21</color>
+			<colorEnd>66C0F4</colorEnd>
+		</image>
 	</view>
 </theme>

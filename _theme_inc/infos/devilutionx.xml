@@ -8,14 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>DevilutionX is a source port of Diablo and Hellfire that strives to make it simple to run the game while providing engine improvements, bugfixes, and some optional quality of life features.</text>
-			<text lang="es,gl,ca,eu">DevilutionX es un "Port" de Diablo y Hellfire que se caracteriza por simplificar la ejecución del juego al tiempo que proporciona mejoras en el motor, corrección de errores y algunas características opcionales.</text>
+			<text lang="es">DevilutionX es un "Port" de Diablo y Hellfire que se caracteriza por simplificar la ejecución del juego al tiempo que proporciona mejoras en el motor, corrección de errores y algunas características opcionales.</text>
+			<text lang="gl">DevilutionX é un "Port" de Diablo e Hellfire que se caracteriza por simplificar a execución do xogo ao mesmo tempo que proporciona melloras no motor, corrección de erros e algunhas características opcionais.</text>
+			<text lang="ca">DevilutionX és un "Port" de Diablo i Hellfire que es caracteriza per simplificar l'execució del joc mentre proporciona millores en el motor, correcció d'errors i algunes característiques opcionals.</text>
+			<text lang="eu">DevilutionX Diablo eta Hellfire-ren "Port" bat da, jokoaren exekuzioa sinplifikatzen duena, aldi berean motor hobekuntzak, akatsak konpontzea eta zenbait ezaugarri opzionalak eskaintzen dituena.</text>
 			<text lang="fr">DevilutionX est un "Port" de Diablo et Hellfire qui se caractérise par une simplification de l'exécution du jeu tout en apportant des améliorations au moteur, des corrections de bugs et quelques fonctionnalités optionnelles.</text>
 			<text lang="pt">DevilutionX é um "Port" de Diablo e Hellfire que se caracteriza por simplificar a execução do jogo enquanto fornece melhorias para o motor, correções de bugs e alguns recursos opcionais.</text>
 			<text lang="it">DevilutionX è un "Port" di Diablo e Hellfire caratterizzato dalla semplificazione dell'esecuzione del gioco fornendo miglioramenti al motore, correzioni di bug e alcune funzionalità opzionali.</text>
+			<text lang="de">DevilutionX ist eine Quellportierung von Diablo und Hellfire, die darauf abzielt, die Ausführung des Spiels zu vereinfachen und gleichzeitig Engine-Verbesserungen, Fehlerbehebungen und einige optionale Lebensqualitätsfunktionen bereitzustellen.</text>
+			<text lang="pl">DevilutionX to źródłowy port Diablo i Hellfire, którego celem jest ułatwienie uruchamiania gry, zapewniając jednocześnie ulepszenia silnika, poprawki błędów i niektóre opcjonalne funkcje poprawiające jakość życia.</text>
+			<text lang="ru">DevilutionX — это исходный порт Diablo и Hellfire, цель которого — упростить запуск игры, одновременно обеспечивая улучшения движка, исправления ошибок и некоторые дополнительные функции, повышающие качество жизни.</text>
+			<text lang="zh">DevilutionX 是《暗黑破坏神》和《地狱火》的源端口，致力于使游戏运行变得简单，同时提供引擎改进、错误修复和一些可选的生活质量功能。</text>
+			<text lang="ja">DevilutionX は、Diablo と Hellfire のソース ポートであり、エンジンの改善、バグ修正、およびいくつかのオプションのクオリティ オブ ライフ機能を提供しながら、ゲームの実行を簡単にすることを目指しています。</text>
+			<text lang="ar">DevilutionX هو منفذ مصدر لـ Diablo وHellfire يسعى جاهداً لتسهيل تشغيل اللعبة مع توفير تحسينات للمحرك وإصلاح الأخطاء وبعض ميزات جودة الحياة الاختيارية.</text>
+			<text lang="he">DevilutionX הוא יציאת מקור של Diablo ו-Hellfire השואפת להקל על הפעלת המשחק תוך מתן שיפורי מנוע, תיקוני באגים וכמה תכונות איכות חיים אופציונליות.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>Devilution X</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E84808</color>
+			<colorEnd>F8C818</colorEnd>
+		</image>
 	</view>
 </theme>

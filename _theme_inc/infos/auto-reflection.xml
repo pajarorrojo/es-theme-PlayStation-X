@@ -4,4 +4,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
 	<formatVersion>7</formatVersion>
 
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>A collection of games based on reasoning and careful planning. Explore logic challenges and games that reward thinking ahead.</text>
+			<text lang="es">Una colección de juegos basados en el razonamiento y una cuidadosa planificación. Explora desafíos de lógica y juegos que recompensan el pensamiento futuro.</text>
+			<text lang="ca">Una col·lecció de jocs basats en el raonament i la planificació acurada. Explora reptes de lògica i jocs que recompensen pensar en el futur.</text>
+			<text lang="eu">Arrazoibidean eta plangintza zainduan oinarritutako jokoen bilduma. Arakatu aurrera begira pentsatzea saritzen duten erronka logikoak eta jokoak.</text>
+			<text lang="gl">Unha colección de xogos baseados no razoamento e na planificación coidadosa. Explora desafíos lóxicos e xogos que premian pensar adiante.</text>
+			<text lang="fr">Une collection de jeux basés sur le raisonnement et une planification minutieuse. Explorez des défis logiques et des jeux qui récompensent la réflexion prospective.</text>
+			<text lang="pt">Uma coleção de jogos baseados no raciocínio e no planejamento cuidadoso. Explore desafios lógicos e jogos que recompensam pensar no futuro.</text>
+			<text lang="it">Una raccolta di giochi basati sul ragionamento e su un'attenta pianificazione. Esplora sfide logiche e giochi che premiano la capacità di pensare al futuro.</text>
+			<text lang="de">Eine Sammlung von Spielen, die auf Überlegungen und sorgfältiger Planung basieren. Entdecken Sie logische Herausforderungen und Spiele, die das vorausschauende Denken belohnen.</text>
+			<text lang="pl">Zbiór gier opartych na rozumowaniu i starannym planowaniu. Poznaj wyzwania logiczne i gry, które nagradzają myślenie przyszłościowe.</text>
+			<text lang="ru">Сборник игр, основанных на рассуждениях и тщательном планировании. Исследуйте логические задачи и игры, которые вознаграждают за мышление на будущее.</text>
+			<text lang="zh">基于推理和精心策划的游戏合集。探索逻辑挑战和奖励超前思考的游戏。</text>
+			<text lang="ja">推論と綿密な計画に基づいたゲームのコレクション。先を見据えた思考を養う論理的な課題やゲームを探索してください。</text>
+			<text lang="ar">مجموعة من الألعاب القائمة على التفكير والتخطيط الدقيق. استكشف التحديات المنطقية والألعاب التي تكافئ التفكير المستقبلي.</text>
+			<text lang="he">אוסף משחקים המבוססים על חשיבה ותכנון קפדני. חקור אתגרי היגיון ומשחקים שמתגמלים חשיבה קדימה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
+	</view>
 </theme>

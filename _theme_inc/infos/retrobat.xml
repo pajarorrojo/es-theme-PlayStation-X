@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Retrobat</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>RetroBat is a Windows frontend distribution that brings emulators, game libraries and controller configuration together in an EmulationStation interface.</text>
+			<text lang="es">RetroBat es una distribución de interfaz de Windows que reúne emuladores, bibliotecas de juegos y configuración de controladores en una interfaz EmulationStation.</text>
+			<text lang="ca">RetroBat és una distribució frontal de Windows que uneix emuladors, biblioteques de jocs i configuració de controladors en una interfície EmulationStation.</text>
+			<text lang="eu">RetroBat Windows frontend banaketa bat da, emuladoreak, joko liburutegiak eta kontrolagailuen konfigurazioa EmulationStation interfaze batean biltzen dituena.</text>
+			<text lang="gl">RetroBat é unha distribución frontend de Windows que reúne emuladores, bibliotecas de xogos e configuración de controladores nunha interface EmulationStation.</text>
+			<text lang="fr">RetroBat est une distribution frontale Windows qui rassemble des émulateurs, des bibliothèques de jeux et la configuration du contrôleur dans une interface EmulationStation.</text>
+			<text lang="pt">RetroBat é uma distribuição frontend do Windows que reúne emuladores, bibliotecas de jogos e configuração de controladores em uma interface EmulationStation.</text>
+			<text lang="it">RetroBat è una distribuzione frontend di Windows che riunisce emulatori, librerie di giochi e configurazione del controller in un'interfaccia EmulationStation.</text>
+			<text lang="de">RetroBat ist eine Windows-Frontend-Distribution, die Emulatoren, Spielbibliotheken und Controller-Konfiguration in einer EmulationStation-Schnittstelle zusammenführt.</text>
+			<text lang="pl">RetroBat to dystrybucja typu frontend dla systemu Windows, która łączy emulatory, biblioteki gier i konfigurację kontrolera w interfejsie EmulationStation.</text>
+			<text lang="ru">RetroBat — это внешний дистрибутив Windows, который объединяет эмуляторы, игровые библиотеки и настройки контроллера в интерфейсе EmulationStation.</text>
+			<text lang="zh">RetroBat 是一个 Windows 前端发行版，它将模拟器、游戏库和控制器配置整合到 EmulationStation 界面中。</text>
+			<text lang="ja">RetroBat は、エミュレータ、ゲーム ライブラリ、コントローラ設定を EmulationStation インターフェイスに統合する Windows フロントエンド ディストリビューションです。</text>
+			<text lang="ar">RetroBat عبارة عن توزيعة للواجهة الأمامية لنظام التشغيل Windows تجمع بين المحاكيات ومكتبات الألعاب وتكوينات وحدات التحكم معًا في واجهة EmulationStation.</text>
+			<text lang="he">RetroBat היא הפצת Windows Frontend המפגישה אמולטורים, ספריות משחקים ותצורת בקר בממשק EmulationStation.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>3CA9FD</color>
+			<colorEnd>8ACBFE</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -8,14 +8,34 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	
 		<text name="system_description" extra="true">
 			<text>An automatic list of all Light Gun compatible games available on the system.</text>
-			<text lang="es,gl,ca,eu">Una lista de todos los juegos compatibles con pistolas disponibles en el sistema.</text>
+			<text lang="es">Una lista de todos los juegos compatibles con pistolas disponibles en el sistema.</text>
+			<text lang="gl">Unha lista de todos os xogos compatibles con pistolas dispoñibles no sistema.</text>
+			<text lang="ca">Una llista de tots els jocs compatibles amb pistoles disponibles en el sistema.</text>
+			<text lang="eu">Pistolarekin bat datozen joko guztien zerrenda.</text>
 			<text lang="fr">Une liste de tous les jeux compatibles avec Ligh Guns disponibles sur le système.</text>
 			<text lang="pt">Uma lista automática de todos os jogos compatíveis com Light Guns disponíveis no sistema. </text>
+			<text lang="it">Un elenco automatico di tutti i giochi compatibili con Light Gun disponibili sul sistema.</text>
+			<text lang="de">Eine automatische Liste aller Light Gun-kompatiblen Spiele, die auf dem System verfügbar sind.</text>
+			<text lang="pl">Automatyczna lista wszystkich gier kompatybilnych z Light Gun dostępnych w systemie.</text>
+			<text lang="ru">Автоматический список всех игр, совместимых с Light Gun, доступных в системе.</text>
+			<text lang="zh">系统上所有可用的 Light Gun 兼容游戏的自动列表。</text>
+			<text lang="ja">システムで利用可能なすべてのライトガン互換ゲームの自動リスト。</text>
+			<text lang="ar">قائمة تلقائية بجميع الألعاب المتوافقة مع Light Gun المتوفرة على النظام.</text>
+			<text lang="he">רשימה אוטומטית של כל המשחקים התואמים Light Gun הזמינים במערכת.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>Light Gun Games</text>
-			<text lang="es,gl,ca,eu">Juegos de pistola (Light Gun)</text>
+			<text lang="es">Juegos de pistola (Light Gun)</text>
+			<text lang="gl">Xogos de pistola (Light Gun)</text>
+			<text lang="ca">Jocs de pistola (Light Gun)</text>
+			<text lang="eu">Pistola-jokoak (Light Gun)</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>EC4D11</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

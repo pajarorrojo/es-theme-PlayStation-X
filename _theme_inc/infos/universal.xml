@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Universal</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Universal was a Japanese arcade game developer associated with games such as Mr. Do!, Lady Bug and Space Panic.</text>
+			<text lang="es">Universal era un desarrollador japonés de juegos arcade asociado con juegos como Mr. Do!, Lady Bug y Space Panic.</text>
+			<text lang="ca">Universal va ser un desenvolupador de jocs arcade japonès associat a jocs com Mr. Do!, Lady Bug i Space Panic.</text>
+			<text lang="eu">Universal, Mr. Do!, Lady Bug eta Space Panic bezalako jokoekin lotutako arcade-jokoen garatzaile japoniarra izan zen.</text>
+			<text lang="gl">Universal foi un programador xaponés de xogos de arcade asociado con xogos como Mr. Do!, Lady Bug e Space Panic.</text>
+			<text lang="fr">Universal était un développeur de jeux d'arcade japonais associé à des jeux tels que Mr. Do !, Lady Bug et Space Panic.</text>
+			<text lang="pt">Universal foi uma desenvolvedora japonesa de jogos de arcade associada a jogos como Mr. Do!, Lady Bug e Space Panic.</text>
+			<text lang="it">Universal era uno sviluppatore di giochi arcade giapponese associato a giochi come Mr. Do!, Lady Bug e Space Panic.</text>
+			<text lang="de">Universal war ein japanischer Arcade-Spieleentwickler, der mit Spielen wie Mr. Do!, Lady Bug und Space Panic in Verbindung stand.</text>
+			<text lang="pl">Universal był japońskim twórcą gier zręcznościowych, kojarzonym z takimi grami jak Mr. Do!, Lady Bug i Space Panic.</text>
+			<text lang="ru">Universal — японский разработчик аркадных игр, связанный с такими играми, как Mr. Do!, Lady Bug и Space Panic.</text>
+			<text lang="zh">Universal 是一家日本街机游戏开发商，开发了《Mr. Do!》、《Lady Bug》和《Space Panic》等游戏。</text>
+			<text lang="ja">ユニバーサルは、Mr. Do!、Lady Bug、Space Panic などのゲームに関連する日本のアーケード ゲーム開発者でした。</text>
+			<text lang="ar">كان Universal مطور ألعاب أركيد يابانيًا مرتبطًا بألعاب مثل Mr. Do! وLady Bug وSpace Panic.</text>
+			<text lang="he">יוניברסל הייתה מפתחת משחקי ארקייד יפנית הקשורה למשחקים כמו Mr. Do!, Lady Bug ו-Space Panic.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0000</color>
+			<colorEnd>FF6666</colorEnd>
+		</image>
 	</view>
 </theme>

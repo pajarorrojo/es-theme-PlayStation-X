@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Moonlight allows you to stream your collection of Steam games from your NVIDIA GFE PC to your rpi. Moonlight is perfect for gameplay on the go without sacrificing the graphics quality of your gaming computer.</text>
-			<text lang="es,gl,ca,eu">Moonlight le permite transmitir su colección de juegos de Steam desde su PC a su rpi. Moonlight es perfecto para el juego en cualquier lugar sin sacrificar la calidad de gráficos de tu computadora de juego.</text>
+			<text lang="es">Moonlight le permite transmitir su colección de juegos de Steam desde su PC a su rpi. Moonlight es perfecto para el juego en cualquier lugar sin sacrificar la calidad de gráficos de tu computadora de juego.</text>
+			<text lang="gl">Moonlight permite transmitir a súa colección de xogos de Steam desde o seu PC á súa rpi. Moonlight é perfecto para xogar en calquera lugar sen sacrificar a calidade dos gráficos do teu ordenador de xogo.</text>
+			<text lang="ca">Moonlight li permet transmetre la seva col·lecció de jocs de Steam des del seu PC a la seva rpi. Moonlight és perfecte per jugar en qualsevol lloc sense sacrificar la qualitat dels gràfics del teu ordinador de joc.</text>
+			<text lang="eu">Moonlight-ek Steam jokoen bilduma zure PCtik rpi-ra igortzen uzten dizu. Moonlight perfektua da edozein lekutan jokatzeko zure joko-ordenagailuaren grafiko kalitateari uko egin gabe.</text>
 			<text lang="fr">Moonlight vous permet de diffuser votre collection de jeux Steam depuis votre PC NVIDIA GFE vers votre rpi. Moonlight est parfait pour le jeu en déplacement sans sacrifier la qualité graphique de votre ordinateur de jeu.</text>
 			<text lang="pt">Moonlight permite que você faça stream dos jogos da sua coleção da Steam no seu Raspberry Pi. Moonlight é perfeito para jogar 'on the go' sem sacrificar o seu PC.</text>
+			<text lang="it">Moonlight ti consente di trasmettere in streaming la tua raccolta di giochi Steam dal tuo PC NVIDIA GFE al tuo rpi. Moonlight è perfetto per il gioco in movimento senza sacrificare la qualità grafica del tuo computer da gioco.</text>
+			<text lang="de">Mit Moonlight können Sie Ihre Sammlung von Steam-Spielen von Ihrem NVIDIA GFE-PC auf Ihr RPI streamen. Moonlight eignet sich perfekt zum Spielen unterwegs, ohne dass die Grafikqualität Ihres Gaming-Computers darunter leidet.</text>
+			<text lang="pl">Moonlight umożliwia strumieniowe przesyłanie kolekcji gier Steam z komputera NVIDIA GFE do komputera rpi. Moonlight jest idealny do rozgrywki w podróży, bez utraty jakości grafiki na komputerze do gier.</text>
+			<text lang="ru">Moonlight позволяет вам транслировать вашу коллекцию игр Steam с вашего ПК NVIDIA GFE на ваш RPI. Moonlight идеально подходит для игр в дороге, не жертвуя при этом качеством графики вашего игрового компьютера.</text>
+			<text lang="zh">Moonlight 允许您将 Steam 游戏收藏集从 NVIDIA GFE PC 流式传输到 rpi。 Moonlight 非常适合随时随地玩游戏，而且不会牺牲游戏计算机的图形质量。</text>
+			<text lang="ja">Moonlight を使用すると、Steam ゲームのコレクションを NVIDIA GFE PC から RPI にストリーミングできます。 Moonlight は、ゲーム用コンピューターのグラフィック品質を犠牲にすることなく、外出先でのゲームプレイに最適です。</text>
+			<text lang="ar">يسمح لك Moonlight ببث مجموعتك من ألعاب Steam من جهاز الكمبيوتر الشخصي NVIDIA GFE إلى RPI الخاص بك. يعد Moonlight مثاليًا للعب أثناء التنقل دون التضحية بجودة الرسومات الخاصة بكمبيوتر الألعاب الخاص بك.</text>
+			<text lang="he">Moonlight מאפשר לך להזרים את אוסף משחקי Steam שלך ממחשב NVIDIA GFE ל-rpi שלך. Moonlight מושלם למשחק בדרכים מבלי להקריב את האיכות הגרפית של מחשב המשחקים שלך.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Moonlight</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>7DB500</color>
+			<colorEnd>B1D366</colorEnd>
+		</image>
 	</view>
 </theme>

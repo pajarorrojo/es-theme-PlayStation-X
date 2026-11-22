@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Commodore 64, commonly known as the C64, is an 8-bit home computer introduced by Commodore International in January 1982. 
 				
 It is one of the best-selling personal computers of all time, with estimated sales between 10 and 17 million units. It was initially priced at $595 and featured a MOS Technology 6510 microprocessor, 64 kilobytes of RAM, and a sound and graphics chip known as the SID. </text>        
-			<text lang="es,gl">El Commodore 64, comúnmente conocido como el C64, es un ordenador doméstico de 8 bits introducido por Commodore International en enero de 1982. 
+			<text lang="es">El Commodore 64, comúnmente conocido como el C64, es un ordenador doméstico de 8 bits introducido por Commodore International en enero de 1982. 
 				
-Es uno de los ordenadores personales más vendidos de todos los tiempos, con ventas estimadas entre 10 y 17 millones de unidades. Inicialmente fue vendido por $595 y contaba con un microprocesador MOS Technology 6510, 64 kilobytes de RAM y un chip de sonido y gráficos conocido como el SID.</text>        
+Es uno de los ordenadores personales más vendidos de todos los tiempos, con ventas estimadas entre 10 y 17 millones de unidades. Inicialmente fue vendido por $595 y contaba con un microprocesador MOS Technology 6510, 64 kilobytes de RAM y un chip de sonido y gráficos conocido como el SID.</text>
+			<text lang="gl">O Commodore 64, comúnmente coñecido como C64, é un ordenador doméstico de 8 bits introducido por Commodore International en xaneiro de 1982.
+
+É un dos ordenadores persoais máis vendidos de todos os tempos, con vendas estimadas entre 10 e 17 millóns de unidades. Inicialmente foi vendido por $595 e contaba cun microprocesador MOS Technology 6510, 64 kilobytes de RAM e un chip de son e gráficos coñecido como o SID.</text>        
 			<text lang="ca">El Commodore 64, comúment conegut com el C64, és un ordinador domèstic de 8 bits introduït per Commodore International al gener de 1982. 
 				
 És un dels ordinadors personals més venuts de tots els temps, amb vendes estimades entre 10 i 17 milions d'unitats. Inicialment va ser venut per $595 i comptava amb un microprocessador MOS Technology 6510, 64 kilobytes de RAM i un xip de so i gràfics conegut com el SID.</text>        
@@ -28,6 +31,12 @@ Denboraldien historiako ordenagailu pertsonal bat da, 10 eta 17 milioen arteko s
 			<text lang="zh">Commodore 64是一款传奇的家用电脑，于1982年发布。它成为了当时最受欢迎的电脑之一，售价约为595美元。它使用了8位MOS Technology 6510微处理器，64千字节的RAM和拥有3个声音的音乐合成器SID。</text>        
 			<text lang="ja">コモドール64は、1982年に発売された伝説的な家庭用コンピューターです。当時最も人気のあるコンピューターの1つであり、約595ドルで販売されました。8ビットのMOS Technology 6510プロセッサ、64キロバイトのRAM、3声の音楽合成器SIDを搭載しています。
 			</text>   
+			<text lang="ar">كومودور 64، المعروف باسم C64، هو كمبيوتر منزلي 8 بت قدمته شركة كومودور إنترناشيونال في يناير 1982.
+
+وهو أحد أكثر أجهزة الكمبيوتر الشخصية مبيعًا على الإطلاق، حيث تقدر مبيعاته بين 10 و17 مليون وحدة. كان سعره في البداية 595 دولارًا أمريكيًا ويتميز بمعالج دقيق MOS Technology 6510 وذاكرة وصول عشوائي (RAM) سعة 64 كيلو بايت وشريحة صوت ورسومات تُعرف باسم SID.</text>
+			<text lang="he">ה-Commodore 64, הידוע בכינויו C64, הוא מחשב ביתי של 8 סיביות שהוצג על ידי Commodore International בינואר 1982.
+
+זהו אחד מהמחשבים האישיים הנמכרים ביותר בכל הזמנים, עם מכירות מוערכות בין 10 ל-17 מיליון יחידות. הוא היה בתחילה במחיר של 595 דולר והציג מיקרו-מעבד MOS Technology 6510, 64 קילובייט של זיכרון RAM, ושבב סאונד וגרפי המכונה SID.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

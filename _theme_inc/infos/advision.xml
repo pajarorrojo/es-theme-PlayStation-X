@@ -10,10 +10,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>Adventure Vision is a cartridge-based video game console released by Entex Industries in either August or October 1982. The monitor, game controls, and computer hardware are all contained within a single portable unit. The LED monitor can only display red pixels. Four games were released, all of which are arcade ports.
 
 Adventure Vision was Entex's second-generation system following the Entex Select-A-Game, released a year earlier in 1981.</text>
-			<text lang="es,gl">Adventure Vision es una consola de videojuegos autocontenida (no necesita de un monitor externo) lanzado al mercado por la empresa Entex en 1982, siendo la sucesora de la Entex Select-A-Game. El Adventure Vision era una consola de segunda generación.
+			<text lang="es">Adventure Vision es una consola de videojuegos autocontenida (no necesita de un monitor externo) lanzado al mercado por la empresa Entex en 1982, siendo la sucesora de la Entex Select-A-Game. El Adventure Vision era una consola de segunda generación.
 
 Una interesante característica del Adventure Vision era su "monitor", la consola usaba una línea de 40 LEDs rojos combinados con un espejo rotante localizado dentro de la máquina. Esto permitía una resolución de 150 x 40 píxeles.
 			</text>
+			<text lang="gl">Adventure Vision é unha consola de videoxogos autocontenida (non precisa dun monitor externo) lanzada no mercado pola empresa Entex en 1982, sendo a sucesora do Entex Select-A-Game. O Adventure Vision era unha consola de segunda xeración.
+
+Unha característica interesante do Adventure Vision foi o seu "monitor", a consola usaba unha liña de 40 LEDs vermellos combinados cun espello rotativo localizado dentro da máquina. Isto permitía unha resolución de 150 x 40 píxeles.</text>
 			<text lang="ca">Adventure Vision és una consola de videojocs autocontinguda (no necessita d'un monitor extern) llançada al mercat per l'empresa Entex el 1982, sent la successora de l'Entex Select-A-Game. L'Adventure Vision era una consola de segona generació.</text>
 			<text lang="eu">Adventure Vision Entex enpresak 1982an merkatuan atera zuen bideo-joko konsola autoestandarra da (kanpoko monitorik beharrean ez). Entex Select-A-Gameren ondorengoakoa da. Adventure Vision bigarren belauneko konsola bat zen.</text>
 			<text lang="fr">Adventure Vision est une console de jeux vidéo autonome (ne nécessitant pas de moniteur externe) lancée sur le marché par la société Entex en 1982, succédant à la Entex Select-A-Game. L'Adventure Vision était une console de deuxième génération.</text>
@@ -25,6 +28,12 @@ Una interesante característica del Adventure Vision era su "monitor", la consol
 			<text lang="zh">Adventure Vision是由Entex公司于1982年推出的一款自给自足的游戏机（不需要外部显示器），是Entex Select-A-Game的继任者。Adventure Vision是第二代游戏机。</text>
 			<text lang="ja">Adventure Visionは、Entex社が1982年に市場に投入した自己完結型のビデオゲームコンソールで、Entex Select-A-Gameの後継機種です。Adventure Visionは第2世代のコンソールでした。</text>
 
+			<text lang="ar">Adventure Vision عبارة عن وحدة تحكم لألعاب الفيديو تعتمد على خرطوشة تم إصدارها بواسطة Entex Industries في أغسطس أو أكتوبر 1982. يتم تضمين كل من الشاشة وأدوات التحكم في الألعاب وأجهزة الكمبيوتر في وحدة محمولة واحدة. يمكن لشاشة LED عرض وحدات البكسل الحمراء فقط. تم إصدار أربع ألعاب، جميعها عبارة عن منافذ آركيد.
+
+كان Adventure Vision هو نظام الجيل الثاني من نظام Entex بعد لعبة Entex Select-A-Game، التي تم إصدارها قبل عام في عام 1981.</text>
+			<text lang="he">Adventure Vision היא קונסולת משחקי וידאו מבוססת מחסניות ששוחררה על ידי Entex Industries באוגוסט או באוקטובר 1982. הצג, בקרות המשחק וחומרת המחשב כלולים ביחידה ניידת אחת. צג LED יכול להציג רק פיקסלים אדומים. שוחררו ארבעה משחקים, כולם יציאות ארקייד.
+
+Adventure Vision הייתה מערכת הדור השני של Entex בעקבות Entex Select-A-Game, שיצא שנה קודם לכן ב-1981.</text>
 		</text>
 
 		<text name="system_name" extra="true">

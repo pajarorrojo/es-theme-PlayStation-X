@@ -1,0 +1,62 @@
+<!-- Official emblem: https://www.bennugd.org/assets/images/logo-500x500.webp -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Bennu Game Development</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Bennu Game Development is a portable, open-source engine for making 2D games. SplinterGU developed it from Fenix, and the project was already active in 2008.
+
+BennuGD combines a programming language with modules for graphics, sound and input. Batocera runs compatible games from their .dcb or .dat launch files.</text>
+			<text lang="es">Bennu Game Development es un motor portátil y de código abierto para crear videojuegos en 2D. SplinterGU lo desarrolló a partir de Fenix y el proyecto ya estaba activo en 2008.
+
+BennuGD combina un lenguaje de programación con módulos de gráficos, sonido y controles. Batocera ejecuta los juegos compatibles a partir de sus archivos de inicio .dcb o .dat.</text>
+			<text lang="ca">Bennu Game Development és un motor portable i de codi obert per crear videojocs en 2D. SplinterGU el va desenvolupar a partir de Fenix i el projecte ja era actiu el 2008.
+
+BennuGD combina un llenguatge de programació amb mòduls de gràfics, so i controls. Batocera executa els jocs compatibles a partir dels fitxers d’inici .dcb o .dat.</text>
+			<text lang="eu">Bennu Game Development 2D bideojokoak sortzeko kode irekiko motor eramangarria da. SplinterGUk Fenixetik abiatuta garatu zuen, eta proiektua 2008an martxan zegoen jada.
+
+BennuGDk programazio-lengoaia bat eta grafikoetarako, soinurako eta kontroletarako moduluak uztartzen ditu. Batocerak joko bateragarriak .dcb edo .dat abiarazte-fitxategien bidez exekutatzen ditu.</text>
+			<text lang="gl">Bennu Game Development é un motor portátil e de código aberto para crear videoxogos en 2D. SplinterGU desenvolveuno a partir de Fenix e o proxecto xa estaba activo en 2008.
+
+BennuGD combina unha linguaxe de programación con módulos de gráficos, son e controis. Batocera executa os xogos compatibles a partir dos ficheiros de inicio .dcb ou .dat.</text>
+			<text lang="fr">Bennu Game Development est un moteur portable et open source pour créer des jeux en 2D. SplinterGU l’a développé à partir de Fenix et le projet était déjà actif en 2008.
+
+BennuGD associe un langage de programmation à des modules graphiques, audio et de gestion des commandes. Batocera exécute les jeux compatibles à partir de leurs fichiers de lancement .dcb ou .dat.</text>
+			<text lang="pt">Bennu Game Development é um motor portátil e de código aberto para criar jogos 2D. SplinterGU desenvolveu-o a partir do Fenix e o projeto já estava ativo em 2008.
+
+O BennuGD combina uma linguagem de programação com módulos de gráficos, som e controlos. O Batocera executa os jogos compatíveis a partir dos ficheiros de arranque .dcb ou .dat.</text>
+			<text lang="it">Bennu Game Development è un motore portabile e open source per creare videogiochi 2D. SplinterGU lo ha sviluppato a partire da Fenix e il progetto era già attivo nel 2008.
+
+BennuGD abbina un linguaggio di programmazione a moduli per grafica, audio e comandi. Batocera esegue i giochi compatibili a partire dai file di avvio .dcb o .dat.</text>
+			<text lang="de">Bennu Game Development ist eine portable Open-Source-Engine für 2D-Spiele. SplinterGU entwickelte sie auf Basis von Fenix. Das Projekt war bereits 2008 aktiv.
+
+BennuGD kombiniert eine Programmiersprache mit Modulen für Grafik, Ton und Eingabe. Batocera startet kompatible Spiele über ihre .dcb- oder .dat-Dateien.</text>
+			<text lang="pl">Bennu Game Development to przenośny silnik open source do tworzenia gier 2D. SplinterGU opracował go na bazie Fenix, a projekt działał już w 2008 roku.
+
+BennuGD łączy język programowania z modułami grafiki, dźwięku i obsługi sterowania. Batocera uruchamia zgodne gry z plików .dcb lub .dat.</text>
+			<text lang="ru">Bennu Game Development — переносимый движок с открытым исходным кодом для создания двумерных игр. SplinterGU разработал его на основе Fenix, и проект уже существовал в 2008 году.
+
+BennuGD объединяет язык программирования с модулями графики, звука и управления. Batocera запускает совместимые игры из файлов .dcb или .dat.</text>
+			<text lang="zh">Bennu Game Development 是一款用于制作 2D 游戏的开源跨平台引擎。SplinterGU 基于 Fenix 开发了它，该项目在 2008 年已开始活跃。
+
+BennuGD 将编程语言与图形、音频和输入模块结合起来。Batocera 通过 .dcb 或 .dat 启动文件运行兼容游戏。</text>
+			<text lang="ja">Bennu Game Development は、2Dゲームを作るための移植性の高いオープンソースエンジンです。SplinterGU が Fenix をもとに開発し、2008年にはすでにプロジェクトが活動していました。
+
+BennuGD はプログラミング言語と、グラフィック、音声、入力の各モジュールを組み合わせています。Batocera は .dcb または .dat ファイルから対応ゲームを起動します。</text>
+			<text lang="ar">Bennu Game Development محرك مفتوح المصدر ومتعدد المنصات لتطوير ألعاب ثنائية الأبعاد. طوّره SplinterGU انطلاقًا من Fenix، وكان المشروع نشطًا بالفعل في عام 2008.
+
+يجمع BennuGD بين لغة برمجة ووحدات للرسوم والصوت والتحكم. يشغّل Batocera الألعاب المتوافقة عبر ملفات التشغيل ‎.dcb أو ‎.dat.</text>
+			<text lang="he">Bennu Game Development הוא מנוע קוד פתוח חוצה פלטפורמות ליצירת משחקים דו־ממדיים. SplinterGU פיתח אותו על בסיס Fenix, והמיזם כבר היה פעיל בשנת 2008.
+
+BennuGD משלב שפת תכנות עם מודולים לגרפיקה, לצליל ולקלט. ‏Batocera מפעילה משחקים תואמים מקובצי ההפעלה ‎.dcb או ‎.dat.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>416889</color>
+			<colorEnd>99C4E6</colorEnd>
+		</image>
+	</view>
+</theme>

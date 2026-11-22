@@ -1,0 +1,62 @@
+<!-- Batocera: https://wiki.batocera.org/systems:abuse -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Abuse</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Abuse is a side-scrolling action game developed by Crack Dot Com and released commercially for MS-DOS in 1996. You move with the keyboard and aim independently with the mouse.
+
+Batocera runs the SDL port. Its game files are available through the Content Downloader.</text>
+			<text lang="es">Abuse es un juego de acción con desplazamiento lateral desarrollado por Crack Dot Com y publicado comercialmente para MS-DOS en 1996. El teclado sirve para moverte y el ratón para apuntar de forma independiente.
+
+Batocera ejecuta el port SDL. Los archivos del juego están disponibles en el descargador de contenido.</text>
+			<text lang="ca">Abuse és un joc d’acció amb desplaçament lateral desenvolupat per Crack Dot Com i publicat comercialment per a MS-DOS el 1996. Et mous amb el teclat i apuntes de manera independent amb el ratolí.
+
+Batocera executa el port SDL. Els fitxers del joc estan disponibles al descarregador de contingut.</text>
+			<text lang="eu">Abuse Crack Dot Comek garatutako alboko korritze bidezko akzio-jokoa da, 1996an MS-DOSerako merkaturatua. Teklatuarekin mugitzen zara eta saguarekin bereiz apuntatzen duzu.
+
+Batocerak SDL ataka exekutatzen du. Jokoaren fitxategiak edukia deskargatzeko tresnan daude.</text>
+			<text lang="gl">Abuse é un xogo de acción con desprazamento lateral desenvolvido por Crack Dot Com e publicado comercialmente para MS-DOS en 1996. Móveste co teclado e apuntas de xeito independente co rato.
+
+Batocera executa o port SDL. Os ficheiros do xogo están dispoñibles no descargador de contido.</text>
+			<text lang="fr">Abuse est un jeu d’action à défilement latéral développé par Crack Dot Com et commercialisé sur MS-DOS en 1996. Le clavier sert à se déplacer et la souris à viser indépendamment.
+
+Batocera utilise le portage SDL. Les fichiers du jeu sont disponibles dans le téléchargeur de contenu.</text>
+			<text lang="pt">Abuse é um jogo de ação com deslocamento lateral desenvolvido pela Crack Dot Com e lançado comercialmente para MS-DOS em 1996. O teclado serve para te moveres e o rato para apontares de forma independente.
+
+O Batocera executa o port SDL. Os ficheiros do jogo estão disponíveis no gestor de transferências de conteúdos.</text>
+			<text lang="it">Abuse è un gioco d’azione a scorrimento laterale sviluppato da Crack Dot Com e pubblicato commercialmente per MS-DOS nel 1996. La tastiera serve per muoversi e il mouse per mirare in modo indipendente.
+
+Batocera esegue il port SDL. I file di gioco sono disponibili nello strumento per scaricare contenuti.</text>
+			<text lang="de">Abuse ist ein seitlich scrollendes Actionspiel von Crack Dot Com, das 1996 für MS-DOS in den Handel kam. Du bewegst dich mit der Tastatur und zielst unabhängig davon mit der Maus.
+
+Batocera nutzt die SDL-Portierung. Die Spieldateien sind über den Inhalts-Downloader verfügbar.</text>
+			<text lang="pl">Abuse to gra akcji z przewijaniem bocznym opracowana przez Crack Dot Com i wydana komercyjnie na MS-DOS w 1996 roku. Klawiatura służy do poruszania się, a mysz do niezależnego celowania.
+
+Batocera uruchamia port SDL. Pliki gry są dostępne w narzędziu do pobierania zawartości.</text>
+			<text lang="ru">Abuse — игра с боковой прокруткой, разработанная Crack Dot Com и выпущенная в продажу для MS-DOS в 1996 году. Клавиатура управляет перемещением, а мышь позволяет независимо прицеливаться.
+
+Batocera запускает порт на SDL. Файлы игры доступны через загрузчик контента.</text>
+			<text lang="zh">《Abuse》是 Crack Dot Com 开发的横向卷轴动作游戏，于 1996 年在 MS-DOS 上商业发行。玩家用键盘移动，同时用鼠标独立瞄准。
+
+Batocera 运行 SDL 移植版。游戏文件可通过内容下载器获取。</text>
+			<text lang="ja">『Abuse』はCrack Dot Comが開発し、1996年にMS-DOS向けに商業発売された横スクロールアクションゲームです。キーボードで移動し、マウスで独立して照準を操作します。
+
+BatoceraではSDL移植版が動作します。ゲームファイルはコンテンツダウンローダーで入手できます。</text>
+			<text lang="ar">Abuse لعبة حركة بتمرير جانبي طوّرتها Crack Dot Com وطرحتها تجاريًا لنظام MS-DOS عام 1996. تتحرك بلوحة المفاتيح وتصوّب بشكل مستقل باستخدام الفأرة.
+
+يشغّل Batocera نسخة SDL. تتوفر ملفات اللعبة عبر أداة تنزيل المحتوى.</text>
+			<text lang="he">Abuse הוא משחק פעולה בגלילה צדית שפיתחה Crack Dot Com והוציאה מסחרית ל-MS-DOS ב-1996. זזים בעזרת המקלדת ומכוונים בנפרד בעזרת העכבר.
+
+Batocera מריצה את גרסת SDL. קובצי המשחק זמינים דרך כלי הורדת התוכן.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>312721</color>
+			<colorEnd>181B22</colorEnd>
+		</image>
+	</view>
+</theme>

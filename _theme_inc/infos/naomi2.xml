@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The NAOMI (New Arcade Operation Machine Idea) is the successor to the SEGA Model 3. SEGA first demonstrated NAOMI publicly at the 1998 Amusement Machine Show. </text>
-			<text lang="es,gl,ca,eu">El SEGA NAOMI (acrónimo de New Arcade Operation Machine Idea) es una placa basada en la tecnología utilizada en SEGA Dreamcast. Utilizado como sistema de placa base para máquinas recreativas.</text>
+			<text lang="es">El SEGA NAOMI (acrónimo de New Arcade Operation Machine Idea) es una placa basada en la tecnología utilizada en SEGA Dreamcast. Utilizado como sistema de placa base para máquinas recreativas.</text>
+			<text lang="gl">O SEGA NAOMI (acrónimo de New Arcade Operation Machine Idea) é unha placa baseada na tecnoloxía utilizada no SEGA Dreamcast. Utilizado como sistema de placa base para máquinas recreativas.</text>
+			<text lang="ca">El SEGA NAOMI (acrònim de New Arcade Operation Machine Idea) és una placa basada en la tecnologia utilitzada en SEGA Dreamcast. Utilitzat com a sistema de placa base per a màquines recreatives.</text>
+			<text lang="eu">SEGA NAOMI (New Arcade Operation Machine Idea izen laburpena) SEGA Dreamcast-en erabiltzen den teknologiaren araberako plaka da. Oinarrizko plaka sistema gisa erabiltzen da erretiro makinaentzat.</text>
 			<text lang="fr">Naomi est un système de jeu vidéo d'arcade développé par SEGA, sorti en 1998 comme successeur du système SEGA Model 3. </text>
 			<text lang="pt">O SEGA NAOMI (sigla para New Arcade Operation Machine Idea, em português Nova ideia em operação de máquina arcade) é uma placa de arcade baseada na tecnologia utilizada no SEGA Dreamcast.</text>
+			<text lang="it">Il NAOMI (New Arcade Operation Machine Idea) è il successore del SEGA Model 3. SEGA ha presentato per la prima volta NAOMI pubblicamente all'Amusement Machine Show del 1998.</text>
+			<text lang="de">Die NAOMI (New Arcade Operation Machine Idea) ist der Nachfolger des SEGA Model 3. SEGA stellte NAOMI erstmals öffentlich auf der Amusement Machine Show 1998 vor.</text>
+			<text lang="pl">NAOMI (New Arcade Operation Machine Idea) jest następcą SEGA Model 3. SEGA po raz pierwszy publicznie zademonstrowała NAOMI podczas Amusement Machine Show w 1998 roku.</text>
+			<text lang="ru">NAOMI (Идея новой аркадной машины) является преемником модели SEGA Model 3. SEGA впервые публично продемонстрировала NAOMI на выставке Amusement Machine Show в 1998 году.</text>
+			<text lang="zh">NAOMI（新街机操作机理念）是SEGA Model 3的后继产品。SEGA在1998年的游艺机展上首次公开展示了NAOMI。</text>
+			<text lang="ja">NAOMI (New Arcade Operation Machine Idea) は、SEGA Model 3 の後継モデルです。SEGA は、1998 年のアミューズメント マシン ショーで初めて NAOMI を公にデモンストレーションしました。</text>
+			<text lang="ar">إن NAOMI (فكرة آلة تشغيل الأركيد الجديدة) هي خليفة SEGA Model 3. وقد عرضت SEGA لأول مرة NAOMI علنًا في معرض آلات التسلية عام 1998.</text>
+			<text lang="he">ה-NAOMI (New Arcade Operation Machine Idea) הוא היורש של SEGA Model 3. SEGA הדגימה לראשונה את NAOMI בפומבי בתערוכת מכונות השעשועים של 1998.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

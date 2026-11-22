@@ -1,0 +1,38 @@
+<!-- Theme by pajarorrojo
+https://github.com/pajarorrojo/es-theme-PlayStation-X 
+-->
+<theme>
+	<formatVersion>7</formatVersion>
+
+	<view name="system">
+	
+		<text name="system_description" extra="true">
+			<text>An automatic collection of games compatible with a spinner, a rotary control that lets you move a paddle or character precisely.</text>
+			<text lang="es">Colección automática de juegos compatibles con spinner, un mando giratorio que permite mover con precisión una paleta o un personaje.</text>
+			<text lang="ca">Col·lecció automàtica de jocs compatibles amb spinner, un comandament giratori que permet moure amb precisió una pala o un personatge.</text>
+			<text lang="eu">Spinnerrarekin bateragarriak diren jokoen bilduma automatikoa. Aginte birakari horrek pala edo pertsonaia zehaztasunez mugitzea ahalbidetzen du.</text>
+			<text lang="gl">Colección automática de xogos compatibles con spinner, un mando xiratorio que permite mover con precisión unha pa ou un personaxe.</text>
+			<text lang="fr">Collection automatique de jeux compatibles avec un spinner, une commande rotative qui permet de déplacer précisément une raquette ou un personnage.</text>
+			<text lang="pt">Coleção automática de jogos compatíveis com spinner, um comando rotativo que permite mover com precisão uma raquete ou uma personagem.</text>
+			<text lang="it">Raccolta automatica di giochi compatibili con lo spinner, un comando rotativo che permette di muovere con precisione una racchetta o un personaggio.</text>
+			<text lang="de">Automatische Sammlung von Spielen mit Spinner-Unterstützung. Mit diesem Drehregler lassen sich Schläger oder Spielfiguren präzise bewegen.</text>
+			<text lang="pl">Automatyczna kolekcja gier zgodnych ze spinnerem, czyli kontrolerem obrotowym do precyzyjnego poruszania paletką lub postacią.</text>
+			<text lang="ru">Автоматическая подборка игр с поддержкой спиннера — поворотного контроллера для точного управления ракеткой или персонажем.</text>
+			<text lang="zh">自动收录支持旋钮控制器的游戏。转动旋钮可以精确控制挡板或角色的移动。</text>
+			<text lang="ja">スピナー対応ゲームの自動コレクションです。スピナーは、パドルやキャラクターを正確に動かせる回転式コントローラーです。</text>
+			<text lang="ar">مجموعة تلقائية من الألعاب المتوافقة مع وحدة التحكم الدوّارة (Spinner)، التي تتيح تحريك المضرب أو الشخصية بدقة.</text>
+			<text lang="he">אוסף אוטומטי של משחקים שתומכים בספינר, בקר סיבובי שמאפשר להזיז מחבט או דמות בדיוק.</text>
+		</text>
+		
+		<text name="system_name" extra="true">
+			<text lang="es">Juegos con spinner</text>
+			<text lang="gl">Xogos con spinner</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
+	</view>
+</theme>

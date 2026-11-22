@@ -1,3 +1,34 @@
+Version 44 (Nov 22, 2026)
+
+- New: Optional addon script connects the theme to RetroAchievements!. Installation is required; see README carefully.
+**Warning:** The RetroAchievements integration has not been tested on Batocera versions earlier than 43.
+- New: PS5 Classic game list view with a carousel inspired by the PS5 interface.
+- New: Choose between PS4 and PS5 loading screen styles. PS4 keeps the original layout, and PS5 adds a new background and a circular profile frame.
+- New: RetroAchievements addon displays hardcore or softcore points at the top info areas, with a theme option to customize.
+- New: RetroAchievements addon displays the retroachievements ranking at the top area. (Alternates with the points using an animated transition).
+- New: RetroAchievements addon displays retroachievements number of followed users, followers, or mutual friends in the top info area, with a theme option to customize.
+- New: RetroAchievements theme options preview the available points, ranking, and contact counts diretly in the menu.
+- New: The splash screen now can shows the RetroAchievements username and avatar image when selected and the addon is ready.
+- New: The splash screen displays an RA ready indicator at the bottom when addon data is available.
+- New: The RetroAchievements addon checks for updated data on startup and after exiting a game. A theme option lets you choose automatic reload or notification only when changes in RA are detected.
+- New: Retroachievement addons displays the trophy star in gray color for softcore points and yellow color for hardcore points.
+- New: RetroAchievements logo option for the frontend logo, displayed in the splash screen and top info area.
+- Change: PS5 Classic is now the default game list view.
+- Change: The PS5 loading screen is now the default.
+- Change: Reviewed and adjusted layouts across multiple aspect ratios and on small screens (Tiny Screen).
+- Change: The top info layouts (default and clean) adjust the avatar and other elements to accommodate RetroAchievements data in all aspect ratios.
+- Change: The top info area shows the original year and version placeholders when the corresponding RetroAchievements data is disabled.
+- Change: RetroAchievements options and data are shown only when RetroAchievements is enabled in Batocera. If the addon is not installed, a theme option directs users to the README. This message can be hidden by selecting the alternative option.
+- Change: RetroAchievements labels and notifications are translated into the languages supported by the theme.
+- Change: Updated system information XML files with missing descriptions and translations, including region-specific system names and colors.
+- Change: Updated theme translations and separated combined language entries into individual translations.
+- Change: Added and updated system information and theme assets across numerous systems, bringing theme coverage to 100% of the systems supported by Batocera 44.
+- Change: Consolidated the overlay image conditions into a single block (requires Batocera 43 / RetroBat 8 or higher).
+
+
+
+
+-----------------------
 Version 43.1 (May 05, 2026)
 
 - New: A system icon has been added next to the beginning of the game name in auto and custom collections.

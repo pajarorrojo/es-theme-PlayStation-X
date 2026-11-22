@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>The NEC PC-8801 was a personal computer, manufactured by Nippon Electric Company and released in 1981, was based on the Zilog Z80 8-bit processor.</text>
-			<text lang="es,gl,ca,eu">El NEC PC-8801 era una computadora personal, fabricada por Nippon Electric Company y lanzada en 1981, basada en el procesador Zilog Z80 de 8 bits.</text>
+			<text lang="es">El NEC PC-8801 era una computadora personal, fabricada por Nippon Electric Company y lanzada en 1981, basada en el procesador Zilog Z80 de 8 bits.</text>
+			<text lang="gl">O NEC PC-8801 foi un ordenador persoal, fabricado pola Nippon Electric Company e lanzado en 1981, baseado no procesador Zilog Z80 de 8 bits.</text>
+			<text lang="ca">El NEC PC-8801 era un ordinador personal, fabricat per Nippon Electric Company i llançat el 1981, basat en el processador Zilog Z80 de 8 bits.</text>
+			<text lang="eu">NEC PC-8801 Nippon Electric Company-k eraikitako eta 1981ean kaleratu zuen ordenagailu pertsonala zen, Zilog Z80 8 biteko prozesadorean oinarritua.</text>
 			<text lang="fr">Le NEC PC-8801 était un ordinateur personnel, fabriqué par Nippon Electric Company et commercialisé en 1981, basé sur le processeur Zilog Z80 à 8 bits.</text>
 			<text lang="pt">O NEC PC-8801 foi um computador pessoal, fabricado pela Nippon Electric Company e lançado em 1981, era baseado em no processador 8 bits Zilog Z80.</text>
+			<text lang="it">Il NEC PC-8801 era un personal computer, prodotto dalla Nippon Electric Company e lanciato sul mercato nel 1981, basato sul processore Zilog Z80 a 8 bit.</text>
+			<text lang="de">Der NEC PC-8801 war ein Personal Computer, der von der Nippon Electric Company hergestellt und 1981 auf den Markt gebracht wurde und auf dem Zilog Z80 8-Bit-Prozessor basierte.</text>
+			<text lang="pl">NEC PC-8801 był komputerem osobistym, wyprodukowanym przez firmę Nippon Electric Company i wydanym w 1981 roku, opartym na 8-bitowym procesorze Zilog Z80.</text>
+			<text lang="ru">NEC PC-8801 — персональный компьютер, произведенный компанией Nippon Electric Company и выпущенный в 1981 году, основанный на 8-битном процессоре Zilog Z80.</text>
+			<text lang="zh">NEC PC-8801 是一款个人计算机，由日本电气公司制造，于 1981 年发布，基于 Zilog Z80 8 位处理器。</text>
+			<text lang="ja">NEC PC-8801 は、日本電気株式会社によって製造され、1981 年に発売された、Zilog Z80 8 ビット プロセッサをベースとしたパーソナル コンピュータです。</text>
+			<text lang="ar">كان NEC PC-8801 عبارة عن جهاز كمبيوتر شخصي، تم تصنيعه بواسطة شركة Nippon Electric Company وتم إصداره في عام 1981، وكان يعتمد على معالج Zilog Z80 8 بت.</text>
+			<text lang="he">ה-NEC PC-8801 היה מחשב אישי, שיוצר על ידי חברת Nippon Electric ושוחרר בשנת 1981, היה מבוסס על מעבד Zilog Z80 8 סיביות.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>NEC PC-8800</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

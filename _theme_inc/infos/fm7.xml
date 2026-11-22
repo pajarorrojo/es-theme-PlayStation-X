@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The FM-7 ("Fujitsu Micro 7") is a home computer created by Fujitsu. It was first released in 1982 and was sold in Japan and Spain. It is a stripped-down version of Fujitsu's earlier FM-8 computer, and during development it was referred to as the "FM-8 Jr.".</text>
-			<text lang="es,gl,ca,eu">El FM-7 ("Fujitsu Micro 7") es un ordenador doméstico creado por Fujitsu. Se lanzó por primera vez en 1982 y se vendió en Japón y España. Es una versión simplificada del FM-8 anterior de Fujitsu, y durante el desarrollo se le denominó "FM-8 Jr".</text>
+			<text lang="es">El FM-7 ("Fujitsu Micro 7") es un ordenador doméstico creado por Fujitsu. Se lanzó por primera vez en 1982 y se vendió en Japón y España. Es una versión simplificada del FM-8 anterior de Fujitsu, y durante el desarrollo se le denominó "FM-8 Jr".</text>
+			<text lang="gl">O FM-7 ("Fujitsu Micro 7") é un ordenador doméstico creado por Fujitsu. Foi lanzado por primeira vez en 1982 e vendido en Xapón e España. É unha versión simplificada do anterior FM-8 de Fujitsu, e durante o desenvolvemento foi denominado "FM-8 Jr".</text>
+			<text lang="ca">El FM-7 ("Fujitsu Micro 7") és un ordinador de llar creat per Fujitsu. Es va llançar per primera vegada el 1982 i es va vendre al Japó i Espanya. És una versió simplificada del FM-8 anterior de Fujitsu, i durant el desenvolupament es va anomenar "FM-8 Jr".</text>
+			<text lang="eu">FM-7 ("Fujitsu Micro 7") etxe-ordenagailu bat da Fujitsu-k sortua. Lehen aldiz 1982an kaleratu zen eta Japonian eta Espainian saldu zen. Fujitsu-ren FM-8 aurrekoaren bertsio sinplifikatua da, eta garapen garaian "FM-8 Jr" izendatu zuten.</text>
+			<text lang="fr">Le FM-7 (« Fujitsu Micro 7 ») est un ordinateur domestique créé par Fujitsu. Il est sorti pour la première fois en 1982 et a été vendu au Japon et en Espagne. Il s'agit d'une version allégée du précédent ordinateur FM-8 de Fujitsu, et pendant le développement, il était appelé « FM-8 Jr. ».</text>
+			<text lang="pt">O FM-7 ("Fujitsu Micro 7") é um computador doméstico criado pela Fujitsu. Foi lançado pela primeira vez em 1982 e foi vendido no Japão e na Espanha. É uma versão simplificada do computador FM-8 anterior da Fujitsu e, durante o desenvolvimento, foi referido como "FM-8 Jr.".</text>
+			<text lang="it">L'FM-7 ("Fujitsu Micro 7") è un computer domestico creato da Fujitsu. È stato pubblicato per la prima volta nel 1982 ed è stato venduto in Giappone e Spagna. È una versione ridotta del precedente computer FM-8 di Fujitsu e durante lo sviluppo è stato chiamato "FM-8 Jr.".</text>
+			<text lang="de">Der FM-7 („Fujitsu Micro 7“) ist ein Heimcomputer von Fujitsu. Es erschien erstmals 1982 und wurde in Japan und Spanien verkauft. Es handelt sich um eine abgespeckte Version des früheren FM-8-Computers von Fujitsu und wurde während der Entwicklung als „FM-8 Jr.“ bezeichnet.</text>
+			<text lang="pl">FM-7 („Fujitsu Micro 7”) to komputer domowy stworzony przez firmę Fujitsu. Został wydany po raz pierwszy w 1982 roku i był sprzedawany w Japonii i Hiszpanii. Jest to uproszczona wersja wcześniejszego komputera Fujitsu FM-8 i podczas opracowywania nazywano go „FM-8 Jr.”.</text>
+			<text lang="ru">FM-7 («Fujitsu Micro 7») — домашний компьютер, созданный компанией Fujitsu. Впервые он был выпущен в 1982 году и продавался в Японии и Испании. Это урезанная версия более раннего компьютера Fujitsu FM-8, и во время разработки он назывался «FM-8 Jr.».</text>
+			<text lang="zh">FM-7（“Fujitsu Micro 7”）是富士通制造的家用电脑。它于1982年首次发布，并在日本和西班牙销售。它是富士通早期 FM-8 计算机的精简版，在开发过程中被称为“FM-8 Jr.”。</text>
+			<text lang="ja">FM-7 (「Fujitsu Micro 7」) は、富士通が開発した家庭用コンピューターです。 1982年に初めて発売され、日本とスペインで販売されました。これは、富士通の初期の FM-8 コンピュータの機能を簡素化したバージョンであり、開発中は「FM-8 Jr.」と呼ばれていました。</text>
+			<text lang="ar">FM-7 ("Fujitsu Micro 7") هو كمبيوتر منزلي تم إنشاؤه بواسطة Fujitsu. تم إصداره لأول مرة في عام 1982 وتم بيعه في اليابان وإسبانيا. إنها نسخة مجردة من كمبيوتر Fujitsu السابق FM-8، وأثناء التطوير تمت الإشارة إليه باسم "FM-8 Jr.".</text>
+			<text lang="he">ה-FM-7 ("Fujitsu Micro 7") הוא מחשב ביתי שנוצר על ידי Fujitsu. הוא שוחרר לראשונה ב-1982 ונמכר ביפן ובספרד. זוהי גרסה מופשטת של מחשב ה-FM-8 הקודם של Fujitsu, ובמהלך הפיתוח הוא כונה "FM-8 Jr.".</text>
 		</text>
 
 		<text name="system_name" extra="true">

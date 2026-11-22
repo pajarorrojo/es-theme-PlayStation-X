@@ -5,7 +5,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
    <formatVersion>7</formatVersion>
 
 
-   <view name="system, detailed,  grid">
+   <view name="system, detailed,  grid, gamecarousel">
 
       <text name="systemInfoEx, systemInfoEx2, gameInfoEx, gameInfoEx2, gameInfoExNull, contenedor-gamedata, contenedor-gamedata2, contenedor-iconos" extra="true">
          <opacity>0</opacity>

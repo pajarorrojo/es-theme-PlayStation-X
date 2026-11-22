@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Playchoice</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Nintendo's PlayChoice-10 brought selected NES games to arcades. The cabinet could hold up to ten games and used credits to grant a fixed amount of play time.</text>
+			<text lang="es">PlayChoice-10 de Nintendo llevó juegos seleccionados de NES a las salas de juegos. El gabinete podía contener hasta diez juegos y usaba créditos para otorgar una cantidad fija de tiempo de juego.</text>
+			<text lang="ca">El PlayChoice-10 de Nintendo va portar jocs de NES seleccionats als jocs recreatius. El gabinet podia contenir fins a deu jocs i utilitzava crèdits per atorgar una quantitat fixa de temps de joc.</text>
+			<text lang="eu">Nintendo-ren PlayChoice-10-k NES joko batzuk ekarri zituen arkupeetara. Kabineteak hamar joko eduki ditzake eta kredituak erabili zituen jolas-denbora finko bat emateko.</text>
+			<text lang="gl">PlayChoice-10 de Nintendo trouxo xogos de NES seleccionados ás salas recreativas. O gabinete podía albergar ata dez xogos e utilizaba créditos para conceder un tempo de xogo fixo.</text>
+			<text lang="fr">PlayChoice-10 de Nintendo a introduit une sélection de jeux NES dans les salles d'arcade. L'armoire pouvait contenir jusqu'à dix jeux et utilisait des crédits pour accorder une durée de jeu fixe.</text>
+			<text lang="pt">O PlayChoice-10 da Nintendo trouxe jogos selecionados do NES para os fliperamas. O gabinete podia acomodar até dez jogos e usava créditos para conceder um período fixo de tempo de jogo.</text>
+			<text lang="it">PlayChoice-10 di Nintendo ha portato giochi NES selezionati nelle sale giochi. Il cabinato poteva contenere fino a dieci giochi e utilizzava i crediti per garantire un periodo di tempo di gioco fisso.</text>
+			<text lang="de">Nintendos PlayChoice-10 brachte ausgewählte NES-Spiele in die Spielhallen. Der Schrank konnte bis zu zehn Spiele aufnehmen und nutzte Credits, um eine feste Spielzeit zu gewähren.</text>
+			<text lang="pl">PlayChoice-10 firmy Nintendo przeniosło wybrane gry NES do salonów gier. Szafka mogła pomieścić do dziesięciu gier i wykorzystywała kredyty, aby zapewnić stałą ilość czasu gry.</text>
+			<text lang="ru">PlayChoice-10 от Nintendo вывел на игровые автоматы избранные игры для NES. Кабинет мог вместить до десяти игр и использовать кредиты для предоставления фиксированного количества игрового времени.</text>
+			<text lang="zh">任天堂的 PlayChoice-10 将精选的 NES 游戏带到了街机厅。柜子最多可以容纳十场比赛，并使用积分来授予固定的游戏时间。</text>
+			<text lang="ja">任天堂の PlayChoice-10 は、厳選された NES ゲームをアーケードにもたらしました。キャビネットには最大 10 個のゲームを収納でき、クレジットを使用して一定のプレイ時間を与えられました。</text>
+			<text lang="ar">جلب جهاز PlayChoice-10 من Nintendo ألعابًا مختارة من NES إلى الأروقة. يمكن للخزانة استيعاب ما يصل إلى عشر مباريات واستخدام الاعتمادات لمنح قدر ثابت من وقت اللعب.</text>
+			<text lang="he">PlayChoice-10 של נינטנדו הביא משחקי NES נבחרים לארקידים. הקבינט יכול להכיל עד עשרה משחקים והשתמש בקרדיטים כדי להעניק כמות קבועה של זמן משחק.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>CE1724</color>
+			<colorEnd>2B2629</colorEnd>
+		</image>
 	</view>
 </theme>

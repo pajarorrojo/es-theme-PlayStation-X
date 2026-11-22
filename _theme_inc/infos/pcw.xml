@@ -1,0 +1,63 @@
+<!-- Hardware photograph: Amstrad PCW 8256 brochure (1985), archived by the Centre for Computing History.
+https://www.computinghistory.org.uk/det/69624/Amstrad-PCW-8256-Brochure/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Amstrad PCW</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Amstrad launched its PCW range of personal computers in 1985. Designed for word processing, the original PCW 8256 came with a green monochrome monitor, a 3-inch floppy drive, a dot-matrix printer and LocoScript.
+
+The PCW could also boot into CP/M Plus to run other applications and programming tools such as Mallard BASIC and Logo. It had a small library of games adapted to its monochrome display. In Germany, Schneider sold it under the name Joyce.</text>
+			<text lang="es">Amstrad lanzó su gama de ordenadores personales PCW en 1985. Diseñado para el procesamiento de textos, el PCW 8256 original incluía un monitor monocromo verde, una disquetera de 3 pulgadas, una impresora matricial y LocoScript.
+
+El PCW también podía arrancar con CP/M Plus para ejecutar otras aplicaciones y herramientas de programación como Mallard BASIC y Logo. Contó con un pequeño catálogo de videojuegos adaptados a su pantalla monocroma. En Alemania, Schneider lo comercializó con el nombre Joyce.</text>
+			<text lang="ca">Amstrad va llançar la seva gamma d’ordinadors personals PCW el 1985. Dissenyat per al processament de textos, el PCW 8256 original incloïa un monitor monocrom verd, una disquetera de 3 polzades, una impressora matricial i LocoScript.
+
+El PCW també podia arrencar amb CP/M Plus per executar altres aplicacions i eines de programació com Mallard BASIC i Logo. Disposava d’un petit catàleg de videojocs adaptats a la pantalla monocroma. A Alemanya, Schneider el va comercialitzar amb el nom Joyce.</text>
+			<text lang="eu">Amstradek 1985ean merkaturatu zuen PCW ordenagailu pertsonalen gama. Testuak prozesatzeko diseinatutako jatorrizko PCW 8256ak monitore monokromo berdea, 3 hazbeteko diskete-unitatea, inprimagailu matriziala eta LocoScript zekartzan.
+
+PCWak CP/M Plus bidez ere abiaraz zezakeen beste aplikazio batzuk eta Mallard BASIC eta Logo bezalako programazio-tresnak erabiltzeko. Pantaila monokromora egokitutako bideojoko sorta txiki bat zuen. Alemanian, Schneiderrek Joyce izenarekin merkaturatu zuen.</text>
+			<text lang="gl">Amstrad lanzou a súa gama de ordenadores persoais PCW en 1985. Deseñado para o procesamento de textos, o PCW 8256 orixinal incluía un monitor monocromo verde, unha unidade de disquetes de 3 polgadas, unha impresora matricial e LocoScript.
+
+O PCW tamén podía arrancar con CP/M Plus para executar outras aplicacións e ferramentas de programación como Mallard BASIC e Logo. Contou cun pequeno catálogo de videoxogos adaptados á súa pantalla monocroma. En Alemaña, Schneider comercializouno co nome Joyce.</text>
+			<text lang="fr">Amstrad a lancé sa gamme d’ordinateurs personnels PCW en 1985. Conçu pour le traitement de texte, le PCW 8256 d’origine était livré avec un moniteur monochrome vert, un lecteur de disquettes de 3 pouces, une imprimante matricielle et LocoScript.
+
+Le PCW pouvait aussi démarrer sous CP/M Plus pour exécuter d’autres applications et utiliser des outils de programmation comme Mallard BASIC et Logo. Il disposait d’un petit catalogue de jeux adaptés à son écran monochrome. En Allemagne, Schneider l’a commercialisé sous le nom de Joyce.</text>
+			<text lang="pt">A Amstrad lançou a sua gama de computadores pessoais PCW em 1985. Concebido para processamento de texto, o PCW 8256 original incluía um monitor monocromático verde, uma unidade de disquetes de 3 polegadas, uma impressora matricial e o LocoScript.
+
+O PCW também podia arrancar com o CP/M Plus para correr outras aplicações e ferramentas de programação como o Mallard BASIC e o Logo. Contava com um pequeno catálogo de jogos adaptados ao ecrã monocromático. Na Alemanha, a Schneider comercializou-o com o nome Joyce.</text>
+			<text lang="it">Amstrad lanciò la gamma di personal computer PCW nel 1985. Progettato per l’elaborazione di testi, il PCW 8256 originale includeva un monitor monocromatico verde, un’unità per floppy disk da 3 pollici, una stampante ad aghi e LocoScript.
+
+Il PCW poteva avviarsi anche con CP/M Plus per eseguire altre applicazioni e strumenti di programmazione come Mallard BASIC e Logo. Poteva contare su un piccolo catalogo di videogiochi adattati al suo schermo monocromatico. In Germania, Schneider lo commercializzò con il nome Joyce.</text>
+			<text lang="de">Amstrad brachte 1985 die PCW-Reihe auf den Markt. Der für die Textverarbeitung konzipierte PCW 8256 wurde mit einem grünen Monochrommonitor, einem 3-Zoll-Diskettenlaufwerk, einem Nadeldrucker und LocoScript ausgeliefert.
+
+Der PCW konnte auch mit CP/M Plus gestartet werden und so weitere Anwendungen sowie Programmierwerkzeuge wie Mallard BASIC und Logo ausführen. Für den Monochrombildschirm gab es eine kleine Auswahl an Spielen. In Deutschland vertrieb Schneider den Rechner unter dem Namen Joyce.</text>
+			<text lang="pl">Amstrad wprowadził serię komputerów osobistych PCW w 1985 roku. Pierwotny PCW 8256, zaprojektowany do edycji tekstu, był wyposażony w zielony monitor monochromatyczny, napęd dyskietek 3-calowych, drukarkę igłową i program LocoScript.
+
+PCW mógł też uruchamiać system CP/M Plus, który pozwalał korzystać z innych aplikacji i narzędzi programistycznych, takich jak Mallard BASIC i Logo. Dostępny był niewielki katalog gier dostosowanych do monochromatycznego ekranu. W Niemczech Schneider sprzedawał go pod nazwą Joyce.</text>
+			<text lang="ru">Amstrad выпустила серию персональных компьютеров PCW в 1985 году. Первый PCW 8256 предназначался для работы с текстом и комплектовался зелёным монохромным монитором, 3-дюймовым дисководом, матричным принтером и программой LocoScript.
+
+На PCW можно было загрузить CP/M Plus и запускать другие приложения и инструменты программирования, такие как Mallard BASIC и Logo. Для монохромного экрана выпустили небольшой набор игр. В Германии компания Schneider продавала компьютер под названием Joyce.</text>
+			<text lang="zh">Amstrad 于 1985 年推出 PCW 系列个人电脑。首款 PCW 8256 专为文字处理设计，配备绿色单色显示器、3 英寸软盘驱动器、针式打印机和 LocoScript 软件。
+
+PCW 也可以启动 CP/M Plus，以运行其他应用程序以及 Mallard BASIC 和 Logo 等编程工具。它还有少量适配单色显示器的游戏。在德国，施耐德以 Joyce 的名称销售这款电脑。</text>
+			<text lang="ja">Amstradは1985年にパーソナルコンピューターのPCWシリーズを発売しました。ワープロ用途に設計された初代PCW 8256には、緑色のモノクロモニター、3インチフロッピードライブ、ドットマトリクスプリンター、LocoScriptが付属していました。
+
+PCWはCP/M Plusからも起動でき、ほかのアプリケーションやMallard BASIC、Logoなどのプログラミングツールを利用できました。モノクロ画面に対応したゲームも少数発売されました。ドイツではシュナイダーがJoyceの名前で販売しました。</text>
+			<text lang="ar">أطلقت Amstrad سلسلة الحواسيب الشخصية PCW عام 1985. صُمم PCW 8256 الأصلي لمعالجة النصوص، وجاء مع شاشة أحادية اللون خضراء ومحرك أقراص مرنة بقياس 3 بوصات وطابعة نقطية وبرنامج LocoScript.
+
+كان بإمكان PCW أيضًا الإقلاع بنظام CP/M Plus لتشغيل تطبيقات أخرى وأدوات برمجة مثل Mallard BASIC وLogo. وتوفرت له مجموعة صغيرة من ألعاب الفيديو الملائمة لشاشته أحادية اللون. وفي ألمانيا، سوّقته شركة Schneider باسم Joyce.</text>
+			<text lang="he">Amstrad השיקה את סדרת המחשבים האישיים PCW ב-1985. דגם PCW 8256 המקורי תוכנן לעיבוד תמלילים וכלל צג מונוכרומטי ירוק, כונן תקליטונים בגודל 3 אינץ׳, מדפסת סיכות ואת תוכנת LocoScript.
+
+מחשב ה-PCW יכול היה גם לאתחל את CP/M Plus כדי להריץ יישומים נוספים וכלי תכנות כמו Mallard BASIC ו-Logo. היה לו קטלוג קטן של משחקים שהותאמו לצג המונוכרומטי. בגרמניה שיווקה אותו חברת Schneider בשם Joyce.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>286044</color>
+			<colorEnd>9BCD8D</colorEnd>
+		</image>
+	</view>
+</theme>

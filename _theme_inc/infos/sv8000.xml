@@ -1,0 +1,66 @@
+<!-- Console and original box photographs by Retroonly. The console was masked and
+the wordmark was extracted from the box for the logo, cover and PS3 icon.
+https://commons.wikimedia.org/wiki/File:Bandaisupervisionconsole.jpg
+https://commons.wikimedia.org/wiki/File:Bandaisupervisionbox.jpg
+Image adaptations: https://creativecommons.org/licenses/by-sa/4.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Super Vision 8000</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Bandai released the Super Vision 8000 in Japan in 1979 as part of its TV Jack range. It connected to a television and used interchangeable game cartridges.
+
+The two controllers sat in recesses on either side of the cartridge slot. Each had a numeric keypad and a circular directional control.</text>
+			<text lang="es">Bandai lanzó la Super Vision 8000 en Japón en 1979 como parte de su gama TV Jack. Se conectaba al televisor y utilizaba cartuchos de juego intercambiables.
+
+Los dos mandos se alojaban a ambos lados de la ranura del cartucho. Cada uno tenía un teclado numérico y un control direccional circular.</text>
+			<text lang="ca">Bandai va llançar la Super Vision 8000 al Japó el 1979 com a part de la gamma TV Jack. Es connectava al televisor i feia servir cartutxos de joc intercanviables.
+
+Els dos comandaments s’allotjaven a banda i banda de la ranura del cartutx. Cadascun tenia un teclat numèric i un control direccional circular.</text>
+			<text lang="eu">Bandaik Super Vision 8000 Japonian kaleratu zuen 1979an, TV Jack gamaren barruan. Telebistara konektatzen zen eta joko-kartutxo trukagarriak erabiltzen zituen.
+
+Bi aginteak kartutxoaren zirrikituaren bi aldeetan sartzen ziren. Bakoitzak zenbakizko teklatua eta norabide-kontrol biribila zituen.</text>
+			<text lang="gl">Bandai lanzou a Super Vision 8000 no Xapón en 1979 como parte da gama TV Jack. Conectábase ao televisor e usaba cartuchos de xogo intercambiables.
+
+Os dous mandos encaixaban a ambos os lados da rañura do cartucho. Cada un tiña un teclado numérico e un control direccional circular.</text>
+			<text lang="fr">Bandai a lancé la Super Vision 8000 au Japon en 1979 dans sa gamme TV Jack. La console se branchait sur un téléviseur et utilisait des cartouches de jeu interchangeables.
+
+Les deux manettes se rangeaient de part et d’autre du port cartouche. Chacune disposait d’un pavé numérique et d’une commande directionnelle circulaire.</text>
+			<text lang="pt">A Bandai lançou a Super Vision 8000 no Japão em 1979 como parte da gama TV Jack. A consola ligava-se a um televisor e usava cartuchos de jogo intercambiáveis.
+
+Os dois comandos encaixavam de ambos os lados da ranhura do cartucho. Cada um tinha um teclado numérico e um controlo direcional circular.</text>
+			<text lang="it">Bandai lanciò la Super Vision 8000 in Giappone nel 1979 nella gamma TV Jack. La console si collegava al televisore e utilizzava cartucce di gioco intercambiabili.
+
+I due controller erano alloggiati ai lati della fessura per le cartucce. Ciascuno aveva un tastierino numerico e un comando direzionale circolare.</text>
+			<text lang="de">Bandai brachte die Super Vision 8000 1979 in Japan als Teil der TV-Jack-Reihe auf den Markt. Die Konsole wurde an einen Fernseher angeschlossen und nutzte austauschbare Spielmodule.
+
+Die beiden Controller lagen in Vertiefungen links und rechts vom Modulschacht. Jeder hatte einen Ziffernblock und ein rundes Richtungselement.</text>
+			<text lang="pl">Bandai wprowadziło Super Vision 8000 na rynek japoński w 1979 roku jako część serii TV Jack. Konsola podłączała się do telewizora i korzystała z wymiennych kartridży z grami.
+
+Dwa kontrolery mieściły się we wnękach po obu stronach gniazda kartridża. Każdy miał klawiaturę numeryczną i okrągły element sterowania kierunkiem.</text>
+			<text lang="ru">Bandai выпустила Super Vision 8000 в Японии в 1979 году в рамках линейки TV Jack. Консоль подключалась к телевизору и использовала сменные игровые картриджи.
+
+Два контроллера размещались в углублениях по бокам разъёма для картриджа. У каждого была цифровая клавиатура и круглый элемент управления направлением.</text>
+			<text lang="zh">万代于 1979 年在日本推出了 TV Jack 系列的 Super Vision 8000。主机可连接电视，使用可更换的游戏卡带。
+
+两个控制器分别放在卡槽两侧的凹槽中，每个都有数字键盘和圆形方向控制器。</text>
+			<text lang="ja">バンダイは1979年、TV JACKシリーズの一機種としてスーパービジョン8000を日本で発売しました。テレビに接続し、交換式のゲームカートリッジを使用する家庭用ゲーム機です。
+
+2つのコントローラーはカートリッジスロットの左右に収納でき、それぞれにテンキーと円形の方向操作部がありました。</text>
+			<text lang="ar">أطلقت بانداي جهاز Super Vision 8000 في اليابان عام 1979 ضمن سلسلة TV Jack. كان يتصل بالتلفاز ويستخدم خراطيش ألعاب قابلة للتبديل.
+
+استقرت وحدتا التحكم في تجويفين على جانبي فتحة الخرطوشة. وضمت كل وحدة لوحة أرقام وأداة تحكم دائرية للاتجاهات.</text>
+			<text lang="he">בנדאי השיקה את Super Vision 8000 ביפן ב-1979 כחלק מסדרת TV Jack. הקונסולה התחברה לטלוויזיה והשתמשה במחסניות משחק מתחלפות.
+
+שני הבקרים נחו בשקעים משני צדי חריץ המחסנית. בכל בקר היו לוח מקשים מספרי ובקר כיוון עגול.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>555B54</color>
+			<colorEnd>26212D</colorEnd>
+		</image>
+	</view>
+</theme>

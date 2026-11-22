@@ -1,0 +1,288 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <variables>
+      <!-- At 1080p: 184.118 px idle, 246.2 px selected and an 8 px gap. -->
+      <ps5CarouselSide>${screen.height} / ${screen.width} * 0.17048</ps5CarouselSide>
+      <ps5CarouselSide tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">${screen.height} / ${screen.width} * 0.245491200</ps5CarouselSide>
+      <ps5CarouselSide tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">${screen.height} / ${screen.width} * 0.265948800</ps5CarouselSide>
+      <ps5CarouselFocus>${screen.height} / ${screen.width} * 0.227962963</ps5CarouselFocus>
+      <ps5CarouselFocus tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">${screen.height} / ${screen.width} * 0.328266667</ps5CarouselFocus>
+      <ps5CarouselFocus tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">${screen.height} / ${screen.width} * 0.355622222</ps5CarouselFocus>
+      <ps5CarouselWidth>${screen.height} / ${screen.width} * 7.293383703704</ps5CarouselWidth>
+      <ps5CarouselWidth tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">${screen.height} / ${screen.width} * 10.368842903704</ps5CarouselWidth>
+      <ps5CarouselWidth tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">${screen.height} / ${screen.width} * 11.207604503704</ps5CarouselWidth>
+      <!-- The native renderer adds half the idle width before scaling the template. -->
+      <ps5CarouselAnchor>0.176 - ${ps5CarouselSide} / 2</ps5CarouselAnchor>
+      <ps5CarouselRelativeAnchor>${ps5CarouselAnchor} / ${ps5CarouselWidth}</ps5CarouselRelativeAnchor>
+      <ps5CarouselVideoLogoWidth>${ps5CarouselFocus} * 0.6</ps5CarouselVideoLogoWidth>
+      <ps5TitleX>0.246343</ps5TitleX>
+      <ps5TitleX tinyScreen="true" ifSubset="aspect-ratio:16-9">0.274553</ps5TitleX>
+      <ps5TitleX ifSubset="aspect-ratio:4-3">0.269791</ps5TitleX>
+      <ps5TitleX ifSubset="aspect-ratio:5-4">0.276044</ps5TitleX>
+      <ps5TitleX ifSubset="aspect-ratio:16-10">0.254160</ps5TitleX>
+      <ps5TitleX tinyScreen="true" ifSubset="aspect-ratio:16-10">0.285505</ps5TitleX>
+      <ps5TitleX ifSubset="aspect-ratio:3-2">0.259371</ps5TitleX>
+      <ps5TitleX ifSubset="aspect-ratio:5-3">0.251034</ps5TitleX>
+      <ps5TitleX ifSubset="aspect-ratio:21-9">0.229595</ps5TitleX>
+      <ps5TitleX tinyScreen="true" ifSubset="aspect-ratio:4-3">0.322017</ps5TitleX>
+      <ps5TitleX tinyScreen="true" ifSubset="aspect-ratio:5-4">0.331751</ps5TitleX>
+      <ps5TitleY>0.3124</ps5TitleY>
+      <ps5TitleY tinyScreen="true">0.3004</ps5TitleY>
+      <ps5TitleY tinyScreen="true" ifSubset="aspect-ratio:16-9">0.4207037</ps5TitleY>
+      <ps5TitleY tinyScreen="true" ifSubset="aspect-ratio:16-10">0.4007037</ps5TitleY>
+      <ps5TitleY tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.4280593</ps5TitleY>
+      <ps5TitleEntryY>0.3624</ps5TitleEntryY>
+      <ps5TitleEntryY tinyScreen="true">0.3504</ps5TitleEntryY>
+      <ps5TitleEntryY tinyScreen="true" ifSubset="aspect-ratio:16-9">0.4707037</ps5TitleEntryY>
+      <ps5TitleEntryY tinyScreen="true" ifSubset="aspect-ratio:16-10">0.4507037</ps5TitleEntryY>
+      <ps5TitleEntryY tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.4780593</ps5TitleEntryY>
+      <ps5FocusHeight>0.227962963</ps5FocusHeight>
+      <ps5FocusHeight tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.328266667</ps5FocusHeight>
+      <ps5FocusHeight tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.355622222</ps5FocusHeight>
+      <ps5VideoLogoY>0.167916667</ps5VideoLogoY>
+      <ps5VideoLogoY tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.182840000</ps5VideoLogoY>
+      <ps5VideoLogoY tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.186910000</ps5VideoLogoY>
+      <ps5VideoLogoHeight>0.054266667</ps5VideoLogoHeight>
+      <ps5VideoLogoHeight tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.078144000</ps5VideoLogoHeight>
+      <ps5VideoLogoHeight tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.084656000</ps5VideoLogoHeight>
+      <ps5VideoLogoTravel>0.067833333</ps5VideoLogoTravel>
+      <ps5VideoLogoTravel tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.097680000</ps5VideoLogoTravel>
+      <ps5VideoLogoTravel tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.105820000</ps5VideoLogoTravel>
+   </variables>
+   <view name="gamecarousel" displayName="${ps5ClassicViewName} (gamecarousel)">
+      <gamecarousel name="gamecarousel">
+         <type>horizontal</type>
+         <pos>0 0.134</pos>
+         <size>${ps5CarouselWidth} 0.28</size>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">${ps5CarouselWidth} 0.34</size>
+         <size tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">${ps5CarouselWidth} 0.37</size>
+         <logoAlignment>top</logoAlignment>
+         <!-- The built-in view interprets logoSize and logoPos relative to the carousel. -->
+         <logoPos>${ps5CarouselRelativeAnchor} 0</logoPos>
+         <logoSize>0.023374610047 0.608857142857</logoSize>
+         <logoSize tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.023675852964 0.722032941176</logoSize>
+         <logoSize tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.023729316993 0.718780540541</logoSize>
+         <maxLogoCount>41</maxLogoCount>
+         <logoScale>1.337183030050</logoScale>
+         <defaultTransition>slide</defaultTransition>
+         <transitionSpeed>420</transitionSpeed>
+         <!-- The engine applies the multiplier to the whole pitch, including the gap. -->
+         <scaledLogoSpacing>0.958359011943</scaledLogoSpacing>
+         <scaledLogoSpacing tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.970709971544</scaledLogoSpacing>
+         <scaledLogoSpacing tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.972901996711</scaledLogoSpacing>
+         <color>00000000</color>
+         <minLogoOpacity>1</minLogoOpacity>
+         <zIndex>60</zIndex>
+         <itemTemplate>
+            <container name="card" pos="0 0" origin="0 0" size="1 1">
+               <image name="card-background" pos="0.5 0.5" origin="0.5 0.5" size="0.984 0.984" roundCorners="0.105" zIndex="5">
+                  <path>${themePath}/${theme.caratulasPath}/default-gamelist.png</path>
+               </image>
+               <image name="art" pos="0.5 0.5" origin="0.5 0.5" minSize="1 1" roundCorners="0.07776" zIndex="10">
+                  <path>firstfile({game:${subset.grid-origin}}, {game:thumbnail}, {game:image}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+                  <path ifSubset="grid-origin:default|marquee">firstfile({game:fanart}, {game:thumbnail}, {game:image}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+                  <color ifSubset="grid-origin:default|marquee">a0a0a0ff</color>
+                  <maxSize ifSubset="grid-origin:boxart|cartridge">0.86 0.86</maxSize>
+               </image>
+               <image name="logo" ifSubset="grid-origin:default|marquee" pos="0.5 0.5" origin="0.5 0.5" maxSize="0.82 0.65" zIndex="20">
+                  <path>{game:marquee}</path>
+               </image>
+               <image name="favorite" pos="0.05 0.05" maxSize="0.1 0.1" zIndex="30">
+                  <path>${themePath}/_theme_inc/images/favorite.png</path>
+                  <visible>{game:favorite}</visible>
+               </image>
+               <image name="cheevos" if="{global.cheevos} == true" pos="0.85 0.85" maxSize="0.1 0.1" zIndex="30">
+                  <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+                  <color>F2BC00</color>
+                  <visible>{game:cheevos} &amp;&amp; {system:showCheevos}</visible>
+               </image>
+            </container>
+         </itemTemplate>
+         <storyboard ifSubset="anim-list:YES">
+            <animation property="pos" from="0 0.1840" duration="500" mode="easeOutCubic" />
+         </storyboard>
+      </gamecarousel>
+
+      <video name="game-video" extra="true" ifSubset="game-video:default|inside">
+         <path>{game:video}</path>
+         <pos>0.176 0.134</pos>
+         <origin>0.5 0</origin>
+         <minSize>${ps5CarouselFocus} ${ps5FocusHeight}</minSize>
+         <delay>${subset.video-gamelist-delay}</delay>
+         <audio>${subset.videosnap-audio}</audio>
+         <visible>true</visible>
+         <opacity>1</opacity>
+         <roundCorners>0.10</roundCorners>
+         <effect>none</effect>
+         <loops>-1</loops>
+         <zIndex>61</zIndex>
+         <storyboard ifSubset="anim-list:YES">
+            <animation property="pos" from="0.176 0.1840" duration="500" mode="easeOutCubic" />
+         </storyboard>
+      </video>
+
+      <image name="ps5-video-logo" extra="true" ifSubset="game-video:default|inside, grid-origin:default|marquee">
+         <path>{game:marquee}</path>
+         <visible>exists({game:video})</visible>
+         <pos>0.176 ${ps5VideoLogoY}</pos>
+         <origin>0.5 0.5</origin>
+         <maxSize>${ps5CarouselVideoLogoWidth} ${ps5VideoLogoHeight}</maxSize>
+         <opacity>0</opacity>
+         <zIndex>63</zIndex>
+         <storyboard event="activate" ifSubset="video-gamelist-delay:0.001">
+            <animation property="opacity" from="0" to="1" begin="201" duration="280" mode="easeOut" />
+            <animation property="offsetY" from="${ps5VideoLogoTravel}" to="0" begin="201" duration="380" mode="easeOut" />
+         </storyboard>
+         <storyboard event="activate" ifSubset="video-gamelist-delay:0.5">
+            <animation property="opacity" from="0" to="1" begin="700" duration="280" mode="easeOut" />
+            <animation property="offsetY" from="${ps5VideoLogoTravel}" to="0" begin="700" duration="380" mode="easeOut" />
+         </storyboard>
+         <storyboard event="activate" ifSubset="video-gamelist-delay:1">
+            <animation property="opacity" from="0" to="1" begin="1200" duration="280" mode="easeOut" />
+            <animation property="offsetY" from="${ps5VideoLogoTravel}" to="0" begin="1200" duration="380" mode="easeOut" />
+         </storyboard>
+         <storyboard event="activate" ifSubset="video-gamelist-delay:2">
+            <animation property="opacity" from="0" to="1" begin="2200" duration="280" mode="easeOut" />
+            <animation property="offsetY" from="${ps5VideoLogoTravel}" to="0" begin="2200" duration="380" mode="easeOut" />
+         </storyboard>
+         <storyboard event="activate" ifSubset="video-gamelist-delay:3">
+            <animation property="opacity" from="0" to="1" begin="3200" duration="280" mode="easeOut" />
+            <animation property="offsetY" from="${ps5VideoLogoTravel}" to="0" begin="3200" duration="380" mode="easeOut" />
+         </storyboard>
+         <storyboard event="deactivate">
+            <animation property="opacity" from="0" to="0" duration="1" mode="linear" />
+         </storyboard>
+      </image>
+
+      <image name="ps5-active-frame" extra="true">
+         <path>${themePath}/_theme_inc/images/marco-activo-redondeado.svg</path>
+         <pos>0.176 0.134</pos>
+         <origin>0.5 0</origin>
+         <scaleOrigin>0.5 0</scaleOrigin>
+         <size>${ps5CarouselFocus} ${ps5FocusHeight}</size>
+         <opacity>0</opacity>
+         <zIndex>62</zIndex>
+         <storyboard event="open">
+            <animation property="opacity" from="0" to="1" duration="180" mode="easeOut" />
+            <animation property="opacity" from="1" to="0.55" begin="440" duration="600" mode="easeInOut" autoreverse="true" repeat="forever" />
+         </storyboard>
+         <storyboard event="open" ifSubset="anim-list:YES">
+            <animation property="offsetY" from="0.05" to="0" duration="500" mode="easeOutCubic" />
+            <animation property="opacity" from="0" to="1" duration="180" mode="easeOut" />
+            <animation property="opacity" from="1" to="0.55" begin="440" duration="600" mode="easeInOut" autoreverse="true" repeat="forever" />
+         </storyboard>
+         <storyboard event="deactivate">
+            <animation property="opacity" from="0" to="0" duration="1" mode="linear" />
+         </storyboard>
+         <storyboard event="activate">
+            <animation property="opacity" from="0" to="0" duration="100" mode="linear" />
+            <animation property="opacity" from="0" to="1" begin="100" duration="230" mode="easeInOut" />
+            <animation property="scale" from="0.96" to="1" begin="100" duration="300" mode="bump" />
+            <animation property="opacity" from="1" to="0.55" begin="440" duration="600" mode="easeInOut" autoreverse="true" repeat="forever" />
+         </storyboard>
+      </image>
+
+      <container name="ps5-focus" pos="0.176 0.134" origin="0.5 0" size="${ps5CarouselFocus} ${ps5FocusHeight}" zIndex="63">
+         <image name="favorite" pos="0.05 0.05" maxSize="0.1 0.1" zIndex="1">
+            <path>${themePath}/_theme_inc/images/favorite.png</path>
+            <visible>{game:favorite}</visible>
+         </image>
+         <image name="cheevos" if="{global.cheevos} == true" pos="0.85 0.85" maxSize="0.1 0.1" zIndex="1">
+            <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+            <color>F2BC00</color>
+            <visible>{game:cheevos} &amp;&amp; {system:showCheevos}</visible>
+         </image>
+         <storyboard ifSubset="anim-list:YES">
+            <animation property="pos" from="0.176 0.1840" duration="500" mode="easeOutCubic" />
+         </storyboard>
+         <storyboard event="deactivate">
+            <animation property="opacity" from="0" to="0" duration="1" mode="linear" />
+         </storyboard>
+         <storyboard event="activate">
+            <animation property="opacity" from="0" to="0" duration="420" mode="linear" />
+            <animation property="opacity" from="0" to="1" begin="420" duration="140" mode="easeInOut" />
+         </storyboard>
+      </container>
+
+      <stackpanel name="gamename-ps4Style">
+         <separator>0.005</separator>
+         <pos>${ps5TitleX} ${ps5TitleY}</pos>
+         <size>0.74 0.0516</size>
+         <size tinyScreen="true">0.74 0.0636</size>
+         <clipChildren>true</clipChildren>
+         <orientation>horizontal</orientation>
+         <zIndex>99</zIndex>
+
+         <storyboard event="open" ifSubset="anim-list:YES">
+            <animation property="pos" from="${ps5TitleX} ${ps5TitleEntryY}" to="${ps5TitleX} ${ps5TitleY}" duration="500" mode="easeOutCubic" />
+            <animation property="opacity" from="0" to="1" duration="500" mode="easeInOut" />
+         </storyboard>
+
+         <image name="system-logo" if="${system.manufacturer} == 'Collections'">
+            <path>firstfile("${themePath}/${theme.caratulasPath}/iconset/" + {game:system} + ".png", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+            <path region="us">firstfile("${themePath}/${theme.caratulasPath}/iconset/" + {game:system} + "-us.png", "${themePath}/${theme.caratulasPath}/iconset/" + {game:system} + ".png", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+            <path region="jp">firstfile("${themePath}/${theme.caratulasPath}/iconset/" + {game:system} + "-jp.png", "${themePath}/${theme.caratulasPath}/iconset/" + {game:system} + ".png", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+            <maxSize>1 1</maxSize>
+            <color>ffffff</color>
+            <verticalAlignment>center</verticalAlignment>
+            <horizontalAlignment>left</horizontalAlignment>
+            <pos>0 0</pos>
+            <saturation>0</saturation>
+         </image>
+
+         <text name="game-name">
+            <text>{game:name}</text>
+            <color>ffffff</color>
+            <fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
+            <fontSize>0.0432</fontSize>
+            <fontSize tinyScreen="true">0.05472</fontSize>
+            <singleLineScroll>true</singleLineScroll>
+            <autoScrollDelay>2000</autoScrollDelay>
+            <backgroundColor>ff000000</backgroundColor>
+            <glowColor>00000035</glowColor>
+            <glowSize>1</glowSize>
+            <glowOffset>3 2</glowOffset>
+            <size>0.71 0.001</size>
+         </text>
+
+         <text name="system-name-stack" if="${system.manufacturer} == 'Collections'">
+            <text>${theme.systemName}</text>
+            <text region="us">{game:system} == &apos;megadrive&apos; ? &apos;Genesis&apos; : (${theme.systemName})</text>
+            <fontSize>0.017</fontSize>
+            <fontSize tinyScreen="true">0.021</fontSize>
+            <forceUppercase tinyScreen="true">true</forceUppercase>
+            <fontPath>${themePath}/_theme_inc/fonts/SST Bold Italic.ttf</fontPath>
+            <color>000000</color>
+            <padding>0.004 0.004</padding>
+            <padding tinyScreen="true">0.006 0.006</padding>
+            <backgroundColor>ffffff00</backgroundColor>
+            <glowColor>ffffffe3</glowColor>
+            <glowSize>2</glowSize>
+            <glowOffset>0 0</glowOffset>
+            <pos>0 0.12</pos>
+         </text>
+
+      </stackpanel>
+
+      <image name="marco-activo" extra="static">
+         <visible>false</visible>
+      </image>
+
+      <text name="start" extra="true">
+         <visible>false</visible>
+      </text>
+
+      <text name="md_name, md_description">
+         <visible>false</visible>
+      </text>
+   </view>
+
+   <customView name="ps5ClassicStyle" inherits="gamecarousel" displayName="${ps5ClassicViewName}">
+      <gamecarousel name="gamecarousel">
+         <logoPos>${ps5CarouselAnchor} 0</logoPos>
+         <logoSize>${ps5CarouselSide} 0.17048</logoSize>
+         <logoSize tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">${ps5CarouselSide} 0.245491200</logoSize>
+         <logoSize tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">${ps5CarouselSide} 0.265948800</logoSize>
+      </gamecarousel>
+   </customView>
+</theme>

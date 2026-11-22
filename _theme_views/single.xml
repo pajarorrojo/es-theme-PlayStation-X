@@ -162,6 +162,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
          <text name="system-name" if="${system.manufacturer} == 'Collections'">
             <text>${theme.systemName}</text>
+            <text region="us">{game:system} == &apos;megadrive&apos; ? &apos;Genesis&apos; : (${theme.systemName})</text>
             <fontSize>0.023</fontSize>
             <fontSize tinyScreen="true">0.032</fontSize>
             <forceUppercase tinyScreen="true">true</forceUppercase>
@@ -240,7 +241,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <linearSmooth>true</linearSmooth>
       </image>
 
-      <image name="overlay-art, overlay-art1, overlay-art2, overlay-art3, overlay-art4, overlay-art5, overlay-art6, overlay-art7, overlay-art8, overlay-art9, overlay-art10, overlay-art11, overlay-art12, overlay-art13, overlay-art14, overlay-art15, overlay-art16" extra="static">
+      <image name="overlay-art" extra="static">
          <!--<visible>empty({game:family})</visible>-->
          <visible>true</visible>
       </image>

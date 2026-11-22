@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The V.Smile is a sixth-generation educational home video game console manufactured and released by VTech. Titles are available on ROM cartridges called "Smartridges" and the graphics are primarily sprite-based. </text>
-			<text lang="es,gl,ca,eu">V.Smile es una consola de videojuegos doméstica educativa de sexta generación fabricada y lanzada por VTech. Los títulos están disponibles en cartuchos ROM llamados "Smartridges" y los gráficos se basan principalmente en sprites.</text>
+			<text lang="es">V.Smile es una consola de videojuegos doméstica educativa de sexta generación fabricada y lanzada por VTech. Los títulos están disponibles en cartuchos ROM llamados "Smartridges" y los gráficos se basan principalmente en sprites.</text>
+			<text lang="gl">V.Smile é unha consola de videoxogos domésticos educativos de sexta xeración fabricada e lanzada por VTech. Os títulos están dispoñibles en cartuchos ROM chamados "Smartridges" e os gráficos baséanse principalmente en sprites.</text>
+			<text lang="ca">V.Smile és una consola de videojocs educatius domèstics de sexta generació fabricada i llançada per VTech. Els títols estan disponibles en cartuchos ROM anomenats "Smartridges" i els gràfics es basen principalment en sprites.</text>
+			<text lang="eu">V.Smile seigarren belaunaldiko etxeko bideo-joko hezitzaile kontsola bat da, VTechek ekoiztua eta kaleratua. Izenburuak "Smartridges" izeneko ROM kartuxeetan daude eskuragarri eta grafikoak batez ere spriteetan oinarritzen dira.</text>
+			<text lang="fr">La V.Smile est une console de jeu vidéo éducative de sixième génération fabriquée et commercialisée par VTech. Les titres sont disponibles sur des cartouches ROM appelées "Smartridges" et les graphismes sont principalement basés sur des sprites.</text>
+			<text lang="pt">O V.Smile é um console de videogame doméstico educacional de sexta geração fabricado e lançado pela VTech. Os títulos estão disponíveis em cartuchos ROM chamados "Smartridges" e os gráficos são principalmente baseados em sprites.</text>
+			<text lang="it">V.Smile è una console per videogiochi domestica educativa di sesta generazione prodotta e rilasciata da VTech. I titoli sono disponibili su cartucce ROM chiamate "Smartridges" e la grafica è principalmente basata su sprite.</text>
+			<text lang="de">Die V.Smile ist eine pädagogische Heimvideospielkonsole der sechsten Generation, die von VTech hergestellt und veröffentlicht wird. Die Titel sind auf ROM-Kassetten namens „Smartridges“ verfügbar und die Grafiken basieren hauptsächlich auf Sprites.</text>
+			<text lang="pl">V.Smile to edukacyjna konsola do domowych gier wideo szóstej generacji, wyprodukowana i wydana przez firmę VTech. Tytuły są dostępne na kartridżach ROM zwanych „Smartridges”, a grafika opiera się głównie na ikonkach.</text>
+			<text lang="ru">V.Smile — это образовательная домашняя игровая консоль шестого поколения, производимая и выпущенная компанией VTech. Заголовки доступны на картриджах ПЗУ под названием «Smartridges», а графика в основном основана на спрайтах.</text>
+			<text lang="zh">V.Smile是伟易达制造和发布的第六代教育家用视频游戏机。标题可在称为“Smartridges”的 ROM 盒上获得，图形主要基于精灵。</text>
+			<text lang="ja">V.Smile は、ブイテックが製造・発売した第 6 世代の教育用家庭用ゲーム機です。タイトルは「Smartridge」と呼ばれる ROM カートリッジで入手でき、グラフィックスは主にスプライトベースです。</text>
+			<text lang="ar">V.Smile عبارة عن وحدة تحكم لألعاب الفيديو المنزلية التعليمية من الجيل السادس تم تصنيعها وإصدارها بواسطة VTech. العناوين متاحة على خراطيش ROM تسمى "Smartridges" والرسومات تعتمد بشكل أساسي على الرسومات المتحركة.</text>
+			<text lang="he">ה-V.Smile היא קונסולת משחקי וידאו חינוכית מהדור השישי המיוצרת והשוחררה על ידי VTech. כותרות זמינות במחסניות ROM הנקראות "Smartridges" והגרפיקה מבוססת בעיקר על ספרייט.</text>
 		</text>
 
 		<text name="system_name" extra="true">

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SEGA Hikaru</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Hikaru is a Sega arcade board known for 3D effects and games such as Brave Fire Fighters and Planet Harriers.</text>
+			<text lang="es">Hikaru es una placa arcade de Sega conocida por sus efectos 3D y juegos como Brave Fire Fighters y Planet Harriers.</text>
+			<text lang="ca">Hikaru és un tauler arcade de Sega conegut per efectes 3D i jocs com Brave Fire Fighters i Planet Harriers.</text>
+			<text lang="eu">Hikaru Sega arcade taula bat da, 3D efektuengatik eta Brave Fire Fighters eta Planet Harriers bezalako jokoengatik ezaguna.</text>
+			<text lang="gl">Hikaru é un taboleiro arcade de Sega coñecido por efectos 3D e xogos como Brave Fire Fighters e Planet Harriers.</text>
+			<text lang="fr">Hikaru est un plateau d'arcade Sega connu pour ses effets 3D et ses jeux tels que Brave Fire Fighters et Planet Harriers.</text>
+			<text lang="pt">Hikaru é um arcade da Sega conhecido por efeitos 3D e jogos como Brave Fire Fighters e Planet Harriers.</text>
+			<text lang="it">Hikaru è un tabellone arcade Sega noto per gli effetti 3D e giochi come Brave Fire Fighters e Planet Harriers.</text>
+			<text lang="de">Hikaru ist ein Sega-Arcade-Board, das für 3D-Effekte und Spiele wie Brave Fire Fighters und Planet Harriers bekannt ist.</text>
+			<text lang="pl">Hikaru to plansza zręcznościowa firmy Sega znana z efektów 3D i gier takich jak Brave Fire Fighters i Planet Harriers.</text>
+			<text lang="ru">Hikaru — аркадная консоль Sega, известная своими 3D-эффектами и такими играми, как Brave Fire Fighters и Planet Harriers.</text>
+			<text lang="zh">Hikaru 是一款世嘉街机游戏板，以 3D 效果和《勇敢的消防员》和《鹞星》等游戏而闻名。</text>
+			<text lang="ja">ヒカルは、ブレイブ ファイヤー ファイターズやプラネット ハリアーなどの 3D エフェクトやゲームで知られるセガのアーケード ボードです。</text>
+			<text lang="ar">Hikaru عبارة عن لوحة ألعاب Sega معروفة بتأثيرات وألعاب ثلاثية الأبعاد مثل Brave Fire Fighters وPlanet Harriers.</text>
+			<text lang="he">Hikaru הוא לוח ארקייד של Sega הידוע באפקטים ומשחקים תלת מימדיים כגון Brave Fire Fighters ו-Planet Harriers.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0F459F</color>
+			<colorEnd>6F8FC5</colorEnd>
+		</image>
 	</view>
 </theme>

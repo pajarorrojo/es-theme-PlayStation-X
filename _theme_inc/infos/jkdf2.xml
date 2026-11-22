@@ -1,0 +1,64 @@
+<!-- Game artwork and wordmark published by GOG:
+https://www.gog.com/en/game/star_wars_jedi_knight_dark_forces_ii
+Port icon: https://github.com/shinyquagsire23/OpenJKDF2/blob/HEAD/packaging/icon.png -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Jedi Knight: Dark Forces II</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Star Wars Jedi Knight: Dark Forces II is a first-person action game released by LucasArts in 1997. Kyle Katarn investigates his father’s death and learns to use the Force.
+
+OpenJKDF2 is an open-source reimplementation of the game engine for modern systems. It uses the original data files and also supports Mysteries of the Sith, the 1998 expansion.</text>
+			<text lang="es">Star Wars Jedi Knight: Dark Forces II es un juego de acción en primera persona que LucasArts lanzó en 1997. Kyle Katarn investiga la muerte de su padre y aprende a usar la Fuerza.
+
+OpenJKDF2 es una reimplementación de código abierto del motor para sistemas modernos. Utiliza los archivos originales y también admite Mysteries of the Sith, la expansión de 1998.</text>
+			<text lang="ca">Star Wars Jedi Knight: Dark Forces II és un joc d’acció en primera persona que LucasArts va llançar el 1997. Kyle Katarn investiga la mort del seu pare i aprèn a fer servir la Força.
+
+OpenJKDF2 és una reimplementació de codi obert del motor per a sistemes moderns. Utilitza els fitxers originals i també admet Mysteries of the Sith, l’expansió del 1998.</text>
+			<text lang="eu">Star Wars Jedi Knight: Dark Forces II LucasArtsek 1997an argitaratutako lehen pertsonako akzio-jokoa da. Kyle Katarnek aitaren heriotza ikertzen du eta Indarra erabiltzen ikasten du.
+
+OpenJKDF2 jokoaren motorraren kode irekiko berrinplementazioa da, sistema modernoetarako egina. Jatorrizko fitxategiak erabiltzen ditu eta 1998ko Mysteries of the Sith hedapena ere onartzen du.</text>
+			<text lang="gl">Star Wars Jedi Knight: Dark Forces II é un xogo de acción en primeira persoa que LucasArts lanzou en 1997. Kyle Katarn investiga a morte do seu pai e aprende a usar a Forza.
+
+OpenJKDF2 é unha reimplementación de código aberto do motor para sistemas modernos. Usa os ficheiros orixinais e tamén admite Mysteries of the Sith, a expansión de 1998.</text>
+			<text lang="fr">Star Wars Jedi Knight: Dark Forces II est un jeu d’action à la première personne publié par LucasArts en 1997. Kyle Katarn enquête sur la mort de son père et apprend à utiliser la Force.
+
+OpenJKDF2 est une réimplémentation open source du moteur pour les systèmes modernes. Elle utilise les fichiers d’origine et prend également en charge Mysteries of the Sith, l’extension de 1998.</text>
+			<text lang="pt">Star Wars Jedi Knight: Dark Forces II é um jogo de ação na primeira pessoa lançado pela LucasArts em 1997. Kyle Katarn investiga a morte do pai e aprende a usar a Força.
+
+O OpenJKDF2 é uma reimplementação de código aberto do motor para sistemas modernos. Utiliza os ficheiros originais e também suporta Mysteries of the Sith, a expansão de 1998.</text>
+			<text lang="it">Star Wars Jedi Knight: Dark Forces II è un gioco d’azione in prima persona pubblicato da LucasArts nel 1997. Kyle Katarn indaga sulla morte di suo padre e impara a usare la Forza.
+
+OpenJKDF2 è una reimplementazione open source del motore per i sistemi moderni. Utilizza i file originali e supporta anche Mysteries of the Sith, l’espansione del 1998.</text>
+			<text lang="de">Star Wars Jedi Knight: Dark Forces II ist ein Ego-Actionspiel, das LucasArts 1997 veröffentlichte. Kyle Katarn untersucht den Tod seines Vaters und lernt, die Macht einzusetzen.
+
+OpenJKDF2 ist eine quelloffene Neuimplementierung der Engine für moderne Systeme. Sie verwendet die Originalspieldateien und unterstützt auch die Erweiterung Mysteries of the Sith von 1998.</text>
+			<text lang="pl">Star Wars Jedi Knight: Dark Forces II to pierwszoosobowa gra akcji wydana przez LucasArts w 1997 roku. Kyle Katarn bada śmierć ojca i uczy się korzystać z Mocy.
+
+OpenJKDF2 to otwartoźródłowa reimplementacja silnika na współczesne systemy. Korzysta z oryginalnych plików gry i obsługuje też dodatek Mysteries of the Sith z 1998 roku.</text>
+			<text lang="ru">Star Wars Jedi Knight: Dark Forces II — игра в жанре экшен от первого лица, выпущенная LucasArts в 1997 году. Кайл Катарн расследует гибель отца и учится пользоваться Силой.
+
+OpenJKDF2 — новая реализация движка с открытым исходным кодом для современных систем. Она использует оригинальные файлы игры и поддерживает дополнение Mysteries of the Sith 1998 года.</text>
+			<text lang="zh">《Star Wars Jedi Knight: Dark Forces II》是 LucasArts 于 1997 年发行的第一人称动作游戏。凯尔·卡塔恩调查父亲的死因，并学习使用原力。
+
+OpenJKDF2 是面向现代系统的开源引擎重实现。它使用原版游戏数据，也支持 1998 年的资料片《Mysteries of the Sith》。</text>
+			<text lang="ja">Star Wars Jedi Knight: Dark Forces IIは、LucasArtsが1997年に発売した一人称視点のアクションゲームです。カイル・カターンは父の死を調べながら、フォースの使い方を学びます。
+
+OpenJKDF2は、現代のシステム向けにゲームエンジンを再実装したオープンソースプロジェクトです。オリジナルデータを使用し、1998年の拡張版Mysteries of the Sithにも対応します。</text>
+			<text lang="ar">Star Wars Jedi Knight: Dark Forces II لعبة أكشن بمنظور الشخص الأول أصدرتها LucasArts عام 1997. يحقق كايل كاتارن في وفاة والده ويتعلم استخدام القوة.
+
+OpenJKDF2 إعادة تنفيذ مفتوحة المصدر لمحرك اللعبة على الأنظمة الحديثة. يستخدم ملفات اللعبة الأصلية ويدعم أيضًا توسعة Mysteries of the Sith الصادرة عام 1998.</text>
+			<text lang="he">Star Wars Jedi Knight: Dark Forces II הוא משחק פעולה בגוף ראשון שהוציאה LucasArts ב-1997. קייל קטארן חוקר את מות אביו ולומד להשתמש בכוח.
+
+OpenJKDF2 הוא מימוש מחדש בקוד פתוח של מנוע המשחק למערכות מודרניות. הוא משתמש בקובצי המשחק המקורי ותומך גם בהרחבה Mysteries of the Sith מ-1998.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>2B1B35</color>
+			<colorEnd>A891BF</colorEnd>
+		</image>
+	</view>
+</theme>

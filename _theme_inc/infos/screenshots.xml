@@ -1,0 +1,69 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Screenshots</text>
+			<text lang="es">Capturas de pantalla</text>
+			<text lang="ca">Captures de pantalla</text>
+			<text lang="eu">Pantaila-argazkiak</text>
+			<text lang="gl">Capturas de pantalla</text>
+			<text lang="fr">Captures d’écran</text>
+			<text lang="pt">Capturas de ecrã</text>
+			<text lang="it">Catture dello schermo</text>
+			<text lang="de">Bildschirmfotos</text>
+			<text lang="pl">Zrzuty ekranu</text>
+			<text lang="ru">Снимки экрана</text>
+			<text lang="zh">屏幕截图</text>
+			<text lang="ja">スクリーンショット</text>
+			<text lang="ar">لقطات الشاشة</text>
+			<text lang="he">צילומי מסך</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>This folder stores screenshots taken in Batocera, including captures from games and the interface.
+
+Open this section in EmulationStation to browse your captures. Batocera stores them by default in /userdata/screenshots.</text>
+			<text lang="es">Esta carpeta guarda las capturas de pantalla hechas en Batocera, tanto durante las partidas como en la interfaz.
+
+Abre esta sección en EmulationStation para consultar tus capturas. Batocera las guarda de forma predeterminada en /userdata/screenshots.</text>
+			<text lang="ca">Aquesta carpeta desa les captures de pantalla fetes a Batocera, tant durant les partides com a la interfície.
+
+Obre aquesta secció a EmulationStation per consultar les captures. Per defecte, Batocera les desa a /userdata/screenshots.</text>
+			<text lang="eu">Karpeta honetan gordetzen dira Batoceran jokoetan nahiz interfazean egindako pantaila-argazkiak.
+
+Ireki atal hau EmulationStationen pantaila-argazkiak ikusteko. Batocerak lehenespenez /userdata/screenshots karpetan gordetzen ditu.</text>
+			<text lang="gl">Este cartafol garda as capturas feitas en Batocera, tanto durante as partidas como na interface.
+
+Abre esta sección en EmulationStation para ver as túas capturas. Batocera gárdaas por defecto en /userdata/screenshots.</text>
+			<text lang="fr">Ce dossier contient les captures d’écran prises dans Batocera, en jeu comme dans l’interface.
+
+Ouvrez cette section dans EmulationStation pour consulter vos captures. Batocera les enregistre par défaut dans /userdata/screenshots.</text>
+			<text lang="pt">Esta pasta guarda as capturas de ecrã feitas no Batocera, tanto durante os jogos como na interface.
+
+Abra esta secção no EmulationStation para ver as capturas. Por predefinição, o Batocera guarda-as em /userdata/screenshots.</text>
+			<text lang="it">Questa cartella contiene le catture dello schermo effettuate in Batocera, durante il gioco o nell’interfaccia.
+
+Apri questa sezione in EmulationStation per sfogliare le catture. Batocera le salva per impostazione predefinita in /userdata/screenshots.</text>
+			<text lang="de">Dieser Ordner enthält Bildschirmfotos aus Batocera, sowohl aus Spielen als auch aus der Benutzeroberfläche.
+
+In diesem Bereich kannst du die Aufnahmen in EmulationStation ansehen. Batocera speichert sie standardmäßig unter /userdata/screenshots.</text>
+			<text lang="pl">Ten folder zawiera zrzuty ekranu wykonane w Batocerze, zarówno w grach, jak i w interfejsie.
+
+Otwórz tę sekcję w EmulationStation, aby przejrzeć zrzuty ekranu. Batocera zapisuje je domyślnie w /userdata/screenshots.</text>
+			<text lang="ru">В этой папке хранятся снимки экрана, сделанные в Batocera во время игр или в интерфейсе.
+
+Откройте этот раздел в EmulationStation, чтобы посмотреть снимки. По умолчанию Batocera сохраняет их в /userdata/screenshots.</text>
+			<text lang="zh">此文件夹保存 Batocera 中截取的图像，包括游戏画面和系统界面。
+
+在 EmulationStation 中打开此栏目即可浏览截图。Batocera 默认将截图保存在 /userdata/screenshots。</text>
+			<text lang="ja">このフォルダーには、Batoceraのゲーム中やシステム画面で撮影したスクリーンショットが保存されます。
+
+EmulationStationでこの項目を開くと、撮影した画像を確認できます。既定の保存先は /userdata/screenshots です。</text>
+			<text lang="ar">يحفظ هذا المجلد لقطات الشاشة الملتقطة في Batocera أثناء اللعب أو من واجهة النظام.
+
+افتح هذا القسم في EmulationStation لاستعراض اللقطات. يحفظها Batocera افتراضيًا في /userdata/screenshots.</text>
+			<text lang="he">תיקייה זו שומרת את צילומי המסך שנוצרו ב-Batocera, במהלך משחק או מתוך ממשק המערכת.
+
+פתחו את המדור הזה ב-EmulationStation כדי לעיין בצילומים. כברירת מחדל, Batocera שומרת אותם בנתיב /userdata/screenshots.</text>
+		</text>
+	</view>
+</theme>

@@ -8,12 +8,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>The ZX Spectrum is an 8-bit personal home computer released in the United Kingdom in 1982 by Sinclair Research. It was launched as the ZX Spectrum by Sinclair to highlight the machine's colour display.</text>
-			<text lang="es,gl,ca,eu">El Sinclair ZX Spectrum es un ordenador de 8 bits basado en el microprocesador Zilog Z80A, fabricado por la compañía británica Sinclair Research y lanzado al mercado el 23 de abril de 1982.
+			<text lang="es">El Sinclair ZX Spectrum es un ordenador de 8 bits basado en el microprocesador Zilog Z80A, fabricado por la compañía británica Sinclair Research y lanzado al mercado el 23 de abril de 1982.
 
 El Sinclair ZX Spectrum fue uno de los microordenadores domésticos más populares de los años 1980 en Europa, su optimizado y compacto diseño hizo las delicias de miles de aficionados a la informática y los videojuegos de aquella década.  
 			</text>
+			<text lang="gl">O Sinclair ZX Spectrum é un ordenador de 8 bits baseado no microprocesador Zilog Z80A, fabricado pola empresa británica Sinclair Research e lanzado ao mercado o 23 de abril de 1982.
+
+O Sinclair ZX Spectrum foi un dos microordenadores domésticos máis populares da década de 1980 en Europa.</text>
+			<text lang="ca">El Sinclair ZX Spectrum és un ordinador de 8 bits basat en el microprocessador Zilog Z80A, fabricat per la companyia britànica Sinclair Research i llançat al mercat el 23 d'abril de 1982.
+
+El Sinclair ZX Spectrum va ser un dels microordinadors domèstics més populars de la dècada de 1980 a Europa, el seu disseny optimizat i compacte va fer delicis de milers d'aficionats a l'informàtica i els videojocs d'aquesta dècada.</text>
+			<text lang="eu">Sinclair ZX Spectrum 8 biteko ordenagailua da Zilog Z80A mikroprozesadorean oinarritzen dena, Sinclair Research enpresa britainiarrak fabrikatua eta merkatuan 1982ko apirilaren 23an kaleratua.
+
+Sinclair ZX Spectrum 1980ko hamarkadako etxeko mikroordenagailu ezagunenetakoa izan zen Europan, bere diseinu optimizatu eta kompaktuak milaka ordenagailu eta bideojoko zaleen gozamena egin zuen hamarkadan.</text>
 			<text lang="fr">ZX Spectrum est un petit ordinateur personnel mis sur le marché par le constructeur informatique anglais Sinclair Research en 1982. Basé sur le processeur Zilog Z80 tournant à 3,5 MHz.</text>
 			<text lang="pt">Baseado num processador Zilog Z80-A a 3,50 MHz com 16 KBytes de ROM, Sinclair ZX Spectrum foi um dos mais influentes microcomputadores europeus de 8 bits durante a década de 1980. Foi lançado em 1982.</text>
+			<text lang="it">Lo ZX Spectrum è un personal computer domestico a 8 bit rilasciato nel Regno Unito nel 1982 da Sinclair Research. È stato lanciato come ZX Spectrum da Sinclair per evidenziare il display a colori della macchina.</text>
+			<text lang="de">Der ZX Spectrum ist ein 8-Bit-Heimcomputer, der 1982 von Sinclair Research im Vereinigten Königreich herausgebracht wurde. Es wurde von Sinclair als ZX Spectrum auf den Markt gebracht, um das Farbdisplay der Maschine hervorzuheben.</text>
+			<text lang="pl">ZX Spectrum to 8-bitowy komputer osobisty wydany w Wielkiej Brytanii w 1982 roku przez Sinclair Research. Został wprowadzony na rynek jako ZX Spectrum przez Sinclaira, aby podkreślić kolorowy wyświetlacz maszyny.</text>
+			<text lang="ru">ZX Spectrum — 8-битный персональный домашний компьютер, выпущенный в Великобритании в 1982 году компанией Sinclair Research. Компания Sinclair выпустила его под названием ZX Spectrum, чтобы подчеркнуть цветной дисплей машины.</text>
+			<text lang="zh">ZX Spectrum 是 Sinclair Research 于 1982 年在英国发布的一款 8 位个人家用计算机。 Sinclair 将其命名为 ZX Spectrum，以突出该机器的彩色显示屏。</text>
+			<text lang="ja">ZX Spectrum は、1982 年に英国の Sinclair Research によって発売された 8 ビットのパーソナル ホーム コンピューターです。これは、マシンのカラー ディスプレイを強調するために、Sinclair によって ZX Spectrum として発売されました。</text>
+			<text lang="ar">ZX Spectrum هو كمبيوتر منزلي شخصي 8 بت تم إصداره في المملكة المتحدة في عام 1982 بواسطة شركة Sinclair Research. تم إطلاقه باسم ZX Spectrum بواسطة Sinclair لتسليط الضوء على شاشة العرض الملونة بالجهاز.</text>
+			<text lang="he">ה-ZX Spectrum הוא מחשב ביתי אישי 8 סיביות שיצא בבריטניה בשנת 1982 על ידי Sinclair Research. הוא הושק כ-ZX Spectrum על ידי Sinclair כדי להדגיש את התצוגה הצבעונית של המכונה.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

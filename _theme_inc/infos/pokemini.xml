@@ -9,13 +9,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>Pokémon Mini is a portable console designed and manufactured by Nintendo. It is the smallest interchangeable cartridge gaming system produced by Nintendo.</text>
-			<text lang="es,gl,ca,eu">Pokémon Mini es una consola portátil diseñada y fabricada por Nintendo. Es el menor sistema de juegos con cartucho intercambiable producido por Nintendo.</text>
+			<text lang="es">Pokémon Mini es una consola portátil diseñada y fabricada por Nintendo. Es el menor sistema de juegos con cartucho intercambiable producido por Nintendo.</text>
+			<text lang="gl">Pokémon Mini é unha consola portátil deseñada e fabricada por Nintendo. É o menor sistema de xogos con cartucho intercambiable producido por Nintendo.</text>
+			<text lang="ca">Pokémon Mini és una consola portàtil dissenyada i fabricada per Nintendo. És el menor sistema de jocs amb cartuix intercanviable produït per Nintendo.</text>
+			<text lang="eu">Pokémon Mini Nintendo-k diseinatu eta fabrikatutako kontsola eramangarria da. Nintendo-k ekoiztutako kartutxo trukagarriarekin egindako joko sistemarik txikiena da.</text>
 			<text lang="fr">Pokémon Mini est une console portable conçue et fabriquée par Nintendo. Il s'agit du plus petit système de jeu à cartouches interchangeable produit par Nintendo.</text>
 			<text lang="pt">Pokemon Mini é um console portátil desenhado e fabricado pela Nintendo. É o menor sistema de jogos com cartucho intercambiável produzido pela Nintendo.</text>
+			<text lang="it">Pokémon Mini è una console portatile progettata e prodotta da Nintendo. È il più piccolo sistema di gioco con cartucce intercambiabili prodotto da Nintendo.</text>
+			<text lang="de">Pokémon Mini ist eine tragbare Konsole, die von Nintendo entwickelt und hergestellt wird. Es ist das kleinste von Nintendo hergestellte austauschbare Spielkassettensystem.</text>
+			<text lang="pl">Pokémon Mini to przenośna konsola zaprojektowana i wyprodukowana przez firmę Nintendo. Jest to najmniejszy system do gier z wymiennymi kartridżami wyprodukowany przez firmę Nintendo.</text>
+			<text lang="ru">Pokémon Mini — портативная консоль, разработанная и произведенная Nintendo. Это самая маленькая игровая система со сменными картриджами, производимая Nintendo.</text>
+			<text lang="zh">Pokémon Mini 是一款由任天堂设计和制造的便携式游戏机。它是任天堂生产的最小的可互换卡带游戏系统。</text>
+			<text lang="ja">Pokémon Mini は、任天堂が設計、製造したポータブル コンソールです。任天堂が製造した最小のカートリッジ交換式ゲームシステムです。</text>
+			<text lang="ar">Pokémon Mini هي وحدة تحكم محمولة تم تصميمها وتصنيعها بواسطة Nintendo. إنه أصغر نظام ألعاب خرطوشة قابل للتبديل من إنتاج نينتندو.</text>
+			<text lang="he">Pokémon Mini היא קונסולה ניידת שתוכננה ומיוצרת על ידי נינטנדו. זוהי מערכת המשחקים הקטנה ביותר להחלפה המיוצרת על ידי נינטנדו.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Pokemon Mini</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F1D941</color>
+			<colorEnd>F7E88D</colorEnd>
+		</image>
 	</view>
 </theme>

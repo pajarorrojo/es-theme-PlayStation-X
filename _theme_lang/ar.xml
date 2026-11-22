@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>إظهار وصف الألعاب</theme.gameDescription>
     <carouselViewName>الدائري الأفقي</carouselViewName>
     <ps4StylelViewName>نمط PS4</ps4StylelViewName>    
-    <ps5StylelViewName>نمط PS5</ps5StylelViewName>    
+    <ps5StylelViewName>شبكة PS5</ps5StylelViewName>
+    <ps5ClassicViewName>نمط PS5</ps5ClassicViewName>
     <theme.mainImage>الصورة المميزة</theme.mainImage>    
     <theme.gridImage>صورة دائرية أو شبكية</theme.gridImage>
     <fullGridlViewName>الشبكة الكاملة</fullGridlViewName>
     <theme.gamesplash-type>شاشة تحميل الألعاب</theme.gamesplash-type>
+    <theme.splashStyle>نمط شاشة التحميل</theme.splashStyle>
     <image-full-size>صورة بحجم الشاشة الكاملة</image-full-size>
     <theme.nav-sounds>أصوات الملاحة</theme.nav-sounds>
     <singlelViewName>لعبة تلو الأخرى</singlelViewName>
@@ -107,6 +109,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.thumbnail-type>نوع صندوق اللعبة (الأولوية)</theme.thumbnail-type>
     <theme.showlogo>إظهار شعار اللعبة</theme.showlogo>
     <theme.topinfoarea>أهم منطقة المعلومات</theme.topinfoarea>
+    <theme.showrapoints>عرض نقاط RetroAchievements</theme.showrapoints>
+    <theme.showrarank>عرض ترتيب RetroAchievements</theme.showrarank>
+		<theme.showrafriends>عرض اتصالات RetroAchievements</theme.showrafriends>
+		<theme.ra.mutual>متبادلون</theme.ra.mutual>
+		<theme.ra.following>أتابعهم</theme.ra.following>
+		<theme.ra.followers>المتابعون</theme.ra.followers>
+		<theme.ra.refresh>تحديثات RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh.auto>إعادة تحميل تلقائية</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>إشعار فقط</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>تم رصد تغييرات RetroAchievements. حدّث قائمة الألعاب.</theme.ra.refresh.notice>
+    <theme.rapointsupdating>تم رصد تغييرات في RetroAchievements… جارٍ تحديث البيانات</theme.rapointsupdating>
+    <theme.rapointssetup>راجع ملف README للتفعيل</theme.rapointssetup>
+		<theme.hide_ra_setup>إخفاء هذه الرسالة</theme.hide_ra_setup>
     <theme.clean>نظيف / الحد الأدنى</theme.clean>
     <theme.region>المنطقة</theme.region>
     <theme.europe>أوروبا</theme.europe>

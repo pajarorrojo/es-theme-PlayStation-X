@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,12 +80,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gameDescription>Показать описание игры</theme.gameDescription>
     <carouselViewName>Горизонтальная карусель</carouselViewName>
     <ps4StylelViewName>В стиле PS4</ps4StylelViewName>
-    <ps5StylelViewName>В стиле PS5</ps5StylelViewName>
+    <ps5StylelViewName>Сетка PS5</ps5StylelViewName>
+    <ps5ClassicViewName>В стиле PS5</ps5ClassicViewName>
     <classiclViewName>Классическая карусель</classiclViewName>
     <theme.mainImage>Главное изображение (Обложка)</theme.mainImage>
     <theme.gridImage>Изображение внутри тайла (плитки)</theme.gridImage>
     <fullGridlViewName>Полноразмерная сетка</fullGridlViewName>
     <theme.gamesplash-type>Экран загрузки игры</theme.gamesplash-type>
+    <theme.splashStyle>Стиль экрана загрузки</theme.splashStyle>
     <image-full-size>Изображение на весь экран</image-full-size>
     <theme.nav-sounds>Звуки навигации</theme.nav-sounds>
     <singlelViewName>Игра за игрой</singlelViewName>
@@ -109,6 +111,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.thumbnail-type>Тип коробки игры (приоритет)</theme.thumbnail-type>
     <theme.showlogo>Показать логотип игры</theme.showlogo>
     <theme.topinfoarea>Вид верхней инфо-области</theme.topinfoarea>
+    <theme.showrapoints>Показывать очки RetroAchievements</theme.showrapoints>
+    <theme.showrarank>Показывать место в рейтинге RetroAchievements</theme.showrarank>
+		<theme.showrafriends>Показывать контакты RetroAchievements</theme.showrafriends>
+		<theme.ra.mutual>Взаимные</theme.ra.mutual>
+		<theme.ra.following>Подписки</theme.ra.following>
+		<theme.ra.followers>Подписчики</theme.ra.followers>
+		<theme.ra.refresh>Обновление RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh.auto>Автоматическая перезагрузка</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>Только уведомление</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>Обнаружены изменения RetroAchievements. Обновите список игр.</theme.ra.refresh.notice>
+    <theme.rapointsupdating>Обнаружены изменения в RetroAchievements… обновление данных</theme.rapointsupdating>
+    <theme.rapointssetup>Для включения см. README</theme.rapointssetup>
+		<theme.hide_ra_setup>Скрыть это сообщение</theme.hide_ra_setup>
     <theme.clean>Чистая/минимальная</theme.clean>
     <theme.region>Регион</theme.region>
     <theme.europe>Европа</theme.europe>

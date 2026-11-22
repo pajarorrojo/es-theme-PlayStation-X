@@ -8,11 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>The Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) is a peripheral that allows Game Boy cartridges to be played on a Super Nintendo Entertainment System console. Released in June 1994.</text>
-			<text lang="es,gl,ca,eu">Super Game Boy es un periférico que sirve para reproducir los juegos de Game Boy en Super Nintendo. Se lanzó en junio de 1994 en Japón y más tarde en Estados Unidos y Europa.</text>
+			<text lang="es">Super Game Boy es un periférico que sirve para reproducir los juegos de Game Boy en Super Nintendo. Se lanzó en junio de 1994 en Japón y más tarde en Estados Unidos y Europa.</text>
+			<text lang="gl">Super Game Boy é un periférico que serve para reproducir os xogos de Game Boy en Super Nintendo. Foi lanzado en xuño de 1994 en Xapón e posteriormente nos Estados Unidos e Europa.</text>
+			<text lang="ca">Super Game Boy és un perifèric que serveix per reproduir els jocs de Game Boy en Super Nintendo. Va ser llançat el juny de 1994 al Japó i més tard als Estats Units i Europa.</text>
+			<text lang="eu">Super Game Boy da Game Boy jokoak Super Nintendo-n antzezteko erabiltzen den periferiako bat. 1994ko ekainean kaleratu zen Japonian eta geroago AEBn eta Europan.</text>
+			<text lang="fr">Le Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) est un périphérique qui permet de jouer aux cartouches Game Boy sur une console Super Nintendo Entertainment System. Sorti en juin 1994.</text>
+			<text lang="pt">O Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) é um periférico que permite que cartuchos de Game Boy sejam reproduzidos em um console Super Nintendo Entertainment System. Lançado em junho de 1994.</text>
+			<text lang="it">Il Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) è una periferica che consente di riprodurre le cartucce del Game Boy su una console Super Nintendo Entertainment System. Pubblicato nel giugno 1994.</text>
+			<text lang="de">Der Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) ist ein Peripheriegerät, mit dem Game Boy-Kassetten auf einer Super Nintendo Entertainment System-Konsole gespielt werden können. Veröffentlicht im Juni 1994.</text>
+			<text lang="pl">Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) to urządzenie peryferyjne umożliwiające grę na kartridżach Game Boy na konsoli Super Nintendo Entertainment System. Wydany w czerwcu 1994 r.</text>
+			<text lang="ru">Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) — периферийное устройство, позволяющее воспроизводить картриджи Game Boy на консоли Super Nintendo Entertainment System. Выпущен в июне 1994 года.</text>
+			<text lang="zh">Super Game Boy（suーパーゲームボーイ，Sūpā Gēmu Bōi）是一种允许在超级任天堂娱乐系统控制台上玩 Game Boy 卡带的外围设备。 1994 年 6 月上映。</text>
+			<text lang="ja">スーパーゲームボーイ（スーパーゲームボーイ、Sāpā Gēmu Bōi）は、ゲームボーイのカートリッジをスーパーファミコン本体でプレイできるようにする周辺機器です。 1994年6月に発売。</text>
+			<text lang="ar">The Super Game Boy (ス パ ゲ ム ボ イ، Sūpā Gēmu Bōi) هو جهاز طرفي يسمح بتشغيل خراطيش Game Boy على وحدة تحكم Super Nintendo Entertainment System. صدر في يونيو 1994.</text>
+			<text lang="he">ה-Super Game Boy (スーパーゲームボーイ, Sūpā Gēmu Bōi) הוא ציוד היקפי המאפשר לשחק מחסניות Game Boy בקונסולת Super Nintendo Entertainment System. יצא ביוני 1994.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Super Game Boy</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>B9B9C8</color>
+			<colorEnd>002DB2</colorEnd>
+		</image>
 	</view>
 </theme>

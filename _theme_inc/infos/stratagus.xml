@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Stratagus</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Stratagus is an open-source engine for real-time strategy games. It powers community projects and compatible recreations such as Wargus.</text>
+			<text lang="es">Stratagus es un motor de código abierto para juegos de estrategia en tiempo real. Impulsa proyectos comunitarios y recreaciones compatibles como Wargus.</text>
+			<text lang="ca">Stratagus és un motor de codi obert per a jocs d'estratègia en temps real. Potencia projectes comunitaris i recreacions compatibles com Wargus.</text>
+			<text lang="eu">Stratagus denbora errealeko estrategia jokoetarako kode irekiko motorra da. Komunitate-proiektuak eta aisialdi bateragarriak bultzatzen ditu, hala nola Wargus.</text>
+			<text lang="gl">Stratagus é un motor de código aberto para xogos de estratexia en tempo real. Impulsa proxectos comunitarios e recreacións compatibles como Wargus.</text>
+			<text lang="fr">Stratagus est un moteur open source pour les jeux de stratégie en temps réel. Il alimente les projets communautaires et les récréations compatibles telles que Wargus.</text>
+			<text lang="pt">Stratagus é um mecanismo de código aberto para jogos de estratégia em tempo real. Ele alimenta projetos comunitários e recreações compatíveis, como Wargus.</text>
+			<text lang="it">Stratagus è un motore open source per giochi di strategia in tempo reale. Alimenta progetti comunitari e attività ricreative compatibili come Wargus.</text>
+			<text lang="de">Stratagus ist eine Open-Source-Engine für Echtzeit-Strategiespiele. Es unterstützt Community-Projekte und kompatible Spiele wie Wargus.</text>
+			<text lang="pl">Stratagus to silnik typu open source do gier strategicznych czasu rzeczywistego. Obsługuje projekty społecznościowe i kompatybilne rozrywki, takie jak Wargus.</text>
+			<text lang="ru">Stratagus — это движок с открытым исходным кодом для стратегических игр в реальном времени. Он поддерживает общественные проекты и совместимые развлечения, такие как Wargus.</text>
+			<text lang="zh">Stratagus 是一款用于实时策略游戏的开源引擎。它为社区项目和兼容的娱乐项目（例如 Wargus）提供支持。</text>
+			<text lang="ja">Stratagus は、リアルタイム ストラテジー ゲーム用のオープンソース エンジンです。これは、コミュニティ プロジェクトや、Wargus などの互換性のあるレクリエーションを強化します。</text>
+			<text lang="ar">Stratagus هو محرك مفتوح المصدر للألعاب الإستراتيجية في الوقت الفعلي. إنه يدعم المشاريع المجتمعية والأنشطة الترفيهية المتوافقة مثل Wargus.</text>
+			<text lang="he">Stratagus הוא מנוע קוד פתוח למשחקי אסטרטגיה בזמן אמת. הוא מפעיל פרויקטים קהילתיים ובילויים תואמים כמו Wargus.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>CC0000</color>
+			<colorEnd>618599</colorEnd>
+		</image>
 	</view>
 </theme>

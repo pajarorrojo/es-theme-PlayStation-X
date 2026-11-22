@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Atari 800 is a home computer released by Atari in 1979. It was one of the first systems to offer colorful graphics and high-quality sound for gaming and home applications. The Atari 800 also featured a wide variety of peripherals, such as disk and modem units, making it suitable for both entertainment and productive work. 
 				
 Although it was surpassed by later computers in terms of power and features, the Atari 800 remains an icon of the era of personal computers in the 80s.</text>        
-			<text lang="es,gl">El Atari 800 es un ordenador doméstico lanzado por Atari en 1979. Fue uno de los primeros sistemas en ofrecer gráficos a color y sonido de alta calidad para juegos y aplicaciones en el hogar. El Atari 800 también contaba con una amplia variedad de periféricos, como unidades de disco y módems, lo que lo hacía ideal tanto para el entretenimiento como para el trabajo productivo. 
+			<text lang="es">El Atari 800 es un ordenador doméstico lanzado por Atari en 1979. Fue uno de los primeros sistemas en ofrecer gráficos a color y sonido de alta calidad para juegos y aplicaciones en el hogar. El Atari 800 también contaba con una amplia variedad de periféricos, como unidades de disco y módems, lo que lo hacía ideal tanto para el entretenimiento como para el trabajo productivo. 
 				
-Aunque fue superado por ordenadores posteriores en términos de potencia y características, el Atari 800 sigue siendo un ícono de la era de los ordenadores personales de los años 80.</text>        
+Aunque fue superado por ordenadores posteriores en términos de potencia y características, el Atari 800 sigue siendo un ícono de la era de los ordenadores personales de los años 80.</text>
+			<text lang="gl">O Atari 800 é un ordenador doméstico lanzado por Atari en 1979. Foi un dos primeiros sistemas en ofrecer gráficos e son de alta calidade para xogos e aplicacións domésticas. O Atari 800 tamén contaba cunha ampla variedade de periféricos, como unidades de disco e módems, o que o fai ideal tanto para o entretenimento como para o traballo produtivo.
+
+Aínda que foi superado por computadores posteriores en termos de potencia e características, o Atari 800 segue sendo un icono da era dos ordenadores persoais dos anos 80.</text>        
 			<text lang="ca">L'Atari 800 és un ordinador domèstic llançat per Atari el 1979. Va ser un dels primers sistemes a oferir gràfics a color i so de alta qualitat per a jocs i aplicacions a casa. L'Atari 800 també comptava amb una àmplia varietat de perifèrics, com unitats de disc i mòdems, el que el feia ideal tant per a l'entreteniment com per al treball productiu. 
 				
 Tot i que va ser superat per ordinadors posteriors en termes de potència i característiques, l'Atari 800 segueix sent un icona de l'era dels ordinadors personals dels anys 80.</text>        
@@ -37,6 +40,12 @@ Choć został przewyższony przez późniejsze komputery pod względem mocy i fu
 			<text lang="ru">Atari 800 - домашний компьютер, выпущенный Atari в 1979 году. Он был одним из первых систем, которые предлагали красочную графику и качественный звук для игр и домашних приложений. Несмотря на то, что он был превзойден более поздними компьютерами в плане мощности и функций, Atari 800 остается символом эры персональных компьютеров в 80-х годах.</text>        
 			<text lang="zh">Atari 800是Atari在1979年发布的家用电脑。它是最早提供彩色图形和高质量声音用于游戏和家庭应用的系统之一。虽然在功率和功能方面被后来的电脑超越，但Atari 800仍然是80年代个人电脑时代的标志。</text>        
 			<text lang="ja">Atari 800はアタリによって1979年に発売された家庭用コンピュータです。それはゲームや家庭用アプリケーションのためにカラフルなグラフィックスと高品質の音声を提供する最初のシステムの1つでした。後続のコンピュータによってパワーや機能の面で超越されたものの、Atari 800は80年代のパーソナルコンピューター時代のアイコンとして残っています。</text>        
+			<text lang="ar">أتاري 800 هو كمبيوتر منزلي أطلقته شركة أتاري في عام 1979. وكان أحد الأنظمة الأولى التي تقدم رسومات ملونة وصوت عالي الجودة للألعاب والتطبيقات المنزلية. يتميز جهاز Atari 800 أيضًا بمجموعة واسعة من الأجهزة الطرفية، مثل وحدات الأقراص والمودم، مما يجعله مناسبًا للعمل الترفيهي والإنتاجي.
+
+وعلى الرغم من تفوق أجهزة الكمبيوتر اللاحقة عليه من حيث القوة والميزات، إلا أن جهاز Atari 800 يظل رمزًا لعصر أجهزة الكمبيوتر الشخصية في الثمانينيات.</text>
+			<text lang="he">Atari 800 הוא מחשב ביתי שיצא על ידי Atari בשנת 1979. זו הייתה אחת המערכות הראשונות שהציעו גרפיקה צבעונית וסאונד איכותי עבור משחקים ויישומים ביתיים. ה-Atari 800 הציג גם מגוון רחב של ציוד היקפי, כגון יחידות דיסק ומודם, מה שהפך אותו למתאים גם לבידור וגם לעבודה פרודוקטיבית.
+
+למרות שעקפו אותו מחשבים מאוחרים יותר מבחינת כוח ותכונות, ה-Atari 800 נשאר סמל של עידן המחשבים האישיים בשנות ה-80.</text>
 		</text>
 
 		<text name="system_name" extra="true">

@@ -1,0 +1,64 @@
+<!-- Background photograph by Frank Seger, cropped and blended for this theme.
+https://commons.wikimedia.org/wiki/File:C_genie.jpg
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Colour Genie</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>The Colour Genie EG2000 is a home computer introduced in 1982 by EACA of Hong Kong. It came with a Z80A processor, 16 KB of RAM and Colour BASIC in ROM.
+
+It connected to a television for colour graphics and used an AY-3-8910 sound chip. Programs could be saved and loaded on cassette.</text>
+			<text lang="es">El Colour Genie EG2000 es un ordenador doméstico que la empresa hongkonesa EACA presentó en 1982. Incorporaba un procesador Z80A, 16 KB de RAM y Colour BASIC en ROM.
+
+Se conectaba al televisor para mostrar gráficos en color y utilizaba un chip de sonido AY-3-8910. Los programas se podían guardar y cargar en casete.</text>
+			<text lang="ca">El Colour Genie EG2000 és un ordinador domèstic que l’empresa hongkonguesa EACA va presentar el 1982. Incorporava un processador Z80A, 16 KB de RAM i Colour BASIC en ROM.
+
+Es connectava al televisor per mostrar gràfics en color i utilitzava un xip de so AY-3-8910. Els programes es podien desar i carregar en casset.</text>
+			<text lang="eu">Colour Genie EG2000 Hong Kongeko EACA enpresak 1982an aurkeztutako etxeko ordenagailua da. Z80A prozesadorea, 16 KB RAM eta ROMeko Colour BASIC zituen.
+
+Telebistara konektatzen zen koloretako grafikoak erakusteko, eta AY-3-8910 soinu-txipa erabiltzen zuen. Programak kasetean gorde eta kargatu zitezkeen.</text>
+			<text lang="gl">O Colour Genie EG2000 é un ordenador doméstico que a empresa hongkonesa EACA presentou en 1982. Incorporaba un procesador Z80A, 16 KB de RAM e Colour BASIC en ROM.
+
+Conectábase ao televisor para amosar gráficos en cor e empregaba un chip de son AY-3-8910. Os programas podían gardarse e cargarse en casete.</text>
+			<text lang="fr">Le Colour Genie EG2000 est un ordinateur familial présenté en 1982 par la société hongkongaise EACA. Il disposait d’un processeur Z80A, de 16 Ko de RAM et de Colour BASIC en ROM.
+
+Il se branchait sur un téléviseur pour afficher des graphismes en couleur et utilisait une puce sonore AY-3-8910. Les programmes pouvaient être enregistrés et chargés sur cassette.</text>
+			<text lang="pt">O Colour Genie EG2000 é um computador doméstico apresentado em 1982 pela empresa EACA, de Hong Kong. Tinha um processador Z80A, 16 KB de RAM e Colour BASIC em ROM.
+
+Ligava-se a um televisor para apresentar gráficos a cores e utilizava um chip de som AY-3-8910. Os programas podiam ser gravados e carregados em cassete.</text>
+			<text lang="it">Il Colour Genie EG2000 è un home computer presentato nel 1982 dalla società di Hong Kong EACA. Aveva un processore Z80A, 16 KB di RAM e Colour BASIC in ROM.
+
+Si collegava al televisore per visualizzare la grafica a colori e utilizzava un chip audio AY-3-8910. I programmi potevano essere salvati e caricati su cassetta.</text>
+			<text lang="de">Der Colour Genie EG2000 ist ein Heimcomputer, den die Hongkonger Firma EACA 1982 vorstellte. Er hatte einen Z80A-Prozessor, 16 KB RAM und Colour BASIC im ROM.
+
+Er wurde für die Farbgrafik an einen Fernseher angeschlossen und nutzte den Soundchip AY-3-8910. Programme ließen sich auf Kassette speichern und laden.</text>
+			<text lang="pl">Colour Genie EG2000 to komputer domowy zaprezentowany w 1982 roku przez firmę EACA z Hongkongu. Miał procesor Z80A, 16 KB RAM i Colour BASIC w pamięci ROM.
+
+Do wyświetlania kolorowej grafiki podłączało się go do telewizora. Za dźwięk odpowiadał układ AY-3-8910, a programy można było zapisywać i wczytywać z kaset.</text>
+			<text lang="ru">Colour Genie EG2000 — домашний компьютер, представленный в 1982 году гонконгской компанией EACA. Он оснащался процессором Z80A, 16 КБ оперативной памяти и Colour BASIC в ПЗУ.
+
+Для вывода цветной графики компьютер подключался к телевизору, а за звук отвечала микросхема AY-3-8910. Программы можно было записывать на кассеты и загружать с них.</text>
+			<text lang="zh">Colour Genie EG2000 是由香港 EACA 公司于 1982 年推出的家用电脑。它配备 Z80A 处理器、16 KB 内存，并在 ROM 中内置 Colour BASIC。
+
+它可连接电视显示彩色图像，并使用 AY-3-8910 声音芯片。程序可以保存到盒式磁带，也可以从磁带加载。</text>
+			<text lang="ja">Colour Genie EG2000は、香港のEACAが1982年に発表した家庭用コンピューターです。Z80Aプロセッサーと16 KBのRAMを搭載し、ROMにはColour BASICが収録されていました。
+
+テレビに接続してカラーグラフィックスを表示し、音源にはAY-3-8910を使用しました。プログラムはカセットテープに保存し、読み込むことができました。</text>
+			<text lang="ar">Colour Genie EG2000 حاسوب منزلي قدمته شركة EACA من هونغ كونغ عام 1982. زُوّد بمعالج Z80A وذاكرة RAM بسعة 16 كيلوبايت ولغة Colour BASIC في ذاكرة ROM.
+
+كان يتصل بالتلفاز لعرض الرسوم الملونة ويستخدم شريحة الصوت AY-3-8910. أمكن حفظ البرامج وتحميلها باستخدام أشرطة الكاسيت.</text>
+			<text lang="he">Colour Genie EG2000 הוא מחשב ביתי שהציגה חברת EACA מהונג קונג בשנת 1982. הוא כלל מעבד Z80A, זיכרון RAM בנפח 16 קילובייט ואת Colour BASIC בזיכרון ROM.
+
+המחשב התחבר לטלוויזיה להצגת גרפיקה צבעונית והשתמש בשבב הצליל AY-3-8910. ניתן היה לשמור ולטעון תוכנות באמצעות קלטות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F4E6C7</color>
+			<colorEnd>AEBFCB</colorEnd>
+		</image>
+	</view>
+</theme>

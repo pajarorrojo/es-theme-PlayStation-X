@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Gottlieb</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Gottlieb was an American pinball manufacturer that also produced arcade video games. Q*bert and Reactor are among its best-known video game releases.</text>
+			<text lang="es">Gottlieb era un fabricante estadounidense de pinball que también producía videojuegos arcade. Q*bert y Reactor se encuentran entre sus lanzamientos de videojuegos más conocidos.</text>
+			<text lang="ca">Gottlieb era un fabricant nord-americà de pinball que també produïa videojocs arcade. Q*bert i Reactor es troben entre els seus llançaments de videojocs més coneguts.</text>
+			<text lang="eu">Gottlieb pinball fabrikatzaile estatubatuarra izan zen, arcade bideojokoak ere ekoizten zituena. Q*bert eta Reactor bere bideo-jokoen bertsio ezagunenetakoak dira.</text>
+			<text lang="gl">Gottlieb era un fabricante estadounidense de pinballs que tamén producía videoxogos arcade. Q*bert e Reactor están entre os seus lanzamentos de videoxogos máis coñecidos.</text>
+			<text lang="fr">Gottlieb était un fabricant américain de flippers qui produisait également des jeux vidéo d'arcade. Q*bert et Reactor font partie de ses sorties de jeux vidéo les plus connues.</text>
+			<text lang="pt">Gottlieb era um fabricante americano de pinball que também produzia videogames de arcade. Q*bert e Reactor estão entre seus lançamentos de videogame mais conhecidos.</text>
+			<text lang="it">Gottlieb era un produttore americano di flipper che produceva anche videogiochi arcade. Q*bert e Reactor sono tra le sue versioni di videogiochi più conosciute.</text>
+			<text lang="de">Gottlieb war ein amerikanischer Flipperhersteller, der auch Arcade-Videospiele herstellte. Q*bert und Reactor gehören zu den bekanntesten Videospielveröffentlichungen.</text>
+			<text lang="pl">Gottlieb był amerykańskim producentem pinballów, który produkował także arkadowe gry wideo. Q*bert i Reactor to jedne z najbardziej znanych gier wideo firmy.</text>
+			<text lang="ru">Готлиб был американским производителем пинболов, который также производил аркадные видеоигры. Q*bert и Reactor входят в число самых известных релизов видеоигр.</text>
+			<text lang="zh">戈特利布是一家美国弹球制造商，也生产街机视频游戏。 Q*bert 和 Reactor 是其最著名的视频游戏版本之一。</text>
+			<text lang="ja">Gottlieb はアメリカのピンボール メーカーで、アーケード ビデオ ゲームも製造していました。 Q*bert と Reactor は、最もよく知られたビデオ ゲームのリリースの 1 つです。</text>
+			<text lang="ar">كان جوتليب شركة أمريكية لتصنيع الكرة والدبابيس وأنتجت أيضًا ألعاب فيديو آركيد. يعد Q*bert و Reactor من بين أشهر إصدارات ألعاب الفيديو.</text>
+			<text lang="he">גוטליב היה יצרן פינבול אמריקאי שיצר גם משחקי וידאו ארקייד. Q*bert ו-Reactor הם בין מהדורות משחקי הווידאו המוכרות ביותר שלה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E92A22</color>
+			<colorEnd>F9C744</colorEnd>
+		</image>
 	</view>
 </theme>

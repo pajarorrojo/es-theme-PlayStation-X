@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Pr Boom</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>This collection runs classic Doom-engine games through a compatible source port. The original game data or compatible community WAD files provide the maps, graphics and sounds.</text>
+			<text lang="es">Esta colección ejecuta juegos clásicos del motor Doom a través de un puerto fuente compatible. Los datos originales del juego o los archivos WAD comunitarios compatibles proporcionan los mapas, gráficos y sonidos.</text>
+			<text lang="ca">Aquesta col·lecció executa jocs clàssics del motor Doom a través d'un port d'origen compatible. Les dades originals del joc o els fitxers WAD de la comunitat compatibles proporcionen els mapes, els gràfics i els sons.</text>
+			<text lang="eu">Bilduma honek Doom-engineko joko klasikoak exekutatzen ditu iturburu-ataka bateragarri baten bidez. Jatorrizko jokoaren datuek edo komunitateko WAD fitxategi bateragarriek mapak, grafikoak eta soinuak eskaintzen dituzte.</text>
+			<text lang="gl">Esta colección executa xogos clásicos do motor Doom a través dun porto de orixe compatible. Os datos orixinais do xogo ou os ficheiros WAD da comunidade compatibles proporcionan os mapas, os gráficos e os sons.</text>
+			<text lang="fr">Cette collection exécute les jeux classiques du moteur Doom via un port source compatible. Les données de jeu originales ou les fichiers WAD communautaires compatibles fournissent les cartes, les graphiques et les sons.</text>
+			<text lang="pt">Esta coleção roda jogos clássicos do mecanismo Doom por meio de uma porta de origem compatível. Os dados originais do jogo ou arquivos WAD da comunidade compatíveis fornecem os mapas, gráficos e sons.</text>
+			<text lang="it">Questa raccolta esegue i classici giochi Doom tramite una porta sorgente compatibile. I dati di gioco originali o i file WAD della community compatibile forniscono mappe, grafica e suoni.</text>
+			<text lang="de">Diese Sammlung führt klassische Doom-Engine-Spiele über einen kompatiblen Quellport aus. Die Original-Spieldaten oder kompatible Community-WAD-Dateien stellen die Karten, Grafiken und Sounds bereit.</text>
+			<text lang="pl">Ta kolekcja obsługuje klasyczne gry oparte na silniku Doom poprzez kompatybilny port źródłowy. Oryginalne dane gry lub kompatybilne pliki WAD społeczności zapewniają mapy, grafikę i dźwięki.</text>
+			<text lang="ru">Эта коллекция запускает классические игры на движке Doom через совместимый исходный порт. Исходные данные игры или совместимые файлы WAD сообщества предоставляют карты, графику и звуки.</text>
+			<text lang="zh">该系列通过兼容的源端口运行经典的 Doom 引擎游戏。原始游戏数据或兼容的社区WAD文件提供地图、图形和声音。</text>
+			<text lang="ja">このコレクションは、互換性のあるソース ポートを介してクラシックな Doom エンジン ゲームを実行します。オリジナルのゲーム データまたは互換性のあるコミュニティ WAD ファイルによって、マップ、グラフィックス、およびサウンドが提供されます。</text>
+			<text lang="ar">تعمل هذه المجموعة على تشغيل ألعاب Doom-engine الكلاسيكية من خلال منفذ مصدر متوافق. توفر بيانات اللعبة الأصلية أو ملفات WAD المجتمعية المتوافقة الخرائط والرسومات والأصوات.</text>
+			<text lang="he">אוסף זה מריץ משחקי Doom-motor קלאסיים דרך יציאת מקור תואמת. נתוני המשחק המקוריים או קובצי WAD תואמים של הקהילה מספקים את המפות, הגרפיקה והצלילים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>B12823</color>
+			<colorEnd>F07723</colorEnd>
+		</image>
 	</view>
 </theme>

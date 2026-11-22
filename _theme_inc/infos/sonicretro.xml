@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Sonic Retro Engine</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>This collection groups compatible Sonic games built on the Retro Engine, the engine used by several modern versions of classic Sonic titles.</text>
+			<text lang="es">Esta colección agrupa juegos de Sonic compatibles creados con Retro Engine, el motor utilizado por varias versiones modernas de títulos clásicos de Sonic.</text>
+			<text lang="ca">Aquesta col·lecció agrupa els jocs de Sonic compatibles construïts amb Retro Engine, el motor utilitzat per diverses versions modernes dels títols clàssics de Sonic.</text>
+			<text lang="eu">Bilduma honek Retro Engine-n eraikitako Sonic joko bateragarriak biltzen ditu, Sonic titulu klasikoen hainbat bertsio modernok erabiltzen duten motorra.</text>
+			<text lang="gl">Esta colección agrupa os xogos de Sonic compatibles construídos no Retro Engine, o motor utilizado por varias versións modernas dos títulos clásicos de Sonic.</text>
+			<text lang="fr">Cette collection regroupe des jeux Sonic compatibles construits sur le Retro Engine, le moteur utilisé par plusieurs versions modernes des titres Sonic classiques.</text>
+			<text lang="pt">Esta coleção agrupa jogos Sonic compatíveis construídos no Retro Engine, o motor usado por diversas versões modernas de títulos clássicos do Sonic.</text>
+			<text lang="it">Questa raccolta raggruppa i giochi Sonic compatibili basati sul Retro Engine, il motore utilizzato da diverse versioni moderne dei classici titoli Sonic.</text>
+			<text lang="de">Diese Sammlung umfasst kompatible Sonic-Spiele, die auf der Retro Engine basieren, der Engine, die von mehreren modernen Versionen klassischer Sonic-Titel verwendet wird.</text>
+			<text lang="pl">Ta kolekcja grupuje kompatybilne gry Sonic zbudowane na silniku Retro Engine, używanym przez kilka nowoczesnych wersji klasycznych tytułów Sonic.</text>
+			<text lang="ru">В этой коллекции собраны совместимые игры Sonic, созданные на Retro Engine, движке, используемом в нескольких современных версиях классических игр Sonic.</text>
+			<text lang="zh">该系列将基于复古引擎构建的兼容索尼克游戏组合在一起，该引擎被多个经典索尼克游戏的现代版本所使用。</text>
+			<text lang="ja">このコレクションは、クラシックなソニック タイトルのいくつかの最新バージョンで使用されているエンジンであるレトロ エンジン上に構築された互換性のあるソニック ゲームをグループ化します。</text>
+			<text lang="ar">تجمع هذه المجموعة ألعاب Sonic المتوافقة المبنية على محرك Retro Engine، وهو المحرك الذي تستخدمه العديد من الإصدارات الحديثة من عناوين Sonic الكلاسيكية.</text>
+			<text lang="he">אוסף זה מקבץ משחקי Sonic תואמים הבנויים על Retro Engine, המנוע המשמש מספר גרסאות מודרניות של כותרי Sonic קלאסיים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FEC000</color>
+			<colorEnd>0268D0</colorEnd>
+		</image>
 	</view>
 </theme>

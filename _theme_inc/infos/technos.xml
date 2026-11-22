@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Technos</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Technos Japan developed arcade games including Double Dragon and the Kunio-kun series. Its beat-'em-ups helped establish two-player cooperative combat in arcades.</text>
+			<text lang="es">Technos Japan desarrolló juegos arcade que incluyen Double Dragon y la serie Kunio-kun. Sus beat'em-ups ayudaron a establecer el combate cooperativo para dos jugadores en las salas de juegos.</text>
+			<text lang="ca">Technos Japan va desenvolupar jocs d'arcade com Double Dragon i la sèrie Kunio-kun. Els seus beat-'em-ups van ajudar a establir un combat cooperatiu de dos jugadors a les arcades.</text>
+			<text lang="eu">Technos Japan-ek arcade jokoak garatu zituen, besteak beste, Double Dragon eta Kunio-kun seriea. Bere beat-'em-up-ek bi jokalariren arteko borroka kooperatiboa ezartzen lagundu zuten arkupeetan.</text>
+			<text lang="gl">Technos Japan desenvolveu xogos de arcade, incluíndo Double Dragon e a serie Kunio-kun. Os seus golpes axudaron a establecer un combate cooperativo de dous xogadores en salas recreativas.</text>
+			<text lang="fr">Technos Japan a développé des jeux d'arcade dont Double Dragon et la série Kunio-kun. Ses beat-'em-ups ont contribué à établir des combats coopératifs à deux joueurs dans les salles d'arcade.</text>
+			<text lang="pt">A Technos Japan desenvolveu jogos de arcade, incluindo Double Dragon e a série Kunio-kun. Seus beat-'em-ups ajudaram a estabelecer o combate cooperativo para dois jogadores nos fliperamas.</text>
+			<text lang="it">Technos Japan ha sviluppato giochi arcade tra cui Double Dragon e la serie Kunio-kun. I suoi picchiaduro hanno contribuito a stabilire il combattimento cooperativo per due giocatori nelle sale giochi.</text>
+			<text lang="de">Technos Japan entwickelte Arcade-Spiele, darunter Double Dragon und die Kunio-kun-Serie. Seine Beat-’em-Ups trugen dazu bei, kooperative Zwei-Spieler-Kämpfe in Spielhallen zu etablieren.</text>
+			<text lang="pl">Firma Technos Japan opracowała gry zręcznościowe, w tym serię Double Dragon i Kunio-kun. Jej bijatyki pomogły w stworzeniu kooperacyjnej walki dla dwóch graczy w salonach gier.</text>
+			<text lang="ru">Technos Japan разработала аркадные игры, включая Double Dragon и серию Kunio-kun. Его бит-эм-апы помогли организовать совместные бои для двух игроков на игровых автоматах.</text>
+			<text lang="zh">Technos Japan 开发的街机游戏包括《双截龙》和《国男君》系列。它的格斗游戏有助于在街机中建立两人合作战斗。</text>
+			<text lang="ja">テクノスジャパンは、「ダブルドラゴン」や「くにおくん」シリーズなどのアーケードゲームを開発しました。その格闘ゲームは、アーケードでの 2 プレイヤーの協力戦闘を確立するのに役立ちました。</text>
+			<text lang="ar">قامت شركة Technos Japan بتطوير ألعاب آركيد بما في ذلك Double Dragon وسلسلة Kunio-kun. ساعدت عمليات الضرب الخاصة بها في إنشاء قتال تعاوني بين لاعبين في الأروقة.</text>
+			<text lang="he">Technos Japan פיתחה משחקי ארקייד כולל Double Dragon וסדרת Kunio-kun. ה-beat-em-ups שלו עזרו לבסס קרב שיתופי של שני שחקנים בארקייד.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>ECBA89</color>
+			<colorEnd>7E472D</colorEnd>
+		</image>
 	</view>
 </theme>

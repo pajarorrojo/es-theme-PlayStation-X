@@ -1,0 +1,55 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Ion Fury</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Ion Fury is a cyberpunk first-person shooter developed by Voidpoint and published by 3D Realms in 2019. Shelly “Bombshell” Harrison battles the forces of Dr. Jadus Heskel in Neo D.C.
+
+The game uses EDuke32, a modern version of the Build engine. Its sprite-based enemies and hand-crafted levels recall the shooters of the 1990s. Batocera requires the original game data.</text>
+			<text lang="es">Ion Fury es un juego de disparos de estética ciberpunk en primera persona, desarrollado por Voidpoint y publicado por 3D Realms en 2019. Shelly «Bombshell» Harrison se enfrenta a las fuerzas del doctor Jadus Heskel en Neo D. C.
+
+El juego utiliza EDuke32, una versión moderna del motor Build. Sus enemigos representados con sprites y sus niveles diseñados a mano recuerdan a los juegos de disparos de los años noventa. Batocera necesita los datos originales del juego.</text>
+			<text lang="ca">Ion Fury és un joc de trets en primera persona d’estètica ciberpunk, desenvolupat per Voidpoint i publicat per 3D Realms el 2019. Shelly «Bombshell» Harrison s’enfronta a les forces del doctor Jadus Heskel a Neo D. C.
+
+El joc utilitza EDuke32, una versió moderna del motor Build. Els enemics amb sprites i els nivells dissenyats a mà recorden els jocs de trets dels anys noranta. Batocera necessita les dades originals del joc.</text>
+			<text lang="eu">Ion Fury Voidpointek garatu eta 3D Realmsek 2019an argitaratutako lehen pertsonako tiro-joko ziberpunka da. Shelly «Bombshell» Harrisonek Jadus Heskel doktorearen indarrei aurre egiten die Neo D.C.n.
+
+Jokoak EDuke32 erabiltzen du, Build motorraren bertsio modernoa. Sprite bidezko etsaiek eta eskuz diseinatutako mailek 1990eko hamarkadako tiro-jokoak gogorarazten dituzte. Batocerak jatorrizko jokoaren datuak behar ditu.</text>
+			<text lang="gl">Ion Fury é un xogo de disparos en primeira persoa de estética ciberpunk, desenvolvido por Voidpoint e publicado por 3D Realms en 2019. Shelly «Bombshell» Harrison enfróntase ás forzas do doutor Jadus Heskel en Neo D. C.
+
+O xogo usa EDuke32, unha versión moderna do motor Build. Os inimigos feitos con sprites e os niveis deseñados á man lembran os xogos de disparos dos anos noventa. Batocera precisa os datos orixinais do xogo.</text>
+			<text lang="fr">Ion Fury est un jeu de tir cyberpunk à la première personne développé par Voidpoint et publié par 3D Realms en 2019. Shelly « Bombshell » Harrison affronte les forces du docteur Jadus Heskel à Neo D.C.
+
+Le jeu utilise EDuke32, une version moderne du moteur Build. Ses ennemis en sprites et ses niveaux conçus à la main rappellent les jeux de tir des années 1990. Batocera nécessite les données du jeu original.</text>
+			<text lang="pt">Ion Fury é um jogo de tiro ciberpunk na primeira pessoa, desenvolvido pela Voidpoint e publicado pela 3D Realms em 2019. Shelly «Bombshell» Harrison enfrenta as forças do Dr. Jadus Heskel em Neo D.C.
+
+O jogo utiliza o EDuke32, uma versão moderna do motor Build. Os inimigos em sprites e os níveis concebidos à mão evocam os jogos de tiro dos anos 90. O Batocera necessita dos dados originais do jogo.</text>
+			<text lang="it">Ion Fury è uno sparatutto cyberpunk in prima persona sviluppato da Voidpoint e pubblicato da 3D Realms nel 2019. Shelly «Bombshell» Harrison affronta le forze del dottor Jadus Heskel a Neo D.C.
+
+Il gioco usa EDuke32, una versione moderna del motore Build. I nemici in sprite e i livelli progettati a mano ricordano gli sparatutto degli anni Novanta. Batocera richiede i dati originali del gioco.</text>
+			<text lang="de">Ion Fury ist ein Cyberpunk-Ego-Shooter, den Voidpoint entwickelte und 3D Realms 2019 veröffentlichte. Shelly „Bombshell“ Harrison tritt in Neo D.C. gegen die Truppen von Dr. Jadus Heskel an.
+
+Das Spiel nutzt EDuke32, eine moderne Version der Build-Engine. Gegner als Sprites und von Hand gestaltete Level erinnern an Shooter der 1990er-Jahre. Batocera benötigt die Originalspieldaten.</text>
+			<text lang="pl">Ion Fury to cyberpunkowa strzelanka pierwszoosobowa stworzona przez Voidpoint i wydana przez 3D Realms w 2019 roku. Shelly „Bombshell” Harrison walczy z siłami doktora Jadusa Heskela w Neo D.C.
+
+Gra korzysta z EDuke32, współczesnej wersji silnika Build. Przeciwnicy w postaci sprite’ów i ręcznie projektowane poziomy nawiązują do strzelanek z lat 90. Batocera wymaga oryginalnych danych gry.</text>
+			<text lang="ru">Ion Fury — киберпанковый шутер от первого лица, разработанный Voidpoint и выпущенный 3D Realms в 2019 году. Шелли «Бомба» Харрисон сражается с силами доктора Джейдуса Хескела в Нео-Ди-Си.
+
+Игра использует EDuke32, современную версию движка Build. Спрайтовые противники и созданные вручную уровни напоминают о шутерах 1990-х. Batocera требует оригинальные данные игры.</text>
+			<text lang="zh">《Ion Fury》是一款赛博朋克第一人称射击游戏，由 Voidpoint 开发并由 3D Realms 于 2019 年发行。谢莉「炸弹」哈里森在新华盛顿对抗贾杜斯·赫斯克尔博士的势力。
+
+游戏采用 Build 引擎的现代版本 EDuke32。精灵图敌人与手工设计的关卡延续了 1990 年代射击游戏的风格。Batocera 需要原版游戏数据。</text>
+			<text lang="ja">Ion Furyは、Voidpointが開発し、3D Realmsが2019年に発売したサイバーパンクのファーストパーソン・シューティングゲームです。シェリー「ボムシェル」ハリソンがネオD.C.でジェイダス・ヘスケル博士の部隊に立ち向かいます。
+
+Buildエンジンの現代版であるEDuke32を使用しています。スプライトで描かれた敵と手作りのステージは、1990年代のシューティングゲームを思わせます。Batoceraではオリジナルのゲームデータが必要です。</text>
+			<text lang="ar">Ion Fury لعبة تصويب من منظور الشخص الأول بطابع السايبربانك. طوّرتها Voidpoint ونشرتها 3D Realms عام 2019. تواجه شيلي «بومبشيل» هاريسون قوات الدكتور جادوس هيسكل في نيو دي سي.
+
+تستخدم اللعبة EDuke32، وهو إصدار حديث من محرك Build. يحاكي الأعداء المصمّمون برسوم ثنائية الأبعاد والمراحل المصمّمة يدويًا أسلوب ألعاب التصويب في التسعينيات. تحتاج Batocera إلى بيانات اللعبة الأصلية.</text>
+			<text lang="he">Ion Fury הוא משחק יריות סייברפאנק בגוף ראשון שפיתחה Voidpoint והפיצה 3D Realms ב-2019. שלי ״בומבשל״ הריסון נלחמת בכוחותיו של ד״ר ג׳יידוס הסקל בנאו די. סי.
+
+המשחק משתמש ב-EDuke32, גרסה מודרנית של מנוע Build. האויבים המבוססים על ספרייטים והשלבים שעוצבו ידנית מזכירים את משחקי היריות של שנות התשעים. Batocera דורשת את נתוני המשחק המקוריים.</text>
+		</text>
+	</view>
+</theme>

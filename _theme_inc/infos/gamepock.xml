@@ -9,15 +9,40 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Epoch Game Pocket Computer is a second-generation handheld game console released by Epoch Co. in Japan in 1984 for 12,000 Japanese yen. It is also known as Pokekon and was one of the very few truly handheld systems to be released in the early 1980s, preceding the Game Boy by 5 years.</text>
-			<text lang="es,gl,ca,eu">Epoch Game Pocket Computer es la segunda consola de videojuegos portátil del mundo con cartuchos reemplazables, lanzada por Epoch exclusivamente para el mercado japonés en 1984 por 12.000 yen. 
+			<text lang="es">Epoch Game Pocket Computer es la segunda consola de videojuegos portátil del mundo con cartuchos reemplazables, lanzada por Epoch exclusivamente para el mercado japonés en 1984 por 12.000 yen. 
 				
 También se conocía como Pokekon y fue uno de los pocos sistemas verdaderamente portátiles que se lanzó a principios de la década de 1980, precediendo a la Game Boy en 5 años.
 			</text>
+			<text lang="gl">Epoch Game Pocket Computer é a segunda consola de videoxogos portátiles do mundo con cartuchos substituíbles, lanzada por Epoch exclusivamente para o mercado xaponés en 1984 por 12.000 yenes.
+
+Tamén era coñecido como Pokekon e foi un dos poucos sistemas verdadeiramente portátiles que se lanzaron a principios da década de 1980, precediendo ao Game Boy en 5 anos.</text>
+			<text lang="ca">Epoch Game Pocket Computer és la segona consola de videojocs portàtils del món amb cartuchos substituïbles, llançada per Epoch exclusivament pel mercat japonès el 1984 per 12.000 yenes.
+
+També era conegut com Pokekon i va ser un dels pocs sistemes realment portàtils que es van llançar a principis de la dècada de 1980, precedent el Game Boy en 5 anys.</text>
+			<text lang="eu">Epoch Game Pocket Computer munduko bigarren bideo-jokoen kontsola eramangarria da kartuxe ordezkoekin, Epoch-ek Japoniako merkaturako bakarrik kaleratu zuen 1984an 12.000 yenengatik.
+
+Pokekon izenarekin ere ezaguna zen eta 1980ko hamarkadaren hasieran kaleratu ziren sistema benetan eramangarrienetako bat izan zen, Game Boy baino 5 urte lehenago.</text>
+			<text lang="fr">L'Epoch Game Pocket Computer est une console de jeu portable de deuxième génération lancée par Epoch Co. au Japon en 1984 pour 12 000 yens japonais. Il est également connu sous le nom de Pokekon et était l'un des très rares systèmes véritablement portables à être commercialisés au début des années 1980, précédant de 5 ans la Game Boy.</text>
+			<text lang="pt">O Epoch Game Pocket Computer é um console de videogame portátil de segunda geração lançado pela Epoch Co. no Japão em 1984 por 12.000 ienes japoneses. Também é conhecido como Pokekon e foi um dos poucos sistemas verdadeiramente portáteis a ser lançado no início dos anos 1980, precedendo o Game Boy em 5 anos.</text>
+			<text lang="it">Epoch Game Pocket Computer è una console di gioco portatile di seconda generazione rilasciata da Epoch Co. in Giappone nel 1984 per 12.000 yen giapponesi. È conosciuto anche come Pokekon ed è stato uno dei pochissimi sistemi portatili ad essere rilasciato all'inizio degli anni '80, precedendo il Game Boy di 5 anni.</text>
+			<text lang="de">Der Epoch Game Pocket Computer ist eine Handheld-Spielekonsole der zweiten Generation, die 1984 von Epoch Co. in Japan für 12.000 japanische Yen herausgebracht wurde. Es ist auch als Pokekon bekannt und war eines der wenigen echten Handheld-Systeme, das in den frühen 1980er Jahren auf den Markt kam, fünf Jahre vor dem Game Boy.</text>
+			<text lang="pl">Epoch Game Pocket Computer to przenośna konsola do gier drugiej generacji wydana przez firmę Epoch Co. w Japonii w 1984 roku za 12 000 jenów japońskich. Znany jest również jako Pokekon i był jednym z niewielu prawdziwie przenośnych systemów, które zostały wypuszczone na rynek na początku lat 80., poprzedzając Game Boya o 5 lat.</text>
+			<text lang="ru">Карманный компьютер Epoch Game — портативная игровая консоль второго поколения, выпущенная компанией Epoch Co. в Японии в 1984 году за 12 000 японских иен. Он также известен как Pokekon и был одной из немногих по-настоящему портативных систем, выпущенных в начале 1980-х годов, на 5 лет опередив Game Boy.</text>
+			<text lang="zh">Epoch Game Pocket Computer是Epoch Co.于1984年在日本推出的第二代掌上游戏机，售价12000日元。它也被称为 Pokekon，是 20 世纪 80 年代初发布的极少数真正的手持系统之一，比 Game Boy 早 5 年。</text>
+			<text lang="ja">エポックゲームポケットコンピュータは、1984年に日本のエポック社から12,000円で発売された第2世代の携帯ゲーム機です。これはポケコンとしても知られ、ゲームボーイより 5 年前に 1980 年代初頭に発売された数少ない真のハンドヘルド システムの 1 つでした。</text>
+			<text lang="ar">The Epoch Game Pocket Computer عبارة عن وحدة تحكم ألعاب محمولة من الجيل الثاني تم إصدارها بواسطة شركة Epoch Co. في اليابان في عام 1984 مقابل 12000 ين ياباني. يُعرف أيضًا باسم Pokekon وكان أحد الأنظمة المحمولة القليلة جدًا التي تم إصدارها في أوائل الثمانينيات، قبل إصدار Game Boy بخمس سنوات.</text>
+			<text lang="he">Epoch Game Pocket Computer הוא קונסולת משחקי כף יד מהדור השני שיצאה על ידי Epoch Co. ביפן ב-1984 תמורת 12,000 ין יפני. היא ידועה גם בשם Pokekon והייתה אחת ממערכות כף היד הבודדות ששוחררו בתחילת שנות ה-80, לפני ה-Game Boy ב-5 שנים.</text>
 		</text>
 				
 
 		<text name="system_name" extra="true">
 			<text>Game Pocket Computer</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0066</color>
+			<colorEnd>FF00FF</colorEnd>
+		</image>
 	</view>
 </theme>

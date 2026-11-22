@@ -4,7 +4,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
     <formatVersion>7</formatVersion>
  
-    <view name="grid">
+    <view name="grid, gamecarousel">
 
       <image name="overlay-art" extra="static">
         <path>
@@ -14,12 +14,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || startswith(lower({game:name} + ' ' + {game:rom}), 'final fantasy ix') || startswith(lower({game:name} + ' ' + {game:rom}), 'final fantasy 9') ? '${themePath}/${theme.overlayArtsPath}/Final Fantasy IX.png' : ''
           || startswith(lower({game:name} + ' ' + {game:rom}), 'final fantasy x ') || startswith(lower({game:name} + ' ' + {game:rom}), 'final fantasy 10 ') ? '${themePath}/${theme.overlayArtsPath}/Final Fantasy X.png' : ''
           || startswith(lower({game:name} + ' ' + {game:rom}), 'final fantasy xiii ') || startswith(lower({game:name} + ' ' + {game:rom}), 'final fantasy 13 ') ? '${themePath}/${theme.overlayArtsPath}/Final Fantasy XIII.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art1" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'nights into dreams') ? '${themePath}/${theme.overlayArtsPath}/Nights into dreams.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'nights into dreams') ? '${themePath}/${theme.overlayArtsPath}/Nights into dreams.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'ghost of tsushima') ? '${themePath}/${theme.overlayArtsPath}/Ghost of Tsushima.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'dragon ball') || contains(lower({game:name} + ' ' + {game:rom}), 'dragonball') ? '${themePath}/${theme.overlayArtsPath}/Dragon Ball.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'pac-man') || contains(lower({game:name} + ' ' + {game:rom}), 'pacman') || contains(lower({game:name} + ' ' + {game:rom}), 'pac-land') ? '${themePath}/${theme.overlayArtsPath}/Pac-Man.png' : ''
@@ -29,12 +24,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'metal slug') ? '${themePath}/${theme.overlayArtsPath}/Metal Slug.png' : ''
           || (contains(lower({game:name} + ' ' + {game:rom}), 'super ghouls') || contains(lower({game:name} + ' ' + {game:rom}), 'makaimura') || ( contains(lower({game:name} + ' ' + {game:rom}), 'ghosts') &amp;&amp; ( contains(lower({game:name} + ' ' + {game:rom}), 'goblins') || contains(lower({game:name} + ' ' + {game:rom}), 'ghouls') ) ) ) ? '${themePath}/${theme.overlayArtsPath}/Ghosts Goblins.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'rayman') ? '${themePath}/${theme.overlayArtsPath}/Rayman.png' : ''
-        </path>
-      </image>
-
-      <image name="overlay-art2" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'last of us') ? '${themePath}/${theme.overlayArtsPath}/Last of Us.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'last of us') ? '${themePath}/${theme.overlayArtsPath}/Last of Us.png' : ''
           || contains(lower({game:name}), 'zelda') &amp;&amp; !contains(lower({game:name}), 'ocarina') &amp;&amp; !contains(lower({game:name}), 'breath') ? '${themePath}/${theme.overlayArtsPath}/Zelda.png' : ''
           || contains(lower({game:name}), 'zelda') &amp;&amp; contains(lower({game:name}), 'ocarina')  ? '${themePath}/${theme.overlayArtsPath}/Zelda Ocarina.png' : ''
           || contains(lower({game:name}), 'zelda') &amp;&amp; contains(lower({game:name}), 'breath')  ? '${themePath}/${theme.overlayArtsPath}/systems/wiiu.png' : ''
@@ -44,12 +34,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name}), 'sonic the hedgehog') || !contains(lower({game:name}), 'boom')  &amp;&amp; !contains(lower({game:name}), 'knuckles')  &amp;&amp; contains(lower({game:name}), 'sonic')  &amp;&amp; contains(lower({game:publisher}), 'sega') ? '${themePath}/${theme.overlayArtsPath}/Sonic the Hedgehog.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'mario ') ? '${themePath}/${theme.overlayArtsPath}/Mario.png' : ''
           || contains(lower({game:name}), 'knuckles') ? '${themePath}/${theme.overlayArtsPath}/Knuckles.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art3" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'superman') ? '${themePath}/${theme.overlayArtsPath}/Superman.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'superman') ? '${themePath}/${theme.overlayArtsPath}/Superman.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'akumajou') || contains(lower({game:name} + ' ' + {game:rom}), 'castlevania') ? '${themePath}/${theme.overlayArtsPath}/Castlevania.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'earthworm jim') ? '${themePath}/${theme.overlayArtsPath}/Earthworm Jim.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'borderlands') ? '${themePath}/${theme.overlayArtsPath}/Borderlands.png' : ''
@@ -59,12 +44,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'tetris') ? '${themePath}/${theme.overlayArtsPath}/Tetris.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'monkey island') ? '${themePath}/${theme.overlayArtsPath}/Monkey Island.png' : ''
           || contains({game:name}, 'Ys') ? '${themePath}/${theme.overlayArtsPath}/Ys.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art4" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'bubsy') ? '${themePath}/${theme.overlayArtsPath}/Bubsy.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'bubsy') ? '${themePath}/${theme.overlayArtsPath}/Bubsy.png' : ''
           || contains(lower({game:name}), 'crash bandicoot') || contains(lower({game:name}), 'crash team racing') || contains(lower({game:rom}), 'crash bandicoot') || contains(lower({game:rom}), 'crash team racing') ? '${themePath}/${theme.overlayArtsPath}/Crash Bandicoot.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'naruto')  ? '${themePath}/${theme.overlayArtsPath}/Naruto.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'road rash') ? '${themePath}/${theme.overlayArtsPath}/Road Rash.png' : ''
@@ -74,12 +54,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'bomb jack') ? '${themePath}/${theme.overlayArtsPath}/Bomb Jack.png' : ''
           || contains(lower({game:name}), 'barbarian') &amp;&amp; !contains(lower({game:developer}), 'psygnosis') &amp;&amp;  !contains(lower({game:publisher}), 'psygnosis') ? '${themePath}/${theme.overlayArtsPath}/Barbarian.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'fire emblem') ? '${themePath}/${theme.overlayArtsPath}/Fire Emblem.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art5" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'scooby') ? '${themePath}/${theme.overlayArtsPath}/Scooby.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'scooby') ? '${themePath}/${theme.overlayArtsPath}/Scooby.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'lucky luke') ? '${themePath}/${theme.overlayArtsPath}/Lucky Luke.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'samurai shodown') ? '${themePath}/${theme.overlayArtsPath}/Samurai Shodown.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'ninja turtles')
@@ -90,12 +65,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'sims') ? '${themePath}/${theme.overlayArtsPath}/sims.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'fist of the north star') || contains(lower({game:name} + ' ' + {game:rom}), 'hokuto no ken') || contains(lower({game:name} + ' ' + {game:rom}), 'hnk') ? '${themePath}/${theme.overlayArtsPath}/Fist of the North Star.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'suikoden') ? '${themePath}/${theme.overlayArtsPath}/suikoden.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art6" extra="static">
-          <path>
-          contains(lower({game:name}), 'super pang') || contains(lower({game:name}), 'pang!') || contains(lower({game:name}), 'mighty! pang') || contains(lower({game:name}), 'buster bros') || contains(lower({game:rom}), 'super pang') || contains(lower({game:rom}), 'buster bros') ? '${themePath}/${theme.overlayArtsPath}/Super Pang.png' : ''
+          || contains(lower({game:name}), 'super pang') || contains(lower({game:name}), 'pang!') || contains(lower({game:name}), 'mighty! pang') || contains(lower({game:name}), 'buster bros') || contains(lower({game:rom}), 'super pang') || contains(lower({game:rom}), 'buster bros') ? '${themePath}/${theme.overlayArtsPath}/Super Pang.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'bugs bunny') ? '${themePath}/${theme.overlayArtsPath}/Bugs Bunny.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'wacky races') || contains(lower({game:name}), 'autos locos') ? '${themePath}/${theme.overlayArtsPath}/Wacky Races.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'gundam') ? '${themePath}/${theme.overlayArtsPath}/Gundam.png' : ''
@@ -105,12 +75,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name}), 'tom') &amp;&amp; contains(lower({game:name}), 'jerry') ? '${themePath}/${theme.overlayArtsPath}/Tom Jerry.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'strider')  ? '${themePath}/${theme.overlayArtsPath}/Strider.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'shadow of the beast') ? '${themePath}/${theme.overlayArtsPath}/Shadow of the Beast.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art7" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'metal gear') ? '${themePath}/${theme.overlayArtsPath}/Metal Gear.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'metal gear') ? '${themePath}/${theme.overlayArtsPath}/Metal Gear.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'god of war') ? '${themePath}/${theme.overlayArtsPath}/God of War.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'metroid') ? '${themePath}/${theme.overlayArtsPath}/Metroid.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'star wars') ? '${themePath}/${theme.overlayArtsPath}/Star Wars.png' : ''
@@ -120,12 +85,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'dirge of cerberus') ? '${themePath}/${theme.overlayArtsPath}/Dirge of Cerberus.png' : ''
           || contains(lower({game:name}), 'final fantasy vi ') || contains(lower({game:name}), 'final fantasy 6 ') || contains(lower({game:rom}), 'final fantasy vi ') || contains(lower({game:rom}), 'final fantasy 6 ') ? '${themePath}/${theme.overlayArtsPath}/Final Fantasy VI.png' : ''
           || (contains(lower({game:name} + ' ' + {game:rom}), 'donkey kong') &amp;&amp; !contains(lower({game:name} + ' ' + {game:rom}), 'mario') ) ? '${themePath}/${theme.overlayArtsPath}/Donkey Kong.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art8" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'tomb raider') ? '${themePath}/${theme.overlayArtsPath}/Tomb Raider.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'tomb raider') ? '${themePath}/${theme.overlayArtsPath}/Tomb Raider.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'gears of war') ? '${themePath}/${theme.overlayArtsPath}/Gears of War.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'halo ') ? '${themePath}/${theme.overlayArtsPath}/Halo.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'king of fighters') &amp;&amp; !contains(lower({game:name} + ' ' + {game:rom}), 'fatal fury') ? '${themePath}/${theme.overlayArtsPath}/King of Fighters.png' : ''
@@ -135,12 +95,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'r-type') ? '${themePath}/${theme.overlayArtsPath}/R-Type.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'batman') ? '${themePath}/${theme.overlayArtsPath}/batman.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'tekken') ? '${themePath}/${theme.overlayArtsPath}/Tekken.png' : ''
-        </path>
-      </image>
-
-      <image name="overlay-art9" extra="static">
-          <path>
-          contains({game:name}, 'Lunar : ') || contains({game:name}, 'Lunar: ') || contains({game:name}, 'Lunar 2 : ') || contains({game:name}, 'Lunar 2: ') ? '${themePath}/${theme.overlayArtsPath}/Lunar.png' : ''
+          || contains({game:name}, 'Lunar : ') || contains({game:name}, 'Lunar: ') || contains({game:name}, 'Lunar 2 : ') || contains({game:name}, 'Lunar 2: ') ? '${themePath}/${theme.overlayArtsPath}/Lunar.png' : ''
           || contains(lower({game:name}), 'dragon') &amp;&amp; contains(lower({game:name}), 'lair') ? '${themePath}/${theme.overlayArtsPath}/Dragons Lair.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'doom') &amp;&amp; (contains(lower({game:developer}), 'id software') || contains(lower({game:publisher}), 'id software') ) ? '${themePath}/${theme.overlayArtsPath}/Doom.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'kingdom hearts') ? '${themePath}/${theme.overlayArtsPath}/Kingdom Hearts.png' : ''
@@ -150,12 +105,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'asterix') || contains(lower({game:name} + ' ' + {game:rom}), 'astérix') ? '${themePath}/${theme.overlayArtsPath}/Asterix.png' : ''
           || (contains(lower({game:name} + ' ' + {game:rom}), 'captain america') &amp;&amp; !contains(lower({game:name} + ' ' + {game:rom}), 'spider-man') &amp;&amp; !contains(lower({game:name} + ' ' + {game:rom}), 'spiderman') ) ? '${themePath}/${theme.overlayArtsPath}/Captain America.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'donald duck') ? '${themePath}/${theme.overlayArtsPath}/Donald Duck.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art10" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'flashback') ? '${themePath}/${theme.overlayArtsPath}/Flashback.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'flashback') ? '${themePath}/${theme.overlayArtsPath}/Flashback.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'mazinger') || contains(lower({game:name} + ' ' + {game:rom}), 'mazin wars') ? '${themePath}/${theme.overlayArtsPath}/Mazinger.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'zool') ? '${themePath}/${theme.overlayArtsPath}/Zool.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'lemmings') ? '${themePath}/${theme.overlayArtsPath}/Lemmings.png' : ''
@@ -165,12 +115,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'double dragon') ? '${themePath}/${theme.overlayArtsPath}/Double Dragon.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'robocop') ? '${themePath}/${theme.overlayArtsPath}/Robocop.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'phantasy star') ? '${themePath}/${theme.overlayArtsPath}/Phantasy Star.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art11" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'popeye') ? '${themePath}/${theme.overlayArtsPath}/popeye.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'popeye') ? '${themePath}/${theme.overlayArtsPath}/popeye.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'snoopy') ? '${themePath}/${theme.overlayArtsPath}/Snoopy.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'yojimbo') ? '${themePath}/${theme.overlayArtsPath}/Yojimbo.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'resident evil') ? '${themePath}/${theme.overlayArtsPath}/Resident Evil.png' : ''
@@ -180,12 +125,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'dragon quest') || contains(lower({game:name} + ' ' + {game:rom}), 'dragon warrior') ? '${themePath}/${theme.overlayArtsPath}/Dragon Quest.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'flintstones') || contains(lower({game:name} + ' ' + {game:rom}), 'picapiedra') ? '${themePath}/${theme.overlayArtsPath}/Flintstones.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'spongebob') ? '${themePath}/${theme.overlayArtsPath}/Spongebob.png' : ''
-          </path>
-      </image>
-
-      <image name="overlay-art12" extra="static">
-          <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'smurf') ? '${themePath}/${theme.overlayArtsPath}/Smurfs.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'smurf') ? '${themePath}/${theme.overlayArtsPath}/Smurfs.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'one piece') ? '${themePath}/${theme.overlayArtsPath}/One Piece.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'black ops') ? '${themePath}/${theme.overlayArtsPath}/Black Ops.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'cool spot') ? '${themePath}/${theme.overlayArtsPath}/Cool Spot.png' : ''
@@ -195,12 +135,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'shenmue') ? '${themePath}/${theme.overlayArtsPath}/Shenmue.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'virtua fighter') ? '${themePath}/${theme.overlayArtsPath}/Virtua Fighter.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'aladdin') ? '${themePath}/${theme.overlayArtsPath}/aladdin.png' : ''
-        </path>
-      </image>
-
-      <image name="overlay-art13" extra="static">
-        <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'toy story') ? '${themePath}/${theme.overlayArtsPath}/Toy Story.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'toy story') ? '${themePath}/${theme.overlayArtsPath}/Toy Story.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'buzz light') ? '${themePath}/${theme.overlayArtsPath}/Toy Story.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'ratchet') ? '${themePath}/${theme.overlayArtsPath}/ratchet.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'onimusha') ? '${themePath}/${theme.overlayArtsPath}/Onimusha.png' : ''
@@ -210,12 +145,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'darkstalkers') ? '${themePath}/${theme.overlayArtsPath}/darkstalkers.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'barbie') ? '${themePath}/${theme.overlayArtsPath}/barbie.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'altered beast') ? '${themePath}/${theme.overlayArtsPath}/Altered Beast.png' : ''
-        </path>
-      </image>
-
-      <image name="overlay-art14" extra="static">
-        <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'simpson') ? '${themePath}/${theme.overlayArtsPath}/Simpsons.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'simpson') ? '${themePath}/${theme.overlayArtsPath}/Simpsons.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'he-man' ) || contains(lower({game:name} + ' ' + {game:rom}), 'masters of the universe') ? '${themePath}/${theme.overlayArtsPath}/He-Man.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'kirby') ? '${themePath}/${theme.overlayArtsPath}/Kirby.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'streets of rage') ? '${themePath}/${theme.overlayArtsPath}/Streets of Rage.png' : ''
@@ -225,12 +155,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'fatal fury') ? '${themePath}/${theme.overlayArtsPath}/Fatal Fury.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'banjo') &amp;&amp; ( contains(lower({game:name} + ' ' + {game:rom}), 'kazooie') || contains(lower({game:name} + ' ' + {game:rom}), 'tooie') ) ? '${themePath}/${theme.overlayArtsPath}/Banjo Kazooie.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'kishin douji') || contains(lower({game:name} + ' ' + {game:rom}), 'zenki') || contains(lower({game:name} + ' ' + {game:rom}), 'vajra fight') ? '${themePath}/${theme.overlayArtsPath}/Vajra Fight.png' : ''        
-        </path>
-      </image>
-
-      <image name="overlay-art15" extra="static">
-        <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'hollow knight') ? '${themePath}/${theme.overlayArtsPath}/Hollow Knight.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'hollow knight') ? '${themePath}/${theme.overlayArtsPath}/Hollow Knight.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'ranma') ? '${themePath}/${theme.overlayArtsPath}/Ranma.png' : ''
           || contains(lower(' ' + {game:name} + ' ' + {game:rom} + ' '), ' aleste ') || contains(lower({game:name} + ' ' + {game:rom}), 'musha') || contains(lower(lower({game:name} + ' ' + {game:rom})), 'power strike') ? '${themePath}/${theme.overlayArtsPath}/Aleste.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'penguin') ? '${themePath}/${theme.overlayArtsPath}/Pentaro.png' : ''
@@ -240,12 +165,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'chrono trigger') ? '${themePath}/${theme.overlayArtsPath}/Chrono Trigger.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'spyro') ? '${themePath}/${theme.overlayArtsPath}/Spyro.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'parasite eve') ? '${themePath}/${theme.overlayArtsPath}/Parasite Eve.png' : ''
-        </path>
-      </image>
-
-      <image name="overlay-art16" extra="static">
-        <path>
-          contains(lower({game:name} + ' ' + {game:rom}), 'digimon') ? '${themePath}/${theme.overlayArtsPath}/Digimon.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'digimon') ? '${themePath}/${theme.overlayArtsPath}/Digimon.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'arkanoid') ? '${themePath}/${theme.overlayArtsPath}/Arkanoid.png' : ''
         </path>
       </image>

@@ -10,4 +10,23 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<colorEnd>1cdb16</colorEnd>
 		</image>
 	</view>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>CorsixTH is an open-source reimplementation of the Theme Hospital engine. It uses the original game's data to run the hospital management simulation on modern platforms.</text>
+			<text lang="es">CorsixTH es una reimplementación de código abierto del motor Theme Hospital. Utiliza los datos del juego original para ejecutar la simulación de gestión hospitalaria en plataformas modernas.</text>
+			<text lang="ca">CorsixTH és una reimplementació de codi obert del motor Theme Hospital. Utilitza les dades del joc original per executar la simulació de gestió hospitalària en plataformes modernes.</text>
+			<text lang="eu">CorsixTH Theme Hospital motorra kode irekiko berrezarpena da. Jatorrizko jokoaren datuak erabiltzen ditu ospitaleko kudeaketaren simulazioa plataforma modernoetan exekutatzeko.</text>
+			<text lang="gl">CorsixTH é unha reimplementación de código aberto do motor Theme Hospital. Usa os datos do xogo orixinal para executar a simulación de xestión hospitalaria en plataformas modernas.</text>
+			<text lang="fr">CorsixTH est une réimplémentation open source du moteur Theme Hospital. Il utilise les données du jeu original pour exécuter la simulation de gestion hospitalière sur des plateformes modernes.</text>
+			<text lang="pt">CorsixTH é uma reimplementação de código aberto do mecanismo Theme Hospital. Ele usa os dados do jogo original para executar a simulação de gerenciamento hospitalar em plataformas modernas.</text>
+			<text lang="it">CorsixTH è una reimplementazione open source del motore Theme Hospital. Utilizza i dati del gioco originale per eseguire la simulazione della gestione dell'ospedale su piattaforme moderne.</text>
+			<text lang="de">CorsixTH ist eine Open-Source-Neuimplementierung der Theme Hospital-Engine. Es nutzt die Daten des Originalspiels, um die Krankenhausmanagementsimulation auf modernen Plattformen auszuführen.</text>
+			<text lang="pl">CorsixTH to otwarta reimplementacja silnika Theme Hospital. Wykorzystuje dane z oryginalnej gry do uruchomienia symulacji zarządzania szpitalem na nowoczesnych platformach.</text>
+			<text lang="ru">CorsixTH — это переработка движка Theme Hospital с открытым исходным кодом. Он использует данные оригинальной игры для запуска моделирования управления больницей на современных платформах.</text>
+			<text lang="zh">CorsixTH 是主题医院引擎的开源重新实现。它使用原始游戏的数据在现代平台上运行医院管理模拟。</text>
+			<text lang="ja">CorsixTH は、Theme Hospital エンジンのオープンソースの再実装です。オリジナルのゲームのデータを使用して、最新のプラットフォームで病院経営シミュレーションを実行します。</text>
+			<text lang="ar">CorsixTH هو إعادة تنفيذ مفتوح المصدر لمحرك Theme Hospital. ويستخدم بيانات اللعبة الأصلية لتشغيل محاكاة إدارة المستشفى على المنصات الحديثة.</text>
+			<text lang="he">CorsixTH הוא יישום מחדש בקוד פתוח של מנוע Theme Hospital. It uses the original game's data to run the hospital management simulation on modern platforms.</text>
+		</text>
+	</view>
 </theme>

@@ -7,7 +7,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 <text>Keep out of the reach of children... Wink, wink; nudge, nudge.</text>
-<text lang="es,gl">Mantener fuera del alcance de los niños... Guiño, guiño; codazo, codazo.</text>
+<text lang="es">Mantener fuera del alcance de los niños... Guiño, guiño; codazo, codazo.</text>
+<text lang="gl">Manter fóra do alcance dos nenos... Gindo, gindo, coido, coido.</text>
 <text lang="ca">Manteniu fora de l'abast dels nens...</text>        
 <text lang="eu">Umeentzako erabilera debekatuta...</text>        
 <text lang="fr">Tenir hors de portée des enfants...</text>        
@@ -18,6 +19,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <text lang="ru">Хранить вне досягаемости детей...</text>        
 <text lang="zh">请勿让儿童接触...</text>        
 <text lang="ja">子供の手の届かない所に保管してください...</text>     
+			<text lang="ar">يُحفظ بعيدًا عن متناول الأطفال... غمز، غمز؛ دفعة، دفعة.</text>
+			<text lang="he">הרחק מהישג ידם של ילדים... קריצה, קריצה; דחיפה, דחיפה.</text>
 		</text>
 	</view>
 	<view name="system,detailed, grid">

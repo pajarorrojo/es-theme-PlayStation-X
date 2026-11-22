@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Is a handheld game console released in Japan by Bandai. It was developed by Gunpei Yokoi's company Koto Laboratory and Bandai, and was the last piece of hardware Yokoi developed before his death in 1997.</text>
-			<text lang="es,gl,ca,eu">WonderSwan (ワンダースワン) es una videoconsola portátil de 16 bits de la compañía Bandai que fue lanzada en Japón en 1999. Bandai siempre ha estado muy ligada al manga y al anime.</text>
+			<text lang="es">WonderSwan (ワンダースワン) es una videoconsola portátil de 16 bits de la compañía Bandai que fue lanzada en Japón en 1999. Bandai siempre ha estado muy ligada al manga y al anime.</text>
+			<text lang="gl">WonderSwan (ワンダースワン) é unha consola portátil de 16 bits da compañía Bandai que foi lanzada en Xapón en 1999. Bandai sempre estivo moi ligada ao manga e ao anime.</text>
+			<text lang="ca">WonderSwan (ワンダースワン) és una videoconsola portàtil de 16 bits de la companyia Bandai que va ser llançada al Japó el 1999. Bandai sempre ha estat molt ligada al manga i l'anime.</text>
+			<text lang="eu">WonderSwan (ワンダースワン) Bandai konpainiaren 16 biteko bideo kontsola eramangarria da. 1999an Japonian kaleratu zen. Bandai beti izan da manga eta animearekin lotuta.</text>
 			<text lang="fr">WonderSwan est une console de jeux vidéo 16 bits, portable, créée par Koto Laboratory — fondé par Gunpei Yokoi — et vendue par Bandai. L'inventeur de cette console est Gunpei Yokoi, le géniteur de la Game Boy.</text>
 			<text lang="pt">É um console portátil lançado pela Bandai em 1999 apenas no Japão, recebeu mais duas versões com melhorias, o WonderSwan Color e o Swan Crystal, juntos todos eles venderam 3,5 milhões de unidades.</text>
+			<text lang="it">È una console di gioco portatile rilasciata in Giappone da Bandai. È stato sviluppato dalla società Koto Laboratory e Bandai di Gunpei Yokoi ed è stato l'ultimo pezzo di hardware sviluppato da Yokoi prima della sua morte nel 1997.</text>
+			<text lang="de">Ist eine Handheld-Spielekonsole, die in Japan von Bandai veröffentlicht wurde. Es wurde von Gunpei Yokois Unternehmen Koto Laboratory und Bandai entwickelt und war die letzte Hardware, die Yokoi vor seinem Tod im Jahr 1997 entwickelt hatte.</text>
+			<text lang="pl">To przenośna konsola do gier wydana w Japonii przez firmę Bandai. Został opracowany przez firmę Gunpei Yokoi, Koto Laboratory i Bandai, i był ostatnim elementem sprzętu opracowanym przez Yokoi przed śmiercią w 1997 roku.</text>
+			<text lang="ru">— портативная игровая консоль, выпущенная в Японии компанией Bandai. Он был разработан компаниями Koto Laboratory и Bandai, принадлежащими Гумпею Ёкои, и был последним аппаратным обеспечением, разработанным Ёкоем перед своей смертью в 1997 году.</text>
+			<text lang="zh">是Bandai在日本发行的掌上游戏机。它由横井军平的公司 Koto Laboratory 和 Bandai 共同开发，是横井军平 1997 年去世前开发的最后一款硬件。</text>
+			<text lang="ja">バンダイから発売された日本の携帯ゲーム機です。これは横井軍平氏の会社であるコト研究所とバンダイによって開発され、1997 年に亡くなる前に横井氏が開発した最後のハードウェアでした。</text>
+			<text lang="ar">هي وحدة ألعاب محمولة تم إصدارها في اليابان بواسطة شركة بانداي. تم تطويره من قبل شركة Koto Laboratory وBandai التابعة لشركة Gunpei Yokoi، وكان آخر قطعة من الأجهزة التي طورها Yokoi قبل وفاته في عام 1997.</text>
+			<text lang="he">היא קונסולת משחקים כף יד שיצאה ביפן על ידי Bandai. הוא פותח על ידי חברת Koto Laboratory ו-Bandai של Gunpei Yokoi, והיה החלק האחרון של החומרה שפותח יוקוי לפני מותו ב-1997.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>WonderSwan</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0d002d</color>
+			<colorEnd>db1616</colorEnd>
+		</image>
 	</view>
 </theme>

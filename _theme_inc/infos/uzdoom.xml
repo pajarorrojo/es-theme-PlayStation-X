@@ -1,0 +1,31 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>UZDoom is an open-source port based on GZDoom for running classic Doom engine games and compatible mods.</text>
+			<text lang="es">UZDoom es un port de código abierto basado en GZDoom que permite jugar a títulos clásicos del motor Doom y a mods compatibles.</text>
+			<text lang="ca">UZDoom és un port de codi obert basat en GZDoom que permet executar jocs clàssics del motor Doom i modificacions compatibles.</text>
+			<text lang="eu">UZDoom GZDoom-en oinarritutako kode irekiko moldaketa da, Doom motorreko joko klasikoak eta mod bateragarriak exekutatzeko.</text>
+			<text lang="fr">UZDoom est un port open source basé sur GZDoom pour l'exécution de jeux de moteur Doom classiques et de mods compatibles.</text>
+			<text lang="pt">O UZDoom é um port de código aberto baseado no GZDoom para executar jogos clássicos do motor Doom e mods compatíveis.</text>
+			<text lang="it">UZDoom è una porta open source basata su GZDoom per l'esecuzione di giochi con motore Doom classico e mod compatibili.</text>
+			<text lang="ja">UZDoom は,古典的な Doom エンジンゲームと互換性のあるモッドを実行するための GZDoom をベースにしたオープンソースポートです.</text>
+			<text lang="de">UZDoom ist ein Open-Source-Port basierend auf GZDoom für den Betrieb klassischer Doom-Engine-Spiele und kompatibler Mods.</text>
+			<text lang="ar">UZDoom هو منفذ مفتوح المصدر على أساس GZDoom لتشغيل ألعاب محرك Doom الكلاسيكية والتنمية المتماشىة.</text>
+			<text lang="he">UZDoom הוא פורט קוד פתוח המבוסס על GZDoom עבור ניצול משחקי מנועי Doom קלאסיים ומודות מתאימים.</text>
+			<text lang="ru">UZDoom - это порт с открытым исходным кодом, основанный на GZDoom для запуска классических игр на двигателях Doom и совместимых модов.</text>
+			<text lang="pl">UZDoom to port open source oparty na GZDoom do uruchamiania klasycznych gier z silnikiem Doom i kompatybilnych modów.</text>
+			<text lang="zh">UZDoom是基于GZDoom的开源端口,用于运行经典的 Doom引擎游戏和兼容的 mods.</text>
+			<text lang="gl">UZDoom é unha adaptación de código aberto baseada en GZDoom para executar xogos clásicos do motor Doom e modificacións compatibles.</text>
+		</text>
+		<text name="system_name" extra="true">
+			<text>UZDoom</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>A92119</color>
+			<colorEnd>FF9E35</colorEnd>
+		</image>
+	</view>
+</theme>

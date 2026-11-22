@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Century Electronics</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Century Electronics produced early coin-operated games in the United Kingdom. Its arcade catalogue includes Hunchback and other titles from the early 1980s.</text>
+			<text lang="es">Century Electronics produjo los primeros juegos que funcionan con monedas en el Reino Unido. Su catálogo de arcade incluye Hunchback y otros títulos de principios de los 80.</text>
+			<text lang="ca">Century Electronics va produir els primers jocs operats amb monedes al Regne Unit. El seu catàleg arcade inclou Geperut i altres títols de principis dels anys vuitanta.</text>
+			<text lang="eu">Century Electronics-ek txanpon bidezko jokoak ekoitzi zituen Erresuma Batuan. Bere arcade katalogoak 1980ko hamarkadaren hasierako Hunchback eta beste titulu batzuk biltzen ditu.</text>
+			<text lang="gl">Century Electronics produciu os primeiros xogos operados con moedas no Reino Unido. O seu catálogo de xogos recreativos inclúe Hunchback e outros títulos de principios dos anos 80.</text>
+			<text lang="fr">Century Electronics a produit les premiers jeux à pièces au Royaume-Uni. Son catalogue d'arcade comprend Bossu et d'autres titres du début des années 1980.</text>
+			<text lang="pt">A Century Electronics produziu os primeiros jogos operados por moedas no Reino Unido. Seu catálogo de arcade inclui Hunchback e outros títulos do início dos anos 1980.</text>
+			<text lang="it">Century Electronics ha prodotto i primi giochi a gettoni nel Regno Unito. Il suo catalogo arcade include Hunchback e altri titoli dei primi anni '80.</text>
+			<text lang="de">Century Electronics produzierte frühe münzbetriebene Spiele im Vereinigten Königreich. Der Arcade-Katalog umfasst Hunchback und andere Titel aus den frühen 1980er Jahren.</text>
+			<text lang="pl">Century Electronics wyprodukowało wczesne gry na monety w Wielkiej Brytanii. W katalogu gier zręcznościowych znajduje się Dzwonnik i inne tytuły z początku lat 80.</text>
+			<text lang="ru">Century Electronics производила первые монетные игры в Соединенном Королевстве. В его каталог игровых автоматов входят Hunchback и другие игры начала 1980-х годов.</text>
+			<text lang="zh">世纪电子公司在英国生产早期的投币游戏。其街机目录包括 Hunchback 和 20 世纪 80 年代初期的其他游戏。</text>
+			<text lang="ja">Century Electronics は、英国で初期のコイン式ゲームを製造しました。そのアーケード カタログには、1980 年代初頭の Hunchback やその他のタイトルが含まれています。</text>
+			<text lang="ar">أنتجت شركة Century Electronics ألعابًا مبكرة تعمل بقطع النقود المعدنية في المملكة المتحدة. يتضمن كتالوج الآركيد الخاص بها Hunchback وألقاب أخرى من أوائل الثمانينيات.</text>
+			<text lang="he">Century Electronics ייצרה משחקים מוקדמים המופעלים על מטבעות בבריטניה. קטלוג הארקייד שלו כולל גיבן וכותרים אחרים מתחילת שנות השמונים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

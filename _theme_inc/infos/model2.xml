@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SEGA Model 2</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Sega Model 2 is a 3D arcade platform used by games such as Daytona USA, Virtua Fighter 2 and The House of the Dead.</text>
+			<text lang="es">Sega Model 2 es una plataforma arcade 3D utilizada por juegos como Daytona USA, Virtua Fighter 2 y The House of the Dead.</text>
+			<text lang="ca">Sega Model 2 és una plataforma arcade en 3D utilitzada per jocs com Daytona USA, Virtua Fighter 2 i The House of the Dead.</text>
+			<text lang="eu">Sega Model 2 Daytona USA, Virtua Fighter 2 eta The House of the Dead bezalako jokoek erabiltzen duten 3D arcade plataforma da.</text>
+			<text lang="gl">Sega Model 2 é unha plataforma arcade 3D utilizada por xogos como Daytona USA, Virtua Fighter 2 e The House of the Dead.</text>
+			<text lang="fr">Sega Model 2 est une plateforme d'arcade 3D utilisée par des jeux tels que Daytona USA, Virtua Fighter 2 et The House of the Dead.</text>
+			<text lang="pt">Sega Model 2 é uma plataforma arcade 3D usada por jogos como Daytona USA, Virtua Fighter 2 e The House of the Dead.</text>
+			<text lang="it">Sega Model 2 è una piattaforma arcade 3D utilizzata da giochi come Daytona USA, Virtua Fighter 2 e The House of the Dead.</text>
+			<text lang="de">Sega Model 2 ist eine 3D-Arcade-Plattform, die von Spielen wie Daytona USA, Virtua Fighter 2 und The House of the Dead verwendet wird.</text>
+			<text lang="pl">Sega Model 2 to trójwymiarowa platforma zręcznościowa używana w grach takich jak Daytona USA, Virtua Fighter 2 i The House of the Dead.</text>
+			<text lang="ru">Sega Model 2 — это аркадная 3D-платформа, используемая в таких играх, как Daytona USA, Virtua Fighter 2 и The House of the Dead.</text>
+			<text lang="zh">Sega Model 2 是一个 3D 街机平台，用于 Daytona USA、Virtua Fighter 2 和 The House of the Dead 等游戏。</text>
+			<text lang="ja">Sega Model 2 は、Daytona USA、Virtua Fighter 2、The House of the Dead などのゲームで使用される 3D アーケード プラットフォームです。</text>
+			<text lang="ar">Sega Model 2 عبارة عن منصة أركيد ثلاثية الأبعاد تستخدمها ألعاب مثل Daytona USA وVirtua Fighter 2 وThe House of the Dead.</text>
+			<text lang="he">Sega Model 2 היא פלטפורמת ארקייד תלת מימדית המשמשת משחקים כמו Daytona USA, Virtua Fighter 2 ו-The House of the Dead.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>EF00EB</colorEnd>
+		</image>
 	</view>
 </theme>

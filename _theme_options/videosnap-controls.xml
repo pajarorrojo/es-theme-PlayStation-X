@@ -41,7 +41,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       </video>
    </view>
 <!--cuadricula-->
-   <view name="grid">
+   <view name="grid, gamecarousel">
          <video name="game-video" extra="true">
             <path>{game:video}</path>
             <delay>${subset.video-gamelist-delay}</delay>
@@ -125,7 +125,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 <!-- ps4Style -->
 
-      <customView name="ps4Style">
+      <customView name="ps4Style, gamecarousel">
 
          <imagegrid name="gamegrid" ifSubset="game-video:inside|default">
             <showVideoAtDelay ifSubset="video-gamelist-delay:0.001">1</showVideoAtDelay>
@@ -240,7 +240,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       </customView>
 
 <!-- oversize -->
-      <view name="detailed, grid">
+      <view name="detailed, grid, gamecarousel">
          <video ifSubset="game-video:oversize" name="game-video">
             <maxSize>0.9 0.82</maxSize>
             <pos>0.5 0.528</pos>

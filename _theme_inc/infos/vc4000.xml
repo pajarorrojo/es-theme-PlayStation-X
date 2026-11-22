@@ -8,11 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>The Interton Video Computer 4000 (officially abbreviated as Interton VC 4000) is an early 8-bit ROM cartridge-based second-generation home video game console that was released in Germany, England, France, Spain, Austria, the Netherlands and Australia in 1978.</text>
-			<text lang="es,gl,ca,eu">Interton Video Computer 4000 (abreviado oficialmente como Interton VC 4000) es una de las primeras consolas de videojuegos domésticas de segunda generación basadas en cartuchos de 8 bits que se lanzó en Alemania, Inglaterra, Francia, España, Austria, los Países Bajos y Australia en 1978.</text>
+			<text lang="es">Interton Video Computer 4000 (abreviado oficialmente como Interton VC 4000) es una de las primeras consolas de videojuegos domésticas de segunda generación basadas en cartuchos de 8 bits que se lanzó en Alemania, Inglaterra, Francia, España, Austria, los Países Bajos y Australia en 1978.</text>
+			<text lang="gl">Interton Video Computer 4000 (abreviado oficialmente como Interton VC 4000) é unha das primeiras consolas de videoxogos domésticos de segunda xeración baseadas en cartuchos de 8 bits que foi lanzada en Alemaña, Inglaterra, Francia, España, Austria, Países Baixos e Australia en 1978.</text>
+			<text lang="ca">Interton Video Computer 4000 (abreviat oficialment com a Interton VC 4000) és una de les primeres consoles de videojocs domèstics de segona generació basades en cartuchos de 8 bits que va ser llançada a Alemanya, Anglaterra, França, Espanya, Àustria, els Països Baixos i Austràlia el 1978.</text>
+			<text lang="eu">Interton Video Computer 4000 (ofizialean Interton VC 4000 bezala laburbiltzen dena) 8 biteko kartoizko kartutxoetan oinarritutako bigarren belaunaldiko lehen etxeko bideojokoen kontsoletako bat da.</text>
+			<text lang="fr">L'Interton Video Computer 4000 (officiellement abrégé en Interton VC 4000) est une des premières consoles de jeux vidéo domestiques de deuxième génération basées sur une cartouche ROM 8 bits, sortie en Allemagne, en Angleterre, en France, en Espagne, en Autriche, aux Pays-Bas et en Australie en 1978.</text>
+			<text lang="pt">O Interton Video Computer 4000 (oficialmente abreviado como Interton VC 4000) é um console de videogame doméstico de segunda geração baseado em cartucho ROM de 8 bits que foi lançado na Alemanha, Inglaterra, França, Espanha, Áustria, Holanda e Austrália em 1978.</text>
+			<text lang="it">L'Interton Video Computer 4000 (ufficialmente abbreviato come Interton VC 4000) è una delle prime console per videogiochi domestiche di seconda generazione basata su cartuccia ROM a 8 bit che è stata rilasciata in Germania, Inghilterra, Francia, Spagna, Austria, Paesi Bassi e Australia nel 1978.</text>
+			<text lang="de">Der Interton Video Computer 4000 (offiziell abgekürzt als Interton VC 4000) ist eine frühe 8-Bit-ROM-Cartridge-basierte Heimvideospielkonsole der zweiten Generation, die 1978 in Deutschland, England, Frankreich, Spanien, Österreich, den Niederlanden und Australien auf den Markt kam.</text>
+			<text lang="pl">Interton Video Computer 4000 (oficjalnie w skrócie Interton VC 4000) to wczesna 8-bitowa konsola do gier wideo drugiej generacji, oparta na kartridżach ROM, która została wydana w Niemczech, Anglii, Francji, Hiszpanii, Austrii, Holandii i Australii w 1978 roku.</text>
+			<text lang="ru">Interton Video Computer 4000 (официально сокращенно Interton VC 4000) — ранняя домашняя игровая консоль второго поколения на базе 8-битного ПЗУ-картриджа, выпущенная в Германии, Англии, Франции, Испании, Австрии, Нидерландах и Австралии в 1978 году.</text>
+			<text lang="zh">Interton Video Computer 4000（正式缩写为 Interton VC 4000）是一款早期的基于 8 位 ROM 卡带的第二代家庭视频游戏机，于 1978 年在德国、英国、法国、西班牙、奥地利、荷兰和澳大利亚发布。</text>
+			<text lang="ja">Interton Video Computer 4000 (正式には Interton VC 4000 と略称) は、1978 年にドイツ、イギリス、フランス、スペイン、オーストリア、オランダ、オーストラリアで発売された初期の 8 ビット ROM カートリッジ ベースの第 2 世代家庭用ビデオ ゲーム機です。</text>
+			<text lang="ar">Interton Video Computer 4000 (المختصر رسميًا باسم Interton VC 4000) عبارة عن وحدة تحكم لألعاب الفيديو المنزلية من الجيل الثاني تعتمد على خرطوشة ROM 8 بت، وتم إصدارها في ألمانيا وإنجلترا وفرنسا وإسبانيا والنمسا وهولندا وأستراليا في عام 1978.</text>
+			<text lang="he">Interton Video Computer 4000 (קיצור רשמי של Interton VC 4000) הוא קונסולת משחקי וידאו ביתית מבוססת מחסניות 8 סיביות מוקדמת מהדור השני, אשר שוחררה בגרמניה, אנגליה, צרפת, ספרד, אוסטריה, הולנד ואוסטרליה בשנת 1978.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>Interton Video Computer 4000</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E83828</color>
+			<colorEnd>F1887E</colorEnd>
+		</image>
 	</view>
 </theme>

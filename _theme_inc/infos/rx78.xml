@@ -1,0 +1,64 @@
+<!-- Hardware photo from the Centre for Computing History, cropped for transparency.
+https://www.computinghistory.org.uk/det/66147/Bandai-RX-78-Gundam/
+Wordmark adapted from a source image supplied for the theme. -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Bandai RX-78</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Bandai released the RX-78 Gundam home computer in Japan in July 1983. Named after the mobile suit from Mobile Suit Gundam, it used a Z80A-compatible processor.
+
+The computer ran games and other software from cartridges. The optional BS-BASIC cartridge let users write programs and included an interface for a cassette recorder.</text>
+			<text lang="es">Bandai lanzó el ordenador doméstico RX-78 Gundam en Japón en julio de 1983. Su nombre hace referencia al robot de Mobile Suit Gundam y utilizaba un procesador compatible con el Z80A.
+
+El ordenador ejecutaba juegos y otros programas desde cartuchos. El cartucho opcional BS-BASIC permitía programar e incluía una interfaz para conectar un grabador de casetes.</text>
+			<text lang="ca">Bandai va llançar l’ordinador domèstic RX-78 Gundam al Japó el juliol de 1983. El nom fa referència al robot de Mobile Suit Gundam i utilitzava un processador compatible amb el Z80A.
+
+L’ordinador executava jocs i altres programes des de cartutxos. El cartutx opcional BS-BASIC permetia programar i incloïa una interfície per connectar un gravador de cassets.</text>
+			<text lang="eu">Bandaik RX-78 Gundam etxeko ordenagailua Japonian merkaturatu zuen 1983ko uztailean. Mobile Suit Gundam telesaileko robotaren izena hartu zuen eta Z80Arekin bateragarria zen prozesadorea erabiltzen zuen.
+
+Jokoak eta beste programak kartutxoetatik exekutatzen zituen. Aukerako BS-BASIC kartutxoak programatzeko aukera ematen zuen, eta kasete-grabagailua konektatzeko interfazea zuen.</text>
+			<text lang="gl">Bandai lanzou o ordenador doméstico RX-78 Gundam no Xapón en xullo de 1983. O nome fai referencia ao robot de Mobile Suit Gundam e usaba un procesador compatible co Z80A.
+
+O ordenador executaba xogos e outros programas desde cartuchos. O cartucho opcional BS-BASIC permitía programar e incluía unha interface para conectar un gravador de casetes.</text>
+			<text lang="fr">Bandai a lancé l’ordinateur familial RX-78 Gundam au Japon en juillet 1983. Son nom fait référence au robot de Mobile Suit Gundam et il utilisait un processeur compatible Z80A.
+
+L’ordinateur exécutait des jeux et d’autres logiciels sur cartouche. La cartouche optionnelle BS-BASIC permettait de programmer et comportait une interface pour un magnétophone à cassettes.</text>
+			<text lang="pt">A Bandai lançou o computador doméstico RX-78 Gundam no Japão em julho de 1983. O nome faz referência ao robô de Mobile Suit Gundam e o computador tinha um processador compatível com o Z80A.
+
+Executava jogos e outros programas a partir de cartuchos. O cartucho opcional BS-BASIC permitia programar e incluía uma interface para ligar um gravador de cassetes.</text>
+			<text lang="it">Bandai lanciò il computer domestico RX-78 Gundam in Giappone nel luglio 1983. Il nome richiama il robot di Mobile Suit Gundam e il computer usava un processore compatibile con lo Z80A.
+
+Eseguiva giochi e altri programmi da cartuccia. La cartuccia opzionale BS-BASIC consentiva di programmare e includeva un’interfaccia per un registratore a cassette.</text>
+			<text lang="de">Bandai brachte den Heimcomputer RX-78 Gundam im Juli 1983 in Japan auf den Markt. Sein Name verweist auf den Roboter aus Mobile Suit Gundam. Als Prozessor diente ein Z80A-kompatibler Chip.
+
+Spiele und andere Programme liefen von Modulen. Das optionale BS-BASIC-Modul ermöglichte das Programmieren und bot eine Schnittstelle für einen Kassettenrekorder.</text>
+			<text lang="pl">Bandai wprowadziło komputer domowy RX-78 Gundam na rynek japoński w lipcu 1983 roku. Nazwa nawiązywała do robota z Mobile Suit Gundam, a komputer korzystał z procesora zgodnego z Z80A.
+
+Gry i inne programy uruchamiało się z kartridży. Opcjonalny kartridż BS-BASIC umożliwiał programowanie i zawierał interfejs do podłączenia magnetofonu kasetowego.</text>
+			<text lang="ru">Bandai выпустила домашний компьютер RX-78 Gundam в Японии в июле 1983 года. Он получил имя робота из Mobile Suit Gundam и использовал процессор, совместимый с Z80A.
+
+Игры и другие программы запускались с картриджей. Дополнительный картридж BS-BASIC позволял программировать и содержал интерфейс для подключения кассетного магнитофона.</text>
+			<text lang="zh">万代于 1983 年 7 月在日本推出 RX-78 Gundam 家用电脑。它以《机动战士高达》中的机体命名，并采用兼容 Z80A 的处理器。
+
+电脑通过卡带运行游戏和其他软件。可选的 BS-BASIC 卡带支持编程，并提供连接盒式磁带录音机的接口。</text>
+			<text lang="ja">バンダイは1983年7月に家庭用コンピューター「RX-78 GUNDAM」を日本で発売しました。名称は『機動戦士ガンダム』のモビルスーツに由来し、Z80A互換プロセッサーを搭載していました。
+
+ゲームや各種ソフトはカートリッジで起動しました。別売のBS-BASICカートリッジでプログラムを作成でき、カセットレコーダー用のインターフェースも備えていました。</text>
+			<text lang="ar">أطلقت Bandai الحاسوب المنزلي RX-78 Gundam في اليابان في يوليو 1983. استمد اسمه من الآلة في Mobile Suit Gundam واستخدم معالجًا متوافقًا مع Z80A.
+
+شغّل الحاسوب الألعاب والبرامج الأخرى من خراطيش. وأتاحت خرطوشة BS-BASIC الاختيارية كتابة البرامج، وتضمنت واجهة لتوصيل مسجل كاسيت.</text>
+			<text lang="he">Bandai השיקה ביפן את המחשב הביתי RX-78 Gundam ביולי 1983. שמו לקוח מהרובוט שב-Mobile Suit Gundam, והוא השתמש במעבד תואם Z80A.
+
+המחשב הריץ משחקים ותוכנות אחרות ממחסניות. מחסנית BS-BASIC האופציונלית אפשרה לכתוב תוכנות וכללה ממשק לחיבור רשמקול קלטות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4E5D64</color>
+			<colorEnd>151D29</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Tekno Parrot</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>TeknoParrot provides a way to run supported PC-based arcade games and map their input to standard controllers, wheels or other peripherals.</text>
+			<text lang="es">TeknoParrot proporciona una manera de ejecutar juegos arcade basados en PC compatibles y asignar su entrada a controladores, volantes u otros periféricos estándar.</text>
+			<text lang="ca">TeknoParrot ofereix una manera d'executar jocs d'arcade basats en PC compatibles i mapejar la seva entrada a controladors estàndard, rodes o altres perifèrics.</text>
+			<text lang="eu">TeknoParrot-ek ordenagailuan oinarritutako arcade jokoak exekutatzeko eta haien sarrera kontrolagailu, gurpil edo beste periferiko estandar batzuetara mapatzeko modu bat eskaintzen du.</text>
+			<text lang="gl">TeknoParrot ofrece unha forma de executar xogos de arcade baseados en PC compatibles e asignar a súa entrada a controladores estándar, rodas ou outros periféricos.</text>
+			<text lang="fr">TeknoParrot fournit un moyen d'exécuter des jeux d'arcade sur PC pris en charge et de mapper leur entrée sur des contrôleurs, des roues ou d'autres périphériques standard.</text>
+			<text lang="pt">TeknoParrot fornece uma maneira de executar jogos de arcade baseados em PC e mapear sua entrada para controladores, rodas ou outros periféricos padrão.</text>
+			<text lang="it">TeknoParrot fornisce un modo per eseguire giochi arcade supportati basati su PC e mappare il loro input su controller standard, volanti o altre periferiche.</text>
+			<text lang="de">TeknoParrot bietet eine Möglichkeit, unterstützte PC-basierte Arcade-Spiele auszuführen und ihre Eingaben auf Standard-Controller, Räder oder andere Peripheriegeräte abzubilden.</text>
+			<text lang="pl">TeknoParrot umożliwia uruchamianie obsługiwanych gier zręcznościowych na komputerze PC i mapowanie ich danych wejściowych na standardowe kontrolery, koła lub inne urządzenia peryferyjne.</text>
+			<text lang="ru">TeknoParrot предоставляет возможность запускать поддерживаемые аркадные игры для ПК и отображать их ввод на стандартные контроллеры, рули или другие периферийные устройства.</text>
+			<text lang="zh">TeknoParrot 提供了一种运行受支持的基于 PC 的街机游戏并将其输入映射到标准控制器、轮子或其他外围设备的方法。</text>
+			<text lang="ja">TeknoParrot は、サポートされている PC ベースのアーケード ゲームを実行し、その入力を標準のコントローラー、ホイール、またはその他の周辺機器にマッピングする方法を提供します。</text>
+			<text lang="ar">يوفر TeknoParrot طريقة لتشغيل ألعاب الأركيد المعتمدة على الكمبيوتر الشخصي وتعيين مدخلاتها إلى وحدات التحكم القياسية أو العجلات أو الأجهزة الطرفية الأخرى.</text>
+			<text lang="he">TeknoParrot מספקת דרך להפעיל משחקי ארקייד נתמכים מבוססי PC ולמפות את הקלט שלהם לבקרים סטנדרטיים, גלגלים או ציוד היקפי אחר.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D8001B</color>
+			<colorEnd>27AAE1</colorEnd>
+		</image>
 	</view>
 </theme>

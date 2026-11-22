@@ -5,13 +5,30 @@
 				
 		<text name="system_description" extra="true">
 			<text>Linux® is an open source operating system (OS). An operating system is the software that directly manages a system’s hardware and resources, like CPU, memory, and storage. The OS sits between applications and hardware and makes the connections between all of your software and the physical resources that do the work.</text>
-			<text lang="es,gl,ca,eu">Linux es un sistema operativo, como Windows y Mac OS, que permite ejecutar programas en una computadora y otros dispositivos. Linux se puede modificar y distribuir libremente.</text>
+			<text lang="es">Linux es un sistema operativo, como Windows y Mac OS, que permite ejecutar programas en una computadora y otros dispositivos. Linux se puede modificar y distribuir libremente.</text>
+			<text lang="gl">Linux é un sistema operativo, como Windows e Mac OS, que permite executar programas nun ordenador e noutros dispositivos. Linux pode ser modificado e distribuído libremente.</text>
+			<text lang="ca">Linux és un sistema operatiu, com Windows i Mac OS, que permet executar programes en un ordinador i altres dispositius. Linux es pot modificar i distribuir lliurement.</text>
+			<text lang="eu">Linux sistema eragile bat da, Windows eta Mac OS bezala, ordenagailu batean eta beste gailu batzuetan programak exekutatzeko aukera ematen duena. Linux modu askean alda eta banatu daiteke.</text>
 			<text lang="fr">Linux est un système d'exploitation, comme Windows et Mac OS, qui permet d'exécuter des programmes sur un ordinateur et d'autres appareils. Linux peut être librement modifié et distribué.</text>
 			<text lang="pt">Linux é um Sistema Operacional, assim como o Windows e o Mac OS, que possibilita a execução de programas em um computador e outros dispositivos. Linux pode ser livremente modificado e distribuído.</text>
+			<text lang="it">Linux® è un sistema operativo (OS) open source. Un sistema operativo è il software che gestisce direttamente l'hardware e le risorse di un sistema, come CPU, memoria e spazio di archiviazione. Il sistema operativo si trova tra le applicazioni e l'hardware e stabilisce le connessioni tra tutto il software e le risorse fisiche che svolgono il lavoro.</text>
+			<text lang="de">Linux® ist ein Open-Source-Betriebssystem (OS). Ein Betriebssystem ist die Software, die die Hardware und Ressourcen eines Systems wie CPU, Arbeitsspeicher und Massenspeicher direkt verwaltet. Das Betriebssystem sitzt zwischen Anwendungen und Hardware und stellt die Verbindungen zwischen Ihrer gesamten Software und den physischen Ressourcen her, die die Arbeit erledigen.</text>
+			<text lang="pl">Linux® to system operacyjny typu open source (OS). System operacyjny to oprogramowanie, które bezpośrednio zarządza sprzętem i zasobami systemu, takimi jak procesor, pamięć i pamięć masowa. System operacyjny znajduje się pomiędzy aplikacjami i sprzętem oraz tworzy połączenia pomiędzy całym oprogramowaniem i zasobami fizycznymi, które wykonują pracę.</text>
+			<text lang="ru">Linux® — это операционная система (ОС) с открытым исходным кодом. Операционная система — это программное обеспечение, которое напрямую управляет оборудованием и ресурсами системы, такими как процессор, память и хранилище. ОС находится между приложениями и оборудованием и обеспечивает связь между всем вашим программным обеспечением и физическими ресурсами, которые выполняют работу.</text>
+			<text lang="zh">Linux® 是一种开源操作系统 (OS)。操作系统是直接管理系统硬件和资源（如 CPU、内存和存储）的软件。操作系统位于应用程序和硬件之间，并在所有软件和执行工作的物理资源之间建立连接。</text>
+			<text lang="ja">Linux® は、オープンソースのオペレーティング システム (OS) です。オペレーティング システムは、システムのハードウェアとリソース (CPU、メモリ、ストレージなど) を直接管理するソフトウェアです。 OS はアプリケーションとハードウェアの間に位置し、すべてのソフトウェアと作業を実行する物理リソースとの間の接続を確立します。</text>
+			<text lang="ar">Linux® هو نظام تشغيل مفتوح المصدر (OS). نظام التشغيل هو البرنامج الذي يدير أجهزة وموارد النظام بشكل مباشر، مثل وحدة المعالجة المركزية والذاكرة والتخزين. يقع نظام التشغيل بين التطبيقات والأجهزة ويقوم بإجراء الاتصالات بين جميع برامجك والموارد المادية التي تقوم بهذا العمل.</text>
+			<text lang="he">Linux® היא מערכת הפעלה בקוד פתוח (OS). מערכת הפעלה היא התוכנה המנהלת ישירות את החומרה והמשאבים של המערכת, כמו מעבד, זיכרון ואחסון. מערכת ההפעלה יושבת בין יישומים וחומרה ועושה את החיבורים בין כל התוכנות שלך לבין המשאבים הפיזיים שעושים את העבודה.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Linux</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>1898D8</color>
+			<colorEnd>74C1E8</colorEnd>
+		</image>
 	</view>
 </theme>

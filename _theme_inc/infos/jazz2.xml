@@ -1,0 +1,64 @@
+<!-- Game artwork and wordmark published by GOG:
+https://www.gog.com/en/game/jazz_jackrabbit_2_collection
+Port icon: https://github.com/deathkiller/jazz2-native/blob/HEAD/Sources/Icons/1024px.png -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Jazz Jackrabbit 2</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Jazz Jackrabbit 2 is a 2D platform game released in 1998 by Epic MegaGames and Orange Games. Jazz and his brother Spaz race through colourful levels, with their own moves and a local multiplayer mode.
+
+Jazz² Resurrection is an open-source reimplementation for modern systems. It uses the original game files and also supports The Secret Files and The Christmas Chronicles.</text>
+			<text lang="es">Jazz Jackrabbit 2 es un juego de plataformas en 2D que Epic MegaGames y Orange Games lanzaron en 1998. Jazz y su hermano Spaz recorren niveles llenos de color, con movimientos propios y un modo multijugador local.
+
+Jazz² Resurrection es una reimplementación de código abierto para sistemas modernos. Utiliza los archivos originales del juego y también admite The Secret Files y The Christmas Chronicles.</text>
+			<text lang="ca">Jazz Jackrabbit 2 és un joc de plataformes en 2D que Epic MegaGames i Orange Games van llançar el 1998. Jazz i el seu germà Spaz recorren nivells plens de color, amb moviments propis i un mode multijugador local.
+
+Jazz² Resurrection és una reimplementació de codi obert per a sistemes moderns. Utilitza els fitxers originals del joc i també admet The Secret Files i The Christmas Chronicles.</text>
+			<text lang="eu">Jazz Jackrabbit 2 Epic MegaGamesek eta Orange Gamesek 1998an argitaratutako 2D plataforma-jokoa da. Jazzek eta haren anaia Spazek maila koloretsuak zeharkatzen dituzte, bakoitzak bere mugimenduekin. Tokiko jokalari anitzeko modua du.
+
+Jazz² Resurrection sistema modernoetarako kode irekiko berrinplementazioa da. Jatorrizko jokoaren fitxategiak erabiltzen ditu, eta The Secret Files eta The Christmas Chronicles ere onartzen ditu.</text>
+			<text lang="gl">Jazz Jackrabbit 2 é un xogo de plataformas en 2D que Epic MegaGames e Orange Games lanzaron en 1998. Jazz e seu irmán Spaz percorren niveis cheos de cor, con movementos propios e un modo multixogador local.
+
+Jazz² Resurrection é unha reimplementación de código aberto para sistemas modernos. Usa os ficheiros orixinais do xogo e tamén admite The Secret Files e The Christmas Chronicles.</text>
+			<text lang="fr">Jazz Jackrabbit 2 est un jeu de plates-formes en 2D sorti en 1998 chez Epic MegaGames et Orange Games. Jazz et son frère Spaz traversent des niveaux colorés, avec des mouvements propres à chacun et un mode multijoueur local.
+
+Jazz² Resurrection est une réimplémentation open source pour les systèmes modernes. Elle utilise les fichiers d’origine du jeu et prend également en charge The Secret Files et The Christmas Chronicles.</text>
+			<text lang="pt">Jazz Jackrabbit 2 é um jogo de plataformas em 2D lançado em 1998 pela Epic MegaGames e pela Orange Games. Jazz e o seu irmão Spaz atravessam níveis coloridos, com movimentos próprios e um modo multijogador local.
+
+Jazz² Resurrection é uma reimplementação de código aberto para sistemas modernos. Utiliza os ficheiros originais do jogo e também suporta The Secret Files e The Christmas Chronicles.</text>
+			<text lang="it">Jazz Jackrabbit 2 è un platform 2D pubblicato nel 1998 da Epic MegaGames e Orange Games. Jazz e suo fratello Spaz attraversano livelli colorati, con mosse proprie e una modalità multigiocatore locale.
+
+Jazz² Resurrection è una reimplementazione open source per i sistemi moderni. Utilizza i file originali del gioco e supporta anche The Secret Files e The Christmas Chronicles.</text>
+			<text lang="de">Jazz Jackrabbit 2 ist ein 2D-Jump-and-Run, das Epic MegaGames und Orange Games 1998 veröffentlichten. Jazz und sein Bruder Spaz durchqueren bunte Level, haben eigene Bewegungen und können im lokalen Mehrspielermodus antreten.
+
+Jazz² Resurrection ist eine quelloffene Neuimplementierung für moderne Systeme. Sie nutzt die Originaldateien des Spiels und unterstützt auch The Secret Files und The Christmas Chronicles.</text>
+			<text lang="pl">Jazz Jackrabbit 2 to platformówka 2D wydana w 1998 roku przez Epic MegaGames i Orange Games. Jazz i jego brat Spaz przemierzają kolorowe poziomy, a każdy z nich ma własne ruchy. Gra zawiera lokalny tryb wieloosobowy.
+
+Jazz² Resurrection to otwartoźródłowa reimplementacja na współczesne systemy. Korzysta z oryginalnych plików gry i obsługuje także The Secret Files oraz The Christmas Chronicles.</text>
+			<text lang="ru">Jazz Jackrabbit 2 — двумерный платформер, выпущенный Epic MegaGames и Orange Games в 1998 году. Джазз и его брат Спаз проходят яркие уровни, используя собственные приёмы. В игре есть локальный многопользовательский режим.
+
+Jazz² Resurrection — новая реализация с открытым исходным кодом для современных систем. Она использует оригинальные файлы игры и поддерживает The Secret Files и The Christmas Chronicles.</text>
+			<text lang="zh">《Jazz Jackrabbit 2》是 Epic MegaGames 和 Orange Games 于 1998 年推出的 2D 平台游戏。Jazz 和弟弟 Spaz 各有独特动作，在色彩鲜明的关卡中冒险，游戏还支持本地多人模式。
+
+Jazz² Resurrection 是面向现代系统的开源重实现。它使用原版游戏文件，也支持《The Secret Files》和《The Christmas Chronicles》。</text>
+			<text lang="ja">Jazz Jackrabbit 2は、Epic MegaGamesとOrange Gamesが1998年に発売した2Dアクションゲームです。ジャズと弟のスパズはそれぞれ固有のアクションで色鮮やかなステージを駆け抜けます。ローカルマルチプレイにも対応します。
+
+Jazz² Resurrectionは現代のシステム向けのオープンソース再実装です。オリジナルのゲームファイルを使用し、The Secret FilesとThe Christmas Chroniclesにも対応します。</text>
+			<text lang="ar">Jazz Jackrabbit 2 لعبة منصات ثنائية الأبعاد أطلقتها Epic MegaGames وOrange Games عام 1998. يجتاز Jazz وشقيقه Spaz مراحل زاهية الألوان ولكل منهما حركاته الخاصة، وتضم اللعبة طورًا محليًا متعدد اللاعبين.
+
+Jazz² Resurrection إعادة تنفيذ مفتوحة المصدر للأنظمة الحديثة. تستخدم ملفات اللعبة الأصلية وتدعم أيضًا The Secret Files وThe Christmas Chronicles.</text>
+			<text lang="he">Jazz Jackrabbit 2 הוא משחק פלטפורמה דו־ממדי שהוציאו Epic MegaGames ו-Orange Games ב-1998. ג׳אז ואחיו ספאז עוברים בין שלבים צבעוניים, לכל אחד תנועות משלו, והמשחק כולל מצב מרובה משתתפים מקומי.
+
+Jazz² Resurrection הוא מימוש מחדש בקוד פתוח למערכות מודרניות. הוא משתמש בקובצי המשחק המקורי ותומך גם ב-The Secret Files וב-The Christmas Chronicles.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4C1375</color>
+			<colorEnd>F0CE15</colorEnd>
+		</image>
+	</view>
+</theme>

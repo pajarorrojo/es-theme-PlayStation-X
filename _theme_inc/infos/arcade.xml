@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>Arcade games were coin-operated entertainment machines typically found in public places such as arcades, bars, and amusement parks. 
 				
 These machines featured a wide variety of game genres, including classic arcade games, racing games, fighting games, and more. Players inserted coins or tokens to play the games, and typically competed for high scores or prizes.</text>			
-			<text lang="es,gl">Los juegos arcade eran máquinas recreativas de entretenimiento que funcionaban con monedas y se encontraban típicamente en lugares públicos como salones recreativos, bares y parques de atracciones. 
+			<text lang="es">Los juegos arcade eran máquinas recreativas de entretenimiento que funcionaban con monedas y se encontraban típicamente en lugares públicos como salones recreativos, bares y parques de atracciones. 
 				
-Estas máquinas abarcaban una amplia variedad de géneros de juegos, incluyendo juegos clásicos de arcade, juegos de carreras, juegos de lucha y más. Los jugadores insertaban monedas o fichas para jugar, y generalmente competían por obtener altas puntuaciones o premios.</text>	
+Estas máquinas abarcaban una amplia variedad de géneros de juegos, incluyendo juegos clásicos de arcade, juegos de carreras, juegos de lucha y más. Los jugadores insertaban monedas o fichas para jugar, y generalmente competían por obtener altas puntuaciones o premios.</text>
+			<text lang="gl">Os xogos arcade eran máquinas de entretemento recreativas que funcionaban con moedas e atopábanse tipicamente en lugares públicos como salóns recreativos, bares e parques de atraccións.
+
+Estas máquinas abarcaban unha ampla variedade de xéneros de xogos, incluíndo xogos clásicos de arcade, xogos de carreira, xogos de loita e máis. Os xogadores inserían moedas ou fichas para xogar, e xeralmente compiten por obter altas puntuacións ou premios.</text>	
 			<text lang="ca">Els jocs arcade eren màquines recreatives d'entreteniment que funcionaven amb monedes i es trobaven típicament en llocs públics com a sales recreatives, bars i parcs d'atraccions. 
 				
 Aquestes màquines presentaven una àmplia varietat de gèneres de jocs, incloent jocs clàssics d'arcade, jocs de curses, jocs de lluita i més. Els jugadors inserien monedes o fitxes per jugar, i generalment competien per obtenir altes puntuacions o premis.</text>
@@ -37,10 +40,23 @@ Gracze wrzucali monety lub żetony, aby zagrać w gry i zwykle rywalizowali o wy
 			<text lang="ru">Аркадные игры были монетно-оперируемыми развлекательными автоматами, обычно находящимися в общественных местах, таких как игровые залы, бары и парки развлечений. Эти автоматы предлагали широкий выбор жанров игр, включая классические аркадные игры, гонки, боевики и многое другое. Игроки вставляли монеты или жетоны, чтобы играть в игры, и обычно соревновались за высокие счета или призы.</text>
 			<text lang="zh">街机游戏是投币式娱乐机，通常可在公共场所如游戏厅、酒吧和游乐园找到。这些机器包含了各种游戏类型，包括经典的街机游戏、赛车游戏、格斗游戏等等。玩家需要投币或使用代币才能进行游戏，并通常竞争高分或奖品。</text>
 			<text lang="ja">アーケードゲームは、通常、アーケード、バー、遊園地などの公共の場所にある、コイン式の娯楽機です。これらの機械には、クラシックなアーケードゲーム、レースゲーム、格闘ゲームなど、様々なジャンルのゲームがあります。プレーヤーはコインまたはトークンを投入してゲームをプレイし、通常は高得点または賞品を競います。</text>
+			<text lang="ar">كانت ألعاب الأركيد عبارة عن آلات ترفيهية تعمل بقطع النقود المعدنية وتوجد عادةً في الأماكن العامة مثل الأروقة والحانات والمتنزهات.
+
+تتميز هذه الآلات بمجموعة واسعة من أنواع الألعاب، بما في ذلك ألعاب الأركيد الكلاسيكية وألعاب السباق وألعاب القتال والمزيد. يقوم اللاعبون بإدخال العملات المعدنية أو الرموز المميزة للعب الألعاب، وعادةً ما يتنافسون للحصول على أعلى الدرجات أو الجوائز.</text>
+			<text lang="he">משחקי ארקייד היו מכונות בידור המופעלות על מטבעות שנמצאו בדרך כלל במקומות ציבוריים כמו ארקייד, ברים ופארקי שעשועים.
+
+מכונות אלו הציגו מגוון רחב של ז'אנרים של משחקים, כולל משחקי ארקייד קלאסיים, משחקי מירוצים, משחקי לחימה ועוד. שחקנים הכניסו מטבעות או אסימונים כדי לשחק במשחקים, ובדרך כלל התחרו על ציונים גבוהים או פרסים.</text>
 		</text>
 
 		<text name="system_name" extra="true">
-			<text lang="es,gl">Juegos Arcade</text>
+			<text lang="es">Juegos Arcade</text>
+			<text lang="gl">Xogos de arcade</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F4B20C</color>
+			<colorEnd>F8D16D</colorEnd>
+		</image>
 	</view>
 </theme>

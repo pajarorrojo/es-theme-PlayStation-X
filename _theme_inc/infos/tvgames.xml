@@ -1,0 +1,61 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Plug &amp; Play TV Games</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Plug &amp; Play TV Games are compact devices with games and controls built into one unit. They connect directly to a television and typically come with a fixed game selection.
+
+Companies such as Jakks Pacific and Radica sold devices of this kind. Their catalogues included arcade classics and games made specifically for these controllers.</text>
+			<text lang="es">Los Plug &amp; Play TV Games son dispositivos compactos que reúnen los juegos y los mandos en una sola unidad. Se conectan directamente al televisor y suelen traer una selección fija de juegos.
+
+Fabricantes como Jakks Pacific y Radica comercializaron este tipo de dispositivos. Sus catálogos incluían clásicos de recreativa y juegos creados para estos mandos.</text>
+			<text lang="ca">Els Plug &amp; Play TV Games són dispositius compactes que integren els jocs i els comandaments en una sola unitat. Es connecten directament al televisor i solen incloure una selecció fixa de jocs.
+
+Fabricants com Jakks Pacific i Radica van comercialitzar aquesta mena de dispositius. Els seus catàlegs incloïen clàssics de recreativa i jocs creats per a aquests comandaments.</text>
+			<text lang="eu">Plug &amp; Play TV Games gailu trinkoak dira, jokoak eta aginteak unitate berean dituztenak. Telebistara zuzenean konektatzen dira eta normalean joko sorta finko bat dakarte.
+
+Jakks Pacific eta Radica bezalako fabrikatzaileek mota horretako gailuak merkaturatu zituzten. Haien katalogoetan arcade klasikoak eta aginte horietarako sortutako jokoak zeuden.</text>
+			<text lang="gl">Os Plug &amp; Play TV Games son dispositivos compactos que reúnen os xogos e os mandos nunha soa unidade. Conéctanse directamente ao televisor e adoitan traer unha selección fixa de xogos.
+
+Fabricantes como Jakks Pacific e Radica comercializaron estes dispositivos. Os seus catálogos incluían clásicos de recreativa e xogos creados para estes mandos.</text>
+			<text lang="fr">Les Plug &amp; Play TV Games sont des appareils compacts qui intègrent les jeux et les commandes. Ils se branchent directement sur un téléviseur et proposent généralement une sélection fixe de jeux.
+
+Des fabricants comme Jakks Pacific et Radica ont commercialisé ces appareils. Leurs catalogues comprenaient des classiques de l’arcade et des jeux conçus pour ces manettes.</text>
+			<text lang="pt">Os Plug &amp; Play TV Games são dispositivos compactos com jogos e comandos integrados. Ligam-se diretamente ao televisor e geralmente incluem uma seleção fixa de jogos.
+
+Fabricantes como a Jakks Pacific e a Radica comercializaram estes dispositivos. Os seus catálogos incluíam clássicos de arcade e jogos criados para estes comandos.</text>
+			<text lang="it">I Plug &amp; Play TV Games sono dispositivi compatti con giochi e comandi integrati. Si collegano direttamente al televisore e di solito includono una selezione fissa di giochi.
+
+Aziende come Jakks Pacific e Radica hanno commercializzato questi dispositivi. I loro cataloghi includevano classici arcade e giochi creati per questi controller.</text>
+			<text lang="de">Plug &amp; Play TV Games sind kompakte Geräte mit eingebauten Spielen und Bedienelementen. Sie werden direkt an einen Fernseher angeschlossen und enthalten meist eine feste Spielauswahl.
+
+Hersteller wie Jakks Pacific und Radica vertrieben solche Geräte. Ihr Angebot umfasste Arcade-Klassiker und eigens für diese Controller entwickelte Spiele.</text>
+			<text lang="pl">Plug &amp; Play TV Games to kompaktowe urządzenia z wbudowanymi grami i elementami sterującymi. Podłącza się je bezpośrednio do telewizora, a zestaw gier jest zazwyczaj stały.
+
+Takie urządzenia sprzedawały między innymi firmy Jakks Pacific i Radica. W ich katalogach znalazły się klasyki arcade i gry stworzone z myślą o tych kontrolerach.</text>
+			<text lang="ru">Plug &amp; Play TV Games — компактные устройства со встроенными играми и органами управления. Они подключаются напрямую к телевизору и обычно содержат фиксированный набор игр.
+
+Такие устройства продавали, в частности, Jakks Pacific и Radica. В их каталогах были классические аркадные игры и игры, созданные специально для этих контроллеров.</text>
+			<text lang="zh">Plug &amp; Play TV Games 是内置游戏和操控部件的小型设备。它们可以直接连接电视，通常预装一套固定的游戏。
+
+Jakks Pacific 和 Radica 等公司曾销售这类设备。游戏阵容包括经典街机作品以及为这些控制器专门制作的游戏。</text>
+			<text lang="ja">Plug &amp; Play TV Gamesは、ゲームと操作部を一体化した小型のゲーム機です。テレビに直接接続でき、ふつうは決まったゲームが内蔵されています。
+
+Jakks PacificやRadicaなどがこの種の製品を販売しました。定番のアーケードゲームや、これらのコントローラー向けに作られたゲームが収録されていました。</text>
+			<text lang="ar">Plug &amp; Play TV Games أجهزة صغيرة تجمع الألعاب وأدوات التحكم في وحدة واحدة. تتصل مباشرة بالتلفاز وتأتي غالبًا مع مجموعة ثابتة من الألعاب.
+
+باعت شركات مثل Jakks Pacific وRadica هذه الأجهزة. وضمت قوائم ألعابها كلاسيكيات الأركيد وألعابًا صُممت لهذه الوحدات.</text>
+			<text lang="he">Plug &amp; Play TV Games הם מכשירים קומפקטיים המשלבים משחקים ובקרים ביחידה אחת. הם מתחברים ישירות לטלוויזיה ובדרך כלל כוללים מבחר קבוע של משחקים.
+
+חברות כמו Jakks Pacific ו-Radica שיווקו מכשירים כאלה. הקטלוגים שלהן כללו משחקי ארקייד קלאסיים ומשחקים שפותחו במיוחד לבקרים האלה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>A42F31</color>
+			<colorEnd>272750</colorEnd>
+		</image>
+	</view>
+</theme>

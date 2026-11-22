@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Neo Geo Pocket Color is a handheld video game console released by SNK in 1998. It features a color screen and a cartridge-based system for playing games. The console was designed to compete with the Nintendo Game Boy Color, but it had a smaller library of games due to limited third-party support. 
 				
 Despite its short lifespan, the Neo Geo Pocket Color is still beloved by retro gaming enthusiasts for its solid construction and unique library of games.</text>
-			<text lang="es,gl">La Neo Geo Pocket Color es una consola de videojuegos portátil lanzada por SNK en 1998. Cuenta con una pantalla a color y un sistema basado en cartuchos para reproducir juegos. La consola fue diseñada para competir con la Nintendo Game Boy Color, pero tenía una biblioteca más pequeña de juegos debido al limitado soporte de terceros. 
+			<text lang="es">La Neo Geo Pocket Color es una consola de videojuegos portátil lanzada por SNK en 1998. Cuenta con una pantalla a color y un sistema basado en cartuchos para reproducir juegos. La consola fue diseñada para competir con la Nintendo Game Boy Color, pero tenía una biblioteca más pequeña de juegos debido al limitado soporte de terceros. 
 				
-A pesar de su corta vida útil, la Neo Geo Pocket Color sigue siendo querida por los entusiastas de los juegos retro por su construcción sólida y su biblioteca única de juegos.</text>			
+A pesar de su corta vida útil, la Neo Geo Pocket Color sigue siendo querida por los entusiastas de los juegos retro por su construcción sólida y su biblioteca única de juegos.</text>
+			<text lang="gl">O Neo Geo Pocket Color é unha consola de videoxogos portátiles lanzada por SNK en 1998. Ten unha pantalla de cores e un sistema baseado en cartuchos para reproducir xogos. A consola foi deseñada para competir coa Nintendo Game Boy Color, pero tiña unha biblioteca máis pequena de xogos debido ao limitado soporte de terceiros.
+
+A pesar da súa curta vida útil, o Neo Geo Pocket Color segue sendo querido polos entusiastas dos xogos retro pola súa sólida construción e biblioteca única de xogos.</text>			
 			<text lang="ca">La Neo Geo Pocket Color és una consola de videojocs portàtil llançada per SNK el 1998. Compta amb una pantalla a color i un sistema basat en cartutxos per reproduir jocs. La consola va ser dissenyada per competir amb la Nintendo Game Boy Color, però tenia una biblioteca més petita de jocs degut al limitat suport de tercers. 
 				
 Malgrat la seva curta vida útil, la Neo Geo Pocket Color segueix sent molt apreciada pels aficionats als jocs retro per la seva construcció sòlida i la seva biblioteca única de jocs. </text>
@@ -37,6 +40,12 @@ Mimo swojego krótkiego cyklu życia, Neo Geo Pocket Color cieszy się wielką p
 			<text lang="ru">Neo Geo Pocket Color - портативная игровая консоль, выпущенная SNK в 1998 году. Она имеет цветной экран и систему на основе картриджей для воспроизведения игр. Консоль была разработана для конкуренции с Nintendo Game Boy Color, но имела более маленькую библиотеку игр из-за ограниченной поддержки третьих лиц. Несмотря на ее короткий срок службы, Neo Geo Pocket Color до сих пор пользуется популярностью среди любителей ретро-игр за ее прочную конструкцию и уникальную библиотеку игр.</text>
 			<text lang="zh">Neo Geo Pocket Color是SNK于1998年推出的便携式游戏机。它配备了一个彩色屏幕和基于卡带的系统来播放游戏。这台游戏机旨在与任天堂Game Boy Color竞争，但由于第三方的支持有限，它的游戏库更小。尽管其使用寿命很短，但Neo Geo Pocket Color仍然受到复古游戏爱好者的喜爱，因为其坚固的构造和独特的游戏库。 </text>
 			<text lang="ja">Neo Geo Pocket Colorは、SNKが1998年に発売した携帯型ゲーム機です。カラー液晶画面と、ゲームを再生するためにカートリッジに基づくシステムが特徴です。このゲーム機は、任天堂のゲームボーイカラーと競合するために設計されましたが、サードパーティーのサポートが限定されていたため、より小さなゲームライブラリを持っていました。その短い寿命にもかかわらず、Neo Geo Pocket Colorは、堅牢な構造とユニークなゲームライブラリのために、レトロゲームのファンに愛され続けています。</text>
+			<text lang="ar">Neo Geo Pocket Color عبارة عن وحدة تحكم لألعاب الفيديو محمولة تم إصدارها بواسطة SNK في عام 1998. وتتميز بشاشة ملونة ونظام قائم على الخرطوشة لممارسة الألعاب. تم تصميم وحدة التحكم للتنافس مع Nintendo Game Boy Color، ولكنها كانت تحتوي على مكتبة أصغر من الألعاب بسبب الدعم المحدود من طرف ثالث.
+
+على الرغم من عمره الافتراضي القصير، لا يزال جهاز Neo Geo Pocket Color محبوبًا من قبل عشاق الألعاب القديمة نظرًا لبنيته القوية ومكتبته الفريدة من الألعاب.</text>
+			<text lang="he">Neo Geo Pocket Color היא קונסולת משחקי וידאו כף יד שיצאה על ידי SNK בשנת 1998. היא כוללת מסך צבעוני ומערכת מבוססת מחסניות למשחקים. הקונסולה תוכננה להתחרות ב-Nintendo Game Boy Color, אך הייתה לה ספריית משחקים קטנה יותר בשל תמיכה מוגבלת של צד שלישי.
+
+למרות תוחלת החיים הקצרה שלו, ה-Neo Geo Pocket Color עדיין אהוב על חובבי משחקי רטרו בשל הבנייה המוצקה שלו וספריית המשחקים הייחודית שלו.</text>
 		</text>
 		<text name="system_name" extra="true">
 			<text>Neo Geo Pocket Color</text>

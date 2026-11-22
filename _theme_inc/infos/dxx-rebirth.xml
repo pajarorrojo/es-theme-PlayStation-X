@@ -1,0 +1,63 @@
+<!-- Project: https://www.dxx-rebirth.com/
+Batocera: https://wiki.batocera.org/systems:dxx-rebirth -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>DXX-Rebirth</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>DXX-Rebirth is a source port of Descent and Descent II that began in 2005. In both games, you pilot a ship through underground mines with six degrees of freedom.
+
+D1X-Rebirth runs the first Descent, and D2X-Rebirth runs its sequel. Each uses compatible data files from its original game.</text>
+			<text lang="es">DXX-Rebirth es un port de Descent y Descent II cuyo desarrollo comenzó en 2005. En ambos juegos pilotas una nave por minas subterráneas con seis grados de libertad.
+
+D1X-Rebirth ejecuta el primer Descent y D2X-Rebirth, su secuela. Cada uno utiliza archivos de datos compatibles de su juego original.</text>
+			<text lang="ca">DXX-Rebirth és un port de Descent i Descent II que es va començar a desenvolupar el 2005. En tots dos jocs pilotes una nau per mines subterrànies amb sis graus de llibertat.
+
+D1X-Rebirth executa el primer Descent i D2X-Rebirth, la seqüela. Cadascun utilitza fitxers de dades compatibles del joc original corresponent.</text>
+			<text lang="eu">DXX-Rebirth Descent eta Descent II jokoen ataka da, 2005ean garatzen hasia. Bi jokoetan espazio-ontzi bat gidatzen duzu lurpeko meategietan, sei askatasun-gradurekin.
+
+D1X-Rebirthek lehen Descent exekutatzen du, eta D2X-Rebirthek jarraipena. Bakoitzak dagokion jatorrizko jokoaren datu-fitxategi bateragarriak erabiltzen ditu.</text>
+			<text lang="gl">DXX-Rebirth é un port de Descent e Descent II cuxo desenvolvemento comezou en 2005. Nos dous xogos pilotas unha nave por minas subterráneas con seis graos de liberdade.
+
+D1X-Rebirth executa o primeiro Descent e D2X-Rebirth, a súa secuela. Cada un utiliza ficheiros de datos compatibles do xogo orixinal correspondente.</text>
+			<text lang="fr">DXX-Rebirth est un portage de Descent et Descent II dont le développement a commencé en 2005. Dans les deux jeux, vous pilotez un vaisseau dans des mines souterraines avec six degrés de liberté.
+
+D1X-Rebirth lance le premier Descent et D2X-Rebirth sa suite. Chacun utilise des fichiers de données compatibles issus du jeu d’origine correspondant.</text>
+			<text lang="pt">DXX-Rebirth é um port de Descent e Descent II cujo desenvolvimento começou em 2005. Em ambos os jogos, pilotas uma nave por minas subterrâneas com seis graus de liberdade.
+
+O D1X-Rebirth executa o primeiro Descent e o D2X-Rebirth, a sequela. Cada um utiliza ficheiros de dados compatíveis do respetivo jogo original.</text>
+			<text lang="it">DXX-Rebirth è un port di Descent e Descent II il cui sviluppo è iniziato nel 2005. In entrambi i giochi piloti una nave in miniere sotterranee con sei gradi di libertà.
+
+D1X-Rebirth esegue il primo Descent e D2X-Rebirth il seguito. Ciascuno usa i file di dati compatibili del rispettivo gioco originale.</text>
+			<text lang="de">DXX-Rebirth ist eine Portierung von Descent und Descent II, deren Entwicklung 2005 begann. In beiden Spielen steuerst du ein Raumschiff mit sechs Freiheitsgraden durch unterirdische Minen.
+
+D1X-Rebirth startet das erste Descent, D2X-Rebirth den Nachfolger. Beide verwenden kompatible Dateien des jeweiligen Originalspiels.</text>
+			<text lang="pl">DXX-Rebirth to port gier Descent i Descent II, którego rozwój rozpoczął się w 2005 roku. W obu grach pilotujesz statek w podziemnych kopalniach z sześcioma stopniami swobody.
+
+D1X-Rebirth uruchamia pierwszą część Descent, a D2X-Rebirth jej kontynuację. Każdy korzysta ze zgodnych plików danych odpowiedniej oryginalnej gry.</text>
+			<text lang="ru">DXX-Rebirth — порт Descent и Descent II, разработка которого началась в 2005 году. В обеих играх вы управляете кораблём в подземных шахтах с шестью степенями свободы.
+
+D1X-Rebirth запускает первую Descent, а D2X-Rebirth — её продолжение. Каждому нужны совместимые файлы данных соответствующей оригинальной игры.</text>
+			<text lang="zh">DXX-Rebirth 是 Descent 和 Descent II 的源码移植项目，始于 2005 年。在两款游戏中，玩家驾驶飞船穿越地下矿井，可进行六自由度操控。
+
+D1X-Rebirth 运行初代 Descent，D2X-Rebirth 运行续作。两者分别使用对应原版游戏的兼容数据文件。</text>
+			<text lang="ja">DXX-Rebirthは、2005年に開発が始まったDescentとDescent IIのソース移植版です。どちらも6自由度で機体を操縦し、地下鉱山を進みます。
+
+D1X-Rebirthは初代Descent、D2X-Rebirthは続編を実行します。それぞれに対応するオリジナル版のゲームデータが必要です。</text>
+			<text lang="ar">DXX-Rebirth مشروع لنقل لعبتي Descent وDescent II بدأ تطويره عام 2005. في اللعبتين تقود مركبة عبر مناجم تحت الأرض بست درجات من حرية الحركة.
+
+يشغّل D1X-Rebirth لعبة Descent الأولى، بينما يشغّل D2X-Rebirth الجزء الثاني. يستخدم كل منهما ملفات بيانات متوافقة من لعبته الأصلية.</text>
+			<text lang="he">DXX-Rebirth היא הסבה של Descent ושל Descent II, שפיתוחה החל ב-2005. בשני המשחקים מטיסים חללית במכרות תת־קרקעיים עם שש דרגות חופש.
+
+D1X-Rebirth מריץ את Descent הראשון, ו-D2X-Rebirth את משחק ההמשך. כל אחד משתמש בקובצי נתונים תואמים מהמשחק המקורי המתאים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>242945</color>
+			<colorEnd>572D24</colorEnd>
+		</image>
+	</view>
+</theme>

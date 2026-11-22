@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Game Boy Color was released by Nintendo in 1998 as an upgrade to the original Game Boy. The console featured a color screen and increased processing power that allowed for better sound quality in games. 
 				
 It was also backward compatible with original Game Boy games, making it a very attractive option. The Game Boy Color had a wide library of games, including titles from popular franchises like Super Mario, Pokémon, and The Legend of Zelda.</text>        
-			<text lang="es,gl">La Game Boy Color fue lanzada por Nintendo en 1998 como una actualización de la Game Boy original. La consola presentaba una pantalla en color. También incluía una mayor potencia de procesamiento que permitía una mejor calidad sonora en los juegos. 
+			<text lang="es">La Game Boy Color fue lanzada por Nintendo en 1998 como una actualización de la Game Boy original. La consola presentaba una pantalla en color. También incluía una mayor potencia de procesamiento que permitía una mejor calidad sonora en los juegos. 
 				
-Además, era compatible con los juegos de la Game Boy originales, lo que la convirtió en una opción muy atractiva. La Game Boy Color tuvo una amplia biblioteca de juegos, que incluía títulos de franquicias populares como Super Mario, Pokémon y The Legend of Zelda.</text>        
+Además, era compatible con los juegos de la Game Boy originales, lo que la convirtió en una opción muy atractiva. La Game Boy Color tuvo una amplia biblioteca de juegos, que incluía títulos de franquicias populares como Super Mario, Pokémon y The Legend of Zelda.</text>
+			<text lang="gl">O Game Boy Color foi lanzado por Nintendo en 1998 como unha actualización do Game Boy orixinal. A consola presentaba unha pantalla de cores. Tamén incluía unha maior potencia de procesamento que permitiu unha mellor calidade sonora nos xogos.
+
+Ademais, era compatible cos xogos do Game Boy orixinal, o que a converteu nunha opción moi atractiva. O Game Boy Color tiña unha ampla biblioteca de xogos, que incluía títulos de franquicias populares como Super Mario, Pokémon e The Legend of Zelda.</text>        
 			<text lang="ca">La Game Boy Color va ser llançada per Nintendo el 1998 com una actualització de la Game Boy original. La consola presentava una pantalla en color. També incloïa una major potència de processament que permetia una millor qualitat sonora en els jocs. 
 				
 A més, era compatible amb els jocs de la Game Boy originals, el que la va convertir en una opció molt atractiva. La Game Boy Color va tenir una àmplia biblioteca de jocs, que incloïa títols de franquícies populars com Super Mario, Pokémon i The Legend of Zelda.</text>        
@@ -37,11 +40,20 @@ Ponadto, była kompatybilna z grami oryginalnego Game Boya, co czyniło ją bard
 			<text lang="ru">Game Boy Color был выпущен компанией Nintendo в 1998 году в качестве обновления оригинальной Game Boy. Консоль имела цветной экран и большую мощность обработки, что позволяло обеспечивать лучшее звуковое качество в играх. Кроме того, она была совместима с играми оригинального Game Boy, что делало ее очень привлекательным вариантом. У Game Boy Color была обширная библиотека игр, включая популярные франшизы, такие как Super Mario, Pokémon и The Legend of Zelda.</text>        
 			<text lang="zh">Game Boy Color于1998年由任天堂推出，是Game Boy的升级版本。该游戏机具有彩色屏幕，以及更强的处理能力，可以在游戏中提供更好的音质。此外，它还兼容原版Game Boy的游戏，使其成为一种非常有吸引力的选择。Game Boy Color有一个广泛的游戏库，包括Super Mario、精灵宝可梦和塞尔达传说等热门系列。</text>        
 			<text lang="ja">ニンテンドーは1998年にGame Boy ColorをGame Boyのアップグレードとして発売しました。このコンソールはカラーディスプレイを備えていました。また、より強力な処理能力を備え、ゲームの音質を向上させることができました。さらに、Game Boyのゲームと互換性があったため、非常に魅力的なオプションになりました。Game Boy Colorには、Super Mario、ポケモン、The Legend of Zeldaなどの人気のあるフランチャイズのタイトルを含む、広範なゲームライブラリがありました。</text>        
+			<text lang="ar">تم إصدار Game Boy Color بواسطة Nintendo في عام 1998 كترقية للعبة Game Boy الأصلية. تتميز وحدة التحكم بشاشة ملونة وقوة معالجة متزايدة تسمح بجودة صوت أفضل في الألعاب.
+
+كان أيضًا متوافقًا مع ألعاب Game Boy الأصلية، مما يجعله خيارًا جذابًا للغاية. كان لدى Game Boy Color مكتبة واسعة من الألعاب، بما في ذلك عناوين من امتيازات مشهورة مثل Super Mario وPokémon وThe Legend of Zelda.</text>
+			<text lang="he">ה-Game Boy Color שוחרר על ידי נינטנדו בשנת 1998 כשדרוג ל-Game Boy המקורי. הקונסולה כללה מסך צבעוני וכוח עיבוד מוגבר שאפשרו איכות צליל טובה יותר במשחקים.
+
+זה גם היה תואם לאחור עם משחקי Game Boy מקוריים, מה שהופך אותו לאופציה אטרקטיבית מאוד. ל-Game Boy Color הייתה ספרייה רחבה של משחקים, כולל כותרים מזיכיונות פופולריים כמו Super Mario, Pokémon ו-The Legend of Zelda.</text>
 		</text>	
 
 		<text name="system_name" extra="true">
 			<text>Game Boy Color (2 Players)</text>
-			<text lang="es,gl,ca,eu">Game Boy Color (2 Jugadores)</text>
+			<text lang="es">Game Boy Color (2 Jugadores)</text>
+			<text lang="gl">Game Boy Color (2 xogadores)</text>
+			<text lang="ca">Game Boy Color (2 jugadors)</text>
+			<text lang="eu">Game Boy Color (2 jokalari)</text>
 		</text>
 	</view>
 

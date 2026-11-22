@@ -1,0 +1,64 @@
+<!-- Batocera catalogue year: 2021.
+Project: https://github.com/kitao/pyxel
+Batocera: https://wiki.batocera.org/systems:pyxel -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Pyxel</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Pyxel is a fantasy console and retro game engine for Python, created by Takashi Kitao. Its limited palette and built-in tools make it easy to create pixel art, sound effects and music.
+
+Batocera runs Pyxel games from Python scripts (.py) and packaged apps (.pyxapp).</text>
+			<text lang="es">Pyxel es una consola de fantasía y un motor de juegos retro para Python creado por Takashi Kitao. Su paleta limitada y sus herramientas integradas facilitan la creación de gráficos pixelados, efectos de sonido y música.
+
+Batocera ejecuta los juegos de Pyxel desde scripts de Python (.py) y aplicaciones empaquetadas (.pyxapp).</text>
+			<text lang="ca">Pyxel és una consola de fantasia i un motor de jocs retro per a Python creat per Takashi Kitao. La paleta limitada i les eines integrades faciliten la creació de gràfics pixelats, efectes de so i música.
+
+Batocera executa els jocs de Pyxel des de scripts de Python (.py) i aplicacions empaquetades (.pyxapp).</text>
+			<text lang="eu">Pyxel Takashi Kitaok sortutako fantasiazko kontsola eta Pythonerako joko-motor retroa da. Paleta mugatuak eta tresna integratuek pixel-grafikoak, soinu-efektuak eta musika sortzea errazten dute.
+
+Batocerak Pyxel jokoak Python scriptetatik (.py) eta paketatutako aplikazioetatik (.pyxapp) exekutatzen ditu.</text>
+			<text lang="gl">Pyxel é unha consola de fantasía e un motor de xogos retro para Python creado por Takashi Kitao. A paleta limitada e as ferramentas integradas facilitan a creación de gráficos pixelados, efectos de son e música.
+
+Batocera executa os xogos de Pyxel desde scripts de Python (.py) e aplicacións empaquetadas (.pyxapp).</text>
+			<text lang="fr">Pyxel est une console imaginaire et un moteur de jeux rétro pour Python créé par Takashi Kitao. Sa palette limitée et ses outils intégrés facilitent la création de graphismes en pixels, d’effets sonores et de musique.
+
+Batocera lance les jeux Pyxel depuis des scripts Python (.py) ou des applications empaquetées (.pyxapp).</text>
+			<text lang="pt">O Pyxel é uma consola de fantasia e um motor de jogos retro para Python criado por Takashi Kitao. A paleta limitada e as ferramentas integradas facilitam a criação de gráficos em píxeis, efeitos sonoros e música.
+
+O Batocera executa jogos Pyxel a partir de scripts Python (.py) e aplicações empacotadas (.pyxapp).</text>
+			<text lang="it">Pyxel è una console di fantasia e un motore per giochi rétro in Python creato da Takashi Kitao. La palette limitata e gli strumenti integrati facilitano la creazione di pixel art, effetti sonori e musica.
+
+Batocera esegue i giochi Pyxel da script Python (.py) e applicazioni pacchettizzate (.pyxapp).</text>
+			<text lang="de">Pyxel ist eine von Takashi Kitao entwickelte Fantasy-Konsole und Retro-Spielengine für Python. Die begrenzte Farbpalette und integrierte Werkzeuge erleichtern das Erstellen von Pixelgrafik, Soundeffekten und Musik.
+
+Batocera startet Pyxel-Spiele aus Python-Skripten (.py) und gepackten Anwendungen (.pyxapp).</text>
+			<text lang="pl">Pyxel to fikcyjna konsola i silnik gier retro dla Pythona, stworzony przez Takashiego Kitao. Ograniczona paleta i wbudowane narzędzia ułatwiają tworzenie grafiki pikselowej, efektów dźwiękowych i muzyki.
+
+Batocera uruchamia gry Pyxel ze skryptów Pythona (.py) i spakowanych aplikacji (.pyxapp).</text>
+			<text lang="ru">Pyxel — виртуальная игровая консоль и движок для ретро-игр на Python, созданный Такаси Китао. Ограниченная палитра и встроенные инструменты упрощают создание пиксельной графики, звуковых эффектов и музыки.
+
+Batocera запускает игры Pyxel из скриптов Python (.py) и пакетов приложений (.pyxapp).</text>
+			<text lang="zh">Pyxel 是 Takashi Kitao 为 Python 创建的幻想游戏机和复古游戏引擎。有限的调色板和内置工具便于制作像素画、音效和音乐。
+
+Batocera 可以从 Python 脚本 (.py) 和打包应用 (.pyxapp) 运行 Pyxel 游戏。</text>
+			<text lang="ja">Pyxelは、北尾崇が開発したPython向けのファンタジーコンソール兼レトロゲームエンジンです。限られた色数と内蔵ツールで、ドット絵や効果音、音楽を手軽に作れます。
+
+Batoceraでは、Pythonスクリプト（.py）やパッケージ化されたアプリ（.pyxapp）からPyxelのゲームを実行できます。</text>
+			<text lang="ar">Pyxel منصة ألعاب تخيلية ومحرك ألعاب بأسلوب قديم للغة Python، أنشأهما تاكاشي كيتاو. وتسهّل لوحة الألوان المحدودة والأدوات المدمجة إنشاء رسوم البكسل والمؤثرات الصوتية والموسيقى.
+
+يشغّل Batocera ألعاب Pyxel من نصوص Python بامتداد .py وتطبيقات مجمّعة بامتداد .pyxapp.</text>
+			<text lang="he">Pyxel היא קונסולת פנטזיה ומנוע משחקי רטרו ל-Python שיצר טקאשי קיטאו. לוח הצבעים המוגבל והכלים המובנים מקלים על יצירת גרפיקת פיקסלים, אפקטים קוליים ומוזיקה.
+
+Batocera מריצה משחקי Pyxel מסקריפטים של Python בקובצי .py ומיישומים ארוזים בקובצי .pyxapp.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>25304A</color>
+			<colorEnd>754063</colorEnd>
+		</image>
+	</view>
+</theme>

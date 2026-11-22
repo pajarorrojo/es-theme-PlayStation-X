@@ -1,0 +1,66 @@
+<!-- Photograph by Darklanlan at the KCG Museum, cropped and masked for the theme.
+The logo and PS3 emblem were extracted from the same photograph and recoloured.
+https://commons.wikimedia.org/wiki/File:MZ-80K_at_KCG_museum.jpg
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+History: https://museum.ipsj.or.jp/en/heritage/MZ-80K.html -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sharp MZ-80K</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sharp introduced the MZ-80K in Japan in 1978 as a kit for partial assembly. This 8-bit computer combined a monochrome monitor, keyboard and cassette recorder in one case.
+
+Its Clean Computer design loaded the BASIC interpreter from cassette into RAM. This also allowed users to load other languages and operating systems.</text>
+			<text lang="es">Sharp lanzó el MZ-80K en Japón en 1978 como kit de montaje parcial. Este ordenador de 8 bits reunía un monitor monocromo, un teclado y una grabadora de casete en una sola carcasa.
+
+Su diseño Clean Computer cargaba el intérprete de BASIC desde casete a la RAM. Así también se podían cargar otros lenguajes y sistemas operativos.</text>
+			<text lang="ca">Sharp va llançar l’MZ-80K al Japó el 1978 com a kit de muntatge parcial. Aquest ordinador de 8 bits integrava un monitor monocrom, un teclat i una gravadora de casset en una sola carcassa.
+
+El disseny Clean Computer carregava l’intèrpret de BASIC des del casset a la RAM. També permetia carregar altres llenguatges i sistemes operatius.</text>
+			<text lang="eu">Sharpek MZ-80K Japonian kaleratu zuen 1978an, zati batean muntatzeko kit gisa. 8 biteko ordenagailuak monitore monokromoa, teklatua eta kasete-grabagailua karkasa berean zituen.
+
+Clean Computer diseinuak BASIC interpretea kasetetik RAMera kargatzen zuen. Beste lengoaiak eta sistema eragileak ere karga zitezkeen.</text>
+			<text lang="gl">Sharp lanzou o MZ-80K no Xapón en 1978 como kit de montaxe parcial. Este ordenador de 8 bits reunía un monitor monocromo, un teclado e unha gravadora de casete nunha única carcasa.
+
+O deseño Clean Computer cargaba o intérprete de BASIC desde o casete á RAM. Así tamén se podían cargar outras linguaxes e sistemas operativos.</text>
+			<text lang="fr">Sharp a lancé le MZ-80K au Japon en 1978 sous forme de kit à assembler en partie. Cet ordinateur 8 bits réunissait un écran monochrome, un clavier et un magnétophone à cassette dans un seul boîtier.
+
+Son architecture Clean Computer chargeait l’interpréteur BASIC en RAM depuis une cassette. Elle permettait aussi de charger d’autres langages et systèmes d’exploitation.</text>
+			<text lang="pt">A Sharp lançou o MZ-80K no Japão em 1978 como um kit de montagem parcial. Este computador de 8 bits reunia um monitor monocromático, teclado e gravador de cassetes numa única caixa.
+
+O desenho Clean Computer carregava o interpretador de BASIC da cassete para a RAM. Também permitia carregar outras linguagens e sistemas operativos.</text>
+			<text lang="it">Sharp lanciò l’MZ-80K in Giappone nel 1978 come kit da assemblare in parte. Questo computer a 8 bit integrava monitor monocromatico, tastiera e registratore a cassette nello stesso case.
+
+L’architettura Clean Computer caricava l’interprete BASIC dalla cassetta alla RAM. Permetteva anche di caricare altri linguaggi e sistemi operativi.</text>
+			<text lang="de">Sharp brachte den MZ-80K 1978 in Japan als Bausatz zur teilweisen Selbstmontage auf den Markt. Der 8-Bit-Rechner vereinte einen Monochrommonitor, eine Tastatur und einen Kassettenrekorder in einem Gehäuse.
+
+Das Clean-Computer-Konzept lud den BASIC-Interpreter von Kassette in den Arbeitsspeicher. So ließen sich auch andere Programmiersprachen und Betriebssysteme laden.</text>
+			<text lang="pl">Sharp wprowadził MZ-80K w Japonii w 1978 roku jako zestaw do częściowego montażu. Ten 8-bitowy komputer miał w jednej obudowie monitor monochromatyczny, klawiaturę i magnetofon kasetowy.
+
+Konstrukcja Clean Computer pozwalała ładować interpreter BASIC-a z kasety do RAM-u. Można było też wczytywać inne języki programowania i systemy operacyjne.</text>
+			<text lang="ru">Sharp выпустила MZ-80K в Японии в 1978 году как набор для частичной сборки. Этот 8-битный компьютер объединял монохромный монитор, клавиатуру и кассетный магнитофон в одном корпусе.
+
+Архитектура Clean Computer позволяла загружать интерпретатор BASIC с кассеты в оперативную память. Так же можно было загружать другие языки программирования и операционные системы.</text>
+			<text lang="zh">夏普于 1978 年在日本推出了需部分组装的 MZ-80K 套件。这台 8 位电脑将单色显示器、键盘和盒式磁带录音机集成在同一机箱内。
+
+其 Clean Computer 设计从磁带将 BASIC 解释器载入内存，也可用同样的方式加载其他编程语言和操作系统。</text>
+			<text lang="ja">シャープは1978年にMZ-80Kをセミキットとして日本で発売しました。単色モニター、キーボード、カセットレコーダーを一体化した8ビットパソコンです。
+
+クリーンコンピュータ方式を採用し、BASICインタプリタをカセットからRAMに読み込みました。ほかの言語やOSも読み込めました。</text>
+			<text lang="ar">أطلقت شارب حاسوب MZ-80K في اليابان عام 1978 على هيئة طقم يتطلب تجميعًا جزئيًا. جمع هذا الحاسوب ذو الثمانية بتات شاشة أحادية اللون ولوحة مفاتيح ومسجل كاسيت في هيكل واحد.
+
+كان تصميم Clean Computer يحمّل مفسّر BASIC من الكاسيت إلى ذاكرة RAM. وأتاح أيضًا تحميل لغات برمجة وأنظمة تشغيل أخرى.</text>
+			<text lang="he">שארפ השיקה את MZ-80K ביפן ב-1978 כערכה להרכבה חלקית. מחשב 8 הסיביות שילב מסך חד-צבעי, מקלדת ורשמקול קלטות במארז אחד.
+
+תכנון ה-Clean Computer טען את מפרש BASIC מקלטת לזיכרון RAM. כך היה אפשר לטעון גם שפות תכנות ומערכות הפעלה אחרות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>792C35</color>
+			<colorEnd>262329</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Dreamcast was released in 1998 by SEGA as the first sixth-generation video game console. It stood out for its graphics and sound performance, and for including a modem for internet connection. 
 				
 Despite its initial success, the Dreamcast could not compete with Sony's PlayStation 2 and Microsoft's Xbox and was discontinued in 2001. However, it remains appreciated by many video game fans as an innovative console ahead of its time.</text>			
-			<text lang="es,gl">La Dreamcast fue lanzada en 1998 por SEGA como la primera consola de videojuegos de sexta generación. Se destacó por su rendimiento gráfico y sonoro, y por incluir un módem para conexión a internet. 
+			<text lang="es">La Dreamcast fue lanzada en 1998 por SEGA como la primera consola de videojuegos de sexta generación. Se destacó por su rendimiento gráfico y sonoro, y por incluir un módem para conexión a internet. 
 				
-A pesar de su éxito inicial, Dreamcast no logró competir con la PlayStation 2 de Sony y la Xbox de Microsoft y fue discontinuada en 2001. Sin embargo, sigue siendo apreciada por muchos fans de los videojuegos como una consola innovadora y adelantada a su tiempo.</text>			
+A pesar de su éxito inicial, Dreamcast no logró competir con la PlayStation 2 de Sony y la Xbox de Microsoft y fue discontinuada en 2001. Sin embargo, sigue siendo apreciada por muchos fans de los videojuegos como una consola innovadora y adelantada a su tiempo.</text>
+			<text lang="gl">O Dreamcast foi lanzado en 1998 por SEGA como a primeira consola de videoxogos sexta xeración. Destacou polo seu rendemento gráfico e sonoro, e por incluír un módem para conexión a internet.
+
+A pesar do seu éxito inicial, Dreamcast non logrou competir coa PlayStation 2 de Sony e a Xbox de Microsoft e foi descontinuada en 2001. Non obstante, segue sendo apreciada por moitos fanáticos dos videoxogos como unha consola innovadora e avanzada para o seu tempo.</text>			
 			<text lang="ca">La Dreamcast va ser llançada el 1998 per SEGA com la primera consola de videojocs de sisena generació. Es va destacar pel seu rendiment gràfic i sonor, i per incloure un mòdem per a connexió a internet. 
 				
 Malgrat el seu èxit inicial, la Dreamcast no va poder competir amb la PlayStation 2 de Sony i la Xbox de Microsoft i va ser discontinuada el 2001. No obstant, segueix sent apreciada per molts fans dels videojocs com una consola innovadora i avançada al seu temps.</text>        
@@ -37,6 +40,12 @@ Mimo początkowego sukcesu, Dreamcast nie mogła konkurować z PlayStation 2 od 
 			<text lang="ru">Dreamcast была выпущена в 1998 году компанией SEGA как первая игровая консоль шестого поколения. Она выделялась своей графикой и звуком, а также имела модем для подключения к Интернету. Несмотря на ее первоначальный успех, Dreamcast не смогла конкурировать с PlayStation 2 от Sony и Xbox от Microsoft и была прекращена в 2001 году. Тем не менее, она остается ценной для многих поклонников видеоигр как инновационная и продвинутая консоль.</text>        
 			<text lang="zh">Dreamcast于1998年由世嘉发布，是第六代视频游戏机的第一款。它以其出色的图像和声音性能以及包括用于连接互联网的调制解调器而著称。尽管它最初取得了成功，但Dreamcast无法与Sony的PlayStation 2和Microsoft的Xbox竞争，并于2001年停产。然而，它仍然被许多视频游戏迷视为创新和超前的游戏机。</text>        
 			<text lang="ja">ドリームキャストは、1998年にセガから発売された第6世代の最初のビデオゲームコンソールです。グラフィックと音響の性能に優れ、インターネット接続用のモデムも搭載していました。初期の成功にもかかわらず、ドリームキャストはソニーのプレイステーション2やマイクロソフトのXboxと競合できず、2001年に生産中止となりました。しかし、多くのビデオゲームファンからは、時代を先取りした画期的なコンソールとして高く評価されています。</text>        
+			<text lang="ar">تم إصدار Dreamcast في عام 1998 بواسطة SEGA كأول وحدة تحكم لألعاب الفيديو من الجيل السادس. لقد تميزت بأداء الرسومات والصوت، وتضمين مودم للاتصال بالإنترنت.
+
+على الرغم من نجاحه الأولي، لم يتمكن Dreamcast من منافسة PlayStation 2 من Sony وXbox من Microsoft وتم إيقافه في عام 2001. ومع ذلك، لا يزال موضع تقدير من قبل العديد من محبي ألعاب الفيديو باعتباره وحدة تحكم مبتكرة سابقة لعصره.</text>
+			<text lang="he">ה-Dreamcast שוחרר בשנת 1998 על ידי SEGA בתור קונסולת משחקי הווידאו הראשונה מהדור השישי. הוא התבלט בביצועי הגרפיקה והסאונד שלו, ובשילוב מודם לחיבור לאינטרנט.
+
+למרות הצלחתו הראשונית, ה-Dreamcast לא יכול היה להתחרות בפלייסטיישן 2 של סוני וב-Xbox של מיקרוסופט והופסק בשנת 2001. עם זאת, הוא נותר מוערך על ידי מעריצי משחקי וידאו רבים כקונסולה חדשנית שהקדימה את זמנה.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

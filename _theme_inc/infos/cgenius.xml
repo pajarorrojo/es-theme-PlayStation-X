@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Commander Genius</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Commander Genius is a source port for the original Commander Keen platform games, designed to run their episodes on modern systems.</text>
+			<text lang="es">Commander Genius es un puerto fuente para los juegos de plataforma Commander Keen originales, diseñado para ejecutar sus episodios en sistemas modernos.</text>
+			<text lang="ca">Commander Genius és un port d'origen per als jocs de plataformes Commander Keen originals, dissenyats per executar els seus episodis en sistemes moderns.</text>
+			<text lang="eu">Commander Genius jatorrizko Commander Keen plataforma-jokoen iturri-ataka da, haien pasarteak sistema modernoetan exekutatzeko diseinatua.</text>
+			<text lang="gl">Commander Genius é un porto fonte para os xogos de plataformas orixinais de Commander Keen, deseñados para executar os seus episodios en sistemas modernos.</text>
+			<text lang="fr">Commander Genius est un port source pour les jeux de plateforme originaux Commander Keen, conçu pour exécuter leurs épisodes sur des systèmes modernes.</text>
+			<text lang="pt">Commander Genius é uma porta de origem para os jogos originais da plataforma Commander Keen, projetada para rodar seus episódios em sistemas modernos.</text>
+			<text lang="it">Commander Genius è un port sorgente per i giochi originali della piattaforma Commander Keen, progettati per eseguire i loro episodi su sistemi moderni.</text>
+			<text lang="de">Commander Genius ist ein Quellport für die ursprünglichen Commander-Keen-Plattformspiele, der für die Ausführung ihrer Episoden auf modernen Systemen konzipiert ist.</text>
+			<text lang="pl">Commander Genius to port źródłowy oryginalnych gier platformowych Commander Keen, zaprojektowany do uruchamiania ich odcinków na nowoczesnych systemach.</text>
+			<text lang="ru">Commander Genius — это исходный порт для оригинальных платформенных игр Commander Keen, предназначенный для запуска их эпизодов на современных системах.</text>
+			<text lang="zh">Commander Genius 是原始 Commander Keen 平台游戏的源端口，旨在在现代系统上运行其剧集。</text>
+			<text lang="ja">Commander Genius は、オリジナルの Commander Keen プラットフォーム ゲームのソース ポートであり、最新のシステムでエピソードを実行するように設計されています。</text>
+			<text lang="ar">يعد Commander Genius منفذًا مصدريًا لألعاب منصة Commander Keen الأصلية، وهو مصمم لتشغيل حلقاتها على الأنظمة الحديثة.</text>
+			<text lang="he">Commander Genius הוא יציאת מקור למשחקי הפלטפורמה המקוריים של Commander Keen, שנועדו להריץ את הפרקים שלהם במערכות מודרניות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>783CB4</color>
+			<colorEnd>F3CF37</colorEnd>
+		</image>
 	</view>
 </theme>

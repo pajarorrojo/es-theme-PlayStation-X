@@ -1,0 +1,63 @@
+<!-- Libretro: https://docs.libretro.com/library/xrick/
+Batocera: https://wiki.batocera.org/systems:xrick -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>xRick</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Rick Dangerous is a platform game developed by Core Design and released in 1989. You guide an adventurer through ruins and other locations filled with traps.
+
+xRick is BigOrno’s open-source reimplementation of the game. Batocera runs it through a Libretro core using the game data in data.zip.</text>
+			<text lang="es">Rick Dangerous es un juego de plataformas desarrollado por Core Design y publicado en 1989. Guías a un aventurero por ruinas y otros escenarios llenos de trampas.
+
+xRick es la reimplementación de código abierto del juego creada por BigOrno. Batocera la ejecuta mediante un núcleo Libretro con los datos del juego en data.zip.</text>
+			<text lang="ca">Rick Dangerous és un joc de plataformes desenvolupat per Core Design i publicat el 1989. Guies un aventurer per ruïnes i altres escenaris plens de trampes.
+
+xRick és la reimplementació de codi obert del joc creada per BigOrno. Batocera l’executa amb un nucli Libretro i les dades del joc a data.zip.</text>
+			<text lang="eu">Rick Dangerous Core Designek garatu eta 1989an argitaratutako plataforma-jokoa da. Abenturazale bat gidatzen duzu hondakinetan eta tranpaz betetako beste leku batzuetan.
+
+xRick BigOrnok egindako jokoaren kode irekiko berrinplementazioa da. Batocerak Libretro nukleo baten bidez exekutatzen du, data.zip fitxategiko joko-datuak erabiliz.</text>
+			<text lang="gl">Rick Dangerous é un xogo de plataformas desenvolvido por Core Design e publicado en 1989. Guías un aventureiro por ruínas e outros escenarios cheos de trampas.
+
+xRick é a reimplementación de código aberto do xogo creada por BigOrno. Batocera execútaa cun núcleo Libretro e os datos do xogo en data.zip.</text>
+			<text lang="fr">Rick Dangerous est un jeu de plates-formes développé par Core Design et sorti en 1989. Vous guidez un aventurier dans des ruines et d’autres lieux truffés de pièges.
+
+xRick est la réimplémentation libre du jeu réalisée par BigOrno. Batocera la lance via un cœur Libretro avec les données du jeu dans data.zip.</text>
+			<text lang="pt">Rick Dangerous é um jogo de plataformas desenvolvido pela Core Design e lançado em 1989. Guias um aventureiro por ruínas e outros cenários cheios de armadilhas.
+
+xRick é a reimplementação de código aberto do jogo criada por BigOrno. O Batocera executa-a através de um núcleo Libretro com os dados do jogo em data.zip.</text>
+			<text lang="it">Rick Dangerous è un gioco di piattaforme sviluppato da Core Design e pubblicato nel 1989. Guidi un avventuriero tra rovine e altri scenari pieni di trappole.
+
+xRick è la reimplementazione open source del gioco creata da BigOrno. Batocera la esegue tramite un core Libretro con i dati del gioco in data.zip.</text>
+			<text lang="de">Rick Dangerous ist ein von Core Design entwickeltes Plattformspiel aus dem Jahr 1989. Du führst einen Abenteurer durch Ruinen und andere Schauplätze voller Fallen.
+
+xRick ist BigOrnos quelloffene Neuimplementierung des Spiels. Batocera startet sie über einen Libretro-Core und nutzt die Spieldaten in data.zip.</text>
+			<text lang="pl">Rick Dangerous to gra platformowa stworzona przez Core Design i wydana w 1989 roku. Prowadzisz poszukiwacza przygód przez ruiny i inne miejsca pełne pułapek.
+
+xRick to otwartoźródłowa implementacja gry stworzona przez BigOrno. Batocera uruchamia ją przez rdzeń Libretro z danymi gry w data.zip.</text>
+			<text lang="ru">Rick Dangerous — платформер студии Core Design, выпущенный в 1989 году. Вы ведёте искателя приключений через руины и другие места, полные ловушек.
+
+xRick — открытая реализация игры, созданная BigOrno. Batocera запускает её через ядро Libretro, используя данные игры из data.zip.</text>
+			<text lang="zh">《Rick Dangerous》是 Core Design 开发、于 1989 年发行的平台游戏。玩家操控一名探险家穿越遗迹等布满陷阱的场景。
+
+xRick 是 BigOrno 开发的开源重实现。Batocera 通过 Libretro 核心运行它，使用 data.zip 中的游戏数据。</text>
+			<text lang="ja">『Rick Dangerous』はCore Designが開発し、1989年に発売されたアクションゲームです。冒険家を操作し、罠が仕掛けられた遺跡などを進みます。
+
+xRickはBigOrnoが制作したオープンソースの再実装です。Batoceraでは、data.zipのゲームデータを使いLibretroコアで動作します。</text>
+			<text lang="ar">Rick Dangerous لعبة منصات طوّرتها Core Design وصدرت عام 1989. تقود مغامرًا عبر الأطلال ومواقع أخرى مليئة بالفخاخ.
+
+xRick إعادة تنفيذ مفتوحة المصدر للعبة طوّرها BigOrno. يشغّلها Batocera عبر نواة Libretro باستخدام بيانات اللعبة في data.zip.</text>
+			<text lang="he">Rick Dangerous הוא משחק פלטפורמה שפיתחה Core Design ויצא ב-1989. מובילים הרפתקן דרך חורבות ומקומות אחרים המלאים במלכודות.
+
+xRick הוא מימוש מחדש בקוד פתוח שיצר BigOrno. ‏Batocera מריצה אותו באמצעות ליבת Libretro ונתוני המשחק שבקובץ data.zip.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>593A26</color>
+			<colorEnd>26354A</colorEnd>
+		</image>
+	</view>
+</theme>

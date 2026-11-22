@@ -1,0 +1,55 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>MSU-MD</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>MSU-MD is a technology used since 2020 to give patched Sega Mega Drive and Genesis games CD-quality soundtracks. It uses a driver developed by Krikzz to play music through Mega-CD hardware.
+
+Each compatible game needs a patch and a matching set of audio tracks. It can run on a Mega Drive with compatible CD hardware or on an emulator that supports MSU-MD.</text>
+			<text lang="es">MSU-MD es una tecnología que se usa desde 2020 para incorporar bandas sonoras con calidad de CD a juegos parcheados de Sega Mega Drive y Genesis. Utiliza un controlador desarrollado por Krikzz para reproducir música mediante el hardware de Mega-CD.
+
+Cada juego compatible necesita un parche y sus pistas de audio correspondientes. Se puede ejecutar en una Mega Drive con hardware de CD compatible o en un emulador con soporte para MSU-MD.</text>
+			<text lang="ca">MSU-MD és una tecnologia que s’utilitza des del 2020 per afegir bandes sonores amb qualitat de CD a jocs apedaçats de Sega Mega Drive i Genesis. Fa servir un controlador desenvolupat per Krikzz per reproduir música amb el maquinari de Mega-CD.
+
+Cada joc compatible necessita un pedaç i les pistes d’àudio corresponents. Es pot executar en una Mega Drive amb maquinari de CD compatible o en un emulador amb suport per a MSU-MD.</text>
+			<text lang="eu">MSU-MD 2020az geroztik erabiltzen den teknologia da, Sega Mega Drive eta Genesis joko adabakiei CD kalitateko soinu-bandak gehitzeko. Krikzzek garatutako kontrolatzaile bat erabiltzen du musika Mega-CD hardwarearen bidez erreproduzitzeko.
+
+Joko bateragarri bakoitzak adabaki bat eta dagozkion audio-pistak behar ditu. CD hardware bateragarria duen Mega Drive batean edo MSU-MD onartzen duen emuladore batean exekuta daiteke.</text>
+			<text lang="gl">MSU-MD é unha tecnoloxía que se usa desde 2020 para engadir bandas sonoras con calidade de CD a xogos parcheados de Sega Mega Drive e Genesis. Usa un controlador desenvolvido por Krikzz para reproducir música co hardware de Mega-CD.
+
+Cada xogo compatible precisa un parche e as pistas de audio correspondentes. Pódese executar nunha Mega Drive con hardware de CD compatible ou nun emulador compatible con MSU-MD.</text>
+			<text lang="fr">MSU-MD est une technologie utilisée depuis 2020 pour ajouter des bandes-son de qualité CD aux jeux Sega Mega Drive et Genesis modifiés. Elle utilise un pilote développé par Krikzz pour lire la musique via le matériel Mega-CD.
+
+Chaque jeu compatible nécessite un patch et ses pistes audio. Il peut tourner sur une Mega Drive équipée d’un matériel CD compatible ou sur un émulateur prenant en charge MSU-MD.</text>
+			<text lang="pt">MSU-MD é uma tecnologia usada desde 2020 para adicionar bandas sonoras com qualidade de CD a jogos modificados da Sega Mega Drive e Genesis. Utiliza um controlador desenvolvido por Krikzz para reproduzir música através do hardware Mega-CD.
+
+Cada jogo compatível precisa de um patch e das faixas de áudio correspondentes. Pode ser executado numa Mega Drive com hardware de CD compatível ou num emulador com suporte para MSU-MD.</text>
+			<text lang="it">MSU-MD è una tecnologia usata dal 2020 per aggiungere colonne sonore di qualità CD ai giochi modificati per Sega Mega Drive e Genesis. Utilizza un driver sviluppato da Krikzz per riprodurre la musica con l’hardware Mega-CD.
+
+Ogni gioco compatibile richiede una patch e le relative tracce audio. Può essere eseguito su un Mega Drive con hardware CD compatibile o su un emulatore che supporta MSU-MD.</text>
+			<text lang="de">MSU-MD wird seit 2020 eingesetzt, um gepatchte Spiele für Sega Mega Drive und Genesis mit Musik in CD-Qualität auszustatten. Ein von Krikzz entwickelter Treiber spielt die Musik über die Mega-CD-Hardware ab.
+
+Jedes kompatible Spiel benötigt einen Patch und die passenden Audiospuren. Es läuft auf einem Mega Drive mit kompatibler CD-Hardware oder in einem Emulator mit MSU-MD-Unterstützung.</text>
+			<text lang="pl">MSU-MD to technologia używana od 2020 roku do dodawania ścieżek dźwiękowych w jakości CD do zmodyfikowanych gier na Sega Mega Drive i Genesis. Wykorzystuje sterownik opracowany przez Krikzz do odtwarzania muzyki za pomocą sprzętu Mega-CD.
+
+Każda zgodna gra wymaga poprawki i odpowiednich ścieżek audio. Można ją uruchomić na Mega Drive ze zgodnym sprzętem CD lub w emulatorze obsługującym MSU-MD.</text>
+			<text lang="ru">MSU-MD — технология, которая с 2020 года используется для добавления музыки в качестве CD в модифицированные игры для Sega Mega Drive и Genesis. Драйвер Krikzz воспроизводит музыку через оборудование Mega-CD.
+
+Для каждой совместимой игры нужны патч и соответствующие аудиодорожки. Игру можно запустить на Mega Drive с совместимым CD-оборудованием или в эмуляторе с поддержкой MSU-MD.</text>
+			<text lang="zh">MSU-MD 是一项自 2020 年起用于为打过补丁的 Sega Mega Drive 和 Genesis 游戏添加 CD 音质配乐的技术。它使用 Krikzz 开发的驱动程序，通过 Mega-CD 硬件播放音乐。
+
+每款兼容游戏都需要补丁和匹配的音轨。游戏可在配有兼容 CD 硬件的 Mega Drive 上运行，也可在支持 MSU-MD 的模拟器中运行。</text>
+			<text lang="ja">MSU-MDは、2020年からセガのメガドライブ／Genesis向けのパッチ適用済みゲームにCD品質の楽曲を追加するために使われている技術です。Krikzzが開発したドライバーがメガCDのハードウェアを通じて音楽を再生します。
+
+対応ゲームごとにパッチと対応する音声トラックが必要です。互換性のあるCD機器を備えたメガドライブや、MSU-MD対応エミュレーターで動作します。</text>
+			<text lang="ar">MSU-MD تقنية تُستخدم منذ عام 2020 لإضافة موسيقى بجودة الأقراص المدمجة إلى ألعاب Sega Mega Drive وGenesis المعدّلة. تستخدم برنامج تشغيل طوّره Krikzz لتشغيل الموسيقى عبر عتاد Mega-CD.
+
+تحتاج كل لعبة متوافقة إلى رقعة ومسارات الصوت المطابقة لها. ويمكن تشغيلها على Mega Drive بعتاد أقراص مدمجة متوافق أو على محاكي يدعم MSU-MD.</text>
+			<text lang="he">MSU-MD היא טכנולוגיה שמשמשת מאז 2020 להוספת פסקולים באיכות תקליטור למשחקים מותאמים של Sega Mega Drive ו-Genesis. היא נעזרת במנהל התקן שפיתח Krikzz כדי לנגן מוזיקה דרך החומרה של Mega-CD.
+
+כל משחק תואם דורש טלאי ואת רצועות השמע המתאימות לו. אפשר להפעיל אותו ב-Mega Drive עם חומרת תקליטורים תואמת או באמולטור שתומך ב-MSU-MD.</text>
+		</text>
+	</view>
+</theme>

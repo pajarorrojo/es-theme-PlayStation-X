@@ -9,9 +9,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The CP System (CPシステム, shīpī shisutemu, CPS for short and retroactively known as CPS-1) is an arcade system board developed by Capcom that ran game software stored on removable daughterboards. More than two dozen arcade titles were released for CPS-1, before Capcom shifted game development over to its successor, the CP System II.
 				
 Among the 33 titles released for the original CP System include Street Fighter II: The World Warrior and its first two follow-ups, Street Fighter II: Champion Edition and Street Fighter II: Hyper Fighting.</text>
-			<text lang="es,gl">El CP System (CPシステム, shīpī shisutemu, conocido como CPS de forma abreviada y retroactivamente como CPS-1) es una placa de sistema arcade desarrollada por Capcom que ejecutaba software de juegos almacenado en placas secundarias extraíbles. Se lanzaron más de dos docenas de títulos arcade para CPS-1, antes de que Capcom trasladara el desarrollo de juegos a su sucesor, el CP System II.
+			<text lang="es">El CP System (CPシステム, shīpī shisutemu, conocido como CPS de forma abreviada y retroactivamente como CPS-1) es una placa de sistema arcade desarrollada por Capcom que ejecutaba software de juegos almacenado en placas secundarias extraíbles. Se lanzaron más de dos docenas de títulos arcade para CPS-1, antes de que Capcom trasladara el desarrollo de juegos a su sucesor, el CP System II.
 				
 Entre los 33 títulos lanzados para el CP System original se encuentran Street Fighter II: The World Warrior y sus dos primeras secuelas, Street Fighter II: Champion Edition y Street Fighter II: Hyper Fighting.</text>
+			<text lang="gl">O CP System (CPシステム, shīpī shisutemu, coñecido como CPS de forma abreviada e retroactivamente como CPS-1) é unha placa de sistema arcade desenvolvida por Capcom que executaba software de xogos almacenado en placas secundarias extraíbeis. Lanzáronse máis de dúas ducias de títulos de arcade para CPS-1, antes de que Capcom trasladase o desenvolvemento de xogos ao seu sucesor, o CP System II.
+
+Entre os 33 títulos lanzados para o CP System orixinal atópase Street Fighter II: The World Warrior e as súas dúas primeiras secuelas, Street Fighter II: Champion Edition e Street Fighter II: Hyper Fighting.</text>
 
 			<text lang="ca">El CP System (CPシステム, shīpī shisutemu, conegut com a CPS de forma abreviada i retroactivament com a CPS-1) és una placa de sistema arcade desenvolupada per Capcom que executava programari de joc emmagatzemat en plaques filles extraïbles. Es van llançar més de dos dotzenes de títols arcade per a CPS-1, abans que Capcom traslladés el desenvolupament de jocs al seu successor, el CP System II.
 				
@@ -61,5 +64,11 @@ Wśród 33 tytułów wydanych na oryginalnym systemie CP są Street Fighter II: 
 		<text name="system_name" extra="true">
 			<text>CAPCOM Play System 1</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFD522</color>
+			<colorEnd>194A9F</colorEnd>
+		</image>
 	</view>
 </theme>

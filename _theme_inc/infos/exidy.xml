@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Exidy</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Exidy was an American arcade manufacturer. Its catalogue includes early video games such as Venture and light-gun titles such as Crossbow.</text>
+			<text lang="es">Exidy era un fabricante de juegos arcade estadounidense. Su catálogo incluye los primeros videojuegos como Venture y títulos de armas ligeras como Crossbow.</text>
+			<text lang="ca">Exidy era un fabricant d'arcades nord-americà. El seu catàleg inclou videojocs primerencs com Venture i títols d'armes lleugeres com Crossbow.</text>
+			<text lang="eu">Exidy arcade fabrikatzaile estatubatuarra izan zen. Bere katalogoak lehen bideo-jokoak biltzen ditu, hala nola, Venture eta arinak, esaterako, Crossbow.</text>
+			<text lang="gl">Exidy era un fabricante de xogos recreativos estadounidense. O seu catálogo inclúe primeiros videoxogos como Venture e títulos de armas lixeiras como Crossbow.</text>
+			<text lang="fr">Exidy était un fabricant américain d'arcades. Son catalogue comprend les premiers jeux vidéo tels que Venture et des titres d'armes légères tels que Crossbow.</text>
+			<text lang="pt">Exidy era um fabricante americano de fliperama. Seu catálogo inclui os primeiros videogames, como Venture, e títulos de armas leves, como Crossbow.</text>
+			<text lang="it">Exidy era un produttore di sale giochi americano. Il suo catalogo include i primi videogiochi come Venture e titoli di armi leggere come Crossbow.</text>
+			<text lang="de">Exidy war ein amerikanischer Arcade-Hersteller. Der Katalog umfasst frühe Videospiele wie Venture und Light-Gun-Titel wie Crossbow.</text>
+			<text lang="pl">Exidy był amerykańskim producentem gier arkadowych. Jej katalog obejmuje wczesne gry wideo, takie jak Venture, oraz tytuły z bronią świetlną, takie jak Crossbow.</text>
+			<text lang="ru">Exidy — американский производитель игровых автоматов. В его каталог входят ранние видеоигры, такие как Venture, и игры с легким оружием, такие как Crossbow.</text>
+			<text lang="zh">Exidy 是一家美国街机制造商。其目录包括早期的视频游戏（例如 Venture）和光枪游戏（例如 Crossbow）。</text>
+			<text lang="ja">Exidyはアメリカのアーケードメーカーです。そのカタログには、Venture などの初期のビデオ ゲームや Crossbow などのライトガン タイトルが含まれています。</text>
+			<text lang="ar">Exidy كانت شركة تصنيع ألعاب آركيد أمريكية. يتضمن كتالوجها ألعاب فيديو مبكرة مثل Venture وعناوين أسلحة خفيفة مثل Crossbow.</text>
+			<text lang="he">אקסידי הייתה יצרנית ארקייד אמריקאית. הקטלוג שלה כולל משחקי וידאו מוקדמים כמו Venture וכותרי רובה קלה כמו Crossbow.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>EF00EB</colorEnd>
+		</image>
 	</view>
 </theme>

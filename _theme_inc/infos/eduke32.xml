@@ -1,0 +1,63 @@
+<!-- Project: https://wiki.eduke32.com/wiki/Installation_and_configuration
+Batocera: https://wiki.batocera.org/systems:eduke32 -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>EDuke32</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>EDuke32 is a source port of Duke Nukem 3D, the first-person shooter released by 3D Realms in 1996. It brings the Build engine to modern systems with updated rendering and support for mods.
+
+In Batocera, EDuke32 uses compatible game data, such as DUKE3D.GRP. It can also run supported expansions.</text>
+			<text lang="es">EDuke32 es un port de Duke Nukem 3D, el juego de disparos en primera persona que 3D Realms publicó en 1996. Lleva el motor Build a sistemas modernos con renderizado actualizado y soporte para mods.
+
+En Batocera, EDuke32 utiliza datos de juego compatibles, como DUKE3D.GRP. También puede ejecutar las expansiones compatibles.</text>
+			<text lang="ca">EDuke32 és un port de Duke Nukem 3D, el joc de trets en primera persona que 3D Realms va publicar el 1996. Porta el motor Build a sistemes moderns amb renderització actualitzada i suport per a mods.
+
+A Batocera, EDuke32 utilitza dades compatibles del joc, com ara DUKE3D.GRP. També pot executar les expansions compatibles.</text>
+			<text lang="eu">EDuke32 Duke Nukem 3D jokoaren ataka da. 3D Realmsek 1996an argitaratu zuen lehen pertsonako tiro-joko hori. Build motorra sistema modernoetara egokitzen du, grafikoen errendatzea eguneratuta eta modetarako euskarria gehituta.
+
+Batoceran, EDuke32k jokoaren datu bateragarriak erabiltzen ditu, hala nola DUKE3D.GRP. Hedapen bateragarriak ere exekuta ditzake.</text>
+			<text lang="gl">EDuke32 é un port de Duke Nukem 3D, o xogo de disparos en primeira persoa que 3D Realms publicou en 1996. Leva o motor Build a sistemas modernos con renderización actualizada e soporte para mods.
+
+En Batocera, EDuke32 usa datos de xogo compatibles, como DUKE3D.GRP. Tamén pode executar as expansións compatibles.</text>
+			<text lang="fr">EDuke32 est un portage de Duke Nukem 3D, le jeu de tir à la première personne publié par 3D Realms en 1996. Il adapte le moteur Build aux systèmes modernes avec un rendu actualisé et la prise en charge des mods.
+
+Dans Batocera, EDuke32 utilise des données de jeu compatibles, comme DUKE3D.GRP. Il peut aussi lancer les extensions prises en charge.</text>
+			<text lang="pt">O EDuke32 é um port de Duke Nukem 3D, o jogo de tiros na primeira pessoa que a 3D Realms lançou em 1996. Adapta o motor Build a sistemas modernos com renderização atualizada e suporte para mods.
+
+No Batocera, o EDuke32 usa dados de jogo compatíveis, como DUKE3D.GRP. Também pode executar as expansões compatíveis.</text>
+			<text lang="it">EDuke32 è un port di Duke Nukem 3D, lo sparatutto in prima persona pubblicato da 3D Realms nel 1996. Porta il motore Build sui sistemi moderni con un rendering aggiornato e il supporto per le mod.
+
+In Batocera, EDuke32 utilizza dati di gioco compatibili, come DUKE3D.GRP. Può anche eseguire le espansioni supportate.</text>
+			<text lang="de">EDuke32 ist eine Portierung von Duke Nukem 3D, dem Ego-Shooter, den 3D Realms 1996 veröffentlichte. Sie bringt die Build-Engine mit aktualisierter Grafikdarstellung und Mod-Unterstützung auf moderne Systeme.
+
+In Batocera nutzt EDuke32 kompatible Spieldaten wie DUKE3D.GRP. Unterstützte Erweiterungen lassen sich ebenfalls starten.</text>
+			<text lang="pl">EDuke32 to port Duke Nukem 3D, strzelanki pierwszoosobowej wydanej przez 3D Realms w 1996 roku. Przenosi silnik Build na współczesne systemy, oferując ulepszone renderowanie i obsługę modów.
+
+W Batocerze EDuke32 korzysta ze zgodnych danych gry, takich jak DUKE3D.GRP. Może także uruchamiać obsługiwane dodatki.</text>
+			<text lang="ru">EDuke32 — порт Duke Nukem 3D, шутера от первого лица, выпущенного 3D Realms в 1996 году. Он переносит движок Build на современные системы, обновляет графический рендеринг и поддерживает моды.
+
+В Batocera EDuke32 использует совместимые данные игры, например DUKE3D.GRP. Он также запускает поддерживаемые дополнения.</text>
+			<text lang="zh">EDuke32 是 Duke Nukem 3D 的源代码移植版。原作是 3D Realms 于 1996 年发行的第一人称射击游戏。移植版让 Build 引擎可在现代系统上运行，并更新了渲染功能、加入模组支持。
+
+在 Batocera 中，EDuke32 使用 DUKE3D.GRP 等兼容游戏数据，也可运行受支持的资料片。</text>
+			<text lang="ja">EDuke32は、3D Realmsが1996年に発売した一人称シューティングゲーム『Duke Nukem 3D』の移植版です。Buildエンジンを現代の環境に対応させ、描画機能の更新やMOD対応を加えています。
+
+Batoceraでは、DUKE3D.GRPなどの対応ゲームデータを使用します。対応する拡張パックも実行できます。</text>
+			<text lang="ar">EDuke32 نسخة منقولة من Duke Nukem 3D، لعبة التصويب من منظور الشخص الأول التي أصدرتها 3D Realms عام 1996. تتيح تشغيل محرك Build على الأنظمة الحديثة مع عرض رسومي محدّث ودعم التعديلات.
+
+يستخدم EDuke32 في Batocera بيانات لعب متوافقة مثل DUKE3D.GRP. ويمكنه أيضًا تشغيل التوسعات المدعومة.</text>
+			<text lang="he">EDuke32 היא הסבה של Duke Nukem 3D, משחק יריות מגוף ראשון ש-3D Realms הוציאה ב-1996. היא מביאה את מנוע Build למערכות מודרניות עם עיבוד גרפי מעודכן ותמיכה במודים.
+
+ב-Batocera, ‏EDuke32 משתמשת בנתוני משחק תואמים כמו DUKE3D.GRP. אפשר להפעיל בה גם הרחבות נתמכות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>492B24</color>
+			<colorEnd>242B39</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	    
 		<text name="system_description" extra="true">
 			<text>The FM Towns Marty is a fifth-generation home video game console released in 1993 by Fujitsu, exclusively for the Japanese market. It is often claimed to be the first 32-bit CD-based home video game system.</text>
-			<text lang="es,gl,ca,eu">FM Towns Marty es una videoconsola de quinta generación lanzada en 1993 por Fujitsu exclusivamente para el mercado japonés. Fue la primera consola doméstica de 32 bits y la primera en incluir una unidad de CD-ROM. </text>
+			<text lang="es">FM Towns Marty es una videoconsola de quinta generación lanzada en 1993 por Fujitsu exclusivamente para el mercado japonés. Fue la primera consola doméstica de 32 bits y la primera en incluir una unidad de CD-ROM. </text>
+			<text lang="gl">FM Towns Marty é unha videoconsola de quinta xeración lanzada en 1993 por Fujitsu exclusivamente para o mercado xaponés. Foi a primeira consola doméstica de 32 bits e a primeira en incluír unha unidade de CD-ROM.</text>
+			<text lang="ca">FM Towns Marty és una videoconsola de cinquena generació llançada el 1993 per Fujitsu exclusivament pel mercat japonès. Va ser la primera consola domèstica de 32 bits i la primera en incloure una unitat de CD-ROM.</text>
+			<text lang="eu">FM Towns Marty bosgarren belaunaldiko bideo-konsola da, Fujitsu-k 1993an kaleratu zuena Japoniako merkaturako bakarrik. 32 biteko lehen etxeko kontsola izan zen eta CD-ROM bat barne hartzen zuen lehena.</text>
+			<text lang="fr">La FM Towns Marty est une console de jeu vidéo domestique de cinquième génération lancée en 1993 par Fujitsu, exclusivement pour le marché japonais. On prétend souvent qu'il s'agit du premier système de jeu vidéo domestique sur CD 32 bits.</text>
+			<text lang="pt">O FM Towns Marty é um console de videogame doméstico de quinta geração lançado em 1993 pela Fujitsu, exclusivamente para o mercado japonês. Muitas vezes é considerado o primeiro sistema de videogame doméstico baseado em CD de 32 bits.</text>
+			<text lang="it">FM Towns Marty è una console per videogiochi domestica di quinta generazione rilasciata nel 1993 da Fujitsu, esclusivamente per il mercato giapponese. Viene spesso affermato che sia il primo sistema di videogiochi casalingo basato su CD a 32 bit.</text>
+			<text lang="de">FM Towns Marty ist eine Heimvideospielkonsole der fünften Generation, die 1993 von Fujitsu exklusiv für den japanischen Markt herausgebracht wurde. Es wird oft behauptet, es sei das erste 32-Bit-CD-basierte Heimvideospielsystem.</text>
+			<text lang="pl">FM Towns Marty to domowa konsola do gier wideo piątej generacji wydana w 1993 roku przez firmę Fujitsu, wyłącznie na rynek japoński. Często twierdzi się, że jest to pierwszy 32-bitowy domowy system gier wideo oparty na płycie CD.</text>
+			<text lang="ru">FM Towns Marty — домашняя игровая консоль пятого поколения, выпущенная в 1993 году компанией Fujitsu исключительно для японского рынка. Часто утверждают, что это первая 32-битная домашняя игровая система на базе компакт-диска.</text>
+			<text lang="zh">FM Towns Marty 是富士通于 1993 年推出的第五代家用视频游戏机，专供日本市场。它经常被称为第一个基于 CD 的 32 位家庭视频游戏系统。</text>
+			<text lang="ja">FM Towns Marty は、富士通が 1993 年に日本市場専用に発売した第 5 世代の家庭用ゲーム機です。これは、最初の 32 ビット CD ベースの家庭用ビデオ ゲーム システムであるとよく言われます。</text>
+			<text lang="ar">FM Towns Marty عبارة عن وحدة تحكم لألعاب الفيديو المنزلية من الجيل الخامس تم إصدارها في عام 1993 بواسطة Fujitsu، حصريًا للسوق اليابانية. غالبًا ما يُزعم أنه أول نظام ألعاب فيديو منزلي يعتمد على القرص المضغوط 32 بت.</text>
+			<text lang="he">ה-FM Towns Marty היא קונסולת משחקי וידאו ביתית מהדור החמישי שיצאה בשנת 1993 על ידי Fujitsu, באופן בלעדי לשוק היפני. לעתים קרובות טוענים שהיא מערכת משחקי הווידיאו הביתית המבוססת על תקליטור 32 סיביות הראשונה.</text>
 		</text>
 
 		<text name="system_name" extra="true">

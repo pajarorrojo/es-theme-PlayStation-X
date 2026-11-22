@@ -7,26 +7,37 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 				
 				<text name="system_description" extra="true">
-				<text></text>
+					<text>Amcoe is an arcade manufacturer represented by video poker and other electronic gambling titles. This collection groups its coin-operated games.</text>
+					<text lang="es">Amcoe es un fabricante de juegos arcade representado por video póquer y otros títulos de juegos de azar electrónicos. Esta colección agrupa sus juegos que funcionan con monedas.</text>
+					<text lang="ca">Amcoe és un fabricant d'arcades representat pel vídeo pòquer i altres títols de jocs d'atzar electrònics. Aquesta col·lecció agrupa els seus jocs operats amb monedes.</text>
+					<text lang="eu">Amcoe bideo-poker eta joko elektronikoko beste titulu batzuek ordezkatzen duten arcade fabrikatzailea da. Bilduma honek txanpon bidezko jokoak multzokatzen ditu.</text>
+					<text lang="gl">Amcoe é un fabricante de xogos recreativos representado por videopoker e outros xogos de azar electrónicos. Esta colección agrupa os seus xogos que funcionan con moedas.</text>
+					<text lang="fr">Amcoe est un fabricant d'arcades représenté par le vidéo poker et d'autres titres de jeux d'argent électroniques. Cette collection regroupe ses jeux à pièces.</text>
+					<text lang="pt">Amcoe é um fabricante de fliperama representado por vídeo pôquer e outros títulos de jogos eletrônicos. Esta coleção agrupa seus jogos que funcionam com moedas.</text>
+					<text lang="it">Amcoe è un produttore di sale giochi rappresentato da video poker e altri titoli di gioco d'azzardo elettronici. Questa collezione raggruppa i suoi giochi a gettoni.</text>
+					<text lang="de">Amcoe ist ein Arcade-Hersteller, der Videopoker und andere elektronische Glücksspieltitel vertritt. In dieser Sammlung sind die münzbetriebenen Spiele zusammengefasst.</text>
+					<text lang="pl">Amcoe to producent gier zręcznościowych reprezentowany przez pokera wideo i inne tytuły związane z elektronicznym hazardem. Ta kolekcja grupuje gry na monety.</text>
+					<text lang="ru">Amcoe — производитель игровых автоматов, представленный видеопокером и другими играми в сфере электронных азартных игр. В эту коллекцию входят игры с монетоприемником.</text>
+					<text lang="zh">Amcoe 是一家以视频扑克和其他电子赌博游戏为代表的街机制造商。该系列将其投币游戏进行了分组。</text>
+					<text lang="ja">Amcoe は、ビデオ ポーカーやその他の電子ギャンブル タイトルに代表されるアーケード メーカーです。このコレクションはコイン式ゲームをグループ化しています。</text>
+					<text lang="ar">Amcoe هي شركة تصنيع ألعاب الآركيد ممثلة بلعبة بوكر الفيديو وعناوين المقامرة الإلكترونية الأخرى. تجمع هذه المجموعة الألعاب التي تعمل بقطع النقود المعدنية.</text>
+					<text lang="he">Amcoe היא יצרנית ארקייד המיוצגת על ידי וידאו פוקר וכותרי הימורים אלקטרוניים אחרים. אוסף זה מקבץ את המשחקים המופעלים במטבעות.</text>
 			</text>
 		
-				<text name="system_description" extra="true" lang="es,gl">
-				<text></text>
-		</text>
 		
-				<text name="system_description" extra="true" lang="fr">
-				<text></text>
-		</text>
 
 	
-		<text name="system_description" extra="true" lang="pt">
-				<text></text>
-		</text>
 		
 				
 
 		<text name="system_name" extra="true">
 			<text>Amcoe</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFF9C0</color>
+			<colorEnd>5BF1F5</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>The Atari Jaguar CD or Jag CD is a CD-ROM peripheral for the Atari Jaguar video game console. Atari announced a CD-ROM drive for the Jaguar before the console's November 1993 launch. Code-named the Jaguar II during development, the Jaguar CD was released on September 21, 1995</text>
-			<text lang="es,gl,ca,eu">El Atari Jaguar CD o Jag CD es un periférico de CD ROM para el Atari Jaguar. Atari anunció una unidad de CD-ROM para el Jaguar antes del lanzamiento de la consola en noviembre de 1993 con el nombre Nombre en clave Jaguar II durante el desarrollo, el CD de Jaguar se lanzó el 21 de septiembre de 1995</text>
+			<text lang="es">El Atari Jaguar CD o Jag CD es un periférico de CD ROM para el Atari Jaguar. Atari anunció una unidad de CD-ROM para el Jaguar antes del lanzamiento de la consola en noviembre de 1993 con el nombre Nombre en clave Jaguar II durante el desarrollo, el CD de Jaguar se lanzó el 21 de septiembre de 1995</text>
+			<text lang="gl">O Atari Jaguar CD ou Jag CD é un periférico de CD ROM para o Atari Jaguar. Atari anunciou unha unidade de CD-ROM para o Jaguar antes do lanzamento da consola en novembro de 1993 co nome de Nombre en clave Jaguar II durante o desenvolvemento, o CD de Jaguar foi lanzado o 21 de setembro de 1995</text>
+			<text lang="ca">L'Atari Jaguar CD o Jag CD és un perifèric de CD ROM per a l'Atari Jaguar. Atari va anunciar una unitat de CD-ROM per al Jaguar abans del llançament de la consola el novembre de 1993 amb el nom en clau Jaguar II durant el desenvolupament, el CD de Jaguar es va llançar el 21 de setembre de 1995</text>
+			<text lang="eu">Atari Jaguar CD edo Jag CD Atari Jaguarrentzako CD ROM periferiako bat da. Atari-k Jaguarrentzat CD-ROM bat iragarri zuen kontsola 1993ko azaroan kaleratu aurretik.</text>
 			<text lang="pt">Jaguar CD foi um periférico que permitia ao console de videogame de video Atari Jaguar utilizar CD-ROM como mídia de armazenamento de jogos, lançado em 1995. </text>
 			<text lang="it">L'Atari Jaguar CD, soprannominato Jag CD, è un lettore di CD-ROM per la console Atari Jaguar, uscito nel 1995. L'accessorio permette di eseguire videogiochi appositamente pubblicati su CD-ROM e di riprodurre CD musicali. Come la stessa Jaguar, ebbe poco successo e i giochi pubblicati furono pochi. </text>
+			<text lang="fr">L'Atari Jaguar CD ou Jag CD est un périphérique CD-ROM pour la console de jeu vidéo Atari Jaguar. Atari a annoncé un lecteur de CD-ROM pour la Jaguar avant le lancement de la console en novembre 1993. Nommé Jaguar II lors du développement, le CD Jaguar est sorti le 21 septembre 1995.</text>
+			<text lang="de">Die Atari Jaguar CD oder Jag CD ist ein CD-ROM-Peripheriegerät für die Atari Jaguar-Videospielkonsole. Atari kündigte vor der Veröffentlichung der Konsole im November 1993 ein CD-ROM-Laufwerk für den Jaguar an. Die Jaguar-CD erhielt während der Entwicklung den Codenamen Jaguar II und wurde am 21. September 1995 veröffentlicht</text>
+			<text lang="pl">Atari Jaguar CD lub Jag CD to urządzenie peryferyjne CD-ROM dla konsoli gier wideo Atari Jaguar. Atari ogłosiło pojawienie się napędu CD-ROM dla Jaguara przed premierą konsoli w listopadzie 1993 roku. Płyta CD Jaguar, o kryptonimie Jaguar II, została wydana 21 września 1995 r.</text>
+			<text lang="ru">Atari Jaguar CD или Jag CD — это периферийное устройство CD-ROM для игровой консоли Atari Jaguar. Atari анонсировала привод CD-ROM для Jaguar перед запуском консоли в ноябре 1993 года. Компакт-диск Jaguar под кодовым названием Jaguar II во время разработки был выпущен 21 сентября 1995 года.</text>
+			<text lang="zh">Atari Jaguar CD 或 Jag CD 是 Atari Jaguar 视频游戏机的 CD-ROM 外围设备。 Atari 在 1993 年 11 月推出 Jaguar 游戏机之前就宣布推出适用于 Jaguar 的 CD-ROM 驱动器。 Jaguar CD 于 1995 年 9 月 21 日发行，开发期间代号为 Jaguar II</text>
+			<text lang="ja">Atari Jaguar CD または Jag CD は、Atari Jaguar ビデオ ゲーム コンソール用の CD-ROM 周辺機器です。アタリは、1993 年 11 月のジャガー ゲーム機の発売前に、ジャガー用の CD-ROM ドライブを発表しました。開発中のコード名は Jaguar II で、Jaguar CD は 1995 年 9 月 21 日にリリースされました。</text>
+			<text lang="ar">القرص المضغوط Atari Jaguar أو Jag CD هو قرص مضغوط طرفي لوحدة تحكم ألعاب الفيديو Atari Jaguar. أعلنت شركة أتاري عن محرك أقراص مضغوطة لسيارة جاكوار قبل إطلاق وحدة التحكم في نوفمبر 1993. تم إطلاق الاسم الرمزي Jaguar II أثناء التطوير، وتم إصدار قرص Jaguar المضغوط في 21 سبتمبر 1995</text>
+			<text lang="he">התקליטור של אטארי יגואר או תקליטור Jag הוא ציוד היקפי לתקליטור לקונסולת משחקי הווידאו של אטארי יגואר. אטארי הכריזה על כונן CD-ROM עבור היגואר לפני השקת הקונסולה בנובמבר 1993. התקליטור של יגואר, שנקרא בשם הקוד יגואר II במהלך הפיתוח, יצא לאור ב-21 בספטמבר 1995</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Atari Jaguar CD</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>333333</color>
+			<colorEnd>FB0000</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Tandy 1000</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>The Tandy 1000 family brought IBM PC-compatible computing to home users. Its graphics and three-voice sound were supported by numerous DOS games.</text>
+			<text lang="es">La familia Tandy 1000 llevó la informática compatible con PC de IBM a los usuarios domésticos. Sus gráficos y sonido de tres voces fueron compatibles con numerosos juegos de DOS.</text>
+			<text lang="ca">La família Tandy 1000 va portar la informàtica IBM compatible amb PC als usuaris domèstics. Els seus gràfics i el so de tres veus van ser compatibles amb nombrosos jocs de DOS.</text>
+			<text lang="eu">Tandy 1000 familiak IBM PC-ekin bateragarria den informatika ekarri zien etxeko erabiltzaileei. Bere grafikoak eta hiru ahotseko soinua DOS joko ugarik onartzen zuten.</text>
+			<text lang="gl">A familia Tandy 1000 trouxo a computación compatible con PC IBM aos usuarios domésticos. Os seus gráficos e o son de tres voces foron compatibles con numerosos xogos para DOS.</text>
+			<text lang="fr">La famille Tandy 1000 a apporté l'informatique compatible IBM PC aux utilisateurs particuliers. Ses graphismes et son son à trois voix étaient pris en charge par de nombreux jeux DOS.</text>
+			<text lang="pt">A família Tandy 1000 trouxe computação compatível com IBM PC para usuários domésticos. Seus gráficos e som de três vozes foram suportados por vários jogos DOS.</text>
+			<text lang="it">La famiglia Tandy 1000 ha portato l'informatica compatibile con i PC IBM agli utenti domestici. La sua grafica e il suono a tre voci erano supportati da numerosi giochi DOS.</text>
+			<text lang="de">Die Tandy 1000-Familie brachte IBM PC-kompatibles Computing für Heimanwender. Seine Grafik und der dreistimmige Sound wurden von zahlreichen DOS-Spielen unterstützt.</text>
+			<text lang="pl">Rodzina Tandy 1000 zapewniła użytkownikom domowym komputery kompatybilne z IBM PC. Jego grafika i trzygłosowy dźwięk były wspierane przez liczne gry DOS.</text>
+			<text lang="ru">Семейство Tandy 1000 предоставило домашним пользователям компьютеры, совместимые с IBM PC. Его графика и трехголосный звук поддерживались многочисленными играми для DOS.</text>
+			<text lang="zh">Tandy 1000 系列为家庭用户带来了 IBM PC 兼容计算。它的图形和三声声音得到许多 DOS 游戏的支持。</text>
+			<text lang="ja">Tandy 1000 ファミリは、IBM PC 互換コンピューティングをホーム ユーザーにもたらしました。そのグラフィックと 3 ボイス サウンドは数多くの DOS ゲームでサポートされました。</text>
+			<text lang="ar">جلبت عائلة Tandy 1000 الحوسبة المتوافقة مع أجهزة كمبيوتر IBM للمستخدمين المنزليين. تم دعم رسوماتها وصوتها ثلاثي الأصوات من خلال العديد من ألعاب DOS.</text>
+			<text lang="he">משפחת Tandy 1000 הביאה מחשוב תואם PC IBM למשתמשים ביתיים. הגרפיקה והסאונד התלת קולי שלו נתמכו על ידי מספר רב של משחקי DOS.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>AC1C1C</color>
+			<colorEnd>4C8CC4</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -1,0 +1,65 @@
+<!-- Cover composed from the theme’s C-Dogs gameplay image and logo.
+System image and PS3 icon adapted from the launch icon in the project repository.
+https://github.com/cxong/cdogs-sdl/tree/master/build/linux
+Project history: https://github.com/cxong/cdogs-sdl -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>C-Dogs SDL</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>C-Dogs SDL is a port of C-Dogs, a top-down action game Ronny Wester began developing for DOS in 1997. Players tackle missions such as collecting items and finding the exit.
+
+The SDL port runs on modern systems and supports up to four players in cooperative or competitive modes, along with campaigns created by the community.</text>
+			<text lang="es">C-Dogs SDL es un port de C-Dogs, un juego de acción con vista cenital que Ronny Wester empezó a desarrollar para DOS en 1997. Los jugadores completan misiones con objetivos como recoger objetos y encontrar la salida.
+
+El port SDL funciona en sistemas modernos y admite hasta cuatro jugadores en modos cooperativos o competitivos, además de campañas creadas por la comunidad.</text>
+			<text lang="ca">C-Dogs SDL és un port de C-Dogs, un joc d’acció amb vista zenital que Ronny Wester va començar a desenvolupar per a DOS el 1997. Els jugadors completen missions amb objectius com recollir objectes i trobar la sortida.
+
+El port SDL funciona en sistemes moderns i admet fins a quatre jugadors en modes cooperatius o competitius, a més de campanyes creades per la comunitat.</text>
+			<text lang="eu">C-Dogs SDL C-Dogsen ataka da, Ronny Westerrek 1997an DOSerako garatzen hasi zen goitiko ikuspegiko akzio-joko bat. Jokalariek objektuak bildu eta irteera aurkitu behar dute, besteak beste.
+
+SDL atakak sistema modernoetan funtzionatzen du, eta lau jokalari arte onartzen ditu lankidetza edo lehia moduetan, baita komunitateak sortutako kanpainak ere.</text>
+			<text lang="gl">C-Dogs SDL é un port de C-Dogs, un xogo de acción con vista cenital que Ronny Wester comezou a desenvolver para DOS en 1997. Os xogadores completan misións con obxectivos como recoller obxectos e atopar a saída.
+
+O port SDL funciona en sistemas modernos e admite ata catro xogadores en modos cooperativos ou competitivos, ademais de campañas creadas pola comunidade.</text>
+			<text lang="fr">C-Dogs SDL est un portage de C-Dogs, un jeu d’action en vue de dessus que Ronny Wester a commencé à développer pour DOS en 1997. Les joueurs accomplissent des missions qui consistent notamment à récupérer des objets et à trouver la sortie.
+
+Le portage SDL fonctionne sur les systèmes modernes et accueille jusqu’à quatre joueurs en coopération ou en compétition. Il prend aussi en charge les campagnes créées par la communauté.</text>
+			<text lang="pt">C-Dogs SDL é um port de C-Dogs, um jogo de ação com vista de cima que Ronny Wester começou a desenvolver para DOS em 1997. Os jogadores cumprem missões com objetivos como recolher objetos e encontrar a saída.
+
+O port SDL funciona em sistemas modernos e suporta até quatro jogadores em modos cooperativos ou competitivos, além de campanhas criadas pela comunidade.</text>
+			<text lang="it">C-Dogs SDL è un port di C-Dogs, un gioco d’azione con visuale dall’alto che Ronny Wester iniziò a sviluppare per DOS nel 1997. I giocatori affrontano missioni con obiettivi come raccogliere oggetti e trovare l’uscita.
+
+Il port SDL funziona sui sistemi moderni e supporta fino a quattro giocatori in modalità cooperativa o competitiva, oltre alle campagne create dalla comunità.</text>
+			<text lang="de">C-Dogs SDL ist eine Portierung von C-Dogs, einem Actionspiel aus der Vogelperspektive, das Ronny Wester ab 1997 für DOS entwickelte. Zu den Missionszielen gehören etwa das Sammeln von Gegenständen und das Finden des Ausgangs.
+
+Die SDL-Portierung läuft auf modernen Systemen und unterstützt bis zu vier Spieler im Koop- oder Wettbewerbsmodus sowie Kampagnen aus der Community.</text>
+			<text lang="pl">C-Dogs SDL to port C-Dogs, gry akcji z widokiem z góry, nad którą Ronny Wester zaczął pracować w 1997 roku z myślą o DOS-ie. W misjach gracze m.in. zbierają przedmioty i szukają wyjścia.
+
+Port SDL działa na współczesnych systemach i obsługuje do czterech graczy w trybach współpracy lub rywalizacji, a także kampanie tworzone przez społeczność.</text>
+			<text lang="ru">C-Dogs SDL — порт C-Dogs, игры с видом сверху, которую Ронни Вестер начал разрабатывать для DOS в 1997 году. В ходе заданий игроки, например, собирают предметы и ищут выход.
+
+Порт SDL работает на современных системах и поддерживает до четырёх игроков в совместном или соревновательном режиме, а также кампании сообщества.</text>
+			<text lang="zh">C-Dogs SDL 是 C-Dogs 的移植版。原作是一款俯视角动作游戏，由 Ronny Wester 于 1997 年开始为 DOS 开发。玩家需要完成收集物品、寻找出口等任务。
+
+SDL 移植版可在现代系统上运行，支持最多四人合作或对战，也支持社区制作的战役。</text>
+			<text lang="ja">C-Dogs SDLは、Ronny Westerが1997年にDOS向けに開発を始めた見下ろし型アクションゲーム、C-Dogsの移植版です。アイテムを集めたり、出口を探したりして任務を達成します。
+
+SDL版は現代の環境で動作し、最大4人の協力・対戦プレイやコミュニティ制作のキャンペーンに対応しています。</text>
+			<text lang="ar">C-Dogs SDL نسخة منقولة من C-Dogs، وهي لعبة حركة بمنظور علوي بدأ Ronny Wester تطويرها لنظام DOS عام 1997. ينفّذ اللاعبون مهام تشمل جمع العناصر والعثور على المخرج.
+
+تعمل نسخة SDL على الأنظمة الحديثة وتدعم ما يصل إلى أربعة لاعبين في أنماط تعاونية أو تنافسية، إضافة إلى حملات من صنع المجتمع.</text>
+			<text lang="he">C-Dogs SDL היא הסבה של C-Dogs, משחק פעולה במבט מלמעלה שרוני וסטר החל לפתח ל-DOS ב-1997. במשימות השחקנים אוספים חפצים ומחפשים את היציאה, בין השאר.
+
+גרסת SDL פועלת במערכות מודרניות ותומכת בעד ארבעה שחקנים במצבי שיתוף פעולה או תחרות, ובמערכות משימות שיצרה הקהילה.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>12283D</color>
+			<colorEnd>414666</colorEnd>
+		</image>
+	</view>
+</theme>

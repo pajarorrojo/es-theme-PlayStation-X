@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>Intellivision is a video game console released by Mattel in 1979 at a introductory price of $299 in the United States. It was one of the first second-generation consoles and competed with the Atari 2600. 
 				
 It featured a General Instrument CP1610 processor at 894 kHz, and had 16 KB of RAM. Over its lifespan, more than 125 titles were released and some of the most popular ones were Astrosmash, Night Stalker, and Major League Baseball.</text>        
-			<text lang="es,gl">Intellivision es una consola de videojuegos lanzada por Mattel en 1979 a un precio de lanzamiento de 299 dólares en Estados Unidos. Fue una de las primeras consolas de segunda generación y compitió con la Atari 2600. 
+			<text lang="es">Intellivision es una consola de videojuegos lanzada por Mattel en 1979 a un precio de lanzamiento de 299 dólares en Estados Unidos. Fue una de las primeras consolas de segunda generación y compitió con la Atari 2600. 
 				
-Contaba con un procesador General Instrument CP1610 a 894 kHz, y tenía 16 KB de memoria RAM. A lo largo de su vida útil se lanzaron más de 125 títulos y algunos de los más populares fueron Astrosmash, Night Stalker, y Major League Baseball.</text>        
+Contaba con un procesador General Instrument CP1610 a 894 kHz, y tenía 16 KB de memoria RAM. A lo largo de su vida útil se lanzaron más de 125 títulos y algunos de los más populares fueron Astrosmash, Night Stalker, y Major League Baseball.</text>
+			<text lang="gl">Intellivision é unha consola de videoxogos lanzada por Mattel en 1979 a un prezo de lanzamento de 299 dólares nos Estados Unidos. Foi unha das primeiras consolas de segunda xeración e compitiu co Atari 2600.
+
+Contaba cun procesador General Instrument CP1610 a 894 kHz, e tiña 16 KB de memoria RAM. Ao longo da súa vida foi lanzado máis de 125 títulos e algúns dos máis populares foron Astrosmash, Night Stalker e Major League Baseball.</text>        
 			<text lang="ca">L'Intellivision és una consola de videojocs llançada per Mattel el 1979 a un preu de llançament de 299 dòlars als Estats Units. Va ser una de les primeres consoles de segona generació i va competir amb l'Atari 2600. 
 				
 Comptava amb un processador General Instrument CP1610 a 894 kHz i tenia 16 KB de memòria RAM. Al llarg de la seva vida útil es van llançar més de 125 títols i alguns dels més populars van ser Astrosmash, Night Stalker i Major League Baseball.</text>        
@@ -37,6 +40,12 @@ Miała procesor General Instrument CP1610 o częstotliwości 894 kHz i 16 KB pam
 			<text lang="ru">Intellivision - игровая консоль, выпущенная компанией Mattel в 1979 году по цене в $299 долларов в США. Она была одной из первых консолей второго поколения и конкурировала с Atari 2600. Она имела процессор General Instrument CP1610 с частотой 894 кГц и 16 КБ оперативной памяти. За время своей жизни было выпущено более 125 игр, среди наиболее популярных были Astrosmash, Night Stalker и Major League Baseball.</text>
 			<text lang="zh">Intellivision 是由Mattel于1979年推出的一款游戏机，美国售价为299美元。它是第二代游戏机之一，与Atari 2600竞争。它配备了一颗General Instrument CP1610处理器，频率为894 kHz，有16 KB的RAM。在它的使用寿命期内发布了125个以上的游戏，其中一些最受欢迎的游戏包括 Astrosmash，Night Stalker和Major League Baseball。</text>       
 			<text lang="ja">Mattelが1979年に発売したIntellivisionは、アメリカでの発売価格が299ドルで、第2世代の最初期のコンソールの1つであり、Atari 2600と競合しました。General Instrument CP1610プロセッサーを894 kHzで搭載し、16 KBのRAMを持っていました。その寿命の間に125以上のタイトルがリリースされ、最も人気のあるタイトルのいくつかはAstrosmash、Night Stalker、Major League Baseballでした。</text>        
+			<text lang="ar">Intellivision عبارة عن وحدة تحكم لألعاب الفيديو أصدرتها شركة Mattel في عام 1979 بسعر تمهيدي قدره 299 دولارًا في الولايات المتحدة. كانت واحدة من أولى وحدات تحكم الجيل الثاني وتنافست مع أتاري 2600.
+
+يتميز بمعالج General Instrument CP1610 بسرعة 894 كيلو هرتز، ويحتوي على 16 كيلو بايت من ذاكرة الوصول العشوائي. على مدار عمرها، تم إصدار أكثر من 125 عنوانًا، وكان من أشهرها Astrosmash وNight Stalker وMajor League Baseball.</text>
+			<text lang="he">Intellivision היא קונסולת משחקי וידאו שיצאה על ידי מאטל בשנת 1979 במחיר היכרות של $299 בארצות הברית. היא הייתה אחת מקונסולות הדור השני הראשונות והתחרתה ב-Atari 2600.
+
+הוא כלל מעבד General Instrument CP1610 במהירות 894 קילו-הרץ, ובעל זיכרון RAM של 16 KB. במהלך חייו, יותר מ-125 כותרים יצאו וחלק מהפופולריים שבהם היו Astrosmash, Night Stalker ו- Major League Baseball.</text>
 		</text>	
 
 		<text name="system_name" extra="true">

@@ -1,0 +1,64 @@
+<!-- Square cover adapted from the official Steam library artwork.
+https://store.steampowered.com/app/2320/Quake_II/
+PS3 icon adapted from https://github.com/yquake2/yquake2/blob/HEAD/stuff/icon/Quake2.svg -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Quake II</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Quake II is a science-fiction first-person shooter released by id Software in 1997. A marine fights the alien Strogg on their home planet during a human counterattack.
+
+Batocera can run the game with vitaQuake 2, vkQuake2 or Yamagi Quake II. These ports use compatible Quake II game data.</text>
+			<text lang="es">Quake II es un juego de disparos de ciencia ficción en primera persona que id Software lanzó en 1997. Un marine combate a los Strogg en su planeta natal durante el contraataque de la humanidad.
+
+Batocera puede ejecutar el juego con vitaQuake 2, vkQuake2 o Yamagi Quake II. Estos ports utilizan datos compatibles de Quake II.</text>
+			<text lang="ca">Quake II és un joc de trets de ciència-ficció en primera persona que id Software va llançar el 1997. Un marine combat els Strogg al seu planeta natal durant el contraatac de la humanitat.
+
+Batocera pot executar el joc amb vitaQuake 2, vkQuake2 o Yamagi Quake II. Aquests ports utilitzen dades compatibles de Quake II.</text>
+			<text lang="eu">Quake II id Softwarek 1997an kaleratutako lehen pertsonako zientzia-fikziozko tiro-jokoa da. Gizateriaren kontraerasoan, marine batek Strogg alienigenen aurka borrokatzen du haien planetan.
+
+Batocerak vitaQuake 2, vkQuake2 edo Yamagi Quake II erabil ditzake jokoa exekutatzeko. Ataka horiek Quake IIren datu bateragarriak erabiltzen dituzte.</text>
+			<text lang="gl">Quake II é un xogo de disparos de ciencia ficción en primeira persoa que id Software lanzou en 1997. Un marine combate os Strogg no seu planeta natal durante o contraataque da humanidade.
+
+Batocera pode executar o xogo con vitaQuake 2, vkQuake2 ou Yamagi Quake II. Estas adaptacións usan datos compatibles de Quake II.</text>
+			<text lang="fr">Quake II est un jeu de tir de science-fiction à la première personne publié par id Software en 1997. Un soldat affronte les Strogg sur leur planète d’origine lors de la contre-attaque humaine.
+
+Batocera peut lancer le jeu avec vitaQuake 2, vkQuake2 ou Yamagi Quake II. Ces ports utilisent des données de Quake II compatibles.</text>
+			<text lang="pt">Quake II é um jogo de tiro de ficção científica na primeira pessoa lançado pela id Software em 1997. Um fuzileiro combate os Strogg no planeta natal destes durante o contra-ataque da humanidade.
+
+O Batocera pode executar o jogo com vitaQuake 2, vkQuake2 ou Yamagi Quake II. Estes ports utilizam dados compatíveis do Quake II.</text>
+			<text lang="it">Quake II è uno sparatutto fantascientifico in prima persona pubblicato da id Software nel 1997. Un marine combatte gli Strogg sul loro pianeta natale durante il contrattacco dell’umanità.
+
+Batocera può avviare il gioco con vitaQuake 2, vkQuake2 o Yamagi Quake II. Questi port utilizzano dati compatibili di Quake II.</text>
+			<text lang="de">Quake II ist ein Science-Fiction-Ego-Shooter, den id Software 1997 veröffentlichte. Beim Gegenangriff der Menschheit kämpft ein Marine auf dem Heimatplaneten der Strogg.
+
+Batocera kann das Spiel mit vitaQuake 2, vkQuake2 oder Yamagi Quake II starten. Diese Portierungen greifen auf kompatible Spieldaten von Quake II zurück.</text>
+			<text lang="pl">Quake II to pierwszoosobowa strzelanka science fiction wydana przez id Software w 1997 roku. Żołnierz walczy ze Stroggami na ich rodzimej planecie podczas kontrataku ludzkości.
+
+Batocera może uruchamiać grę za pomocą vitaQuake 2, vkQuake2 lub Yamagi Quake II. Porty te korzystają ze zgodnych danych gry Quake II.</text>
+			<text lang="ru">Quake II — научно-фантастический шутер от первого лица, выпущенный id Software в 1997 году. Во время контратаки человечества морпех сражается со строггами на их родной планете.
+
+Batocera может запускать игру через vitaQuake 2, vkQuake2 или Yamagi Quake II. Эти порты используют совместимые данные Quake II.</text>
+			<text lang="zh">《Quake II》是 id Software 于 1997 年推出的科幻第一人称射击游戏。一名陆战队员在人类反攻中前往 Strogg 的母星与其作战。
+
+Batocera 可以通过 vitaQuake 2、vkQuake2 或 Yamagi Quake II 运行游戏。这些移植版需要兼容的《Quake II》游戏数据。</text>
+			<text lang="ja">Quake IIはid Softwareが1997年に発売したSFファーストパーソン・シューティングゲームです。人類の反撃に参加した海兵隊員が、異星人ストログの母星で戦います。
+
+BatoceraではvitaQuake 2、vkQuake2、Yamagi Quake IIで起動できます。各移植版には対応するQuake IIのゲームデータが必要です。</text>
+			<text lang="ar">Quake II لعبة تصويب خيال علمي بمنظور الشخص الأول أصدرتها id Software عام 1997. يقاتل جندي من مشاة البحرية كائنات Strogg على كوكبها الأم خلال الهجوم المضاد للبشرية.
+
+تستطيع Batocera تشغيل اللعبة باستخدام vitaQuake 2 أو vkQuake2 أو Yamagi Quake II. تستخدم هذه المحركات بيانات متوافقة من Quake II.</text>
+			<text lang="he">Quake II הוא משחק יריות מדע בדיוני בגוף ראשון שהוציאה id Software ב-1997. במהלך מתקפת הנגד של האנושות, חייל מארינס נלחם ב-Strogg בכוכב הבית שלהם.
+
+Batocera יכולה להפעיל את המשחק באמצעות vitaQuake 2, ‏vkQuake2 או Yamagi Quake II. המנועים האלה משתמשים בנתוני משחק תואמים של Quake II.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>152523</color>
+			<colorEnd>387E70</colorEnd>
+		</image>
+	</view>
+</theme>

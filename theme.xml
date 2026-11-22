@@ -1,7 +1,8 @@
 <!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
+PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 -->
-<theme defaultView="ps4Style" defaultTransition="instant">
+<theme defaultView="ps5ClassicStyle" defaultTransition="instant">
 
 
 
@@ -55,6 +56,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<include ifNotArch="windows" name="Batocera" displayName="batocera" />
 		<include name="none" displayName="${none}" tinyScreen="true" />
 		<include name="Retrobat" displayName="retrobat" />
+		<include name="RetroAchievements" displayName="RetroAchievements" />
 		<include ifArch="windows" name="Batocera" displayName="batocera" />
 		<include name="Batocera" displayName="batocera" />
 		<include name="Batocera plus" displayName="batocera plus" />
@@ -182,12 +184,52 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!--TOP INFO AREA-->
+	<include>./retroachievements-addons/ra-counter.generated.xml</include>
+	<include>./retroachievements-addons/ra-account-guard.xml</include>
+	<subset name="ra-points" displayName="${theme.showrapoints}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == false" ifSubset="ra-points:setup|softcore|hardcore|no|undefined">
+		<include name="setup" displayName="${theme.rapointssetup}" />
+		<include name="hide-setup" displayName="${theme.hide_ra_setup}" />
+	</subset>
+	<subset name="ra-points" displayName="${theme.showrapoints}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="softcore" displayName="Casual (Softcore) (${ra.points.softcore})" />
+		<include name="hardcore" displayName="Hardcore (${ra.points.hardcore})" />
+		<include name="no" displayName="No" />
+	</subset>
+	<subset name="ra-ranking" displayName="${theme.showrarank}" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="no" displayName="${no}" />
+		<include name="yes" displayName="${yes} (${ra.rank})" if="{ra.rank.ready} == true" />
+		<include name="yes" displayName="${yes}" if="{ra.rank.ready} == false" />
+	</subset>
+	<subset name="ra-friends" displayName="${theme.showrafriends}" tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="no" displayName="${no}" />
+		<include name="following" displayName="${theme.ra.following} (${ra.following})" if="{ra.following.ready} == true" />
+		<include name="following" displayName="${theme.ra.following}" if="{ra.following.ready} == false" />
+		<include name="followers" displayName="${theme.ra.followers} (${ra.followers})" if="{ra.followers.ready} == true" />
+		<include name="followers" displayName="${theme.ra.followers}" if="{ra.followers.ready} == false" />
+		<include name="yes" displayName="${theme.ra.mutual} (${ra.friends})" if="{ra.friends.ready} == true" />
+		<include name="yes" displayName="${theme.ra.mutual}" if="{ra.friends.ready} == false" />
+	</subset>
+	<subset name="ra-friends" displayName="${theme.showrafriends}" tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="no" displayName="${no}" />
+		<include name="following" displayName="${theme.ra.following} (${ra.following})" if="{ra.following.ready} == true" />
+		<include name="following" displayName="${theme.ra.following}" if="{ra.following.ready} == false" />
+		<include name="followers" displayName="${theme.ra.followers} (${ra.followers})" if="{ra.followers.ready} == true" />
+		<include name="followers" displayName="${theme.ra.followers}" if="{ra.followers.ready} == false" />
+		<include name="yes" displayName="${theme.ra.mutual} (${ra.friends})" if="{ra.friends.ready} == true" />
+		<include name="yes" displayName="${theme.ra.mutual}" if="{ra.friends.ready} == false" />
+	</subset>
+	<subset name="ra-refresh" displayName="${theme.ra.refresh}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="automatic" displayName="${theme.ra.refresh.auto}" />
+		<include name="manual" displayName="${theme.ra.refresh.manual}" />
+	</subset>
 	<subset name="top-info" displayName="${theme.topinfoarea}">
 		<include tinyScreen="true" name="clean" displayName="${theme.clean}">./_theme_views/top-info-clean.xml</include>
 		<include name="default" displayName="${default}">./_theme_views/top-info.xml</include>
-		<include name="no-numbers" displayName="${theme.nonumbers}">./_theme_views/top-info.xml</include>
+		<include name="no-numbers" displayName="${theme.nonumbers}" if="{global.cheevos} == false || {ra.points.ready} == false || {subset.ra-points} == 'no'">./_theme_views/top-info.xml</include>
 		<include name="clean" displayName="${theme.clean}">./_theme_views/top-info-clean.xml</include>
 	</subset>
+	<!-- Keep the top bar available when a saved selection is hidden from the menu. -->
+	<include if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'" ifSubset="top-info:no-numbers">./_theme_views/top-info.xml</include>
 
 	<!-- ESTILO DE CARRUSEL-->
 	<subset name="carousel-type" displayName="${CarouselType}">
@@ -311,6 +353,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<include name="NO" displayName="${no}" />
 	</subset>
 
+	<subset name="splash-style" displayName="${theme.splashStyle}">
+		<include name="ps5" displayName="${ps5ClassicViewName}" />
+		<include name="ps4" displayName="${ps4StylelViewName}" />
+	</subset>
+
 	<!--MOSTRAR AYUDA HOTKEYS-->
 	<subset ifNotArch="windows,x86,x86_64,x86-64-v3" name="hotkey-guide" displayName="${theme.hotkey}">
 		<include tinyScreen="true" name="NO" displayName="${no}" />
@@ -343,7 +390,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <!--OPCIONES GAMELISTS-->
 
 	<!--ARTE SUPERPUESTO-->
-	<subset name="overlay-gamelist-arts" displayName="${theme.gamelistOverlayExtra}"  appliesTo="ps4Style, single">
+	<subset name="overlay-gamelist-arts" displayName="${theme.gamelistOverlayExtra}"  appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, single">
 		<include tinyScreen="true" name="NO" displayName="${no}" />
 		<include if="{screen.ratio} == '4/3' || {screen.ratio} == '5/4'" name="NO" displayName="${no}" />
 		<include name="YES" displayName="${yes}" />
@@ -351,20 +398,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!-- MOSTRAR /  OCULTAR DESCRIPCIONES DE JUEGOS -->
-	<subset name="game-description" displayName="${theme.gameDescription}" appliesTo="detailed, grid, ps4Style, carousel, full-grid, single">
+	<subset name="game-description" displayName="${theme.gameDescription}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
 		<include tinyScreen="true" name="no" displayName="${no}" />
 		<include name="si" displayName="${yes}" />
 		<include name="no" displayName="${no}" />
 	</subset>
 
 	<!--BARRA DE INFO JUEGOS-->
-	<subset name="info-bar" displayName="${gameBar}" appliesTo="detailed, grid, ps4Style, ps5Style, carousel, full-grid, single">
+	<subset name="info-bar" displayName="${gameBar}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include name="YES" displayName="${yes}" />
 		<include name="NO" displayName="${no}" />
 	</subset>
 
 	<!--OPCIONES DE IMAGENES (EN LA CUADRICULA)-->
-	<subset name="grid-origin" displayName="${theme.gridImage}" appliesTo="grid, ps4Style, ps5Style, carousel, full-grid">
+	<subset name="grid-origin" displayName="${theme.gridImage}" appliesTo="grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid">
 		<include name="default" displayName="${default}" />
 		<include name="image" displayName="image" />
 		<include name="thumbnail" displayName="thumbnail  (${theme.box})" />
@@ -376,7 +423,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!--OPCIONES DE IMAGENES (PRINCIPAL)-->
-	<subset name="main-origin" displayName="${theme.mainImage}" appliesTo="detailed, grid, ps4Style, carousel, full-grid, single">
+	<subset name="main-origin" displayName="${theme.mainImage}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
 		<include name="none" displayName="${none}" tinyScreen="true" />
 		<include name="default" displayName="${default}" />
 		<include name="image" displayName="image" />
@@ -391,7 +438,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!-- CAJA EN VISTA CLASICA Y SINGLE -->
-	<subset name="thumbnail-type" displayName="${theme.thumbnail-type}" appliesTo="ps4Style, single" >
+	<subset name="thumbnail-type" displayName="${theme.thumbnail-type}" appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, single" >
 		<include name="thumbnail" displayName="thumbnail (${default})" />
 		<include name="boxart" displayName="boxart" />
 		<include name="boxback" displayName="boxback" />
@@ -400,13 +447,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!-- LOGO EN VISTA CLASICA Y SINGLE -->
-	<subset name="showlogo" displayName="${theme.showlogo}" appliesTo="ps4Style, ps5Style, single">
+	<subset name="showlogo" displayName="${theme.showlogo}" appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, single">
 		<include name="enabled" displayName="${yes}" />
 		<include name="disabled" displayName="${no}" />
 	</subset>
 
 	<!--OPCIONES DE SNAPVIDEO-->
-	<subset name="game-video" displayName="${theme.gridvideo}" appliesTo="detailed, grid, ps4Style, ps5Style, carousel, full-grid, single">
+	<subset name="game-video" displayName="${theme.gridvideo}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include tinyScreen="true" name="oversize" displayName="${theme.oversizeVideoOption}" />
 		<include name="default" displayName="${default}" />
 		<include name="window" displayName="${theme.windowVideoOption}" />
@@ -417,13 +464,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!--AUDIO VIDEOSNAP ON/OFF-->
-	<subset name="videosnap-audio" displayName="${theme.videoSnapAudio}" appliesTo="detailed, grid, ps4Style, ps5Style, carousel, full-grid, single">
+	<subset name="videosnap-audio" displayName="${theme.videoSnapAudio}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include name="true" displayName="${yes}" />
 		<include name="false" displayName="${no}" />
 	</subset>
 
 	<!--OPCIONES DE RETARDO DE VIDEO-->
-	<subset name="video-gamelist-delay" displayName="${theme.videoGamelistDelay}" appliesTo="detailed, grid, ps4Style, ps5Style, carousel, full-grid, single" ifSubset="game-video:window|background|inside|oversize|default">
+	<subset name="video-gamelist-delay" displayName="${theme.videoGamelistDelay}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single" ifSubset="game-video:window|background|inside|oversize|default">
 		<include name="1" displayName="1s" />
 		<include name="2" displayName="2s" />
 		<include name="3" displayName="3s" />
@@ -432,14 +479,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</subset>
 
 	<!-- IMAGEN DE FONDO EN LA LISTA DE JUEGOS -->
-	<subset name="background-gamelist" displayName="${theme.gamelistBackground}" appliesTo="detailed, grid, ps4Style, ps5Style, carousel, full-grid, single">
+	<subset name="background-gamelist" displayName="${theme.gamelistBackground}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include name="fanart" displayName="fanart" />
 		<include name="default" displayName="${default}" />
 		<include name="none" displayName="${none}" />
 	</subset>
 
 	<!--ANIMACION DE LISTAS-->
-	<subset name="anim-list" displayName="${theme.animatedList}" appliesTo="detailed, grid, ps4Style, ps5Style, carousel, full-grid, single">
+	<!-- Register the PlayStation views in menu order before the animation options load. -->
+	<customView name="ps4Style" displayName="${ps4StylelViewName}" />
+	<customView name="ps5ClassicStyle" displayName="${ps5ClassicViewName}" />
+	<customView name="ps5Style" displayName="${ps5StylelViewName}" />
+
+	<subset name="anim-list" displayName="${theme.animatedList}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include ifArch="bcm2711, bcm2712, rpi5,rpi4,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-list.xml</include>
 		<include name="NO" displayName="${no}" />
 		<include ifNotArch="bcm2711, bcm2712, rpi5,rpi4,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-list.xml</include>
@@ -453,8 +505,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<batteryIndicator name="batteryIndicator">
 			<pos tinyScreen="true">0.935 0.94</pos>
 			<pos tinyScreen="false">0.96 0.961</pos>
+			<pos ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.945 0.94</pos>
 			<size tinyScreen="true">0.06</size>
 			<size tinyScreen="false">0.027</size>
+			<size ifSubset="aspect-ratio:4-3|5-4|3-2" tinyScreen="true">0.05</size>
 			<color>dddddd</color>
 			<planemodeIcon>./_theme_inc/menu_icons/Planemode.png</planemodeIcon>
 		</batteryIndicator>
@@ -465,7 +519,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 <!-- ELEMENTOS COMUNES -->
 
-	<view name="system, detailed, grid">
+	<view name="system, detailed, grid, gamecarousel">
 
 		<text name="region" extra="true" tinyScreen="false">
 			<origin>0 0</origin>
@@ -604,7 +658,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		</helpsystem>
 	</view>
 
-	<view name="detailed,grid">
+	<view name="detailed,grid, gamecarousel">
 		<helpsystem name="help">
 			<textColor>${helpFontColor}</textColor>
 			<iconColor>${helpIconColor}</iconColor>
@@ -640,11 +694,21 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<include>./_theme_inc/infos/${system.theme}.xml</include>
 	<include tinyScreen="true">./_theme_views/force-gridview.xml</include>
 	<include>./videomarks.xml</include>
+	<include>./_theme_views/ps5-classic-style.xml</include>
 
 
 <!-- VARIABLES DE LAYOUT -->
 
 	<variables>
+		<ra.generated.username>_unlinked_</ra.generated.username>
+		<ra.points.ready>false</ra.points.ready>
+		<ra.rank.ready>false</ra.rank.ready>
+		<ra.friends.ready>false</ra.friends.ready>
+		<ra.following.ready>false</ra.following.ready>
+		<ra.followers.ready>false</ra.followers.ready>
+		<subset.ra-points>softcore</subset.ra-points>
+		<subset.ra-ranking>yes</subset.ra-ranking>
+		<subset.ra-friends>no</subset.ra-friends>
 		<!-- COLORES MAESTROS -->
 		<psx-theme-yellow>F3C300</psx-theme-yellow>
 		<psx-theme-red>DF0024</psx-theme-red>

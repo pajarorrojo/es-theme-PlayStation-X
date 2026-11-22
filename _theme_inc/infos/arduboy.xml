@@ -11,10 +11,49 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 Later consumer versions replaced the first version's touch-sensitive panels by physical buttons, and include a protective plastic case, raising the thickness to 5 millimetres (0.20 in). 
 			</text>
-			<text lang="es,gl,ca,eu">Arduboy es una consola de juegos portátil con software de código abierto, basada en la plataforma de hardware Arduino. El desarrollo se financió mediante una campaña de Kickstarter en 2015. La versión original del Arduboy tenía 1,6 mm de grosor, la altura y el ancho de una tarjeta de crédito, y fue diseñada inicialmente como una tarjeta de presentación electrónica.
+			<text lang="es">Arduboy es una consola de juegos portátil con software de código abierto, basada en la plataforma de hardware Arduino. El desarrollo se financió mediante una campaña de Kickstarter en 2015. La versión original del Arduboy tenía 1,6 mm de grosor, la altura y el ancho de una tarjeta de crédito, y fue diseñada inicialmente como una tarjeta de presentación electrónica.
 					
 Las versiones de consumo posteriores reemplazaron los paneles sensibles al tacto de la primera versión por botones físicos e incluyen una caja protectora de plástico, lo que aumenta el grosor a 5 mm. 
 			</text>
+			<text lang="gl">Arduboy é unha consola de xogos portátil con software de código aberto, baseada na plataforma de hardware Arduino. O desenvolvemento foi financiado mediante unha campaña de Kickstarter en 2015. A versión orixinal do Arduboy tiña 1,6 mm de grosor, a altura e o ancho dunha tarxeta de crédito, e foi deseñada inicialmente como unha tarxeta de presentación electrónica.
+
+As versións de consumo posteriores substituíron os paneis sensibles ao toque da primeira versión por botóns físicos e inclúen unha caixa protectora de plástico, o que aumenta o grosor a 5 mm.</text>
+			<text lang="ca">Arduboy és una consola de jocs portàtils amb programari obert, basada en la plataforma de hardware Arduino. El desenvolupament va ser finançat mitjançant una campanya de Kickstarter el 2015. La versió original de l'Arduboy tenia 1,6 mm d'épaix, l'altura i la larg d'una targeta de crèdit, i fou dissenyada inicialment com una targeta de presentació electrònica.
+
+Les versions de consum posteriors van substituir els panells sensibles al tacte de la primera versió per botons físics i inclouen una caixa protectora de plàstic, augmentant l'épaix a 5 mm.</text>
+			<text lang="eu">Arduboy software irekia duen joko kontsola eramangarri bat da, Arduino hardware plataformaren gainean oinarritua. Garapena Kickstarter kanpaina baten bidez finantzatua izan zen 2015ean. Arduboyren jatorrizko bertsioak 1,6 mm-ko lodiera zuen, kreditu txartela baten altuera eta zabalera, eta hasieran aurkezpen txartela elektroniko gisa diseinatu zen.
+
+Ondorengo kontsumo bertsioek lehen bertsioko panel sentikorrak botoi fisikoekin ordezkatu zituzten eta plastikozko kutxa babesgarria barne hartu zuten, lodiera 5 mm-ra handituz.</text>
+			<text lang="fr">L'Arduboy est une console de jeu portable dotée d'un logiciel open source, basée sur la plate-forme matérielle Arduino. La version originale de l'Arduboy mesurait 1,6 millimètres (0,063 po) d'épaisseur, avec la hauteur et la largeur d'une carte de crédit, et était initialement conçue comme une carte de visite électronique.
+
+Les versions grand public ultérieures ont remplacé les panneaux tactiles de la première version par des boutons physiques et comprennent un boîtier de protection en plastique, augmentant l'épaisseur à 5 millimètres (0,20 po).</text>
+			<text lang="pt">O Arduboy é um console de videogame portátil com software de código aberto, baseado na plataforma de hardware Arduino. A versão original do Arduboy tinha 1,6 milímetros (0,063 pol.) De espessura, com altura e largura de um cartão de crédito, e foi inicialmente projetada como um cartão de visita eletrônico.
+
+Versões posteriores para consumidor substituíram os painéis sensíveis ao toque da primeira versão por botões físicos e incluem uma caixa protetora de plástico, aumentando a espessura para 5 milímetros (0,20 pol.).</text>
+			<text lang="it">L'Arduboy è una console di gioco portatile con software open source, basata sulla piattaforma hardware Arduino. La versione originale dell'Arduboy aveva uno spessore di 1,6 millimetri (0,063 pollici), l'altezza e la larghezza di una carta di credito, ed era inizialmente progettata come biglietto da visita elettronico.
+
+Le versioni consumer successive hanno sostituito i pannelli sensibili al tocco della prima versione con pulsanti fisici e includono una custodia protettiva in plastica, aumentando lo spessore a 5 millimetri (0,20 pollici).</text>
+			<text lang="de">Der Arduboy ist eine Handheld-Spielekonsole mit Open-Source-Software, basierend auf der Arduino-Hardwareplattform. Die ursprüngliche Version des Arduboy war 1,6 Millimeter (0,063 Zoll) dick, hatte die Höhe und Breite einer Kreditkarte und war ursprünglich als elektronische Visitenkarte konzipiert.
+
+Spätere Verbraucherversionen ersetzten die berührungsempfindlichen Bedienfelder der ersten Version durch physische Tasten und enthielten ein schützendes Kunststoffgehäuse, wodurch die Dicke auf 5 Millimeter (0,20 Zoll) anstieg.</text>
+			<text lang="pl">Arduboy to przenośna konsola do gier z oprogramowaniem open source, oparta na platformie sprzętowej Arduino. Oryginalna wersja Arduboya miała 1,6 milimetra (0,063 cala) grubości, wysokość i szerokość karty kredytowej i początkowo została zaprojektowana jako elektroniczna wizytówka.
+
+Późniejsze wersje konsumenckie zastąpiły panele dotykowe pierwszej wersji fizycznymi przyciskami i zawierają ochronną plastikową obudowę, zwiększając grubość do 5 milimetrów (0,20 cala).</text>
+			<text lang="ru">Arduboy — портативная игровая консоль с открытым исходным кодом, основанная на аппаратной платформе Arduino. Первоначальная версия Arduboy имела толщину 1,6 миллиметра (0,063 дюйма), высоту и ширину кредитной карты и изначально разрабатывалась как электронная визитная карточка.
+
+В более поздних потребительских версиях сенсорные панели первой версии заменены физическими кнопками и включают защитный пластиковый корпус, в результате чего толщина увеличивается до 5 миллиметров (0,20 дюйма).</text>
+			<text lang="zh">Arduboy 是一款基于 Arduino 硬件平台、带有开源软件的手持游戏机。 Arduboy 的原始版本厚度为 1.6 毫米（0.063 英寸），高度和宽度与信用卡相当，最初被设计为电子名片。
+
+后来的消费版本用物理按钮取代了第一个版本的触摸屏，并配有塑料保护壳，厚度增加到 5 毫米（0.20 英寸）。</text>
+			<text lang="ja">Arduboy は、Arduino ハードウェア プラットフォームをベースにした、オープンソース ソフトウェアを搭載したハンドヘルド ゲーム コンソールです。 Arduboy のオリジナル バージョンは、厚さが 1.6 ミリメートル (0.063 インチ)、高さと幅がクレジット カードと同じで、当初は電子名刺として設計されました。
+
+その後の民生用バージョンでは、最初のバージョンのタッチセンサー パネルが物理ボタンに置​​き換えられ、保護プラスチック ケースが付属し、厚さが 5 ミリメートル (0.20 インチ) に増加しました。</text>
+			<text lang="ar">Arduboy عبارة عن وحدة تحكم ألعاب محمولة مع برنامج مفتوح المصدر، يعتمد على منصة أجهزة Arduino. كان سمك الإصدار الأصلي من Arduboy يبلغ 1.6 ملم (0.063 بوصة)، مع ارتفاع وعرض بطاقة الائتمان، وقد تم تصميمه في البداية كبطاقة عمل إلكترونية.
+
+استبدلت الإصدارات الاستهلاكية اللاحقة لوحات الإصدار الأول الحساسة للمس بأزرار مادية، وتتضمن علبة بلاستيكية واقية، مما رفع السُمك إلى 5 ملم (0.20 بوصة).</text>
+			<text lang="he">ה-Arduboy היא קונסולת משחקים כף יד עם תוכנת קוד פתוח, המבוססת על פלטפורמת החומרה Arduino. הגרסה המקורית של ה-Arduboy הייתה בעובי 1.6 מילימטרים (0.063 אינץ'), עם גובה ורוחב של כרטיס אשראי, ועוצבה בתחילה ככרטיס ביקור אלקטרוני.
+
+גרסאות צרכניות מאוחרות יותר החליפו את הפאנלים הרגישים למגע של הגרסה הראשונה בכפתורים פיזיים, וכוללות מארז פלסטיק מגן, שמעלה את העובי ל-5 מילימטרים (0.20 אינץ').</text>
 		</text>
 
 

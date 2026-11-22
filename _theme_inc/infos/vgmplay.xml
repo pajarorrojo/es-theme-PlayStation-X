@@ -1,0 +1,62 @@
+<!-- Batocera: https://wiki.batocera.org/systems:vgmplay -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Video Game Music Player</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Video Game Music Player lets you listen to soundtracks from classic consoles and arcade games. VGM files record commands sent to the original sound chips, and MAME emulates those chips to reproduce the music.
+
+In Batocera, put .vgm or .vgz tracks in /userdata/roms/vgmplay and launch them from the Video Game Music Player list.</text>
+			<text lang="es">Video Game Music Player sirve para escuchar bandas sonoras de consolas y recreativas clásicas. Los archivos VGM guardan las instrucciones que recibían los chips de sonido originales y MAME emula esos chips para reproducir la música.
+
+En Batocera, guarda las pistas .vgm o .vgz en /userdata/roms/vgmplay y ábrelas desde la lista de Video Game Music Player.</text>
+			<text lang="ca">Video Game Music Player permet escoltar bandes sonores de consoles i recreatives clàssiques. Els fitxers VGM guarden les instruccions que rebien els xips de so originals i MAME emula aquests xips per reproduir la música.
+
+A Batocera, desa les pistes .vgm o .vgz a /userdata/roms/vgmplay i obre-les des de la llista de Video Game Music Player.</text>
+			<text lang="eu">Video Game Music Player kontsola eta arcade joko klasikoen soinu-bandak entzuteko da. VGM fitxategiek jatorrizko soinu-txipei bidalitako aginduak gordetzen dituzte, eta MAMEk txip horiek emulatzen ditu musika erreproduzitzeko.
+
+Batoceran, gorde .vgm edo .vgz pistak /userdata/roms/vgmplay karpetan eta ireki Video Game Music Player zerrendatik.</text>
+			<text lang="gl">Video Game Music Player permite escoitar bandas sonoras de consolas e recreativas clásicas. Os ficheiros VGM gardan as ordes que recibían os chips de son orixinais e MAME emúlaos para reproducir a música.
+
+En Batocera, garda as pistas .vgm ou .vgz en /userdata/roms/vgmplay e ábreas desde a lista de Video Game Music Player.</text>
+			<text lang="fr">Video Game Music Player permet d’écouter les bandes-son des jeux de console et d’arcade classiques. Les fichiers VGM enregistrent les commandes envoyées aux puces sonores d’origine, que MAME émule pour reproduire la musique.
+
+Dans Batocera, placez les pistes .vgm ou .vgz dans /userdata/roms/vgmplay et lancez-les depuis la liste de Video Game Music Player.</text>
+			<text lang="pt">O Video Game Music Player permite ouvir bandas sonoras de jogos clássicos de consola e de arcada. Os ficheiros VGM guardam os comandos enviados aos chips de som originais, que o MAME emula para reproduzir a música.
+
+No Batocera, guarda as faixas .vgm ou .vgz em /userdata/roms/vgmplay e abre-as na lista do Video Game Music Player.</text>
+			<text lang="it">Video Game Music Player consente di ascoltare le colonne sonore dei classici per console e arcade. I file VGM registrano i comandi inviati ai chip sonori originali, che MAME emula per riprodurre la musica.
+
+In Batocera, salva le tracce .vgm o .vgz in /userdata/roms/vgmplay e avviale dall’elenco di Video Game Music Player.</text>
+			<text lang="de">Mit Video Game Music Player lassen sich Soundtracks klassischer Konsolen- und Arcade-Spiele anhören. VGM-Dateien speichern die Befehle für die ursprünglichen Soundchips, die MAME zur Wiedergabe emuliert.
+
+Lege die .vgm- oder .vgz-Dateien in Batocera unter /userdata/roms/vgmplay ab und starte sie in der Liste von Video Game Music Player.</text>
+			<text lang="pl">Video Game Music Player pozwala słuchać ścieżek dźwiękowych z klasycznych gier konsolowych i automatowych. Pliki VGM zapisują polecenia wysyłane do oryginalnych układów dźwiękowych, które MAME emuluje podczas odtwarzania muzyki.
+
+W Batocerze umieść pliki .vgm lub .vgz w /userdata/roms/vgmplay i uruchom je z listy Video Game Music Player.</text>
+			<text lang="ru">Video Game Music Player позволяет слушать музыку из классических консольных и аркадных игр. Файлы VGM хранят команды для оригинальных звуковых микросхем, которые MAME эмулирует при воспроизведении.
+
+В Batocera поместите файлы .vgm или .vgz в /userdata/roms/vgmplay и запускайте их из списка Video Game Music Player.</text>
+			<text lang="zh">Video Game Music Player 可播放经典家用机和街机游戏的原声音乐。VGM 文件记录发送给原版音频芯片的指令，MAME 通过模拟这些芯片重现音乐。
+
+在 Batocera 中，将 .vgm 或 .vgz 音轨放入 /userdata/roms/vgmplay，然后从 Video Game Music Player 列表启动。</text>
+			<text lang="ja">Video Game Music Playerでは、往年の家庭用ゲーム機やアーケードゲームの音楽を聴けます。VGMファイルには当時の音源チップへの命令が記録されており、MAMEがチップをエミュレートして音楽を再現します。
+
+Batoceraでは、.vgmまたは.vgzのファイルを /userdata/roms/vgmplay に置き、Video Game Music Playerの一覧から再生します。</text>
+			<text lang="ar">يتيح Video Game Music Player الاستماع إلى موسيقى ألعاب الأجهزة المنزلية والأركيد الكلاسيكية. تسجّل ملفات VGM الأوامر المرسلة إلى شرائح الصوت الأصلية، ويحاكي MAME هذه الشرائح لإعادة إنتاج الموسيقى.
+
+في Batocera، ضع ملفات .vgm أو .vgz في /userdata/roms/vgmplay وشغّلها من قائمة Video Game Music Player.</text>
+			<text lang="he">Video Game Music Player מאפשר להאזין לפסקולים של משחקי קונסולה וארקייד קלאסיים. קובצי VGM שומרים את הפקודות שנשלחו לשבבי הקול המקוריים, ו-MAME מדמה את השבבים כדי להשמיע את המוזיקה.
+
+ב-Batocera יש לשים קובצי .vgm או .vgz בתיקייה /userdata/roms/vgmplay ולהפעיל אותם מרשימת Video Game Music Player.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>233C54</color>
+			<colorEnd>41345F</colorEnd>
+		</image>
+	</view>
+</theme>

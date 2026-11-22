@@ -1,0 +1,63 @@
+<!-- Project: https://www.etlegacy.com/about
+History: https://github.com/etlegacy/etlegacy/wiki/History -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Wolfenstein: Enemy Territory – ET: Legacy</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Wolfenstein: Enemy Territory is a team-based multiplayer shooter set during the Second World War. Released in 2003, it pits two teams against each other in missions with objectives.
+
+ET: Legacy is a community port based on the game’s source code, released in 2010 under the GPLv3. It updates the engine for modern systems and aims to stay compatible with version 2.60b.</text>
+			<text lang="es">Wolfenstein: Enemy Territory es un juego de disparos multijugador por equipos ambientado en la Segunda Guerra Mundial. Se publicó en 2003 y enfrenta a dos equipos en misiones con objetivos.
+
+ET: Legacy es un port comunitario basado en el código fuente del juego, publicado en 2010 bajo la GPLv3. Actualiza el motor para sistemas modernos y busca mantener la compatibilidad con la versión 2.60b.</text>
+			<text lang="ca">Wolfenstein: Enemy Territory és un joc de trets multijugador per equips ambientat en la Segona Guerra Mundial. Es va publicar el 2003 i enfronta dos equips en missions amb objectius.
+
+ET: Legacy és un port comunitari basat en el codi font del joc, publicat el 2010 sota la GPLv3. Actualitza el motor per a sistemes moderns i mira de mantenir la compatibilitat amb la versió 2.60b.</text>
+			<text lang="eu">Wolfenstein: Enemy Territory Bigarren Mundu Gerran girotutako taldeko jokalari anitzeko tiro-jokoa da. 2003an argitaratu zen, eta bi talde lehiatzen dira helburuak dituzten misioetan.
+
+ET: Legacy komunitateak egindako ataka da, 2010ean GPLv3 lizentziarekin argitaratutako jokoaren iturburu-kodean oinarritua. Motorra sistema modernoetarako eguneratzen du eta 2.60b bertsioarekiko bateragarritasuna mantentzea du helburu.</text>
+			<text lang="gl">Wolfenstein: Enemy Territory é un xogo de disparos multixogador por equipos ambientado na Segunda Guerra Mundial. Publicouse en 2003 e enfronta dous equipos en misións con obxectivos.
+
+ET: Legacy é un port comunitario baseado no código fonte do xogo, publicado en 2010 baixo a GPLv3. Actualiza o motor para sistemas modernos e procura manter a compatibilidade coa versión 2.60b.</text>
+			<text lang="fr">Wolfenstein: Enemy Territory est un jeu de tir multijoueur en équipe situé pendant la Seconde Guerre mondiale. Sorti en 2003, il oppose deux équipes dans des missions à objectifs.
+
+ET: Legacy est un portage communautaire fondé sur le code source du jeu, publié en 2010 sous GPLv3. Il modernise le moteur et vise à préserver la compatibilité avec la version 2.60b.</text>
+			<text lang="pt">Wolfenstein: Enemy Territory é um jogo de tiros multijogador por equipas, ambientado na Segunda Guerra Mundial. Foi lançado em 2003 e coloca duas equipas frente a frente em missões com objetivos.
+
+ET: Legacy é um port comunitário baseado no código-fonte do jogo, publicado em 2010 sob a GPLv3. Atualiza o motor para sistemas modernos e procura manter a compatibilidade com a versão 2.60b.</text>
+			<text lang="it">Wolfenstein: Enemy Territory è uno sparatutto multigiocatore a squadre ambientato nella Seconda guerra mondiale. Uscito nel 2003, vede due squadre affrontarsi in missioni con obiettivi.
+
+ET: Legacy è un port della comunità basato sul codice sorgente del gioco, pubblicato nel 2010 con licenza GPLv3. Aggiorna il motore per i sistemi moderni e punta a mantenere la compatibilità con la versione 2.60b.</text>
+			<text lang="de">Wolfenstein: Enemy Territory ist ein teambasierter Mehrspieler-Shooter im Zweiten Weltkrieg. Das 2003 veröffentlichte Spiel lässt zwei Teams in Missionen mit festen Zielen gegeneinander antreten.
+
+ET: Legacy ist eine Community-Portierung auf Basis des 2010 unter der GPLv3 veröffentlichten Quellcodes. Sie modernisiert die Engine und soll mit Version 2.60b kompatibel bleiben.</text>
+			<text lang="pl">Wolfenstein: Enemy Territory to drużynowa strzelanka wieloosobowa osadzona w czasie II wojny światowej. Wydana w 2003 roku gra stawia naprzeciw siebie dwie drużyny w misjach z określonymi celami.
+
+ET: Legacy to port społecznościowy oparty na kodzie źródłowym gry udostępnionym w 2010 roku na licencji GPLv3. Aktualizuje silnik na potrzeby współczesnych systemów i dąży do zachowania zgodności z wersją 2.60b.</text>
+			<text lang="ru">Wolfenstein: Enemy Territory — командный многопользовательский шутер о Второй мировой войне. Игра вышла в 2003 году и предлагает двум командам соревноваться в заданиях с определёнными целями.
+
+ET: Legacy — порт сообщества на основе исходного кода игры, опубликованного в 2010 году под лицензией GPLv3. Он обновляет движок для современных систем и стремится сохранить совместимость с версией 2.60b.</text>
+			<text lang="zh">《Wolfenstein: Enemy Territory》是一款以第二次世界大战为背景的团队多人射击游戏。游戏于 2003 年发行，两支队伍在有明确目标的任务中对抗。
+
+ET: Legacy 是社区开发的移植版，基于 2010 年以 GPLv3 发布的游戏源代码。它更新了引擎以适应现代系统，并力求与 2.60b 版保持兼容。</text>
+			<text lang="ja">『Wolfenstein: Enemy Territory』は第二次世界大戦を舞台にしたチーム対戦型のマルチプレイヤーシューターです。2003年に公開され、2つのチームが目標のあるミッションで対戦します。
+
+ET: Legacyは、2010年にGPLv3で公開されたゲームのソースコードを基にしたコミュニティ移植版です。エンジンを現代の環境向けに更新し、バージョン2.60bとの互換性の維持を目指しています。</text>
+			<text lang="ar">Wolfenstein: Enemy Territory لعبة تصويب جماعية متعددة اللاعبين تدور في الحرب العالمية الثانية. صدرت عام 2003 ويتنافس فيها فريقان في مهام ذات أهداف محددة.
+
+ET: Legacy نسخة نقل طوّرها المجتمع اعتمادًا على الشفرة المصدرية للعبة، التي نُشرت عام 2010 بترخيص GPLv3. تحدّث المحرك للأنظمة الحديثة وتسعى إلى الحفاظ على التوافق مع الإصدار 2.60b.</text>
+			<text lang="he">Wolfenstein: Enemy Territory הוא משחק יריות מרובה משתתפים בקבוצות המתרחש במלחמת העולם השנייה. המשחק יצא ב-2003 ובו שתי קבוצות מתחרות במשימות עם יעדים מוגדרים.
+
+ET: Legacy היא הסבה קהילתית המבוססת על קוד המקור של המשחק, שפורסם ב-2010 ברישיון GPLv3. היא מעדכנת את המנוע למערכות מודרניות ושואפת לשמור על תאימות לגרסה 2.60b.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>394334</color>
+			<colorEnd>242821</colorEnd>
+		</image>
+	</view>
+</theme>

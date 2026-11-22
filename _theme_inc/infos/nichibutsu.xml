@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Nichibutsu</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Nichibutsu was a Japanese arcade developer known for action games such as Crazy Climber and Moon Cresta, as well as later mahjong titles.</text>
+			<text lang="es">Nichibutsu era un desarrollador de arcade japonés conocido por juegos de acción como Crazy Climber y Moon Cresta, así como por títulos posteriores de mahjong.</text>
+			<text lang="ca">Nichibutsu va ser un desenvolupador d'arcades japonès conegut per jocs d'acció com Crazy Climber i Moon Cresta, així com per títols posteriors de mahjong.</text>
+			<text lang="eu">Nichibutsu Japoniako arcade garatzaile bat izan zen, Crazy Climber eta Moon Cresta bezalako akzio jokoengatik ezaguna, baita geroago mahjong tituluengatik ere.</text>
+			<text lang="gl">Nichibutsu foi un programador de arcade xaponés coñecido por xogos de acción como Crazy Climber e Moon Cresta, así como por títulos posteriores de mahjong.</text>
+			<text lang="fr">Nichibutsu était un développeur d'arcade japonais connu pour ses jeux d'action tels que Crazy Climber et Moon Cresta, ainsi que pour ses titres de mahjong ultérieurs.</text>
+			<text lang="pt">Nichibutsu foi um desenvolvedor de arcade japonês conhecido por jogos de ação como Crazy Climber e Moon Cresta, bem como títulos posteriores de mahjong.</text>
+			<text lang="it">Nichibutsu era uno sviluppatore arcade giapponese noto per giochi d'azione come Crazy Climber e Moon Cresta, nonché per i successivi titoli di mahjong.</text>
+			<text lang="de">Nichibutsu war ein japanischer Arcade-Entwickler, der für Actionspiele wie Crazy Climber und Moon Cresta sowie spätere Mahjong-Titel bekannt war.</text>
+			<text lang="pl">Nichibutsu był japońskim twórcą gier arkadowych znanym z gier akcji, takich jak Crazy Climber i Moon Cresta, a także późniejszych tytułów mahjong.</text>
+			<text lang="ru">Ничибуцу был японским разработчиком игровых автоматов, известным такими играми-боевиками, как Crazy Climber и Moon Cresta, а также более поздними играми в жанре маджонг.</text>
+			<text lang="zh">Nichibutsu 是一家日本街机开发商，以《Crazy Climber》和《Moon Cresta》等动作游戏以及后来的麻将游戏而闻名。</text>
+			<text lang="ja">ニチブツは、『Crazy Climber』や『Moon Cresta』などのアクション ゲームやその後の麻雀タイトルで知られる日本のアーケード デベロッパーです。</text>
+			<text lang="ar">كان Nichibutsu مطورًا يابانيًا لألعاب الآركيد معروفًا بألعاب الحركة مثل Crazy Climber وMoon Cresta، بالإضافة إلى ألقاب mahjong اللاحقة.</text>
+			<text lang="he">Nichibutsu היה מפתח ארקייד יפני הידוע במשחקי פעולה כגון Crazy Climber ו-Moon Cresta, כמו גם כותרי מהג'ונג מאוחרים יותר.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFFF00</color>
+			<colorEnd>FFFF66</colorEnd>
+		</image>
 	</view>
 </theme>

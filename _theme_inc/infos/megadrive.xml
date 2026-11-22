@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The Mega Drive, known as Genesis in various regions of America, is the fourth-generation console launched by SEGA in 1988 in Japan and 1989 in the United States. It is the successor to the Master System and competed with Nintendo's SNES. 
 				
 It was one of the most popular consoles of its time and had a Motorola 68000 processor at 7.67 MHz and 64 KB of RAM. Over 900 titles were released during its lifetime, including Sonic the Hedgehog, Phantasy Star IV, and Streets of Rage 2 among others.</text>
-			<text lang="es,gl">La Mega Drive, conocida como Genesis en diversas zonas de América, es la consola de cuarta generación lanzada por SEGA en 1988 en Japón y 1989 en Estados Únidos. Es la sucesora de la Master System y compitió con la SNES de Nintendo. 
+			<text lang="es">La Mega Drive, conocida como Genesis en diversas zonas de América, es la consola de cuarta generación lanzada por SEGA en 1988 en Japón y 1989 en Estados Únidos. Es la sucesora de la Master System y compitió con la SNES de Nintendo. 
 				
 Fue una de las consolas más populares de su época y contaba con un procesador Motorola 68000 a 7.67 MHz y 64 KB de memoria RAM. A lo largo de su vida se lanzaron más de 900 títulos, entre los cuales destacan Sonic the Hedgehog, Phantasy Star IV y Streets of Rage 2 entre otros.</text>
+			<text lang="gl">A Mega Drive, coñecida como Genesis en varias zonas de América, é a consola de cuarta xeración lanzada por SEGA en 1988 en Xapón e 1989 nos Estados Unidos. É a sucesora do Master System e compitiu coa SNES de Nintendo.
+
+Foi unha das consolas máis populares da súa época e contaba cun procesador Motorola 68000 a 7.67 MHz e 64 KB de memoria RAM. Ao longo da súa vida foron lanzados máis de 900 títulos, entre os que destacan Sonic the Hedgehog, Phantasy Star IV e Streets of Rage 2 entre outros.</text>
 			<text lang="ca">La Mega Drive, coneguda com a Genesis en diverses zones d'Amèrica, és la consola de quarta generació llançada per SEGA el 1988 a Japó i el 1989 als Estats Units. És la successora de la Master System i va competir amb la SNES de Nintendo. 
 				
 Va ser una de les consoles més populars de la seva època i comptava amb un processador Motorola 68000 a 7,67 MHz i 64 KB de memòria RAM. Al llarg de la seva vida es van llançar més de 900 títols, entre els quals destaquen Sonic the Hedgehog, Phantasy Star IV i Streets of Rage 2 entre altres.</text>
@@ -37,6 +40,12 @@ Była jedną z najpopularniejszych konsol swojego czasu i posiadała procesor Mo
 			<text lang="ru">Мега Драйв, известный в различных регионах Америки как Genesis, - это игровая приставка четвёртого поколения, выпущенная SEGA в 1988 году в Японии и в 1989 году в США. Она является преемником Master System и конкурировала с SNES от Nintendo. Она была одной из самых популярных игровых приставок своего времени и оснащена процессором Motorola 68000 на 7,67 МГц и 64 КБ оперативной памяти. За время её жизни было выпущено более 900 игр, среди которых выделяются Sonic the Hedgehog, Phantasy Star IV и Streets of Rage 2, среди прочего.</text>        
 			<text lang="zh">Mega Drive，被称为Genesis在美洲的不同地区，是SEGA在1988年在日本和1989年在美国推出的第四代游戏机。它是Master System的继任者，与任天堂的SNES竞争。它是当时最受欢迎的游戏机之一，配备了一个7.67 MHz的Motorola 68000处理器和64 KB的RAM内存。在其生命周期内，发布了900多个游戏，其中包括Sonic the Hedgehog，Phantasy Star IV和Streets of Rage 2等。</text>        
 			<text lang="ja">メガドライブは、セガが1988年に日本で、1989年にアメリカで発売した第4世代のゲーム機で、北米ではGenesisとしても知られています。マスターシステムの後継機種で、任天堂のSNESと競合しました。彼女は当時最も人気のあるゲーム機の1つであり、Motorola 68000プロセッサーと64 KBのRAMを搭載していました。彼女の生涯にわたって、Sonic the Hedgehog、Phantasy Star IV、Streets of Rage 2など、900以上のタイトルがリリースされました。</text>        
+			<text lang="ar">ميجا درايف، المعروفة باسم جينيسيس في مناطق مختلفة من أمريكا، هي وحدة تحكم من الجيل الرابع أطلقتها شركة سيجا في عام 1988 في اليابان و1989 في الولايات المتحدة. إنه خليفة النظام الرئيسي ويتنافس مع Nintendo's SNES.
+
+كانت واحدة من أكثر وحدات التحكم شعبية في وقتها وكان بها معالج Motorola 68000 بسرعة 7.67 ميجا هرتز و64 كيلو بايت من ذاكرة الوصول العشوائي. تم إصدار أكثر من 900 عنوان خلال فترة إصدارها، بما في ذلك Sonic the Hedgehog وPhantasy Star IV وStreets of Rage 2 وغيرها.</text>
+			<text lang="he">ה-Mega Drive, המכונה ג'נסיס באזורים שונים באמריקה, היא קונסולת הדור הרביעי שהושקה על ידי SEGA ב-1988 ביפן וב-1989 בארצות הברית. היא היורשת של Master System והתחרתה ב-SNES של נינטנדו.
+
+היא הייתה אחת הקונסולות הפופולריות ביותר בתקופתה והיה לה מעבד מוטורולה 68000 במהירות 7.67 מגה-הרץ ו-64 קילו-בייט של זיכרון RAM. יותר מ-900 כותרים שוחררו במהלך חייו, כולל Sonic the Hedgehog, Phantasy Star IV ו-Streets of Rage 2 בין היתר.</text>
 		</text>
 
 		<text name="system_name" extra="true">

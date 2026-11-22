@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Also known as the A600, is a home computer that was introduced at the CeBIT show in March 1992. The A600 is Commodore International's final model based on the Motorola 68000 CPU.</text>
-			<text lang="es,gl,ca,eu">Amiga 600, también conocido como A600 y June Bug durante su desarrollo, fue un ordenador personal presentado en el CeBIT en Marzo de 1992 por Commodore International.</text>
+			<text lang="es">Amiga 600, también conocido como A600 y June Bug durante su desarrollo, fue un ordenador personal presentado en el CeBIT en Marzo de 1992 por Commodore International.</text>
+			<text lang="gl">O Amiga 600, tamén coñecido como A600 e June Bug durante o seu desenvolvemento, foi un ordenador persoal presentado no CeBIT en marzo de 1992 por Commodore International.</text>
+			<text lang="ca">L'Amiga 600, també coneguda com a A600 i June Bug durant el seu desenvolupament, va ser un ordinador personal presentat al CeBIT en març de 1992 per Commodore International.</text>
+			<text lang="eu">Amiga 600, A600 eta June Bug izenarekin ere ezaguna garapenaren garaian, 1992ko martxoan CeBITen aurkeztutako ordenagailu pertsonala izan zen Commodore Internationalek.</text>
 			<text lang="fr">A600, aussi nommé Amiga 600, fut le dernier ordinateur de la lignée des A500. L'A600 utilisait le processeur Motorola 68000, cadencé à 7,09 MHz (PAL) ou 7,16 MHz (NTSC).</text>
 			<text lang="pt">Commodore Amiga é uma família de computadores de 16/32 bits fabricados pela empresa canadense Commodore Business Machines nos anos 80 e 90. Ficaram famosos pelos recursos muito a frente dos rivais IBM-PC.</text>
+			<text lang="it">Conosciuto anche come A600, è un computer domestico presentato al CeBIT nel marzo 1992. L'A600 è il modello finale di Commodore International basato sulla CPU Motorola 68000.</text>
+			<text lang="de">Auch als A600 bekannt, ist ein Heimcomputer, der auf der CeBIT im März 1992 vorgestellt wurde. Der A600 ist das letzte Modell von Commodore International, das auf der Motorola 68000-CPU basiert.</text>
+			<text lang="pl">Znany również jako A600, to komputer domowy, który został zaprezentowany na wystawie CeBIT w marcu 1992. A600 to ostatni model firmy Commodore International oparty na procesorze Motorola 68000.</text>
+			<text lang="ru">Домашний компьютер, также известный как A600, был представлен на выставке CeBIT в марте 1992 года. A600 — последняя модель Commodore International, основанная на процессоре Motorola 68000.</text>
+			<text lang="zh">也称为 A600，是 1992 年 3 月在 CeBIT 展会上推出的一款家用计算机。A600 是 Commodore International 基于 Motorola 68000 CPU 的最终型号。</text>
+			<text lang="ja">A600 としても知られる、1992 年 3 月の CeBIT ショーで紹介された家庭用コンピュータです。A600 は、Motorola 68000 CPU をベースとした Commodore International の最終モデルです。</text>
+			<text lang="ar">يُعرف أيضًا باسم A600، وهو كمبيوتر منزلي تم طرحه في معرض CeBIT في مارس 1992. A600 هو النموذج النهائي لشركة Commodore International استنادًا إلى وحدة المعالجة المركزية Motorola 68000.</text>
+			<text lang="he">ידוע גם בשם A600, הוא מחשב ביתי שהוצג בתערוכת CeBIT במרץ 1992. ה-A600 הוא הדגם הסופי של קומודור אינטרנשיונל המבוסס על מעבד מוטורולה 68000.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Amiga 500 / 600</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0000ff</color>
+			<colorEnd>FF0000</colorEnd>
+		</image>
 	</view>
 </theme>

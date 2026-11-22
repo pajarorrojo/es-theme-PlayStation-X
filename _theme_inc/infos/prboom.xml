@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>PrBoom is a cross-platform version of the classic 3D first person shooter Doom from id Software. Originally written for Microsoft Windows, PrBoom has since been ported to Linux and many other platforms.</text>
-			<text lang="es,gl,ca,eu">PrBoom es una versión multiplataforma del clásico shooter 3D en primera persona Doom de id Software. Originalmente escrito para Microsoft Windows, PrBoom ha sido portado a Linux y muchas otras plataformas.</text>
+			<text lang="es">PrBoom es una versión multiplataforma del clásico shooter 3D en primera persona Doom de id Software. Originalmente escrito para Microsoft Windows, PrBoom ha sido portado a Linux y muchas otras plataformas.</text>
+			<text lang="gl">PrBoom é unha versión multiplataforma do clásico shooter 3D en primeira persoa Doom de id Software. Originalmente escrito para Microsoft Windows, PrBoom foi portado a Linux e moitas outras plataformas.</text>
+			<text lang="ca">PrBoom és una versió multiplataforma del clàssic shooter 3D en primera persona Doom de id Software. Originalment escrit per a Microsoft Windows, PrBoom ha estat portat a Linux i moltes altres plataformes.</text>
+			<text lang="eu">PrBoom id Software-ren 3D lehen pertsonako shooter klasikoaren bertsio multiplataforma bat da. Jatorriz Microsoft Windowserako idatzia, PrBoom Linuxera eta beste plataforma askora eraman da.</text>
 			<text lang="fr">PrBoom est une version multiplateforme du jeu de tir à la première personne 3D classique Doom d'id Software. Initialement écrit pour MS Windows, PrBoom a depuis été porté sur Linux et de nombreuses autres plates-formes.</text>
 			<text lang="pt">PrBoom é uma versão cross-platform do clássico shooter em primeira pessoa da id Software: Doom. Originalmente feita para o Microsoft Windows, PrBoom já foi portado para inúmeras plataformas.</text>
+			<text lang="it">PrBoom è una versione multipiattaforma del classico sparatutto in prima persona 3D Doom di id Software. Originariamente scritto per Microsoft Windows, PrBoom è stato poi portato su Linux e molte altre piattaforme.</text>
+			<text lang="de">PrBoom ist eine plattformübergreifende Version des klassischen 3D-Ego-Shooters Doom von id Software. Ursprünglich für Microsoft Windows geschrieben, wurde PrBoom inzwischen auf Linux und viele andere Plattformen portiert.</text>
+			<text lang="pl">PrBoom to wieloplatformowa wersja klasycznej strzelanki pierwszoosobowej 3D Doom firmy id Software. Pierwotnie napisany dla systemu Microsoft Windows, PrBoom został od tego czasu przeniesiony na system Linux i wiele innych platform.</text>
+			<text lang="ru">PrBoom — это кроссплатформенная версия классического 3D-шутера от первого лица Doom от id Software. Первоначально написанный для Microsoft Windows, PrBoom с тех пор был портирован на Linux и многие другие платформы.</text>
+			<text lang="zh">PrBoom 是 id Software 经典 3D 第一人称射击游戏《Doom》的跨平台版本。 PrBoom 最初是为 Microsoft Windows 编写的，后来被移植到 Linux 和许多其他平台。</text>
+			<text lang="ja">PrBoom は、id Software の古典的な 3D 一人称シューティング ゲーム Doom のクロスプラットフォーム バージョンです。 PrBoom はもともと Microsoft Windows 用に作成され、その後 Linux や他の多くのプラットフォームに移植されました。</text>
+			<text lang="ar">PrBoom هو إصدار متعدد المنصات من لعبة Doom الكلاسيكية ثلاثية الأبعاد من منظور الشخص الأول من شركة id Software. تمت كتابة PrBoom في الأصل لنظام التشغيل Microsoft Windows، ومنذ ذلك الحين تم نقله إلى Linux والعديد من الأنظمة الأساسية الأخرى.</text>
+			<text lang="he">PrBoom היא גרסה חוצת פלטפורמות של היריות התלת מימד הקלאסי בגוף ראשון Doom מ-id Software. PrBoom נכתב במקור עבור Microsoft Windows, ומאז הועבר ללינוקס ולפלטפורמות רבות אחרות.</text>
 		</text>
 						
 		<text name="system_name" extra="true">
 			<text>PR Boom</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>B12823</color>
+			<colorEnd>F07723</colorEnd>
+		</image>
 	</view>
 </theme>

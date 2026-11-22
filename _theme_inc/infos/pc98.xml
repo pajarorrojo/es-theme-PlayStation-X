@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>PC-98 (PC98) is an acronym for the NEC PC-9801 computer series, a personal computer model of Japanese origin. It was manufactured in 1982, the first in the series of PC-98 personal computers of 16 and 32 bit.</text>
-			<text lang="es,gl,ca,eu">PC-98 (PC98) es un acrónimo referente a la serie de ordenadores NEC PC-9801, un modelo de ordenador personal de origen japonés. Fue fabricado en 1982, el primero de la serie de ordenadores personales PC-98 de 16 y 32 bits.</text>
+			<text lang="es">PC-98 (PC98) es un acrónimo referente a la serie de ordenadores NEC PC-9801, un modelo de ordenador personal de origen japonés. Fue fabricado en 1982, el primero de la serie de ordenadores personales PC-98 de 16 y 32 bits.</text>
+			<text lang="gl">PC-98 (PC98) é un acrónimo da serie de computadores NEC PC-9801, un modelo de ordenador persoal de orixe xaponesa. Foi fabricado en 1982, o primeiro da serie de computadores persoais PC-98 de 16 e 32 bits.</text>
+			<text lang="ca">PC-98 (PC98) és un acrònim referent a la sèrie d'ordinadors NEC PC-9801, un model d'ordinador personal d'origen japonès. Va ser fabricat el 1982, el primer de la sèrie d'ordinadors personals PC-98 de 16 i 32 bits.</text>
+			<text lang="eu">PC-98 (PC98) NEC PC-9801 seriea aipatzen duen laburpena da, Japoniako jatorriko ordenagailu pertsonalaren eredua. 1982an fabrikatua izan zen, PC-98 16 eta 32 biteko ordenagailu pertsonaletako lehenengoa.</text>
 			<text lang="fr">PC-98 (PC98) est un acronyme pour la série d'ordinateurs NEC PC-9801, un modèle d'ordinateur personnel d'origine japonaise. Il a été fabriqué en 1982, le premier de la série des ordinateurs personnels PC-98 de 16 et 32 bits.</text>
 			<text lang="pt">PC-98 (PC98) é um acrônimo referente à série de computadores NEC PC-9801. Foi fabricado em 1982, o primeiro da série de computadores pessoais PC-98 de 16 e 32 bit.</text>
+			<text lang="it">PC-98 (PC98) è l'acronimo della serie di computer NEC PC-9801, un modello di personal computer di origine giapponese. È stato prodotto nel 1982, il primo della serie di personal computer PC-98 a 16 e 32 bit.</text>
+			<text lang="de">PC-98 (PC98) ist ein Akronym für die Computerserie NEC PC-9801, ein Personalcomputermodell japanischen Ursprungs. Er wurde 1982 hergestellt und war der erste in der Serie der PC-98-Personalcomputer mit 16 und 32 Bit.</text>
+			<text lang="pl">PC-98 (PC98) to skrót od serii komputerów NEC PC-9801, modelu komputera osobistego pochodzenia japońskiego. Został wyprodukowany w 1982 roku, jako pierwszy z serii komputerów osobistych PC-98 w wersji 16 i 32-bitowej.</text>
+			<text lang="ru">PC-98 (PC98) — аббревиатура серии компьютеров NEC PC-9801, модели персонального компьютера японского происхождения. Выпущен в 1982 году, первый в серии 16- и 32-разрядных персональных компьютеров PC-98.</text>
+			<text lang="zh">PC-98（PC98）是NEC PC-9801计算机系列的缩写，是日本原产的个人计算机型号。它于 1982 年制造，是 16 位和 32 位 PC-98 个人计算机系列中的第一款。</text>
+			<text lang="ja">PC-98（PC98）は、NEC PC-9801コンピュータシリーズの略称で、日本発のパーソナルコンピュータモデルです。 1982年に製造された、16ビットおよび32ビットのPC-98パーソナルコンピュータシリーズの最初のものです。</text>
+			<text lang="ar">PC-98 (PC98) هو اختصار لسلسلة أجهزة الكمبيوتر NEC PC-9801، وهو نموذج كمبيوتر شخصي من أصل ياباني. تم تصنيعه في عام 1982، وهو الأول في سلسلة أجهزة الكمبيوتر الشخصية PC-98 ذات 16 و32 بت.</text>
+			<text lang="he">PC-98 (PC98) הוא ראשי תיבות של סדרת המחשבים NEC PC-9801, דגם מחשב אישי ממוצא יפני. הוא יוצר ב-1982, הראשון בסדרת המחשבים האישיים PC-98 של 16 ו-32 ביט.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>NEC PC-9800</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

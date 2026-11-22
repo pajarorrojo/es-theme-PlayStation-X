@@ -22,6 +22,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       </imagegrid>
    </view>
 
+   <view name="gamecarousel">
+      <gamecarousel name="gamecarousel">
+         <scrollSound>${themePath}/_theme_inc/sound-effects/ff/gamelist-scroll.ogg</scrollSound>
+      </gamecarousel>
+   </view>
+
    <view name="detailed">
       <textlist name="gamelist">
          <scrollSound>${themePath}/_theme_inc/sound-effects/ff/gamelist-scroll.ogg</scrollSound>

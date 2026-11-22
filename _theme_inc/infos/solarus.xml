@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>Solarus was specifically designed with cult 2D action-RPG classics in mind, such as The Legend of Zelda: A Link to the Past and Secret of Mana on the Super Nintendo, or Soleil on the SEGA Megadrive/Genesis.</text>
-			<text lang="es,gl,ca,eu">Solarus se diseñó específicamente teniendo en cuenta los clásicos de los juegos de rol de acción 2D, como The Legend of Zelda: A Link to the Past and Secret of Mana en Super Nintendo, o Soleil en SEGA Megadrive / Genesis.</text>
+			<text lang="es">Solarus se diseñó específicamente teniendo en cuenta los clásicos de los juegos de rol de acción 2D, como The Legend of Zelda: A Link to the Past and Secret of Mana en Super Nintendo, o Soleil en SEGA Megadrive / Genesis.</text>
+			<text lang="gl">Solarus foi deseñado especificamente tendo en conta os clásicos dos xogos de rol de acción 2D, como The Legend of Zelda: A Link to the Past and Secret of Mana en Super Nintendo, ou Soleil en SEGA Megadrive / Genesis.</text>
+			<text lang="ca">Solarus va ser dissenyat específicament tenint en compte els clàssics dels jocs de paper d'acció 2D, com The Legend of Zelda: A Link to the Past and Secret of Mana en Super Nintendo, o Soleil en SEGA Megadrive / Genesis.</text>
+			<text lang="eu">Solarus zehazki diseinatu zen 2Dko ekintza-errol jokoetako klasikoak kontutan hartuta, hala nola The Legend of Zelda: A Link to the Past and Secret of Mana Super Nintendo-n, edo Soleil SEGA Megadrive / Genesis-en.</text>
 			<text lang="fr">Solarus a été spécialement conçu pour les classiques 2D d'action-RPG cultes, tels que 'The Legend of Zelda: A Link to The Past' et 'Secret of Mana' sur Super Nintendo ou de 'Soleil' sur SEGA Megadrive / Genesis.</text>
 			<text lang="pt">Solarus foi projetado especificamente com clássicos cult de RPG de ação em 2D, como The Legend of Zelda: A Link to the Past and Secret of Mana no Super Nintendo, ou Soleil no SEGA Megadrive / Genesis.</text>
+			<text lang="it">Solarus è stato progettato specificamente pensando ai classici giochi di ruolo d'azione 2D di culto, come The Legend of Zelda: A Link to the Past e Secret of Mana su Super Nintendo, o Soleil su SEGA Megadrive/Genesis.</text>
+			<text lang="de">Solarus wurde speziell im Hinblick auf kultige 2D-Action-RPG-Klassiker wie The Legend of Zelda: A Link to the Past und Secret of Mana auf dem Super Nintendo oder Soleil auf dem SEGA Megadrive/Genesis entwickelt.</text>
+			<text lang="pl">Solarus został specjalnie zaprojektowany z myślą o kultowych klasykach RPG akcji 2D, takich jak The Legend of Zelda: A Link to the Past i Secret of Mana na Super Nintendo czy Soleil na SEGA Megadrive/Genesis.</text>
+			<text lang="ru">Solarus была специально разработана с учетом культовых классических 2D-ролевых игр, таких как The Legend of Zelda: A Link to the Past и Secret of Mana на Super Nintendo или Soleil на SEGA Megadrive/Genesis.</text>
+			<text lang="zh">Solarus 专为 2D 动作角色扮演经典游戏而设计，例如超级任天堂上的《塞尔达传说：众神的三角力量》和《圣剑传说圣剑传说》，或 SEGA Megadrive/Genesis 上的《Soleil》。</text>
+			<text lang="ja">Solarus は、スーパーファミコンの『ゼルダの伝説 過去へのリンク』や『マナの秘密』、あるいは SEGA メガドライブ/ジェネシスの『ソレイユ』など、カルト的な 2D アクション RPG クラシックを念頭に置いて特別に設計されました。</text>
+			<text lang="ar">تم تصميم Solarus خصيصًا مع وضع كلاسيكيات ألعاب تقمص الأدوار والحركة ثنائية الأبعاد في الاعتبار، مثل The Legend of Zelda: A Link to the Past وSecret of Mana على Super Nintendo، أو Soleil على SEGA Megadrive/Genesis.</text>
+			<text lang="he">Solarus תוכנן במיוחד עם מחשבה על קלאסיקות פולחן פעולה-RPG דו-ממדיות, כגון The Legend of Zelda: A Link to the Past and Secret of Mana ב-Super Nintendo, או Soleil ב-SEGA Megadrive/Genesis.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

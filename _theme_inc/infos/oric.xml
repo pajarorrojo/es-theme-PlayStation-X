@@ -7,13 +7,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 			<text>Oric was the name used by Tangerine Computer Systems for a series of home computers, including the original Oric-1, its successor the Oric Atmos and the later Oric Stratos/IQ164 and Oric Telestrat models.</text>
-			<text lang="es,gl,ca,eu">Oric fue el nombre utilizado por Tangerine Computer Systems para una serie de computadoras domésticas, incluidas la original Oric-1, su sucesora, Oric Atmos y la posterior Oric Stratos / IQ164 y Oric Telestrat.</text>
+			<text lang="es">Oric fue el nombre utilizado por Tangerine Computer Systems para una serie de computadoras domésticas, incluidas la original Oric-1, su sucesora, Oric Atmos y la posterior Oric Stratos / IQ164 y Oric Telestrat.</text>
+			<text lang="gl">Oric foi o nome usado por Tangerine Computer Systems para unha serie de computadores domésticos, incluíndo o orixinal Oric-1, o seu sucesor, Oric Atmos e o posterior Oric Stratos / IQ164 e Oric Telestrat.</text>
+			<text lang="ca">Oric va ser el nom utilitzat per Tangerine Computer Systems per a una sèrie d'ordinadors domèstics, incloent-hi l'original Oric-1, el seu successor, Oric Atmos i la posterior Oric Stratos / IQ164 i Oric Telestrat.</text>
+			<text lang="eu">Oric zen Tangerine Computer Systems-ek erabilitako etxeko ordenagailu batzuk, besteak beste, jatorrizko Oric-1, bere ondorengoa, Oric Atmos eta geroago Oric Stratos / IQ164 eta Oric Telestrat.</text>
 			<text lang="pt">Oric foi o nome usado pela Tangerine Computer Systems para uma série de computadores domésticos, incluindo o original Oric-1, seu sucessor, o Oric Atmos e os modelos Oric Stratos / IQ164 e Oric Telestrat.</text>
 			<text lang="fr">Oric était le nom utilisé par Tangerine Computer Systems pour désigner une série d'ordinateurs personnels, notamment le premier Oric-1, son successeur, l'Oric Atmos, et les modèles plus récents Oric Stratos / IQ164 et Oric Telestrat.</text>
+			<text lang="it">Oric era il nome utilizzato da Tangerine Computer Systems per una serie di computer domestici, incluso l'originale Oric-1, il suo successore Oric Atmos e i successivi modelli Oric Stratos/IQ164 e Oric Telestrat.</text>
+			<text lang="de">Oric war der Name, den Tangerine Computer Systems für eine Reihe von Heimcomputern verwendete, darunter den ursprünglichen Oric-1, seinen Nachfolger Oric Atmos und die späteren Modelle Oric Stratos/IQ164 und Oric Telestrat.</text>
+			<text lang="pl">Oric to nazwa używana przez Tangerine Computer Systems dla serii komputerów domowych, w tym oryginalnego Oric-1, jego następcy Oric Atmos oraz późniejszych modeli Oric Stratos/IQ164 i Oric Telestrat.</text>
+			<text lang="ru">Oric — это название, которое компания Tangerine Computer Systems использовала для серии домашних компьютеров, включая оригинальный Oric-1, его преемника Oric Atmos и более поздние модели Oric Stratos/IQ164 и Oric Telestrat.</text>
+			<text lang="zh">Oric 是 Tangerine Computer Systems 对一系列家用电脑使用的名称，包括最初的 Oric-1、其后继产品 Oric Atmos 以及后来的 Oric Stratos/IQ164 和 Oric Telestrat 型号。</text>
+			<text lang="ja">Oric は、Tangerine Computer Systems が、オリジナルの Oric-1、その後継の Oric Atmos、そして後の Oric Stratos/IQ164 および Oric Telestrat モデルを含む、一連のホーム コンピュータに使用した名前です。</text>
+			<text lang="ar">Oric هو الاسم الذي استخدمته شركة Tangerine Computer Systems لسلسلة من أجهزة الكمبيوتر المنزلية، بما في ذلك جهاز Oric-1 الأصلي، وخليفته Oric Atmos ونماذج Oric Stratos/IQ164 وOric Telestrat اللاحقة.</text>
+			<text lang="he">Oric היה השם ששימשה את Tangerine Computer Systems לסדרה של מחשבים ביתיים, כולל Oric-1 המקורי, יורשו Oric Atmos ודגמי Oric Stratos/IQ164 ו- Oric Telestrat המאוחרים יותר.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Oric</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>E41C1C</color>
+			<colorEnd>EF7777</colorEnd>
+		</image>
 	</view>
 </theme>

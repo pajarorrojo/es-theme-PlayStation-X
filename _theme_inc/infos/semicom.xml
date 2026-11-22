@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Semicom</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>SemiCom was a South Korean arcade developer with a catalogue of puzzle and action games, including Hyper Pacman and Cookie &amp; Bibi.</text>
+			<text lang="es">SemiCom era un desarrollador de arcade de Corea del Sur con un catálogo de juegos de acción y rompecabezas, incluidos Hyper Pacman y Cookie &amp; Bibi.</text>
+			<text lang="ca">SemiCom va ser un desenvolupador d'arcades de Corea del Sud amb un catàleg de jocs de trencaclosques i d'acció, inclosos Hyper Pacman i Cookie &amp; Bibi.</text>
+			<text lang="eu">SemiCom Hego Koreako arcade garatzaile bat izan zen, puzzle eta akzio jokoen katalogo batekin, Hyper Pacman eta Cookie &amp; Bibi barne.</text>
+			<text lang="gl">SemiCom foi un desarrollador de arcade surcoreano cun catálogo de xogos de puzzle e acción, incluíndo Hyper Pacman e Cookie &amp; Bibi.</text>
+			<text lang="fr">SemiCom était un développeur d'arcade sud-coréen avec un catalogue de jeux de réflexion et d'action, notamment Hyper Pacman et Cookie &amp; Bibi.</text>
+			<text lang="pt">SemiCom foi uma desenvolvedora de arcade sul-coreana com um catálogo de jogos de quebra-cabeça e ação, incluindo Hyper Pacman e Cookie &amp; Bibi.</text>
+			<text lang="it">SemiCom era uno sviluppatore arcade sudcoreano con un catalogo di puzzle e giochi d'azione, tra cui Hyper Pacman e Cookie &amp; Bibi.</text>
+			<text lang="de">SemiCom war ein südkoreanischer Arcade-Entwickler mit einem Katalog an Puzzle- und Actionspielen, darunter Hyper Pacman und Cookie &amp; Bibi.</text>
+			<text lang="pl">SemiCom był południowokoreańskim producentem gier arkadowych, posiadającym katalog gier logicznych i akcji, w tym Hyper Pacman i Cookie &amp; Bibi.</text>
+			<text lang="ru">SemiCom была южнокорейским разработчиком игровых автоматов с каталогом головоломок и экшенов, включая Hyper Pacman и Cookie &amp; Bibi.</text>
+			<text lang="zh">SemiCom 是一家韩国街机开发商，拥有一系列益智和动作游戏，包括 Hyper Pacman 和 Cookie &amp; Bibi。</text>
+			<text lang="ja">SemiCom は韓国のアーケード デベロッパーで、Hyper Pacman や Cookie &amp; Bibi などのパズル ゲームやアクション ゲームのカタログを提供していました。</text>
+			<text lang="ar">كانت شركة SemiCom مطورًا لألعاب الآركيد في كوريا الجنوبية ولديها كتالوج من ألعاب الألغاز والحركة، بما في ذلك Hyper Pacman وCookie &amp; Bibi.</text>
+			<text lang="he">SemiCom הייתה מפתחת ארקייד דרום קוריאנית עם קטלוג של משחקי פאזל ואקשן, כולל Hyper Pacman ו-Cookie &amp; Bibi.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFC600</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

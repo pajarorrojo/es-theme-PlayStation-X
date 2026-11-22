@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>The SEGA Game Gear was a portable console launched in 1990 that directly competed with Nintendo's Game Boy. It had a backlit color screen and more processing power than its competitor. 
 				
 Although the Game Gear did not achieve the commercial success of the Game Boy, it had a solid library of games, including titles such as Sonic the Hedgehog, Shining Force, and Shinobi. It also had a series of accessories, such as a portable TV and an adapter for Master System games.</text>        
-			<text lang="es,gl">La Game Gear de SEGA fue una consola portátil lanzada en 1990 que compitió directamente con la Game Boy de Nintendo. Presentaba una pantalla a color retroiluminada y tenía una mayor potencia de procesamiento que su competidora. 
+			<text lang="es">La Game Gear de SEGA fue una consola portátil lanzada en 1990 que compitió directamente con la Game Boy de Nintendo. Presentaba una pantalla a color retroiluminada y tenía una mayor potencia de procesamiento que su competidora. 
 				
-Aunque la Game Gear no logró alcanzar el éxito comercial de la Game Boy, tuvo una sólida biblioteca de juegos, que incluía títulos como Sonic the Hedgehog, Shining Force o Shinobi. También tuvo una serie de accesorios, como una televisión portátil y un adaptador para juegos de Master System.</text>        
+Aunque la Game Gear no logró alcanzar el éxito comercial de la Game Boy, tuvo una sólida biblioteca de juegos, que incluía títulos como Sonic the Hedgehog, Shining Force o Shinobi. También tuvo una serie de accesorios, como una televisión portátil y un adaptador para juegos de Master System.</text>
+			<text lang="gl">O Game Gear de SEGA foi unha consola portátil lanzada en 1990 que competía directamente co Game Boy de Nintendo. Presentaba unha pantalla de cores retroiluminada e tiña maior potencia de procesamento que a súa competencia.
+
+Aínda que o Game Gear non logrou alcanzar o éxito comercial do Game Boy, tiña unha sólida biblioteca de xogos, que incluía títulos como Sonic the Hedgehog, Shining Force ou Shinobi. Tamén tiña unha serie de accesorios, como un televisor portátil e un adaptador para xogos Master System.</text>        
 			<text lang="ca">La Game Gear de SEGA va ser una consola portàtil llançada el 1990 que va competir directament amb la Game Boy de Nintendo. Presentava una pantalla a color retroiluminada i tenia una major potència de processament que la seva competidora. 
 				
 Tot i que la Game Gear no va aconseguir l'èxit comercial de la Game Boy, va tenir una sòlida biblioteca de jocs, que incloïa títols com Sonic the Hedgehog, Shining Force o Shinobi. També va tenir una sèrie d'accessoris, com una televisió portàtil i un adaptador per a jocs de Master System.</text>        
@@ -37,6 +40,12 @@ Choć Game Gear nie osiągnął sukcesu komercyjnego, jaki odniosła Game Boy, m
 			<text lang="ru">Game Gear от SEGA была портативной игровой консолью, выпущенной в 1990 году, которая прямо конкурировала с Game Boy от Nintendo. Она имела цветной подсвеченный экран и имела большую мощность обработки, чем ее конкурент. Хотя Game Gear не смогла достичь коммерческого успеха Game Boy, у нее была прочная библиотека игр, включая такие титулы, как Sonic the Hedgehog, Shining Force или Shinobi. У нее также был ряд аксессуаров, таких как портативное телевидение и адаптер для игр Master System.</text>        
 			<text lang="zh">SEGA的Game Gear是一款于1990年发布的便携式游戏机，直接与任天堂的Game Boy竞争。它具有带背光的彩色屏幕，并且具有比其竞争对手更高的处理能力。尽管Game Gear没有达到Game Boy的商业成功，但它拥有坚实的游戏库，其中包括Sonic the Hedgehog、Shining Force或Shinobi等游戏。它还配备了一系列附件，如便携电视和Master System游戏适配器。</text>        
 			<text lang="ja">SEGAのゲームギアは1990年に発売された携帯ゲーム機で、任天堂のゲームボーイと直接競合しました。カラーのバックライト付き画面を持ち、競合機種よりも高い処理能力を持っていました。ゲームボーイの商業的成功には及びませんでしたが、『ソニック・ザ・ヘッジホッグ』、『シャイニング・フォース』、『忍』などのタイトルを含む堅固なゲームライブラリを持っていました。また、ポータブルテレビやマスターシステム用のアダプタなどのアクセサリーもありました。</text>        
+			<text lang="ar">كانت SEGA Game Gear عبارة عن وحدة تحكم محمولة تم إطلاقها في عام 1990 والتي تنافست بشكل مباشر مع Nintendo's Game Boy. كانت تحتوي على شاشة ملونة بإضاءة خلفية وقوة معالجة أكبر من منافستها.
+
+على الرغم من أن Game Gear لم تحقق النجاح التجاري الذي حققته Game Boy، إلا أنها كانت تمتلك مكتبة قوية من الألعاب، بما في ذلك عناوين مثل Sonic the Hedgehog وShining Force وShinobi. كما كان يحتوي على سلسلة من الملحقات، مثل تلفزيون محمول ومحول لألعاب Master System.</text>
+			<text lang="he">SEGA Game Gear הייתה קונסולה ניידת שהושקה ב-1990 והתחרתה ישירות ב-Game Boy של נינטנדו. היה לו מסך צבעוני עם תאורה אחורית וכוח עיבוד רב יותר מהמתחרה שלו.
+
+למרות שה-Game Gear לא השיג את ההצלחה המסחרית של ה-Game Boy, הייתה לו ספריית משחקים מוצקה, כולל כותרים כמו Sonic the Hedgehog, Shining Force ושינובי. היו לו גם סדרה של אביזרים, כמו טלוויזיה ניידת ומתאם למשחקי מאסטר סיסטם.</text>
 		</text>	
 
 		<text name="system_name" extra="true">

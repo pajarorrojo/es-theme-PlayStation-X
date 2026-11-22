@@ -4,7 +4,8 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
    <formatVersion>7</formatVersion>
 
-    <customView name="ps4Style" inherits="grid" displayName="${ps4StylelViewName}">
+    <customView name="ps4Style" inherits="grid" displayName="${ps4StylelViewName}" />
+    <customView name="ps4Style, gamecarousel">
       
       <image name="background" extra="static">
          <visible>false</visible>      
@@ -169,6 +170,9 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 
 
 
+   </customView>
+
+   <customView name="ps4Style">
       <stackpanel name="gamename-ps4Style">
          <separator>0.005</separator>
          <pos>0.335 0.430</pos>
@@ -215,6 +219,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 
          <text name="system-name-stack" if="${system.manufacturer} == 'Collections'">
             <text>${theme.systemName}</text>
+            <text region="us">{game:system} == &apos;megadrive&apos; ? &apos;Genesis&apos; : (${theme.systemName})</text>
             <fontSize>0.023</fontSize>
             <fontSize tinyScreen="true">0.032</fontSize>
             <forceUppercase tinyScreen="true">true</forceUppercase>
@@ -230,6 +235,9 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
          </text> 
 
        </stackpanel>
+   </customView>
+
+   <customView name="ps4Style, gamecarousel">
 <!-- mmedios que apareecen en la esquina inf. der. -->
 
       <image name="marquee-ps4Style-view" extra="true" ifSubset="showlogo:enabled">
@@ -304,7 +312,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
          <visible>true</visible>
       </image>
 
-      <image name="overlay-art, overlay-art1, overlay-art2, overlay-art3, overlay-art4, overlay-art5, overlay-art6, overlay-art7, overlay-art8, overlay-art9, overlay-art10, overlay-art11, overlay-art12, overlay-art13, overlay-art14, overlay-art15, overlay-art16" extra="static">
+      <image name="overlay-art" extra="static">
          <!--<visible>empty({game:family})</visible>-->
          <visible>true</visible>
       </image>
@@ -312,7 +320,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 
    </customView>
 
-   <customView name="ps4Style"  ifSubset="main-origin:none, game-video:background|oversize|inside|off|default">
+   <customView name="ps4Style, gamecarousel"  ifSubset="main-origin:none, game-video:background|oversize|inside|off|default">
 
       <text name="system-name" extra="true">
          <x>0.360</x>
@@ -336,7 +344,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 
    </customView>
 
-   <customView name="ps4Style"  ifSubset="game-description:no">
+   <customView name="ps4Style, gamecarousel"  ifSubset="game-description:no">
 
       <text name="system-name" extra="true">
          <y>0.682</y>
@@ -357,7 +365,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
    </customView>
 
 
-   <customView name="ps4Style"  ifSubset="game-description:no, info-bar:NO">
+   <customView name="ps4Style, gamecarousel"  ifSubset="game-description:no, info-bar:NO">
 
       <image name="overlay-front" extra="true">
          <path>${themePath}/_theme_inc/images/overlay-full-grid.png</path>

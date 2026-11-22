@@ -1,0 +1,65 @@
+<!-- Photograph by Superandi73, cropped and masked for the theme. The logo and PS3 emblem were extracted from the same photograph and recoloured. These adaptations are licensed under CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Sharp_MZ-821.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Specifications: https://www.8bity.cz/files/Sharp/Sharp_MZ-800_Owners_Manual_OCR.pdf -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sharp MZ-800</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sharp introduced the MZ-800 in 1984. This 8-bit computer added high-resolution colour graphics and offered an MZ-700 mode to run software from the earlier series.
+
+The MZ-821 included a cassette deck, while the MZ-831 also had a four-colour plotter. BASIC could be loaded from cassette.</text>
+			<text lang="es">Sharp presentó el MZ-800 en 1984. Este ordenador de 8 bits incorporaba gráficos en color de alta resolución y ofrecía un modo MZ-700 para ejecutar programas de la serie anterior.
+
+El MZ-821 incluía una unidad de casete y el MZ-831 añadía un trazador gráfico de cuatro colores. BASIC podía cargarse desde casete.</text>
+			<text lang="ca">Sharp va presentar l’MZ-800 el 1984. Aquest ordinador de 8 bits incorporava gràfics en color d’alta resolució i oferia un mode MZ-700 per executar programes de la sèrie anterior.
+
+L’MZ-821 incloïa una unitat de casset i l’MZ-831 hi afegia un traçador gràfic de quatre colors. El BASIC es podia carregar des de casset.</text>
+			<text lang="eu">Sharpek MZ-800 aurkeztu zuen 1984an. 8 biteko ordenagailu hark bereizmen handiko koloretako grafikoak zituen, eta MZ-700 moduak aurreko serieko programak exekutatzeko aukera ematen zuen.
+
+MZ-821ek kasete-unitatea zuen, eta MZ-831ek lau koloreko plotterra ere bazuen. BASIC kasetetik karga zitekeen.</text>
+			<text lang="gl">Sharp presentou o MZ-800 en 1984. Este ordenador de 8 bits incorporaba gráficos en cor de alta resolución e ofrecía un modo MZ-700 para executar programas da serie anterior.
+
+O MZ-821 incluía unha unidade de casete e o MZ-831 engadía un trazador gráfico de catro cores. BASIC podía cargarse desde casete.</text>
+			<text lang="fr">Sharp a présenté le MZ-800 en 1984. Cet ordinateur 8 bits offrait des graphismes couleur en haute résolution et un mode MZ-700 pour exécuter les logiciels de la série précédente.
+
+Le MZ-821 intégrait un lecteur de cassettes et le MZ-831 y ajoutait un traceur à quatre couleurs. Le BASIC pouvait se charger depuis une cassette.</text>
+			<text lang="pt">A Sharp apresentou o MZ-800 em 1984. Este computador de 8 bits introduziu gráficos a cores de alta resolução e incluía um modo MZ-700 para executar programas da série anterior.
+
+O MZ-821 incluía um leitor de cassetes e o MZ-831 acrescentava um traçador gráfico de quatro cores. O BASIC podia ser carregado a partir de cassete.</text>
+			<text lang="it">Sharp presentò l’MZ-800 nel 1984. Questo computer a 8 bit offriva grafica a colori ad alta risoluzione e una modalità MZ-700 per eseguire i programmi della serie precedente.
+
+L’MZ-821 includeva un lettore di cassette e l’MZ-831 aggiungeva un plotter a quattro colori. Il BASIC poteva essere caricato da cassetta.</text>
+			<text lang="de">Sharp stellte den MZ-800 1984 vor. Der 8-Bit-Rechner bot hochauflösende Farbgrafik und einen MZ-700-Modus für Programme der Vorgängerserie.
+
+Der MZ-821 hatte ein eingebautes Kassettenlaufwerk, der MZ-831 zusätzlich einen Vierfarbplotter. BASIC ließ sich von Kassette laden.</text>
+			<text lang="pl">Sharp zaprezentował MZ-800 w 1984 roku. Ten 8-bitowy komputer oferował kolorową grafikę wysokiej rozdzielczości i tryb MZ-700 do uruchamiania programów z poprzedniej serii.
+
+MZ-821 miał wbudowany magnetofon, a MZ-831 dodatkowo czterokolorowy ploter. BASIC można było wczytać z kasety.</text>
+			<text lang="ru">В 1984 году Sharp представила MZ-800. Этот 8-битный компьютер поддерживал цветную графику высокого разрешения и режим MZ-700 для запуска программ предыдущей серии.
+
+MZ-821 оснащался кассетным накопителем, а MZ-831 — ещё и четырёхцветным плоттером. BASIC можно было загрузить с кассеты.</text>
+			<text lang="zh">夏普于 1984 年推出 MZ-800。这台 8 位电脑支持高分辨率彩色图形，并提供 MZ-700 模式来运行上一系列的软件。
+
+MZ-821 内置磁带机，MZ-831 还增加了四色绘图仪。BASIC 可以从磁带加载。</text>
+			<text lang="ja">シャープは1984年にMZ-800を発表しました。高解像度のカラーグラフィックスを備えた8ビット機で、従来のシリーズのソフトを動かすためのMZ-700モードも用意されていました。
+
+MZ-821にはカセットデッキが内蔵され、MZ-831には4色プロッターも搭載されていました。BASICはカセットから読み込めました。</text>
+			<text lang="ar">قدّمت شارب حاسوب MZ-800 عام 1984. دعم هذا الحاسوب ذو الثمانية بتات رسومًا ملونة عالية الدقة، ووفّر وضع MZ-700 لتشغيل برامج السلسلة السابقة.
+
+ضمّ MZ-821 وحدة كاسيت، وأضاف MZ-831 راسمًا بأربعة ألوان. وكان من الممكن تحميل BASIC من شريط كاسيت.</text>
+			<text lang="he">שארפ הציגה את MZ-800 ב-1984. מחשב 8 הסיביות הציע גרפיקה צבעונית ברזולוציה גבוהה ומצב MZ-700 להפעלת תוכנות מהסדרה הקודמת.
+
+ה-MZ-821 כלל כונן קלטות, וה-MZ-831 הוסיף פלוטר בארבעה צבעים. את BASIC היה אפשר לטעון מקלטת.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>69533D</color>
+			<colorEnd>24282C</colorEnd>
+		</image>
+	</view>
+</theme>

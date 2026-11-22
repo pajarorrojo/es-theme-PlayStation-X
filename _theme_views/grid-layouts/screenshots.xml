@@ -3,7 +3,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme defaultView="grid">
    <formatVersion>7</formatVersion>
-   <view name="grid">
+   <view name="grid, gamecarousel">
       <imagegrid name="gamegrid">
          <imageSource>image</imageSource>
          <autoLayout>5 1</autoLayout>
@@ -80,7 +80,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    </view>
 
-   <view name="detailed, grid">
+   <view name="detailed, grid, gamecarousel">
 
       <text name="gameInfoEx, gameInfoExNull, gameInfoEx2, contenedor-gamedata, contenedor-gamedata2, contenedor-iconos" extra="static">
          <visible>false</visible>
@@ -136,7 +136,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    </view>
 
-   <view name="system,detailed,grid">
+   <view name="system,detailed,grid, gamecarousel">
 
       
       <text name="gamegrid-console, gamename-full-grid, gamename-grid,linea-infos,systemInfoEx, systemInfoEx2, md_flag,gamename-ps4Style, gamename-ps5Style, background-art, image-detailed, thumbnail-detailed, marquee-detailed, boxart-detailed,cartridge-detailed, fanart-detailed, titleshot-detailed, image-grid, thumbnail-grid,marquee-grid, boxart-grid, cartridge-grid, titleshot-grid, fanart-grid, image-carousel, thumbnail-carousel,marquee-carousel, boxart-carousel, cartridge-carousel, titleshot-carousel, fanart-carousel, image-ps4Style, thumbnail-ps4Style,marquee-ps4Style, boxart-ps4Style, cartridge-ps4Style, titleshot-ps4Style, fanart-ps4Style, image-ps5Style, thumbnail-ps5Style, fanart-ps5Style, boxart-ps5Style, cartridge-ps5Style, titleshot-ps5Style, marquee-ps5Style, boxback-ps5Style, image-single, thumbnail-single,marquee-single, boxart-single, cartridge-single, titleshot-single, fanart-single, image-full-grid, thumbnail-full-grid,marquee-full-grid, boxart-full-grid, cartridge-full-grid, titleshot-full-grid, fanart-full-grid, start-single, gamename-single" extra="true">
@@ -148,7 +148,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    </view>
 
-   <view name="detailed,grid">
+   <view name="detailed,grid, gamecarousel">
       <text name="linea-inferior">
          <opacity>0</opacity>
          <visible>false</visible>

@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SNK</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>SNK developed the Neo Geo arcade and home platforms. Its catalogue includes Fatal Fury, Samurai Shodown, The King of Fighters and Metal Slug.</text>
+			<text lang="es">SNK desarrolló las plataformas domésticas y arcade Neo Geo. Su catálogo incluye Fatal Fury, Samurai Shodown, The King of Fighters y Metal Slug.</text>
+			<text lang="ca">SNK va desenvolupar les plataformes arcade i domèstiques Neo Geo. El seu catàleg inclou Fatal Fury, Samurai Shodown, The King of Fighters i Metal Slug.</text>
+			<text lang="eu">SNK-k Neo Geo arcade eta etxeko plataformak garatu zituen. Bere katalogoan Fatal Fury, Samurai Shodown, The King of Fighters eta Metal Slug daude.</text>
+			<text lang="gl">SNK desenvolveu as plataformas recreativas e domésticas de Neo Geo. O seu catálogo inclúe Fatal Fury, Samurai Shodown, The King of Fighters e Metal Slug.</text>
+			<text lang="fr">SNK a développé les plateformes d'arcade et de maison Neo Geo. Son catalogue comprend Fatal Fury, Samurai Shodown, The King of Fighters et Metal Slug.</text>
+			<text lang="pt">A SNK desenvolveu o arcade Neo Geo e as plataformas domésticas. Seu catálogo inclui Fatal Fury, Samurai Shodown, The King of Fighters e Metal Slug.</text>
+			<text lang="it">SNK ha sviluppato le piattaforme arcade e domestiche Neo Geo. Il suo catalogo comprende Fatal Fury, Samurai Shodown, The King of Fighters e Metal Slug.</text>
+			<text lang="de">SNK hat die Arcade- und Heimplattform Neo Geo entwickelt. Der Katalog umfasst Fatal Fury, Samurai Shodown, The King of Fighters und Metal Slug.</text>
+			<text lang="pl">SNK opracowało platformę arkadową i domową Neo Geo. W jego katalogu znajdują się Fatal Fury, Samurai Shodown, The King of Fighters i Metal Slug.</text>
+			<text lang="ru">SNK разработала игровые автоматы Neo Geo и домашние платформы. В его каталог входят Fatal Fury, Samurai Shodown, The King of Fighters и Metal Slug.</text>
+			<text lang="zh">SNK 开发了 Neo Geo 街机和家庭平台。其目录包括《饿狼传说》、《侍魂》、《拳皇》和《合金弹头》。</text>
+			<text lang="ja">SNKはネオジオのアーケードおよび家庭用プラットフォームを開発しました。そのカタログには、餓狼伝説、サムライスピリッツ、ザ・キング・オブ・ファイターズ、メタルスラッグが含まれています。</text>
+			<text lang="ar">طورت SNK منصات Neo Geo arcade والمنزلية. يتضمن كتالوجها Fatal Fury وSamurai Shodown وThe King of Fighters وMetal Slug.</text>
+			<text lang="he">SNK פיתחה את ה-Neo Geo ארקייד ופלטפורמות ביתיות. הקטלוג שלה כולל את Fatal Fury, Samurai Shodown, The King of Fighters ו- Metal Slug.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>2397DB</color>
+			<colorEnd>FFFFFF</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -1,0 +1,64 @@
+<!-- Project: https://github.com/ECWolfEngine/ECWolf
+Release history: https://maniacsvault.net/entry55 and https://maniacsvault.net/entry60
+PS3 icon adapted from the project’s official application icon. -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>ECWolf</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>ECWolf is Blzut3’s source port of the Wolfenstein 3D engine, based on Wolf4SDL. Version 1.0 appeared in 2012, followed by version 1.2 in 2013.
+
+The port runs Wolfenstein 3D and Spear of Destiny using their original game data. It adds widescreen display, configurable controls and mod support.</text>
+			<text lang="es">ECWolf es el port del motor de Wolfenstein 3D que Blzut3 desarrolló a partir de Wolf4SDL. La versión 1.0 apareció en 2012 y la 1.2 en 2013.
+
+El port ejecuta Wolfenstein 3D y Spear of Destiny con los datos originales de cada juego. Añade formato panorámico, controles configurables y compatibilidad con mods.</text>
+			<text lang="ca">ECWolf és el port del motor de Wolfenstein 3D que Blzut3 va desenvolupar a partir de Wolf4SDL. La versió 1.0 va aparèixer el 2012 i la 1.2 el 2013.
+
+El port executa Wolfenstein 3D i Spear of Destiny amb les dades originals de cada joc. Afegeix format panoràmic, controls configurables i compatibilitat amb mods.</text>
+			<text lang="eu">ECWolf Blzut3k Wolf4SDL oinarri hartuta garatutako Wolfenstein 3D motorraren ataka da. 1.0 bertsioa 2012an argitaratu zen, eta 1.2 bertsioa 2013an.
+
+Atakak Wolfenstein 3D eta Spear of Destiny exekutatzen ditu joko bakoitzaren jatorrizko datuekin. Pantaila zabala, kontrol konfiguragarriak eta modetarako euskarria gehitzen ditu.</text>
+			<text lang="gl">ECWolf é o port do motor de Wolfenstein 3D que Blzut3 desenvolveu a partir de Wolf4SDL. A versión 1.0 saíu en 2012 e a 1.2 en 2013.
+
+O port executa Wolfenstein 3D e Spear of Destiny cos datos orixinais de cada xogo. Engade formato panorámico, controis configurables e compatibilidade con mods.</text>
+			<text lang="fr">ECWolf est un portage du moteur de Wolfenstein 3D réalisé par Blzut3 à partir de Wolf4SDL. La version 1.0 est sortie en 2012 et la 1.2 en 2013.
+
+Le portage lance Wolfenstein 3D et Spear of Destiny avec les données d’origine de chaque jeu. Il ajoute un affichage panoramique, des commandes configurables et la prise en charge des mods.</text>
+			<text lang="pt">O ECWolf é o port do motor de Wolfenstein 3D que Blzut3 desenvolveu a partir de Wolf4SDL. A versão 1.0 foi lançada em 2012 e a 1.2 em 2013.
+
+O port executa Wolfenstein 3D e Spear of Destiny com os dados originais de cada jogo. Acrescenta ecrã panorâmico, controlos configuráveis e suporte para mods.</text>
+			<text lang="it">ECWolf è il port del motore di Wolfenstein 3D sviluppato da Blzut3 a partire da Wolf4SDL. La versione 1.0 uscì nel 2012 e la 1.2 nel 2013.
+
+Il port esegue Wolfenstein 3D e Spear of Destiny con i dati originali dei rispettivi giochi. Aggiunge il formato panoramico, comandi configurabili e il supporto per le mod.</text>
+			<text lang="de">ECWolf ist Blzut3s Portierung der Engine von Wolfenstein 3D auf Basis von Wolf4SDL. Version 1.0 erschien 2012 und Version 1.2 im Jahr 2013.
+
+Die Portierung startet Wolfenstein 3D und Spear of Destiny mit den jeweiligen Originalspieldaten. Sie ergänzt Breitbild, konfigurierbare Steuerung und Mod-Unterstützung.</text>
+			<text lang="pl">ECWolf to port silnika Wolfenstein 3D opracowany przez Blzut3 na bazie Wolf4SDL. Wersja 1.0 ukazała się w 2012 roku, a 1.2 w 2013 roku.
+
+Port uruchamia Wolfenstein 3D i Spear of Destiny z oryginalnych danych każdej gry. Dodaje tryb panoramiczny, konfigurowalne sterowanie i obsługę modów.</text>
+			<text lang="ru">ECWolf — порт движка Wolfenstein 3D, разработанный Blzut3 на базе Wolf4SDL. Версия 1.0 вышла в 2012 году, а 1.2 — в 2013 году.
+
+Порт запускает Wolfenstein 3D и Spear of Destiny с оригинальными данными каждой игры. Он добавляет широкоформатный режим, настраиваемое управление и поддержку модов.</text>
+			<text lang="zh">ECWolf 是 Blzut3 基于 Wolf4SDL 开发的 Wolfenstein 3D 引擎移植版。1.0 版于 2012 年发布，1.2 版于 2013 年发布。
+
+移植版使用各自的原版数据运行 Wolfenstein 3D 和 Spear of Destiny，并加入了宽屏显示、自定义操作和模组支持。</text>
+			<text lang="ja">ECWolfは、Blzut3がWolf4SDLをベースに開発したWolfenstein 3Dエンジンの移植版です。2012年にバージョン1.0、2013年に1.2が公開されました。
+
+オリジナルのゲームデータを使ってWolfenstein 3DとSpear of Destinyを実行します。ワイド画面、操作設定の変更、MODに対応しています。</text>
+			<text lang="ar">ECWolf هو نقل لمحرك Wolfenstein 3D طوّره Blzut3 انطلاقًا من Wolf4SDL. صدر الإصدار 1.0 عام 2012، وتلاه الإصدار 1.2 عام 2013.
+
+يشغّل Wolfenstein 3D وSpear of Destiny باستخدام البيانات الأصلية لكل لعبة. ويضيف العرض العريض وإمكانية ضبط أدوات التحكم ودعم التعديلات.</text>
+			<text lang="he">ECWolf היא הסבה של מנוע Wolfenstein 3D שפיתח Blzut3 על בסיס Wolf4SDL. גרסה 1.0 יצאה ב-2012 וגרסה 1.2 יצאה ב-2013.
+
+ההסבה מריצה את Wolfenstein 3D ואת Spear of Destiny באמצעות הנתונים המקוריים של כל משחק. היא מוסיפה תצוגה רחבה, הגדרות שליטה ותמיכה במודים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>272F48</color>
+			<colorEnd>752E22</colorEnd>
+		</image>
+	</view>
+</theme>

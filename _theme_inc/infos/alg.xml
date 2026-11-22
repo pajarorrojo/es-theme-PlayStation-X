@@ -7,26 +7,37 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 				
 				<text name="system_description" extra="true">
-				<text></text>
+					<text>American Laser Games brought live-action video to arcade light-gun games. Mad Dog McCree and its successors used LaserDisc footage to stage Western shootouts and other interactive action scenes.</text>
+					<text lang="es">American Laser Games llevó el vídeo de acción en vivo a los juegos arcade de armas ligeras. Mad Dog McCree y sus sucesores utilizaron imágenes de LaserDisc para representar tiroteos occidentales y otras escenas de acción interactivas.</text>
+					<text lang="ca">American Laser Games va portar vídeos d'acció en directe als jocs arcade amb armes lleugeres. Mad Dog McCree i els seus successors van utilitzar imatges LaserDisc per escenificar tirotejos occidentals i altres escenes d'acció interactives.</text>
+					<text lang="eu">American Laser Games-ek zuzeneko ekintza-bideoa ekarri zuen arcade-gun jokoetara. Mad Dog McCree-k eta bere ondorengoek LaserDisc-eko metrajeak erabili zituzten Mendebaldeko tiroketak eta beste ekintza-eszena interaktibo batzuk antolatzeko.</text>
+					<text lang="gl">American Laser Games trouxo vídeos de acción en directo aos xogos de arcade con armas lixeiras. Mad Dog McCree e os seus sucesores utilizaron imaxes LaserDisc para organizar tiroteos occidentais e outras escenas de acción interactiva.</text>
+					<text lang="fr">American Laser Games a introduit la vidéo d'action en direct dans les jeux d'arcade avec pistolet léger. Mad Dog McCree et ses successeurs ont utilisé des images LaserDisc pour mettre en scène des fusillades occidentales et d'autres scènes d'action interactives.</text>
+					<text lang="pt">A American Laser Games trouxe vídeo de ação ao vivo para jogos de arcade de armas leves. Mad Dog McCree e seus sucessores usaram imagens LaserDisc para encenar tiroteios ocidentais e outras cenas de ação interativas.</text>
+					<text lang="it">American Laser Games ha portato video live-action nei giochi arcade con armi leggere. Mad Dog McCree e i suoi successori hanno utilizzato filmati LaserDisc per mettere in scena sparatorie western e altre scene d'azione interattive.</text>
+					<text lang="de">American Laser Games brachte Live-Action-Videos in Arcade-Light-Gun-Spiele. Mad Dog McCree und seine Nachfolger verwendeten LaserDisc-Filmmaterial, um Western-Schießereien und andere interaktive Actionszenen zu inszenieren.</text>
+					<text lang="pl">Firma American Laser Games wprowadziła wideo akcji na żywo do gier zręcznościowych z bronią świetlną. Mad Dog McCree i jego następcy używali materiału LaserDisc do organizowania zachodnich strzelanin i innych interaktywnych scen akcji.</text>
+					<text lang="ru">Компания American Laser Games привнесла живое видео в аркадные игры со световым оружием. Mad Dog McCree и его преемники использовали кадры с лазерных дисков для постановки перестрелок в стиле вестерн и других интерактивных боевых сцен.</text>
+					<text lang="zh">American Laser Games 将真人视频引入街机光枪游戏中。疯狗麦克雷及其继任者使用激光光盘素材来上演西部枪战和其他互动动作场景。</text>
+					<text lang="ja">American Laser Games は、アーケードのライトガン ゲームに実写ビデオを導入しました。マッド ドッグ マクリーとその後継者は、レーザーディスクの映像を使用して西部劇の銃撃戦やその他のインタラクティブなアクション シーンを演出しました。</text>
+					<text lang="ar">جلبت شركة American Laser Games فيديو مباشر إلى ألعاب الأركيد الخفيفة. استخدم Mad Dog McCree وخلفاؤه لقطات LaserDisc لعرض عمليات إطلاق النار الغربية ومشاهد الحركة التفاعلية الأخرى.</text>
+					<text lang="he">American Laser Games הביאו סרטוני וידאו חי למשחקי אקדח קל ארקייד. Mad Dog McCree וממשיכיו השתמשו בצילומי LaserDisc כדי לביים יריות מערביות וסצנות אקשן אינטראקטיביות אחרות.</text>
 			</text>
 		
-				<text name="system_description" extra="true" lang="es,gl">
-				<text></text>
-		</text>
 		
-				<text name="system_description" extra="true" lang="fr">
-				<text></text>
-		</text>
 
 	
-		<text name="system_description" extra="true" lang="pt">
-				<text></text>
-		</text>
 		
 				
 
 		<text name="system_name" extra="true">
 			<text>American Laser Games</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0000</color>
+			<colorEnd>FFFF00</colorEnd>
+		</image>
 	</view>
 </theme>

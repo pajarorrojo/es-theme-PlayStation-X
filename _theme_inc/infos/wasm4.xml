@@ -1,0 +1,63 @@
+<!-- Project: https://wasm4.org/docs/
+Batocera: https://wiki.batocera.org/systems:wasm4 -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>WASM-4</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Aduros released WASM-4 in 2021 as a fantasy console for making small games with WebAssembly. Games are distributed as self-contained .wasm cartridges.
+
+Its virtual hardware has a 160 × 160 pixel display with four customisable colours, 64 KB of RAM and four audio channels.</text>
+			<text lang="es">Aduros lanzó WASM-4 en 2021 como consola de fantasía para crear juegos pequeños con WebAssembly. Cada juego se distribuye como un cartucho digital en un archivo .wasm.
+
+Su hardware virtual tiene una pantalla de 160 × 160 píxeles con cuatro colores personalizables, 64 KB de RAM y cuatro canales de sonido.</text>
+			<text lang="ca">Aduros va llançar WASM-4 el 2021 com a consola de fantasia per crear jocs petits amb WebAssembly. Cada joc es distribueix com un cartutx digital en un fitxer .wasm.
+
+El seu maquinari virtual té una pantalla de 160 × 160 píxels amb quatre colors personalitzables, 64 KB de RAM i quatre canals de so.</text>
+			<text lang="eu">Adurosek WASM-4 kaleratu zuen 2021ean, WebAssemblyrekin joko txikiak sortzeko fantasiazko kontsola gisa. Joko bakoitza .wasm fitxategi batean banatzen da, kartutxo digital gisa.
+
+Hardware birtualak 160 × 160 pixeleko pantaila du, lau kolore pertsonalizagarrirekin, baita 64 KB RAM eta lau soinu-kanal ere.</text>
+			<text lang="gl">Aduros lanzou WASM-4 en 2021 como consola de fantasía para crear xogos pequenos con WebAssembly. Cada xogo distribúese como cartucho dixital nun ficheiro .wasm.
+
+O seu hardware virtual ten unha pantalla de 160 × 160 píxeles con catro cores personalizables, 64 KB de RAM e catro canles de son.</text>
+			<text lang="fr">Aduros a lancé WASM-4 en 2021, une console imaginaire destinée à créer de petits jeux en WebAssembly. Chaque jeu est distribué sous forme de cartouche numérique dans un fichier .wasm.
+
+Son matériel virtuel comprend un écran de 160 × 160 pixels avec quatre couleurs personnalisables, 64 Ko de RAM et quatre canaux audio.</text>
+			<text lang="pt">A Aduros lançou a WASM-4 em 2021 como consola de fantasia para criar pequenos jogos com WebAssembly. Cada jogo é distribuído como um cartucho digital num ficheiro .wasm.
+
+O hardware virtual tem um ecrã de 160 × 160 píxeis com quatro cores personalizáveis, 64 KB de RAM e quatro canais de som.</text>
+			<text lang="it">Aduros ha lanciato WASM-4 nel 2021 come console di fantasia per creare piccoli giochi con WebAssembly. Ogni gioco è distribuito come cartuccia digitale in un file .wasm.
+
+L’hardware virtuale offre uno schermo da 160 × 160 pixel con quattro colori personalizzabili, 64 KB di RAM e quattro canali audio.</text>
+			<text lang="de">Aduros veröffentlichte WASM-4 2021 als Fantasy-Konsole für kleine Spiele in WebAssembly. Jedes Spiel wird als digitales Modul in einer .wasm-Datei verteilt.
+
+Die virtuelle Hardware bietet eine Anzeige mit 160 × 160 Pixeln und vier anpassbaren Farben, 64 KB RAM und vier Audiokanäle.</text>
+			<text lang="pl">Aduros wydał WASM-4 w 2021 roku jako fikcyjną konsolę do tworzenia małych gier w WebAssembly. Każda gra jest udostępniana jako cyfrowy kartridż w pliku .wasm.
+
+Wirtualny sprzęt oferuje ekran 160 × 160 pikseli z czterema konfigurowalnymi kolorami, 64 KB RAM i cztery kanały dźwięku.</text>
+			<text lang="ru">Aduros выпустил WASM-4 в 2021 году как воображаемую консоль для создания небольших игр на WebAssembly. Каждая игра распространяется как цифровой картридж в файле .wasm.
+
+Виртуальное оборудование включает экран 160 × 160 пикселей с четырьмя настраиваемыми цветами, 64 КБ оперативной памяти и четыре звуковых канала.</text>
+			<text lang="zh">Aduros 于 2021 年推出了 WASM-4，这是一款用于以 WebAssembly 制作小型游戏的幻想主机。每款游戏以独立的 .wasm 文件作为数字卡带发行。
+
+它的虚拟硬件配有 160 × 160 像素显示屏，支持四种可自定义颜色，拥有 64 KB 内存和四个音频声道。</text>
+			<text lang="ja">Adurosは2021年に、WebAssemblyで小さなゲームを作るための架空のゲーム機WASM-4を公開しました。各ゲームは独立した.wasmファイルのデジタルカートリッジとして配布されます。
+
+仮想ハードウェアは160 × 160ピクセルの画面、変更可能な4色のパレット、64 KBのRAM、4つの音声チャンネルを備えています。</text>
+			<text lang="ar">أصدر Aduros منصة WASM-4 عام 2021 بوصفها جهاز ألعاب تخيليًا لإنشاء ألعاب صغيرة باستخدام WebAssembly. تُوزّع كل لعبة كخرطوشة رقمية في ملف .wasm مستقل.
+
+تضم المنصة الافتراضية شاشة بدقة 160 × 160 بكسل بأربعة ألوان قابلة للتخصيص وذاكرة RAM بسعة 64 كيلوبايت وأربع قنوات صوتية.</text>
+			<text lang="he">Aduros פרסם את WASM-4 ב-2021 כקונסולת פנטזיה ליצירת משחקים קטנים ב-WebAssembly. כל משחק מופץ כמחסנית דיגיטלית בקובץ .wasm עצמאי.
+
+החומרה הווירטואלית כוללת תצוגה בגודל 160 × 160 פיקסלים עם ארבעה צבעים הניתנים להתאמה, 64 קילובייט של RAM וארבעה ערוצי שמע.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>203E43</color>
+			<colorEnd>599C77</colorEnd>
+		</image>
+	</view>
+</theme>

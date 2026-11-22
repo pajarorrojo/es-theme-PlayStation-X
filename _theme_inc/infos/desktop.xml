@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Desktop</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>This section gives you access to desktop applications and tools from the game browser.</text>
+			<text lang="es">Esta sección te brinda acceso a aplicaciones y herramientas de escritorio desde el navegador del juego.</text>
+			<text lang="ca">Aquesta secció us permet accedir a aplicacions i eines d'escriptori des del navegador del joc.</text>
+			<text lang="eu">Atal honek mahaigaineko aplikazio eta tresnetarako sarbidea ematen dizu joko-arakatzailetik.</text>
+			<text lang="gl">Esta sección dálle acceso a aplicacións e ferramentas de escritorio desde o navegador do xogo.</text>
+			<text lang="fr">Cette section vous donne accès aux applications et outils de bureau depuis le navigateur du jeu.</text>
+			<text lang="pt">Esta seção dá acesso a aplicativos e ferramentas de desktop no navegador do jogo.</text>
+			<text lang="it">Questa sezione ti dà accesso alle applicazioni e agli strumenti desktop dal browser del gioco.</text>
+			<text lang="de">In diesem Abschnitt erhalten Sie Zugriff auf Desktop-Anwendungen und -Tools über den Spielbrowser.</text>
+			<text lang="pl">Ta sekcja umożliwia dostęp do aplikacji i narzędzi komputerowych z poziomu przeglądarki gier.</text>
+			<text lang="ru">Этот раздел предоставляет вам доступ к настольным приложениям и инструментам из игрового браузера.</text>
+			<text lang="zh">本部分允许您从游戏浏览器访问桌面应用程序和工具。</text>
+			<text lang="ja">このセクションでは、ゲーム ブラウザからデスクトップ アプリケーションやツールにアクセスできます。</text>
+			<text lang="ar">يتيح لك هذا القسم الوصول إلى تطبيقات وأدوات سطح المكتب من متصفح اللعبة.</text>
+			<text lang="he">This section gives you access to desktop applications and tools from the game browser.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>347CC4</color>
+			<colorEnd>68B7E9</colorEnd>
+		</image>
 	</view>
 </theme>

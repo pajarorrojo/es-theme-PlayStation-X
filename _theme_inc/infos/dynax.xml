@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Dynax</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Dynax developed Japanese arcade games, including mahjong and other tile-based titles. This collection groups games published under the Dynax name.</text>
+			<text lang="es">Dynax desarrolló juegos arcade japoneses, incluido mahjong y otros títulos basados en fichas. Esta colección agrupa juegos publicados bajo el nombre de Dynax.</text>
+			<text lang="ca">Dynax va desenvolupar jocs arcade japonesos, inclosos mahjong i altres títols basats en fitxes. Aquesta col·lecció agrupa els jocs publicats amb el nom de Dynax.</text>
+			<text lang="eu">Dynax-ek japoniar arcade jokoak garatu zituen, mahjong eta fitxan oinarritutako beste titulu batzuk barne. Bilduma honek Dynax izenarekin argitaratutako jokoak biltzen ditu.</text>
+			<text lang="gl">Dynax desenvolveu xogos de arcade xaponeses, incluíndo mahjong e outros títulos baseados en fichas. Esta colección agrupa os xogos publicados co nome Dynax.</text>
+			<text lang="fr">Dynax a développé des jeux d'arcade japonais, notamment du mahjong et d'autres titres basés sur des tuiles. Cette collection regroupe des jeux publiés sous le nom Dynax.</text>
+			<text lang="pt">A Dynax desenvolveu jogos de arcade japoneses, incluindo mahjong e outros títulos baseados em peças. Esta coleção agrupa jogos publicados sob o nome Dynax.</text>
+			<text lang="it">Dynax ha sviluppato giochi arcade giapponesi, inclusi mahjong e altri titoli basati su tessere. Questa raccolta raggruppa i giochi pubblicati con il nome Dynax.</text>
+			<text lang="de">Dynax entwickelte japanische Arcade-Spiele, darunter Mahjong und andere kachelbasierte Titel. Diese Sammlung umfasst Spiele, die unter dem Namen Dynax veröffentlicht wurden.</text>
+			<text lang="pl">Dynax opracował japońskie gry zręcznościowe, w tym mahjong i inne tytuły oparte na kafelkach. Kolekcja ta grupuje gry wydane pod nazwą Dynax.</text>
+			<text lang="ru">Dynax разработала японские аркадные игры, включая маджонг и другие игры, основанные на плитках. В этом сборнике собраны игры, выпущенные под названием Dynax.</text>
+			<text lang="zh">Dynax 开发了日本街机游戏，包括麻将和其他基于方块的游戏。该合集对以 Dynax 名称发布的游戏进行了分组。</text>
+			<text lang="ja">Dynax は、麻雀やその他のタイルベースのタイトルを含む日本のアーケード ゲームを開発しました。このコレクションは、Dynax 名で発行されたゲームをグループ化します。</text>
+			<text lang="ar">قامت شركة Dynax بتطوير ألعاب الأركيد اليابانية، بما في ذلك ألعاب mahjong وغيرها من الألعاب القائمة على البلاط. تجمع هذه المجموعة الألعاب المنشورة تحت اسم Dynax.</text>
+			<text lang="he">Dynax פיתחה משחקי ארקייד יפניים, כולל מהג'ונג וכותרים אחרים המבוססים על אריחים. אוסף זה מקבץ משחקים שפורסמו תחת השם Dynax.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>02D404</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -1,0 +1,65 @@
+<!-- Photographs by Andshel. Badge isolated from photo 1 and computer cut out from photo 3 for the console image and system background.
+https://commons.wikimedia.org/wiki/File:Компьютер_БК0010_фото1.JPG
+https://commons.wikimedia.org/wiki/File:Компьютер_БК0010_фото3.JPG
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Elektronika BK</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>The Elektronika BK is a family of Soviet 16-bit home computers compatible with the PDP-11 instruction set. Series production of the first model, the BK-0010, began in 1985.
+
+The original model had a membrane keyboard and a FOCAL interpreter in ROM. It connected to a television or monitor and used cassette tapes to store programs.</text>
+			<text lang="es">Elektronika BK es una familia de ordenadores domésticos soviéticos de 16 bits compatibles con el juego de instrucciones del PDP-11. La producción en serie del primer modelo, el BK-0010, comenzó en 1985.
+
+El modelo original tenía un teclado de membrana y un intérprete de FOCAL en ROM. Se conectaba a un televisor o monitor y usaba cintas de casete para guardar los programas.</text>
+			<text lang="ca">Elektronika BK és una família d’ordinadors domèstics soviètics de 16 bits compatibles amb el joc d’instruccions del PDP-11. La producció en sèrie del primer model, el BK-0010, va començar el 1985.
+
+El model original tenia un teclat de membrana i un intèrpret de FOCAL en ROM. Es connectava a un televisor o monitor i feia servir cassets per desar els programes.</text>
+			<text lang="eu">Elektronika BK PDP-11ren instrukzio multzoarekin bateragarria den 16 biteko etxeko ordenagailu sobietarren familia da. Lehen modeloaren, BK-0010aren, serieko ekoizpena 1985ean hasi zen.
+
+Jatorrizko modeloak mintzezko teklatua eta ROMeko FOCAL interpretea zituen. Telebista edo monitorera konektatzen zen, eta programak kaseteetan gordetzen zituen.</text>
+			<text lang="gl">Elektronika BK é unha familia de ordenadores domésticos soviéticos de 16 bits compatibles co xogo de instrucións do PDP-11. A produción en serie do primeiro modelo, o BK-0010, comezou en 1985.
+
+O modelo orixinal tiña un teclado de membrana e un intérprete de FOCAL en ROM. Conectábase a un televisor ou monitor e usaba casetes para gardar os programas.</text>
+			<text lang="fr">L’Elektronika BK est une famille d’ordinateurs domestiques soviétiques 16 bits compatibles avec le jeu d’instructions du PDP-11. La production en série du premier modèle, le BK-0010, a commencé en 1985.
+
+Le modèle d’origine possédait un clavier à membrane et un interpréteur FOCAL en ROM. Il se raccordait à un téléviseur ou à un moniteur et utilisait des cassettes pour enregistrer les programmes.</text>
+			<text lang="pt">Elektronika BK é uma família de computadores domésticos soviéticos de 16 bits compatíveis com o conjunto de instruções do PDP-11. A produção em série do primeiro modelo, o BK-0010, começou em 1985.
+
+O modelo original tinha um teclado de membrana e um interpretador de FOCAL em ROM. Ligava-se a um televisor ou monitor e utilizava cassetes para guardar os programas.</text>
+			<text lang="it">Elektronika BK è una famiglia di computer domestici sovietici a 16 bit compatibili con il set di istruzioni del PDP-11. La produzione in serie del primo modello, il BK-0010, iniziò nel 1985.
+
+Il modello originale aveva una tastiera a membrana e un interprete FOCAL in ROM. Si collegava a un televisore o a un monitor e usava cassette per salvare i programmi.</text>
+			<text lang="de">Elektronika BK ist eine Familie sowjetischer 16-Bit-Heimcomputer, die mit dem Befehlssatz der PDP-11 kompatibel sind. Die Serienproduktion des ersten Modells BK-0010 begann 1985.
+
+Das Originalmodell hatte eine Folientastatur und einen FOCAL-Interpreter im ROM. Es wurde an einen Fernseher oder Monitor angeschlossen und speicherte Programme auf Kassetten.</text>
+			<text lang="pl">Elektronika BK to rodzina radzieckich 16-bitowych komputerów domowych zgodnych z zestawem instrukcji PDP-11. Seryjna produkcja pierwszego modelu BK-0010 rozpoczęła się w 1985 roku.
+
+Oryginalny model miał klawiaturę membranową i interpreter języka FOCAL w pamięci ROM. Podłączało się go do telewizora lub monitora, a programy zapisywało na kasetach.</text>
+			<text lang="ru">«Электроника БК» — семейство советских 16-разрядных бытовых компьютеров, совместимых с системой команд PDP-11. Серийное производство первой модели, БК-0010, началось в 1985 году.
+
+Первая модель имела мембранную клавиатуру и интерпретатор языка ФОКАЛ в ПЗУ. Компьютер подключался к телевизору или монитору и сохранял программы на кассеты.</text>
+			<text lang="zh">Elektronika BK 是苏联的 16 位家用电脑系列，兼容 PDP-11 指令集。首款型号 BK-0010 于 1985 年开始批量生产。
+
+初代型号配有薄膜键盘，ROM 中内置 FOCAL 解释器。电脑可以连接电视或显示器，并用盒式磁带保存程序。</text>
+			<text lang="ja">Elektronika BKは、PDP-11の命令セットと互換性のあるソ連の16ビット家庭用コンピューターシリーズです。初代BK-0010の量産は1985年に始まりました。
+
+初代モデルはメンブレンキーボードを備え、ROMにFOCALインタープリターを搭載していました。テレビやモニターに接続し、プログラムの保存にはカセットテープを使いました。</text>
+			<text lang="ar">Elektronika BK عائلة من الحواسيب المنزلية السوفيتية ذات 16 بت، متوافقة مع مجموعة تعليمات PDP-11. بدأ الإنتاج التسلسلي للطراز الأول BK-0010 عام 1985.
+
+تضمن الطراز الأصلي لوحة مفاتيح غشائية ومفسر لغة FOCAL في ذاكرة ROM. كان يتصل بتلفاز أو شاشة ويستخدم أشرطة الكاسيت لحفظ البرامج.</text>
+			<text lang="he">Elektronika BK היא משפחה של מחשבים ביתיים סובייטיים בני 16 סיביות, התואמים לקבוצת הפקודות של PDP-11. הייצור הסדרתי של הדגם הראשון, BK-0010, החל ב-1985.
+
+הדגם המקורי כלל מקלדת ממברנה ומפרש לשפת FOCAL בזיכרון ROM. הוא התחבר לטלוויזיה או לצג והשתמש בקלטות לשמירת תוכנות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>1A2526</color>
+			<colorEnd>396459</colorEnd>
+		</image>
+	</view>
+</theme>

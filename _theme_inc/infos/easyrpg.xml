@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>EasyRPG is a community project to create a free, open source, role playing game creation tool, compatible with RPG Maker 2000/2003 games.</text>
-			<text lang="es,gl,ca,eu">EasyRPG es un proyecto comunitario de herramienta gratuita para la creación de juegos de rol de código abierto, compatible con los juegos RPG Maker 2000/2003.</text>
+			<text lang="es">EasyRPG es un proyecto comunitario de herramienta gratuita para la creación de juegos de rol de código abierto, compatible con los juegos RPG Maker 2000/2003.</text>
+			<text lang="gl">EasyRPG é un proxecto comunitario de ferramenta gratuíta para a creación de xogos de rol de código aberto, compatible co RPG Maker 2000/2003.</text>
+			<text lang="ca">EasyRPG és un projecte comunitari d'eina lliure per a la creació de jocs de paper open source compatible amb els jocs RPG Maker 2000/2003.</text>
+			<text lang="eu">EasyRPG da software libreko tresna komunitateko proiektua, software irekiaren bidez sortutako rol jokoak sortzeko, RPG Maker 2000/2003 jokoekin bateragarria dena.</text>
 			<text lang="fr">EasyRPG est un projet communautaire visant à créer un outil de création de jeux de rôle gratuit, open source, compatible avec les jeux RPG Maker 2000/2003.</text>
 			<text lang="pt">EasyRPG é um projeto comunitário para criar uma ferramenta de criação de jogos RPG de código aberto, compatível com jogos RPG Maker 2000/2003.</text>
+			<text lang="it">EasyRPG è un progetto comunitario per creare uno strumento di creazione di giochi di ruolo gratuito e open source, compatibile con i giochi RPG Maker 2000/2003.</text>
+			<text lang="de">EasyRPG ist ein Community-Projekt zur Entwicklung eines kostenlosen Open-Source-Tools zur Erstellung von Rollenspielen, das mit RPG Maker 2000/2003-Spielen kompatibel ist.</text>
+			<text lang="pl">EasyRPG to projekt społecznościowy mający na celu stworzenie darmowego narzędzia typu open source do tworzenia gier RPG, kompatybilnego z grami RPG Maker 2000/2003.</text>
+			<text lang="ru">EasyRPG — это проект сообщества по созданию бесплатного инструмента для создания ролевых игр с открытым исходным кодом, совместимого с играми RPG Maker 2000/2003.</text>
+			<text lang="zh">EasyRPG 是一个社区项目，旨在创建免费、开源、角色扮演游戏创建工具，与 RPG Maker 2000/2003 游戏兼容。</text>
+			<text lang="ja">EasyRPG は、RPG Maker 2000/2003 ゲームと互換性のある、無料のオープンソースのロール プレイング ゲーム作成ツールを作成するコミュニティ プロジェクトです。</text>
+			<text lang="ar">EasyRPG هو مشروع مجتمعي لإنشاء أداة مجانية ومفتوحة المصدر لإنشاء ألعاب لعب الأدوار، متوافقة مع ألعاب RPG Maker 2000/2003.</text>
+			<text lang="he">EasyRPG הוא פרויקט קהילתי ליצירת כלי חינמי ליצירת משחקי תפקידים בקוד פתוח, התואם למשחקי RPG Maker 2000/2003.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

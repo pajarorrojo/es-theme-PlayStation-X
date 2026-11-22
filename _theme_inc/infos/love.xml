@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Love</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>LÖVE is an open-source framework for making 2D games in Lua. This section runs compatible games packaged for the framework.</text>
+			<text lang="es">LÖVE es un marco de código abierto para crear juegos 2D en Lua. Esta sección ejecuta juegos compatibles empaquetados para el marco.</text>
+			<text lang="ca">LÖVE és un marc de codi obert per fer jocs en 2D a Lua. Aquesta secció executa jocs compatibles empaquetats per al marc.</text>
+			<text lang="eu">LÖVE Luan 2D jokoak egiteko kode irekiko esparru bat da. Atal honek esparrurako paketaturiko joko bateragarriak exekutatzen ditu.</text>
+			<text lang="gl">LÖVE é un marco de código aberto para facer xogos en 2D en Lua. Esta sección executa xogos compatibles empaquetados para o framework.</text>
+			<text lang="fr">LÖVE est un framework open source permettant de créer des jeux 2D en Lua. Cette section exécute des jeux compatibles packagés pour le framework.</text>
+			<text lang="pt">LÖVE é uma estrutura de código aberto para criar jogos 2D em Lua. Esta seção executa jogos compatíveis empacotados para o framework.</text>
+			<text lang="it">LÖVE è un framework open source per creare giochi 2D in Lua. Questa sezione esegue giochi compatibili confezionati per il framework.</text>
+			<text lang="de">LÖVE ist ein Open-Source-Framework zur Erstellung von 2D-Spielen in Lua. In diesem Abschnitt werden kompatible Spiele ausgeführt, die für das Framework gepackt sind.</text>
+			<text lang="pl">LÖVE to platforma typu open source do tworzenia gier 2D w Lua. W tej sekcji znajdują się kompatybilne gry spakowane dla frameworka.</text>
+			<text lang="ru">LÖVE — это платформа с открытым исходным кодом для создания 2D-игр на Lua. В этом разделе запускаются совместимые игры, упакованные для платформы.</text>
+			<text lang="zh">LÖVE 是一个用 Lua 制作 2D 游戏的开源框架。此部分运行为框架打包的兼容游戏。</text>
+			<text lang="ja">LÖVE は、Lua で 2D ゲームを作成するためのオープンソース フレームワークです。このセクションでは、フレームワーク用にパッケージ化された互換性のあるゲームを実行します。</text>
+			<text lang="ar">LÖVE هو إطار عمل مفتوح المصدر لصنع ألعاب ثنائية الأبعاد في Lua. يقوم هذا القسم بتشغيل الألعاب المتوافقة المجمعة لإطار العمل.</text>
+			<text lang="he">LÖVE היא מסגרת קוד פתוח להכנת משחקי דו-ממד ב-Lua. חלק זה מריץ משחקים תואמים ארוזים עבור המסגרת.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>00D3FF</color>
+			<colorEnd>ABDFFF</colorEnd>
+		</image>
 	</view>
 </theme>

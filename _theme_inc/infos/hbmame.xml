@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>HB MAME</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>HBMAME is a derivative of MAME focused on arcade game hacks and homebrew releases, including fan variations of existing arcade titles.</text>
+			<text lang="es">HBMAME es un derivado de MAME centrado en hacks de juegos de arcade y lanzamientos caseros, incluidas variaciones para fanáticos de títulos de arcade existentes.</text>
+			<text lang="ca">HBMAME és un derivat de MAME centrat en els hacks de jocs d'arcade i els llançaments casolans, incloses les variacions dels fans dels títols d'arcade existents.</text>
+			<text lang="eu">HBMAME arcade-jokoen hackeetan eta homebrew-en kalerapenetan zentratuta dagoen MAMEren eratorria da, lehendik dauden arcade tituluen zaleen aldaerak barne.</text>
+			<text lang="gl">HBMAME é un derivado de MAME centrado en hackeos de xogos de arcade e lanzamentos de homebrew, incluíndo variacións de fans dos títulos de arcade existentes.</text>
+			<text lang="fr">HBMAME est un dérivé de MAME axé sur les hacks de jeux d'arcade et les versions homebrew, y compris les variantes de fans de titres d'arcade existants.</text>
+			<text lang="pt">HBMAME é um derivado do MAME focado em hacks de jogos de arcade e lançamentos caseiros, incluindo variações de fãs de títulos de arcade existentes.</text>
+			<text lang="it">HBMAME è un derivato di MAME incentrato sugli hack dei giochi arcade e sulle versioni homebrew, comprese le varianti dei fan dei titoli arcade esistenti.</text>
+			<text lang="de">HBMAME ist ein Derivat von MAME, das sich auf Arcade-Spiel-Hacks und Homebrew-Veröffentlichungen konzentriert, einschließlich Fan-Variationen bestehender Arcade-Titel.</text>
+			<text lang="pl">HBMAME jest pochodną MAME skupiającą się na hackach do gier zręcznościowych i wydaniach homebrew, w tym na fanowskich odmianach istniejących tytułów zręcznościowych.</text>
+			<text lang="ru">HBMAME — это производная от MAME, ориентированная на хаки аркадных игр и самодельные выпуски, включая фанатские вариации существующих аркадных игр.</text>
+			<text lang="zh">HBMAME 是 MAME 的衍生品，专注于街机游戏黑客和自制版本，包括现有街机游戏的粉丝变体。</text>
+			<text lang="ja">HBMAME は、既存のアーケード タイトルのファン バリエーションを含む、アーケード ゲームのハックと自作リリースに焦点を当てた MAME の派生製品です。</text>
+			<text lang="ar">HBMAME هو مشتق من MAME يركز على اختراق ألعاب الآركيد وإصدارات البيرة المنزلية، بما في ذلك إصدارات المعجبين من عناوين الآركيد الحالية.</text>
+			<text lang="he">HBMAME היא נגזרת של MAME המתמקדת בפריצות למשחקי ארקייד ושחרורים ביתיים, כולל וריאציות מעריצים של כותרי ארקייד קיימים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>3CB300</color>
+			<colorEnd>FFFF00</colorEnd>
+		</image>
 	</view>
 </theme>

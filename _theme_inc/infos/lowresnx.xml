@@ -8,7 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>LowRes NX was inspired by real 8- and 16-bit systems and simulates chips for graphics, sound and I/O, which actually work like classic hardware.</text>
-			<text lang="es,gl,ca,eu">LowRes NX se inspira en sistemas reales de 8 y 16 bits y simula chips para gráficos, sonido, procesadores... etc para funcionar como el hardware clásico.</text>		
+			<text lang="es">LowRes NX se inspira en sistemas reales de 8 y 16 bits y simula chips para gráficos, sonido, procesadores... etc para funcionar como el hardware clásico.</text>
+			<text lang="gl">LowRes NX está inspirado en sistemas reais de 8 e 16 bits e simula chips para gráficos, son, procesadores... etc. para funcionar como o hardware clásico.</text>
+			<text lang="ca">LowRes NX s'inspira en sistemes reals de 8 i 16 bits i simula chips per a gràfics, so, processadors... etc. per funcionar com el hardware clàssic.</text>
+			<text lang="eu">LowRes NX 8 eta 16 biteko sistema errealen bidez inspiratzen da eta grafika, soinu, prozesadore... etab.erako txipak simulatzen ditu hardware klasikoak bezala funtzionatzeko.</text>		
+			<text lang="fr">LowRes NX s'inspire de vrais systèmes 8 et 16 bits et simule des puces pour les graphiques, le son et les E/S, qui fonctionnent en réalité comme du matériel classique.</text>
+			<text lang="pt">LowRes NX foi inspirado em sistemas reais de 8 e 16 bits e simula chips para gráficos, som e E/S, que na verdade funcionam como hardware clássico.</text>
+			<text lang="it">LowRes NX si ispira a sistemi reali a 8 e 16 bit e simula chip per grafica, audio e I/O, che in realtà funzionano come l'hardware classico.</text>
+			<text lang="de">LowRes NX wurde von echten 8- und 16-Bit-Systemen inspiriert und simuliert Chips für Grafik, Sound und I/O, die tatsächlich wie klassische Hardware funktionieren.</text>
+			<text lang="pl">LowRes NX został zainspirowany prawdziwymi systemami 8- i 16-bitowymi i symuluje układy graficzne, dźwiękowe i wejścia/wyjścia, które w rzeczywistości działają jak klasyczny sprzęt.</text>
+			<text lang="ru">LowRes NX был вдохновлен реальными 8- и 16-битными системами и имитирует чипы для графики, звука и ввода-вывода, которые на самом деле работают как классическое оборудование.</text>
+			<text lang="zh">LowRes NX 的灵感来自于真实的 8 位和 16 位系统，并模拟图形、声音和 I/O 芯片，这些芯片实际上像经典硬件一样工作。</text>
+			<text lang="ja">LowRes NX は、実際の 8 ビットおよび 16 ビット システムからインスピレーションを受けており、実際にクラシック ハードウェアのように動作するグラフィックス、サウンド、および I/O 用のチップをシミュレートします。</text>
+			<text lang="ar">تم استلهام LowRes NX من أنظمة 8 و16 بت الحقيقية ويحاكي شرائح الرسومات والصوت والإدخال/الإخراج، والتي تعمل في الواقع مثل الأجهزة الكلاسيكية.</text>
+			<text lang="he">LowRes NX נוצר בהשראת מערכות אמיתיות של 8 ו-16 סיביות ומדמה שבבים עבור גרפיקה, סאונד ו-I/O, שלמעשה עובדים כמו חומרה קלאסית.</text>
 		</text>
 
 		<text name="system_name" extra="true">

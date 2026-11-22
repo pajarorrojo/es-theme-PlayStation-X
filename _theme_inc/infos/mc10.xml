@@ -1,0 +1,64 @@
+<!-- Hardware photo by Simon South. The console was cut out and the badge isolated and straightened.
+https://commons.wikimedia.org/wiki/File:TRS-80_MC-10_Microcomputer.jpg
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>TRS-80 MC-10</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>The TRS-80 MC-10, also called the Micro Color Computer, is a home computer that Tandy sold through Radio Shack in 1983. It came with a Motorola 6803 processor and 4 KB of RAM.
+
+The MC-10 connected to a television and included Microcolor BASIC in ROM. Users could save and load programs on cassette, and Tandy offered an optional 16 KB memory expansion.</text>
+			<text lang="es">El TRS-80 MC-10, también llamado Micro Color Computer, es un ordenador doméstico que Tandy comercializó a través de Radio Shack en 1983. Incorporaba un procesador Motorola 6803 y 4 KB de RAM.
+
+El MC-10 se conectaba al televisor e incluía Microcolor BASIC en ROM. Los programas se podían guardar y cargar en casete, y Tandy ofrecía una expansión de memoria opcional de 16 KB.</text>
+			<text lang="ca">El TRS-80 MC-10, també anomenat Micro Color Computer, és un ordinador domèstic que Tandy va comercialitzar a través de Radio Shack el 1983. Incorporava un processador Motorola 6803 i 4 KB de RAM.
+
+L’MC-10 es connectava al televisor i incloïa Microcolor BASIC en ROM. Els programes es podien desar i carregar en casset, i Tandy oferia una ampliació de memòria opcional de 16 KB.</text>
+			<text lang="eu">TRS-80 MC-10, Micro Color Computer ere deitua, Tandyk 1983an Radio Shack bidez merkaturatutako etxeko ordenagailua da. Motorola 6803 prozesadorea eta 4 KB RAM zituen.
+
+MC-10 telebistara konektatzen zen eta Microcolor BASIC zekarren ROMan. Programak kasetean gorde eta kargatu zitezkeen, eta Tandyk 16 KB-ko memoria-hedapen aukerakoa eskaintzen zuen.</text>
+			<text lang="gl">O TRS-80 MC-10, tamén chamado Micro Color Computer, é un ordenador doméstico que Tandy comercializou a través de Radio Shack en 1983. Incorporaba un procesador Motorola 6803 e 4 KB de RAM.
+
+O MC-10 conectábase ao televisor e incluía Microcolor BASIC en ROM. Os programas podían gardarse e cargarse en casete, e Tandy ofrecía unha ampliación de memoria opcional de 16 KB.</text>
+			<text lang="fr">Le TRS-80 MC-10, également appelé Micro Color Computer, est un ordinateur familial commercialisé par Tandy via Radio Shack en 1983. Il était équipé d’un processeur Motorola 6803 et de 4 Ko de RAM.
+
+Le MC-10 se branchait sur un téléviseur et intégrait Microcolor BASIC en ROM. Les programmes pouvaient être enregistrés et chargés sur cassette, et Tandy proposait une extension mémoire de 16 Ko en option.</text>
+			<text lang="pt">O TRS-80 MC-10, também chamado Micro Color Computer, é um computador doméstico que a Tandy comercializou através da Radio Shack em 1983. Tinha um processador Motorola 6803 e 4 KB de RAM.
+
+O MC-10 ligava-se ao televisor e incluía Microcolor BASIC em ROM. Os programas podiam ser gravados e carregados em cassete, e a Tandy oferecia uma expansão de memória de 16 KB opcional.</text>
+			<text lang="it">Il TRS-80 MC-10, noto anche come Micro Color Computer, è un computer domestico commercializzato da Tandy attraverso Radio Shack nel 1983. Montava un processore Motorola 6803 e 4 KB di RAM.
+
+L’MC-10 si collegava al televisore e includeva Microcolor BASIC in ROM. I programmi si potevano salvare e caricare su cassetta, e Tandy offriva un’espansione di memoria opzionale da 16 KB.</text>
+			<text lang="de">Der TRS-80 MC-10, auch Micro Color Computer genannt, ist ein Heimcomputer, den Tandy 1983 über Radio Shack vertrieb. Er verfügte über einen Motorola 6803 und 4 KB RAM.
+
+Der MC-10 wurde an einen Fernseher angeschlossen und hatte Microcolor BASIC im ROM. Programme ließen sich auf Kassette speichern und laden. Tandy bot eine optionale Speichererweiterung um 16 KB an.</text>
+			<text lang="pl">TRS-80 MC-10, znany też jako Micro Color Computer, to komputer domowy sprzedawany przez Tandy w sieci Radio Shack od 1983 roku. Miał procesor Motorola 6803 i 4 KB RAM.
+
+MC-10 podłączało się do telewizora. Microcolor BASIC był zapisany w pamięci ROM, a programy można było zapisywać i wczytywać z kaset. Tandy oferowało opcjonalne rozszerzenie pamięci o 16 KB.</text>
+			<text lang="ru">TRS-80 MC-10, также известный как Micro Color Computer, — домашний компьютер, который Tandy начала продавать через Radio Shack в 1983 году. Он оснащался процессором Motorola 6803 и 4 КБ оперативной памяти.
+
+MC-10 подключался к телевизору и содержал Microcolor BASIC в ПЗУ. Программы можно было сохранять на кассетах и загружать с них. Tandy предлагала дополнительный модуль памяти на 16 КБ.</text>
+			<text lang="zh">TRS-80 MC-10 又称 Micro Color Computer，是 Tandy 于 1983 年通过 Radio Shack 销售的家用电脑。它配有 Motorola 6803 处理器和 4 KB 内存。
+
+MC-10 可连接电视，ROM 内置 Microcolor BASIC。程序可以通过盒式磁带保存和加载，Tandy 还提供可选的 16 KB 内存扩展。</text>
+			<text lang="ja">TRS-80 MC-10は、Micro Color Computerとも呼ばれる家庭用コンピューターで、Tandyが1983年にRadio Shackを通じて販売しました。Motorola 6803プロセッサーと4 KBのRAMを搭載していました。
+
+MC-10はテレビに接続でき、ROMにMicrocolor BASICを内蔵していました。カセットテープにプログラムを保存して読み込めるほか、Tandyはオプションで16 KBのメモリー拡張を提供していました。</text>
+			<text lang="ar">TRS-80 MC-10، المعروف أيضًا باسم Micro Color Computer، حاسوب منزلي باعته Tandy عبر متاجر Radio Shack عام 1983. زُوّد بمعالج Motorola 6803 وذاكرة RAM بسعة 4 كيلوبايت.
+
+كان MC-10 يتصل بالتلفاز ويتضمن Microcolor BASIC في ذاكرة ROM. أمكن حفظ البرامج وتحميلها من أشرطة الكاسيت، ووفرت Tandy وحدة توسعة اختيارية للذاكرة بسعة 16 كيلوبايت.</text>
+			<text lang="he">TRS-80 MC-10, שנקרא גם Micro Color Computer, הוא מחשב ביתי ש-Tandy שיווקה דרך Radio Shack ב-1983. הוא כלל מעבד Motorola 6803 וזיכרון RAM בנפח 4 קילובייט.
+
+המחשב התחבר לטלוויזיה וכלל את Microcolor BASIC בזיכרון ROM. היה אפשר לשמור ולטעון תוכנות באמצעות קלטות, ו-Tandy הציעה הרחבת זיכרון אופציונלית של 16 קילובייט.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>2B3D58</color>
+			<colorEnd>172330</colorEnd>
+		</image>
+	</view>
+</theme>

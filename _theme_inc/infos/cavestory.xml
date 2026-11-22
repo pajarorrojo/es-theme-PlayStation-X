@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>Cave Story (洞窟物語 Dōkutsu Monogatari) is a metroidvania platform-adventure video game released in 2004 for the Windows PC. It was developed over five years by Daisuke "Pixel" Amaya in his free time.</text>
-			<text lang="es,gl,ca,eu">Creado en Japón por Daisuke Amaya (conocido por su seudónimo Pixel) en 5 años de desarrollo continuo, Cave Story es un título de acción-plataformas estilo "Metroidvania".</text>
+			<text lang="es">Creado en Japón por Daisuke Amaya (conocido por su seudónimo Pixel) en 5 años de desarrollo continuo, Cave Story es un título de acción-plataformas estilo "Metroidvania".</text>
+			<text lang="gl">Creado no Xapón por Daisuke Amaya (conhecido polo seu pseudónimo Pixel) en 5 anos de desenvolvemento continuo, Cave Story é un título de acción-plataforma estilo "Metroidvania".</text>
+			<text lang="ca">Creat al Japó per Daisuke Amaya (conegut pel seu pseudònim de Pixel) en 5 anys de desenvolupament continu, Cave Story és un títol d'acció-platforma estilo "Metroidvania".</text>
+			<text lang="eu">Japonian Daisuke Amaya (Pixel ezizenarekin ezaguna) sortu zuen 5 urteko garapen etengabekoan, Cave Story "Metroidvania" estilozko jokaldi-plataforma izenburua da.</text>
 			<text lang="fr">Cave Story (洞窟物語 Dōkutsu Monogatari) est un jeu vidéo amateur de plate-formes et d'aventure (metroidvania) sorti en 2004 sur PC. Développé en 5 ans par Daisuke "Pixel" Amaya sur son temps libre.</text>
 			<text lang="pt">Cave Story (洞窟物語, Dōkutsu Monogatari?) é um jogo eletrônico freeware de ação-aventura para computador criado e desenvolvido por Daisuke Amaya em 2004.</text>
+			<text lang="it">Cave Story (洞窟物語 Dōkutsu Monogatari) è un videogioco platform-adventure metroidvania pubblicato nel 2004 per PC Windows. È stato sviluppato in cinque anni da Daisuke "Pixel" Amaya nel suo tempo libero.</text>
+			<text lang="de">Cave Story (洞窟物語 Dōkutsu Monogatari) ist ein Metroidvania-Plattform-Abenteuer-Videospiel, das 2004 für den Windows-PC veröffentlicht wurde. Es wurde über fünf Jahre hinweg von Daisuke „Pixel“ Amaya in seiner Freizeit entwickelt.</text>
+			<text lang="pl">Cave Story (洞窟物語Dōkutsu Monogatari) to platformowa gra przygodowa typu Metroidvania wydana w 2004 roku na komputery PC z systemem Windows. Był rozwijany przez pięć lat w wolnym czasie przez Daisuke „Pixel” Amayę.</text>
+			<text lang="ru">Cave Story (洞窟物語 Dōkutsu Monogatari) — приключенческая видеоигра в жанре метроидвания, выпущенная в 2004 году для ПК с ОС Windows. Его разрабатывал Дайсуке «Пиксель» Амайя более пяти лет в свободное время.</text>
+			<text lang="zh">Cave Story（洞窟物语 Dōkutsu Monogatari）是一款银河恶魔城平台冒险视频游戏，于 2004 年发布，适用于 Windows PC。它是由 Daisuke“Pixel”Amaya 在业余时间花费五年时间开发的。</text>
+			<text lang="ja">Cave Story (洞窟物語 Dōkutsu Monogatari) は、2004 年に Windows PC 向けにリリースされたメトロイドヴァニア プラットフォーム アドベンチャー ビデオ ゲームです。これは、天谷 "Pixel" 大介が暇なときに 5 年以上かけて開発しました。</text>
+			<text lang="ar">Cave Story (洞窟物語 Dōkutsu Monogatari) هي لعبة فيديو مغامرات منصة ميترويدفانيا تم إصدارها في عام 2004 لأجهزة الكمبيوتر التي تعمل بنظام Windows. تم تطويره على مدار خمس سنوات بواسطة Daisuke "Pixel" Amaya في أوقات فراغه.</text>
+			<text lang="he">Cave Story (洞窟物語 Dōkutsu Monogatari) הוא משחק וידאו הרפתקאות פלטפורמת Metroidvania שיצא בשנת 2004 עבור מחשב Windows. הוא פותח במשך חמש שנים על ידי Daisuke "Pixel" Amaya בזמנו הפנוי.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Cave Story</text>
 		</text>	
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>D6D6D6</color>
+			<colorEnd>777777</colorEnd>
+		</image>
 	</view>
 </theme>

@@ -9,4 +9,23 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<colorEnd>5100ad</colorEnd>
 		</image>
 	</view>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>A collection of games grouped under miscellaneous genres and formats.</text>
+			<text lang="es">Una colección de juegos agrupados en diversos géneros y formatos.</text>
+			<text lang="ca">Una col·lecció de jocs agrupats en diversos gèneres i formats.</text>
+			<text lang="eu">Genero eta formatu ezberdinetan bildutako jokoen bilduma.</text>
+			<text lang="gl">Unha colección de xogos agrupados en xéneros e formatos diversos.</text>
+			<text lang="fr">Une collection de jeux regroupés sous divers genres et formats.</text>
+			<text lang="pt">Uma coleção de jogos agrupados em diversos gêneros e formatos.</text>
+			<text lang="it">Una raccolta di giochi raggruppati in generi e formati vari.</text>
+			<text lang="de">Eine Sammlung von Spielen, gruppiert nach verschiedenen Genres und Formaten.</text>
+			<text lang="pl">Zbiór gier pogrupowanych według różnych gatunków i formatów.</text>
+			<text lang="ru">Коллекция игр, сгруппированных по разным жанрам и форматам.</text>
+			<text lang="zh">根据各种类型和格式分组的游戏集合。</text>
+			<text lang="ja">さまざまなジャンルや形式に分類されたゲームのコレクション。</text>
+			<text lang="ar">مجموعة من الألعاب المجمعة تحت أنواع وأشكال متنوعة.</text>
+			<text lang="he">אוסף משחקים המקובצים תחת ז'אנרים ופורמטים שונים.</text>
+		</text>
+	</view>
 </theme>

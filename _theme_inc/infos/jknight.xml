@@ -1,0 +1,65 @@
+<!-- Cover and wordmark adapted from official promotional assets on GOG.
+https://www.gog.com/en/game/star_wars_jedi_knight_jedi_academy
+System image and monochrome PS3 icon sourced from the OpenJK single-player icon.
+https://github.com/JACoders/OpenJK/blob/master/shared/icons/PNG/sp512.png -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Star Wars Jedi Knight: Jedi Academy</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Raven Software developed Jedi Academy, released by LucasArts in 2003. As Jaden Korr, you train at Luke Skywalker’s Jedi Academy and undertake missions across the galaxy.
+
+Batocera runs Jedi Academy with OpenJK, a community-maintained engine that requires the original game files. The same system also supports Jedi Outcast.</text>
+			<text lang="es">Raven Software desarrolló Jedi Academy y LucasArts lo publicó en 2003. En el papel de Jaden Korr, te entrenas en la academia jedi de Luke Skywalker y completas misiones por toda la galaxia.
+
+Batocera ejecuta Jedi Academy con OpenJK, un motor mantenido por la comunidad que requiere los archivos del juego original. El mismo sistema también admite Jedi Outcast.</text>
+			<text lang="ca">Raven Software va desenvolupar Jedi Academy i LucasArts el va publicar el 2003. En el paper de Jaden Korr, t’entrenes a l’acadèmia jedi de Luke Skywalker i completes missions per tota la galàxia.
+
+Batocera executa Jedi Academy amb OpenJK, un motor mantingut per la comunitat que requereix els fitxers del joc original. El mateix sistema també admet Jedi Outcast.</text>
+			<text lang="eu">Raven Softwarek Jedi Academy garatu zuen, eta LucasArtsek 2003an argitaratu zuen. Jaden Korren rola hartuta, Luke Skywalkerren jedi akademian trebatzen zara eta galaxian zehar misioak betetzen dituzu.
+
+Batocerak Jedi Academy OpenJKrekin exekutatzen du. Komunitateak mantentzen duen motor horrek jatorrizko jokoaren fitxategiak behar ditu. Sistema berak Jedi Outcast ere onartzen du.</text>
+			<text lang="gl">Raven Software desenvolveu Jedi Academy e LucasArts publicouno en 2003. No papel de Jaden Korr, adestras na academia jedi de Luke Skywalker e completas misións por toda a galaxia.
+
+Batocera executa Jedi Academy con OpenJK, un motor mantido pola comunidade que precisa os ficheiros do xogo orixinal. O mesmo sistema tamén admite Jedi Outcast.</text>
+			<text lang="fr">Raven Software a développé Jedi Academy, édité par LucasArts en 2003. Dans la peau de Jaden Korr, vous vous entraînez à l’académie Jedi de Luke Skywalker et accomplissez des missions à travers la galaxie.
+
+Batocera utilise OpenJK pour lancer Jedi Academy. Ce moteur maintenu par la communauté nécessite les fichiers du jeu original. Le même système prend aussi en charge Jedi Outcast.</text>
+			<text lang="pt">A Raven Software desenvolveu Jedi Academy e a LucasArts publicou-o em 2003. Na pele de Jaden Korr, treinas na academia Jedi de Luke Skywalker e cumpres missões por toda a galáxia.
+
+O Batocera executa Jedi Academy com o OpenJK, um motor mantido pela comunidade que requer os ficheiros do jogo original. O mesmo sistema também suporta Jedi Outcast.</text>
+			<text lang="it">Raven Software ha sviluppato Jedi Academy, pubblicato da LucasArts nel 2003. Nei panni di Jaden Korr ti addestri all’accademia Jedi di Luke Skywalker e affronti missioni in tutta la galassia.
+
+Batocera esegue Jedi Academy con OpenJK, un motore mantenuto dalla comunità che richiede i file del gioco originale. Lo stesso sistema supporta anche Jedi Outcast.</text>
+			<text lang="de">Raven Software entwickelte Jedi Academy, das LucasArts 2003 veröffentlichte. Als Jaden Korr trainierst du an Luke Skywalkers Jedi-Akademie und erfüllst Missionen in der ganzen Galaxis.
+
+Batocera nutzt für Jedi Academy die von der Community gepflegte Engine OpenJK. Sie benötigt die Originaldateien des Spiels. Dasselbe System unterstützt auch Jedi Outcast.</text>
+			<text lang="pl">Jedi Academy stworzyło studio Raven Software, a w 2003 roku grę wydało LucasArts. Jako Jaden Korr szkolisz się w akademii Jedi Luke’a Skywalkera i wykonujesz misje w całej galaktyce.
+
+Batocera uruchamia Jedi Academy za pomocą OpenJK, silnika utrzymywanego przez społeczność, który wymaga oryginalnych plików gry. Ten sam system obsługuje również Jedi Outcast.</text>
+			<text lang="ru">Игру Jedi Academy разработала Raven Software, а LucasArts выпустила её в 2003 году. В роли Джейдена Корра вы обучаетесь в академии джедаев Люка Скайуокера и выполняете задания по всей галактике.
+
+Batocera запускает Jedi Academy с помощью OpenJK. Этот движок поддерживается сообществом и требует файлов оригинальной игры. Та же система поддерживает Jedi Outcast.</text>
+			<text lang="zh">《绝地学院》由 Raven Software 开发，LucasArts 于 2003 年发行。玩家扮演杰登·科尔，在卢克·天行者的绝地学院接受训练，并前往银河各处执行任务。
+
+Batocera 使用社区维护的 OpenJK 引擎运行《绝地学院》，需要原版游戏文件。该系统也支持《绝地放逐者》。</text>
+			<text lang="ja">『Jedi Academy』はRaven Softwareが開発し、LucasArtsが2003年に発売しました。プレイヤーはジェイデン・コールとなり、ルーク・スカイウォーカーのジェダイ・アカデミーで訓練を受け、銀河各地で任務に挑みます。
+
+Batoceraではコミュニティが保守するOpenJKで『Jedi Academy』を実行します。動作にはオリジナル版のゲームファイルが必要です。同じシステムで『Jedi Outcast』も実行できます。</text>
+			<text lang="ar">طوّرت Raven Software لعبة Jedi Academy ونشرتها LucasArts عام 2003. تلعب بشخصية جادِن كور وتتدرّب في أكاديمية الجيداي التابعة للوك سكاي ووكر وتؤدي مهام في أنحاء المجرة.
+
+يشغّل Batocera لعبة Jedi Academy بمحرك OpenJK الذي يصونه المجتمع ويتطلب ملفات اللعبة الأصلية. ويدعم النظام نفسه لعبة Jedi Outcast أيضًا.</text>
+			<text lang="he">Raven Software פיתחה את Jedi Academy, ו-LucasArts הוציאה אותו ב-2003. בתור ג׳יידן קור אתם מתאמנים באקדמיית הג׳דיי של לוק סקייווקר ויוצאים למשימות ברחבי הגלקסיה.
+
+Batocera מריצה את Jedi Academy באמצעות OpenJK, מנוע שמתוחזק בידי הקהילה ודורש את קובצי המשחק המקורי. המערכת תומכת גם ב-Jedi Outcast.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>142431</color>
+			<colorEnd>3F6984</colorEnd>
+		</image>
+	</view>
+</theme>

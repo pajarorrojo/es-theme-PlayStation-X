@@ -1,0 +1,64 @@
+<!-- Console photograph by Evan-Amos. Resized for the console image and composited for the system background.
+https://commons.wikimedia.org/wiki/File:Epoch-Cassette-Vision-Console.png
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Cassette Vision</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Epoch released the Cassette Vision in Japan in 1981. The home console connected to a television and built its control dials, levers and buttons into the case.
+
+Each game cartridge contained its own processor. The console supplied power, read the controls and handled the video and sound connections.</text>
+			<text lang="es">Epoch lanzó la Cassette Vision en Japón en 1981. La consola doméstica se conectaba al televisor e integraba los mandos giratorios, las palancas y los botones en la carcasa.
+
+Cada cartucho de juego llevaba su propio procesador. La consola suministraba la alimentación, leía los controles y gestionaba las conexiones de vídeo y sonido.</text>
+			<text lang="ca">Epoch va llançar la Cassette Vision al Japó el 1981. La consola domèstica es connectava al televisor i incorporava els comandaments giratoris, les palanques i els botons a la carcassa.
+
+Cada cartutx de joc contenia el seu propi processador. La consola subministrava l’alimentació, llegia els controls i gestionava les connexions de vídeo i so.</text>
+			<text lang="eu">Epochek Cassette Vision Japonian merkaturatu zuen 1981ean. Etxeko kontsola telebistara konektatzen zen, eta aginte birakariak, palankak eta botoiak karkasan bertan zituen.
+
+Joko-kartutxo bakoitzak bere prozesadorea zuen. Kontsolak energia hornitzen zuen, aginteen sarrera irakurtzen zuen eta bideo- eta soinu-konexioak kudeatzen zituen.</text>
+			<text lang="gl">Epoch lanzou a Cassette Vision no Xapón en 1981. A consola doméstica conectábase ao televisor e integraba na carcasa os mandos xiratorios, as pancas e os botóns.
+
+Cada cartucho de xogo levaba o seu propio procesador. A consola fornecía a alimentación, lía os controis e xestionaba as conexións de vídeo e son.</text>
+			<text lang="fr">Epoch a lancé la Cassette Vision au Japon en 1981. Cette console de salon se branchait sur un téléviseur et intégrait des molettes, des leviers et des boutons dans son boîtier.
+
+Chaque cartouche de jeu contenait son propre processeur. La console fournissait l’alimentation, lisait les commandes et gérait les connexions vidéo et audio.</text>
+			<text lang="pt">A Epoch lançou a Cassette Vision no Japão em 1981. A consola doméstica ligava-se ao televisor e integrava na caixa os comandos rotativos, as alavancas e os botões.
+
+Cada cartucho de jogo tinha o seu próprio processador. A consola fornecia a alimentação, lia os comandos e geria as ligações de vídeo e som.</text>
+			<text lang="it">Epoch lanciò la Cassette Vision in Giappone nel 1981. La console domestica si collegava al televisore e integrava nella scocca manopole, leve e pulsanti.
+
+Ogni cartuccia di gioco conteneva il proprio processore. La console forniva l’alimentazione, leggeva i comandi e gestiva i collegamenti video e audio.</text>
+			<text lang="de">Epoch brachte die Cassette Vision 1981 in Japan auf den Markt. Die Heimkonsole wurde an einen Fernseher angeschlossen und hatte Drehregler, Hebel und Tasten direkt im Gehäuse.
+
+Jedes Spielmodul enthielt einen eigenen Prozessor. Die Konsole lieferte den Strom, las die Eingaben und stellte die Anschlüsse für Bild und Ton bereit.</text>
+			<text lang="pl">Epoch wprowadził konsolę Cassette Vision na rynek japoński w 1981 roku. Podłączało się ją do telewizora, a pokrętła, dźwignie i przyciski były wbudowane w obudowę.
+
+Każdy kartridż z grą zawierał własny procesor. Konsola zapewniała zasilanie, odczytywała sygnały z elementów sterujących i obsługiwała połączenia obrazu oraz dźwięku.</text>
+			<text lang="ru">Компания Epoch выпустила Cassette Vision в Японии в 1981 году. Домашняя приставка подключалась к телевизору, а поворотные регуляторы, рычажки и кнопки были встроены в корпус.
+
+В каждом игровом картридже был свой процессор. Приставка подавала питание, считывала действия игрока и обеспечивала подключение видео и звука.</text>
+			<text lang="zh">Epoch 于 1981 年在日本推出 Cassette Vision。这款家用游戏机连接电视使用，旋钮、拨杆和按钮均集成在机身上。
+
+每盒游戏卡带都内置独立的处理器。主机提供供电、读取操控输入，并负责视频与音频连接。</text>
+			<text lang="ja">エポック社は1981年に日本でカセットビジョンを発売しました。テレビに接続する家庭用ゲーム機で、本体にダイヤル、レバー、ボタンが組み込まれていました。
+
+ゲームカセットにはそれぞれプロセッサーが内蔵されていました。本体は電源の供給、操作入力の読み取り、映像と音声の接続を担いました。</text>
+			<text lang="ar">أطلقت Epoch جهاز Cassette Vision في اليابان عام 1981. كان الجهاز المنزلي يتصل بالتلفاز، ويضم مقابض دوارة وأذرعًا وأزرارًا مدمجة في هيكله.
+
+تضم كل خرطوشة ألعاب معالجها الخاص. يوفر الجهاز الطاقة ويقرأ مدخلات التحكم ويتولى توصيل الصورة والصوت.</text>
+			<text lang="he">חברת Epoch השיקה את Cassette Vision ביפן בשנת 1981. הקונסולה הביתית התחברה לטלוויזיה, והחוגות, המנופים והלחצנים שולבו בגוף המכשיר.
+
+כל מחסנית משחק כללה מעבד משלה. הקונסולה סיפקה חשמל, קלטה את פעולות הבקרה וטיפלה בחיבורי הווידאו והשמע.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>13243B</color>
+			<colorEnd>586D84</colorEnd>
+		</image>
+	</view>
+</theme>

@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>TurboGrafx-16 (PC Engine) is a home video game console jointly developed by Hudson Soft and NEC Home Electronics, released in Japan on October 30, 1987 and in the United States on August 29, 1989.</text>
-			<text lang="es,gl,ca,eu">PC Engine es una videoconsola que fue lanzada primeramente en Japón por NEC el 30 de octubre de 1987. El sistema fue lanzado en el mercado norteamericano a finales de agosto de 1989 con el nombre de TurboGrafx-16.</text>
+			<text lang="es">PC Engine es una videoconsola que fue lanzada primeramente en Japón por NEC el 30 de octubre de 1987. El sistema fue lanzado en el mercado norteamericano a finales de agosto de 1989 con el nombre de TurboGrafx-16.</text>
+			<text lang="gl">PC Engine é unha videoconsola que foi lanzada por primeira vez en Xapón por NEC o 30 de outubro de 1987. O sistema foi lanzado no mercado norteamericano a finais de agosto de 1989 co nome de TurboGrafx-16.</text>
+			<text lang="ca">PC Engine és una consola de vídeo que va ser llançada per primera vegada al Japó per NEC el 30 d'octubre de 1987. El sistema va ser llançat al mercat nord-americà a finals d'agost de 1989 amb el nom de TurboGrafx-16.</text>
+			<text lang="eu">PC Engine bideo-konsola bat da. 1987ko urriaren 30ean kaleratu zuten lehen aldiz Japonian NECek. Sistema AEBetako merkatuan 1989ko abuztuaren amaieran kaleratu zen TurboGrafx-16 izenarekin.</text>
 			<text lang="fr">PC-Engine (PCエンジン, Piishii Enjin?), connue sous le nom TurboGrafx-16 en Amérique du Nord, est une console de jeux vidéo 8 bits fabriquée par NEC Corporation et commercialisée à partir de 1987 au Japon.</text>
 			<text lang="pt">É um console de videogame lançado em 1987 pela NEC e Hudson Soft. Após seu lançamento no Japão e sua aceitação nesse país, foi lançado em 1988 nos Estados Unidos batizado de Turbo Grafx-16.</text>
+			<text lang="it">TurboGrafx-16 (PC Engine) è una console per videogiochi domestica sviluppata congiuntamente da Hudson Soft e NEC Home Electronics, rilasciata in Giappone il 30 ottobre 1987 e negli Stati Uniti il 29 agosto 1989.</text>
+			<text lang="de">TurboGrafx-16 (PC Engine) ist eine von Hudson Soft und NEC Home Electronics gemeinsam entwickelte Heimvideospielkonsole, die am 30. Oktober 1987 in Japan und am 29. August 1989 in den Vereinigten Staaten veröffentlicht wurde.</text>
+			<text lang="pl">TurboGrafx-16 (PC Engine) to domowa konsola do gier wideo opracowana wspólnie przez Hudson Soft i NEC Home Electronics, wydana w Japonii 30 października 1987 r. i w Stanach Zjednoczonych 29 sierpnia 1989 r.</text>
+			<text lang="ru">TurboGrafx-16 (PC Engine) — домашняя игровая консоль, разработанная совместно компаниями Hudson Soft и NEC Home Electronics, выпущенная в Японии 30 октября 1987 года и в США 29 августа 1989 года.</text>
+			<text lang="zh">TurboGrafx-16（PC Engine）是Hudson Soft和NEC Home Electronics联合开发的家用视频游戏机，于1987年10月30日在日本发布，1989年8月29日在美国发布。</text>
+			<text lang="ja">TurboGrafx-16 (PC Engine) は、ハドソンソフトとNEC ホームエレクトロニクスが共同開発し、1987 年 10 月 30 日に日本で、1989 年 8 月 29 日に米国で発売された家庭用ゲーム機です。</text>
+			<text lang="ar">TurboGrafx-16 (محرك الكمبيوتر الشخصي) هي وحدة تحكم لألعاب الفيديو المنزلية تم تطويرها بشكل مشترك بواسطة Hudson Soft وNEC Home Electronics، وتم إصدارها في اليابان في 30 أكتوبر 1987 وفي الولايات المتحدة في 29 أغسطس 1989.</text>
+			<text lang="he">TurboGrafx-16 (מנוע PC) היא קונסולת משחקי וידאו ביתית שפותחה במשותף על ידי Hudson Soft ו-NEC Home Electronics, שפורסמה ביפן ב-30 באוקטובר 1987 ובארצות הברית ב-29 באוגוסט 1989.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
@@ -20,4 +31,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 	</view>
 
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FF0000</color>
+			<colorEnd>dddddd</colorEnd>
+		</image>
+	</view>
 </theme>

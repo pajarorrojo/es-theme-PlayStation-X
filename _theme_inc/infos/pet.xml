@@ -8,10 +8,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				
 		<text name="system_description" extra="true">
 			<text>The Commodore PET is a line of personal computers produced starting in 1977 by Commodore International. A single all-in-one case combines a MOS Technology 6502 microprocessor, Commodore BASIC in read-only memory, keyboard, computer monitor, and, in early models, a cassette deck. </text>
-			<text lang="es,gl,ca,eu">El PET (Personal Electronic Transactor) o CBM en Europa, fue una línea de ordenadores domésticos producida por Commodore a partir de 1977. Con buenas ventas en los mercados educativos de Canadá, Estados Unidos e Inglaterra, fue la primera computadora completamente equipada de Commodore y la que posteriormente formó la base de su línea de productos de 8 bits, incluyendo al Commodore 64. 
+			<text lang="es">El PET (Personal Electronic Transactor) o CBM en Europa, fue una línea de ordenadores domésticos producida por Commodore a partir de 1977. Con buenas ventas en los mercados educativos de Canadá, Estados Unidos e Inglaterra, fue la primera computadora completamente equipada de Commodore y la que posteriormente formó la base de su línea de productos de 8 bits, incluyendo al Commodore 64. 
 				
 El primer modelo, denominado PET 2001, fue la primera computadora personal disponible para el consumidor final. 
 			</text>
+			<text lang="gl">O PET (Personal Electronic Transactor) ou CBM en Europa, foi unha liña de ordenadores domésticos producidos por Commodore a partir de 1977. Con boas vendas nos mercados educativos de Canadá, Estados Unidos e Inglaterra, foi o primeiro ordenador completamente equipado de Commodore e que posteriormente formou a base da súa liña de produtos de 8 bits, incluíndo o Commodore 64.
+
+O primeiro modelo, denominado PET 2001, foi o primeiro ordenador persoal dispoñible para o consumidor final.</text>
+			<text lang="ca">El PET (Personal Electronic Transactor) o CBM a Europa, va ser una línia d'ordinadors domèstics produïda per Commodore a partir de 1977. Amb bones vendes en els mercats educatius de Canadà, Estats Units i Anglaterra, va ser el primer ordinador completament equipat de Commodore i que posteriorment va formar la base de la seva línia de productes de 8 bits, incloent-hi el Commodore 64.
+
+El primer model, anomenat PET 2001, va ser el primer ordinador personal disponible per al consumidor final.</text>
+			<text lang="eu">PET (Personal Electronic Transactor) edo CBM Europan, Commodore-k 1977tik aurrera ekoiztutako etxeko ordenagailuen lerroa izan zen. Kanadako, Estatu Batuetako eta Ingalaterrako hezkuntza merkatuetan salmenta onekin, Commodore-ren lehen ordenagailu guztiz hornitua izan zen eta ondoren bere 8 biteko produktu lerroaren oinarria osatu zuen, besteak beste Commodore 64a.
+
+Lehen modeloa, PET 2001 izena duena, azken kontsumitzailearentzat eskuragarri zegoen lehen ordenagailu pertsonala izan zen.</text>
+			<text lang="fr">Le Commodore PET est une gamme d'ordinateurs personnels produite à partir de 1977 par Commodore International. Un seul boîtier tout-en-un combine un microprocesseur MOS Technology 6502, un Commodore BASIC en mémoire morte, un clavier, un écran d'ordinateur et, dans les premiers modèles, une platine cassette.</text>
+			<text lang="pt">O Commodore PET é uma linha de computadores pessoais produzida a partir de 1977 pela Commodore International. Um único gabinete multifuncional combina um microprocessador MOS Technology 6502, Commodore BASIC em memória somente leitura, teclado, monitor de computador e, nos primeiros modelos, um toca-fitas.</text>
+			<text lang="it">Il Commodore PET è una linea di personal computer prodotta a partire dal 1977 dalla Commodore International. Un unico case all-in-one combina un microprocessore MOS Technology 6502, Commodore BASIC in memoria di sola lettura, tastiera, monitor di computer e, nei primi modelli, un registratore a cassette.</text>
+			<text lang="de">Der Commodore PET ist eine Reihe von Personalcomputern, die ab 1977 von Commodore International hergestellt wurden. Ein einziges All-in-One-Gehäuse vereint einen MOS Technology 6502-Mikroprozessor, einen Commodore BASIC-Festspeicher, eine Tastatur, einen Computermonitor und in frühen Modellen ein Kassettendeck.</text>
+			<text lang="pl">Commodore PET to linia komputerów osobistych produkowanych od 1977 roku przez Commodore International. Pojedyncza, uniwersalna obudowa łączy w sobie mikroprocesor MOS Technology 6502, Commodore BASIC w pamięci tylko do odczytu, klawiaturę, monitor komputerowy i, we wczesnych modelach, magnetofon.</text>
+			<text lang="ru">Commodore PET — линейка персональных компьютеров, выпускаемая с 1977 года компанией Commodore International. В одном корпусе «все в одном» сочетаются микропроцессор MOS Technology 6502, Commodore BASIC в постоянной памяти, клавиатура, монитор компьютера и, в ранних моделях, кассетная дека.</text>
+			<text lang="zh">Commodore PET 是 Commodore International 于 1977 年开始生产的个人电脑系列。一个一体式机箱结合了 MOS Technology 6502 微处理器、只读存储器中的 Commodore BASIC、键盘、计算机显示器以及早期型号的盒式录音机。</text>
+			<text lang="ja">Commodore PET は、Commodore International によって 1977 年に製造が開始されたパーソナル コンピュータの製品群です。 1 つのオールインワン ケースに、MOS テクノロジー 6502 マイクロプロセッサ、読み取り専用メモリの Commodore BASIC、キーボード、コンピュータ モニタ、および初期のモデルではカセット デッキが組み合わされています。</text>
+			<text lang="ar">Commodore PET عبارة عن خط من أجهزة الكمبيوتر الشخصية تم إنتاجه بدءًا من عام 1977 بواسطة شركة Commodore International. تجمع علبة الكل في واحد بين المعالج الدقيق MOS Technology 6502، وCommodore BASIC في ذاكرة القراءة فقط، ولوحة المفاتيح، وشاشة الكمبيوتر، وفي النماذج المبكرة، سطح الكاسيت.</text>
+			<text lang="he">ה-Commodore PET הוא קו מחשבים אישיים המיוצרים החל משנת 1977 על ידי Commodore International. מארז יחיד ב-All-in-One משלב מיקרו-מעבד MOS Technology 6502, Commodore BASIC בזיכרון לקריאה בלבד, מקלדת, צג מחשב, ובדגמים מוקדמים, סיפון קלטות.</text>
 		</text>
 		
 		<text name="system_name" extra="true">

@@ -3,4 +3,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme>
 	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_description" extra="true">
+			<text>A quick way to find games you have marked as favorites across all systems.</text>
+			<text lang="es">Una forma rápida de encontrar juegos que hayas marcado como favoritos en todos los sistemas.</text>
+			<text lang="ca">Una manera ràpida de trobar jocs que heu marcat com a favorits en tots els sistemes.</text>
+			<text lang="eu">Sistema guztietan gogoko gisa markatu dituzun jokoak aurkitzeko modu azkarra.</text>
+			<text lang="gl">Unha forma rápida de atopar os xogos que marcaches como favoritos en todos os sistemas.</text>
+			<text lang="fr">Un moyen rapide de trouver les jeux que vous avez marqués comme favoris sur tous les systèmes.</text>
+			<text lang="pt">Uma maneira rápida de encontrar jogos marcados como favoritos em todos os sistemas.</text>
+			<text lang="it">Un modo rapido per trovare i giochi contrassegnati come preferiti su tutti i sistemi.</text>
+			<text lang="de">Eine schnelle Möglichkeit, Spiele zu finden, die Sie systemübergreifend als Favoriten markiert haben.</text>
+			<text lang="pl">Szybki sposób na znalezienie gier oznaczonych jako ulubione we wszystkich systemach.</text>
+			<text lang="ru">Быстрый способ найти игры, которые вы отметили как избранные во всех системах.</text>
+			<text lang="zh">一种快速查找您在所有系统中标记为收藏夹的游戏的方法。</text>
+			<text lang="ja">すべてのシステムでお気に入りとしてマークしたゲームを簡単に見つける方法。</text>
+			<text lang="ar">طريقة سريعة للعثور على الألعاب التي حددتها كمفضلة عبر جميع الأنظمة.</text>
+			<text lang="he">דרך מהירה למצוא משחקים שסימנתם כמועדפים בכל המערכות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
+	</view>
 </theme>

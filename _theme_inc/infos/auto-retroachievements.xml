@@ -8,7 +8,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>An automatic list of all Retroachivements compatible games available on the system.</text>
-			<text lang="es,gl">Una lista de todos los juegos compatibles con Retroachievements disponibles en el sistema.</text>
+			<text lang="es">Una lista de todos los juegos compatibles con Retroachievements disponibles en el sistema.</text>
+			<text lang="gl">Unha lista de todos os xogos compatibles con Retroachievements dispoñibles no sistema.</text>
 			<text lang="ca">Una llista de tots els jocs compatibles amb 'Retroachievements' disponibles en el sistema.</text>
 			<text lang="eu">'Retroachievements' sistemako erabilgarri dauden joko guztien zerrenda.</text>
 			<text lang="fr">Une liste de tous les jeux compatibles avec Retroachivements disponibles sur le système.</text>
@@ -19,10 +20,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">Список всех игр, совместимых с 'Retroachievements', доступных в системе.</text>
 			<text lang="zh">一个列出所有在该系统上与“Retroachievements”兼容的游戏的列表。</text>
 			<text lang="ja">'Retroachievements'に対応したすべてのゲームのリスト。</text>
+			<text lang="ar">قائمة تلقائية بجميع الألعاب المتوافقة مع Retroachivements المتوفرة على النظام.</text>
+			<text lang="he">רשימה אוטומטית של כל המשחקים התואמים Retroachivements הזמינים במערכת.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>Retroachievements</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
 	</view>
 </theme>

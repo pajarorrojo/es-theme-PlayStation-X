@@ -1,0 +1,64 @@
+<!-- Hardware photo by Bilby, cropped and masked. The logo was extracted from the same photo.
+https://commons.wikimedia.org/wiki/File:Sharp_MZ-700.jpg
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sharp MZ-700</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sharp introduced the MZ-700 in 1982. This 8-bit home computer had a built-in keyboard and could connect to a television or an external monitor.
+
+Programs such as BASIC were loaded from cassette. The MZ-721 included a cassette deck, and the MZ-731 also included a small colour plotter.</text>
+			<text lang="es">Sharp presentó el MZ-700 en 1982. Este ordenador doméstico de 8 bits tenía el teclado integrado y podía conectarse a un televisor o a un monitor externo.
+
+Los programas como BASIC se cargaban desde casete. El MZ-721 incluía una unidad de casete y el MZ-731 añadía un pequeño trazador gráfico en color.</text>
+			<text lang="ca">Sharp va presentar l’MZ-700 el 1982. Aquest ordinador domèstic de 8 bits tenia el teclat integrat i es podia connectar a un televisor o a un monitor extern.
+
+Els programes com el BASIC es carregaven des de casset. L’MZ-721 incloïa una unitat de casset i l’MZ-731 hi afegia un petit traçador gràfic en color.</text>
+			<text lang="eu">Sharpek MZ-700 1982an aurkeztu zuen. 8 biteko etxeko ordenagailuak teklatu integratua zuen, eta telebista edo kanpoko monitore batera konekta zitekeen.
+
+BASIC bezalako programak kasetetik kargatzen ziren. MZ-721ek kasete-unitatea zuen eta MZ-731ek koloretako plotter txiki bat ere bazuen.</text>
+			<text lang="gl">Sharp presentou o MZ-700 en 1982. Este ordenador doméstico de 8 bits tiña o teclado integrado e podía conectarse a un televisor ou a un monitor externo.
+
+Os programas como BASIC cargábanse desde casete. O MZ-721 incluía unha unidade de casete e o MZ-731 engadía un pequeno trazador gráfico en cor.</text>
+			<text lang="fr">Sharp a présenté le MZ-700 en 1982. Cet ordinateur familial 8 bits avait un clavier intégré et pouvait se brancher à un téléviseur ou à un moniteur externe.
+
+Les programmes tels que le BASIC se chargeaient depuis une cassette. Le MZ-721 intégrait un lecteur de cassettes et le MZ-731 y ajoutait un petit traceur couleur.</text>
+			<text lang="pt">A Sharp apresentou o MZ-700 em 1982. Este computador doméstico de 8 bits tinha um teclado integrado e podia ligar-se a um televisor ou monitor externo.
+
+Programas como o BASIC eram carregados a partir de cassete. O MZ-721 incluía uma unidade de cassetes e o MZ-731 acrescentava um pequeno traçador gráfico a cores.</text>
+			<text lang="it">Sharp presentò l’MZ-700 nel 1982. Questo home computer a 8 bit aveva una tastiera integrata e si collegava a un televisore o a un monitor esterno.
+
+I programmi come il BASIC venivano caricati da cassetta. L’MZ-721 includeva un lettore di cassette e l’MZ-731 aggiungeva un piccolo plotter a colori.</text>
+			<text lang="de">Sharp stellte den MZ-700 1982 vor. Der 8-Bit-Heimcomputer hatte eine integrierte Tastatur und ließ sich an einen Fernseher oder externen Monitor anschließen.
+
+Programme wie BASIC wurden von Kassette geladen. Der MZ-721 hatte ein eingebautes Kassettenlaufwerk, der MZ-731 zusätzlich einen kleinen Farbplotter.</text>
+			<text lang="pl">Sharp zaprezentował MZ-700 w 1982 roku. Ten 8-bitowy komputer domowy miał wbudowaną klawiaturę i można go było podłączyć do telewizora lub monitora zewnętrznego.
+
+Programy, takie jak BASIC, wczytywano z kasety. MZ-721 miał wbudowany magnetofon, a MZ-731 dodatkowo mały kolorowy ploter.</text>
+			<text lang="ru">Sharp представила MZ-700 в 1982 году. Этот 8-битный домашний компьютер имел встроенную клавиатуру и подключался к телевизору или внешнему монитору.
+
+Программы, включая BASIC, загружались с кассеты. MZ-721 оснащался кассетным накопителем, а MZ-731 также имел небольшой цветной плоттер.</text>
+			<text lang="zh">夏普于 1982 年推出 MZ-700。这台 8 位家用电脑内置键盘，可以连接电视机或外接显示器。
+
+BASIC 等程序从盒式磁带加载。MZ-721 内置磁带机，MZ-731 还增加了一台小型彩色绘图仪。</text>
+			<text lang="ja">シャープは1982年にMZ-700を発売しました。キーボード一体型の8ビット家庭用パソコンで、テレビや外部モニターに接続できました。
+
+BASICなどのプログラムはカセットから読み込みました。MZ-721はカセットデッキを備え、MZ-731には小型カラープロッターも搭載されていました。</text>
+			<text lang="ar">قدّمت شارب حاسوب MZ-700 عام 1982. تضمن هذا الحاسوب المنزلي ذو الثمانية بتات لوحة مفاتيح مدمجة وأمكن توصيله بتلفاز أو شاشة خارجية.
+
+كانت برامج مثل BASIC تُحمَّل من أشرطة الكاسيت. تضمن MZ-721 محرك كاسيت، وأضاف MZ-731 راسمًا ملونًا صغيرًا.</text>
+			<text lang="he">שארפ הציגה את MZ-700 ב-1982. מחשב ביתי זה, בעל 8 סיביות, כלל מקלדת מובנית והתחבר לטלוויזיה או לצג חיצוני.
+
+תוכנות כמו BASIC נטענו מקלטת. MZ-721 כלל כונן קלטות מובנה, ו-MZ-731 הוסיף פלוטר צבעוני קטן.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>75482D</color>
+			<colorEnd>253C53</colorEnd>
+		</image>
+	</view>
+</theme>

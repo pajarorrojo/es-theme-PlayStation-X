@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Data East</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Data East developed arcade and home games across several genres. Its catalogue includes BurgerTime, Karate Champ and the run-and-gun game Midnight Resistance.</text>
+			<text lang="es">Data East desarrolló juegos arcade y domésticos de varios géneros. Su catálogo incluye BurgerTime, Karate Champ y el juego de correr y disparar Midnight Resistance.</text>
+			<text lang="ca">Data East va desenvolupar jocs arcade i domèstics en diversos gèneres. El seu catàleg inclou BurgerTime, Karate Champ i el joc de carrera i tir Midnight Resistance.</text>
+			<text lang="eu">Data East-ek arcade eta etxeko jokoak garatu zituen hainbat generotan. Bere katalogoak BurgerTime, Karate Champ eta Midnight Resistance korrika eta tiro jokoa biltzen ditu.</text>
+			<text lang="gl">Data East desenvolveu xogos arcade e domésticos en varios xéneros. O seu catálogo inclúe BurgerTime, Karate Champ e o xogo de carreiras e armas Midnight Resistance.</text>
+			<text lang="fr">Data East a développé des jeux d'arcade et à domicile dans plusieurs genres. Son catalogue comprend BurgerTime, Karate Champ et le jeu run-and-gun Midnight Resistance.</text>
+			<text lang="pt">A Data East desenvolveu jogos arcade e caseiros em vários gêneros. Seu catálogo inclui BurgerTime, Karate Champ e o jogo de corrida e arma Midnight Resistance.</text>
+			<text lang="it">Data East ha sviluppato giochi arcade e casalinghi di diversi generi. Il suo catalogo include BurgerTime, Karate Champ e il gioco corri e spara Midnight Resistance.</text>
+			<text lang="de">Data East entwickelte Arcade- und Heimspiele verschiedener Genres. Der Katalog umfasst BurgerTime, Karate Champ und das Run-and-Gun-Spiel Midnight Resistance.</text>
+			<text lang="pl">Data East opracowało gry zręcznościowe i domowe z kilku gatunków. W jej katalogu znajdują się BurgerTime, Karate Champ i gra typu „run-and-gun” Midnight Resistance.</text>
+			<text lang="ru">Data East разработала аркадные и домашние игры в нескольких жанрах. В его каталог входят BurgerTime, Karate Champ и беговая игра Midnight Resistance.</text>
+			<text lang="zh">Data East 开发了多种类型的街机和家庭游戏。它的产品包括《BurgerTime》、《Karate Champ》和《Midnight Resistance》跑轰游戏。</text>
+			<text lang="ja">データイーストは、さまざまなジャンルにわたるアーケード ゲームと家庭用ゲームを開発しました。そのカタログには、BurgerTime、Karate Champ、ランアンドガン ゲーム Midnight Resistance が含まれています。</text>
+			<text lang="ar">قامت شركة Data East بتطوير ألعاب الأركيد والألعاب المنزلية عبر عدة أنواع. يتضمن كتالوجها BurgerTime وKarate Champ ولعبة الركض والبندقية Midnight Resistance.</text>
+			<text lang="he">Data East פיתחה משחקי ארקייד ומשחקי בית בכמה ז'אנרים. Its catalogue includes BurgerTime, Karate Champ and the run-and-gun game Midnight Resistance.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F91B20</color>
+			<colorEnd>FB7679</colorEnd>
+		</image>
 	</view>
 </theme>

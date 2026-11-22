@@ -6,9 +6,35 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 	<view name="system">
 
-		<text name="system_name" extra="true" lang="es,gl">
+		<text name="system_name" extra="true" lang="es">
+			<text>Favoritos</text>
+		</text>
+		<text name="system_name" extra="true" lang="gl">
 			<text>Favoritos</text>
 		</text>
 
+		<text name="system_description" extra="true">
+			<text>A shortcut to the games marked as favorites in your library.</text>
+			<text lang="es">Un acceso directo a los juegos marcados como favoritos en tu biblioteca.</text>
+			<text lang="ca">Una drecera als jocs marcats com a preferits a la vostra biblioteca.</text>
+			<text lang="eu">Zure liburutegian gogoko gisa markatutako jokoetarako lasterbidea.</text>
+			<text lang="gl">Un atallo aos xogos marcados como favoritos na túa biblioteca.</text>
+			<text lang="fr">Un raccourci vers les jeux marqués comme favoris dans votre bibliothèque.</text>
+			<text lang="pt">Um atalho para os jogos marcados como favoritos na sua biblioteca.</text>
+			<text lang="it">Un collegamento ai giochi contrassegnati come preferiti nella tua libreria.</text>
+			<text lang="de">Eine Verknüpfung zu den Spielen, die in Ihrer Bibliothek als Favoriten markiert sind.</text>
+			<text lang="pl">Skrót do gier oznaczonych jako ulubione w Twojej bibliotece.</text>
+			<text lang="ru">Ярлык для игр, отмеченных как избранные в вашей библиотеке.</text>
+			<text lang="zh">库中标记为收藏夹的游戏的快捷方式。</text>
+			<text lang="ja">ライブラリでお気に入りとしてマークされたゲームへのショートカット。</text>
+			<text lang="ar">اختصار للألعاب التي تم وضع علامة عليها كمفضلة في مكتبتك.</text>
+			<text lang="he">קיצור דרך למשחקים המסומנים כמועדפים בספרייה שלך.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
 	</view>
 </theme>

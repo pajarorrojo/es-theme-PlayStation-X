@@ -1,0 +1,63 @@
+<!-- Cover texture from the official Steam artwork. Wordmark and emblem from the theme’s TyrQuake assets.
+https://cdn.cloudflare.steamstatic.com/steam/apps/2310/library_hero.jpg -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Quake</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Quake is a first-person shooter released by id Software in 1996. Its fully 3D environments combine gothic fantasy and science fiction. The game includes a single-player campaign and networked deathmatch.
+
+Batocera runs Quake with TyrQuake or vkQuake. The latter uses Vulkan. Both engines need the corresponding Quake game data.</text>
+			<text lang="es">Quake es un juego de disparos en primera persona que id Software lanzó en 1996. Sus escenarios completamente tridimensionales combinan fantasía gótica y ciencia ficción. Incluye una campaña individual y un modo de combate en red.
+
+Batocera ejecuta Quake con TyrQuake o vkQuake. Este último utiliza Vulkan. Ambos motores necesitan los datos correspondientes del juego.</text>
+			<text lang="ca">Quake és un joc de trets en primera persona que id Software va llançar el 1996. Els seus escenaris completament tridimensionals combinen fantasia gòtica i ciència-ficció. Inclou una campanya individual i un mode de combat en xarxa.
+
+Batocera executa Quake amb TyrQuake o vkQuake. Aquest últim utilitza Vulkan. Tots dos motors necessiten les dades corresponents del joc.</text>
+			<text lang="eu">Quake id Softwarek 1996an kaleratutako lehen pertsonako tiro-jokoa da. Haren hiru dimentsioko agertokiek fantasia gotikoa eta zientzia-fikzioa uztartzen dituzte. Jokalari bakarreko kanpaina eta sareko borroka-modua ditu.
+
+Batocerak TyrQuake edo vkQuake erabiltzen du Quake exekutatzeko. Azken horrek Vulkan erabiltzen du. Bi motorrek jokoaren dagozkion datuak behar dituzte.</text>
+			<text lang="gl">Quake é un xogo de disparos en primeira persoa que id Software lanzou en 1996. Os escenarios completamente tridimensionais combinan fantasía gótica e ciencia ficción. Inclúe unha campaña individual e un modo de combate en rede.
+
+Batocera executa Quake con TyrQuake ou vkQuake. Este último usa Vulkan. Ambos os motores precisan os datos correspondentes do xogo.</text>
+			<text lang="fr">Quake est un jeu de tir à la première personne publié par id Software en 1996. Ses environnements entièrement en 3D mêlent fantastique gothique et science-fiction. Le jeu comprend une campagne solo et un mode de combat en réseau.
+
+Batocera lance Quake avec TyrQuake ou vkQuake. Ce dernier utilise Vulkan. Les deux moteurs nécessitent les données de jeu correspondantes.</text>
+			<text lang="pt">Quake é um jogo de tiro na primeira pessoa lançado pela id Software em 1996. Os cenários totalmente tridimensionais combinam fantasia gótica e ficção científica. Inclui uma campanha individual e um modo de combate em rede.
+
+O Batocera executa o Quake com TyrQuake ou vkQuake. O segundo utiliza Vulkan. Ambos os motores precisam dos dados correspondentes do jogo.</text>
+			<text lang="it">Quake è uno sparatutto in prima persona pubblicato da id Software nel 1996. Gli ambienti interamente tridimensionali uniscono fantasia gotica e fantascienza. Include una campagna per giocatore singolo e una modalità deathmatch in rete.
+
+Batocera esegue Quake con TyrQuake o vkQuake. Quest’ultimo usa Vulkan. Entrambi i motori richiedono i dati corrispondenti del gioco.</text>
+			<text lang="de">Quake ist ein Ego-Shooter, den id Software 1996 veröffentlichte. Seine vollständig dreidimensionalen Umgebungen verbinden Gothic-Fantasy und Science-Fiction. Das Spiel umfasst eine Einzelspielerkampagne und Deathmatch über das Netzwerk.
+
+Batocera startet Quake mit TyrQuake oder vkQuake. Letzteres verwendet Vulkan. Beide Engines benötigen die passenden Spieldaten.</text>
+			<text lang="pl">Quake to pierwszoosobowa strzelanka wydana przez id Software w 1996 roku. W pełni trójwymiarowe poziomy łączą gotyckie fantasy z science fiction. Gra zawiera kampanię jednoosobową i sieciowy tryb deathmatch.
+
+Batocera uruchamia Quake za pomocą TyrQuake lub vkQuake. Ten drugi silnik korzysta z Vulkan. Oba wymagają odpowiednich danych gry.</text>
+			<text lang="ru">Quake — шутер от первого лица, выпущенный id Software в 1996 году. Полностью трёхмерные уровни сочетают готическое фэнтези и научную фантастику. В игре есть одиночная кампания и сетевой режим deathmatch.
+
+Batocera запускает Quake через TyrQuake или vkQuake. Второй движок использует Vulkan. Оба требуют соответствующие файлы игры.</text>
+			<text lang="zh">《Quake》是 id Software 于 1996 年推出的第一人称射击游戏。全 3D 场景结合了哥特式奇幻和科幻风格，支持单人战役和联网死亡竞赛。
+
+Batocera 通过 TyrQuake 或 vkQuake 运行游戏，后者使用 Vulkan。两种引擎都需要相应的游戏数据。</text>
+			<text lang="ja">Quakeはid Softwareが1996年に発売した一人称視点シューティングゲームです。完全に3Dで描かれるステージは、ゴシックファンタジーとSFを融合させています。シングルプレイのキャンペーンとネットワーク対戦があります。
+
+BatoceraではTyrQuakeまたはvkQuakeで動作し、後者はVulkanを使用します。どちらのエンジンにも対応するゲームデータが必要です。</text>
+			<text lang="ar">Quake لعبة تصويب من منظور الشخص الأول أصدرتها id Software عام 1996. تجمع عوالمها ثلاثية الأبعاد بين الفانتازيا القوطية والخيال العلمي، وتضم حملة فردية وطور قتال عبر الشبكة.
+
+تشغّل Batocera اللعبة بواسطة TyrQuake أو vkQuake. يستخدم المحرك الثاني Vulkan، ويحتاج كلاهما إلى بيانات اللعبة المطابقة.</text>
+			<text lang="he">Quake הוא משחק יריות בגוף ראשון שהוציאה id Software ב-1996. הסביבות התלת־ממדיות משלבות פנטזיה גותית ומדע בדיוני. המשחק כולל מערכה לשחקן יחיד וקרבות מרובי משתתפים ברשת.
+
+Batocera מפעילה את Quake באמצעות TyrQuake או vkQuake. המנוע השני משתמש ב-Vulkan. שני המנועים דורשים את נתוני המשחק המתאימים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>261A17</color>
+			<colorEnd>A06A43</colorEnd>
+		</image>
+	</view>
+</theme>

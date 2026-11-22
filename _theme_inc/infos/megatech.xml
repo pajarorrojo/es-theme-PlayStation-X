@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Megatech</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Mega-Tech is Sega's coin-operated platform for selected Mega Drive and Master System games. Players use credits to buy playing time and can choose from installed titles.</text>
+			<text lang="es">Mega-Tech es la plataforma que funciona con monedas de Sega para juegos seleccionados de Mega Drive y Master System. Los jugadores usan créditos para comprar tiempo de juego y pueden elegir entre títulos instalados.</text>
+			<text lang="ca">Mega-Tech és la plataforma operada amb monedes de Sega per a jocs seleccionats de Mega Drive i Master System. Els jugadors utilitzen crèdits per comprar temps de joc i poden triar entre els títols instal·lats.</text>
+			<text lang="eu">Mega-Tech Segaren txanpon bidezko plataforma da hautatutako Mega Drive eta Master System jokoetarako. Jokalariek kredituak erabiltzen dituzte jolasteko denbora erosteko eta instalatutako tituluen artean aukera dezakete.</text>
+			<text lang="gl">Mega-Tech é a plataforma que funciona con moedas de Sega para determinados xogos de Mega Drive e Master System. Os xogadores usan créditos para comprar tempo de xogo e poden escoller entre os títulos instalados.</text>
+			<text lang="fr">Mega-Tech est la plate-forme à pièces de Sega pour certains jeux Mega Drive et Master System. Les joueurs utilisent des crédits pour acheter du temps de jeu et peuvent choisir parmi les titres installés.</text>
+			<text lang="pt">Mega-Tech é a plataforma operada por moedas da Sega para jogos selecionados de Mega Drive e Master System. Os jogadores usam créditos para comprar tempo de jogo e podem escolher entre os títulos instalados.</text>
+			<text lang="it">Mega-Tech è la piattaforma a gettoni di Sega per giochi selezionati Mega Drive e Master System. I giocatori utilizzano i crediti per acquistare tempo di gioco e possono scegliere tra i titoli installati.</text>
+			<text lang="de">Mega-Tech ist Segas münzbetriebene Plattform für ausgewählte Mega Drive- und Master System-Spiele. Mit Credits kaufen Spieler Spielzeit und können aus installierten Titeln wählen.</text>
+			<text lang="pl">Mega-Tech to platforma firmy Sega działająca na monety, obsługująca wybrane gry Mega Drive i Master System. Gracze wykorzystują kredyty do kupowania czasu gry i mogą wybierać spośród zainstalowanych tytułów.</text>
+			<text lang="ru">Mega-Tech — это монетная платформа Sega для избранных игр Mega Drive и Master System. Игроки используют кредиты для покупки игрового времени и могут выбирать из установленных игр.</text>
+			<text lang="zh">Mega-Tech 是世嘉针对选定的 Mega Drive 和 Master System 游戏的投币平台。玩家使用积分购买游戏时间，并可以从已安装的游戏中进行选择。</text>
+			<text lang="ja">Mega-Tech は、厳選された Mega Drive および Master System ゲームのための Sega のコイン式プラットフォームです。プレイヤーはクレジットを使用してプレイ時間を購入し、インストールされているタイトルから選択できます。</text>
+			<text lang="ar">Mega-Tech هي منصة Sega التي تعمل بقطع النقود المعدنية لألعاب Mega Drive وMaster System مختارة. يستخدم اللاعبون الاعتمادات لشراء وقت اللعب ويمكنهم الاختيار من بين العناوين المثبتة.</text>
+			<text lang="he">Mega-Tech היא הפלטפורמה המופעלת במטבעות של Sega למשחקי Mega Drive ו-Master System נבחרים. שחקנים משתמשים בקרדיטים כדי לקנות זמן משחק ויכולים לבחור מבין כותרים מותקנים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>FB9302</colorEnd>
+		</image>
 	</view>
 </theme>

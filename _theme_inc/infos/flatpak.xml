@@ -9,6 +9,23 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Flatpak</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Flatpak is a packaging format for Linux desktop software. This section launches compatible games and applications installed as Flatpak packages.</text>
+			<text lang="es">Flatpak es un formato de paquete para software de escritorio Linux. Esta sección inicia juegos y aplicaciones compatibles instalados como paquetes Flatpak.</text>
+			<text lang="ca">Flatpak és un format d'embalatge per al programari d'escriptori Linux. Aquesta secció llança jocs i aplicacions compatibles instal·lats com a paquets Flatpak.</text>
+			<text lang="eu">Flatpak Linux mahaigaineko softwarerako paketatze formatua da. Atal honek Flatpak pakete gisa instalatutako joko eta aplikazio bateragarriak abiarazten ditu.</text>
+			<text lang="gl">Flatpak é un formato de empaquetado para o software de escritorio Linux. Esta sección lanza xogos e aplicacións compatibles instalados como paquetes Flatpak.</text>
+			<text lang="fr">Flatpak est un format de packaging pour les logiciels de bureau Linux. Cette section lance les jeux et applications compatibles installés sous forme de packages Flatpak.</text>
+			<text lang="pt">Flatpak é um formato de pacote para software de desktop Linux. Esta seção inicia jogos e aplicativos compatíveis instalados como pacotes Flatpak.</text>
+			<text lang="it">Flatpak è un formato di packaging per il software desktop Linux. Questa sezione avvia giochi e applicazioni compatibili installati come pacchetti Flatpak.</text>
+			<text lang="de">Flatpak ist ein Verpackungsformat für Linux-Desktop-Software. In diesem Abschnitt werden kompatible Spiele und Anwendungen vorgestellt, die als Flatpak-Pakete installiert sind.</text>
+			<text lang="pl">Flatpak to format pakowania oprogramowania komputerowego dla systemu Linux. W tej sekcji uruchamiane są kompatybilne gry i aplikacje instalowane jako pakiety Flatpak.</text>
+			<text lang="ru">Flatpak — это формат упаковки для настольного программного обеспечения Linux. В этом разделе запускаются совместимые игры и приложения, установленные в виде пакетов Flatpak.</text>
+			<text lang="zh">Flatpak 是一种 Linux 桌面软件的打包格式。本部分启动作为 Flatpak 软件包安装的兼容游戏和应用程序。</text>
+			<text lang="ja">Flatpak は、Linux デスクトップ ソフトウェアのパッケージ形式です。このセクションでは、Flatpak パッケージとしてインストールされた互換性のあるゲームとアプリケーションを起動します。</text>
+			<text lang="ar">Flatpak هو تنسيق تغليف لبرامج Linux لسطح المكتب. يطلق هذا القسم الألعاب والتطبيقات المتوافقة المثبتة كحزم Flatpak.</text>
+			<text lang="he">Flatpak הוא פורמט אריזה עבור תוכנת שולחן העבודה לינוקס. סעיף זה משיק משחקים ויישומים תואמים המותקנים כחבילות Flatpak.</text>
+		</text>
 	</view>
 	<view name="system,detailed, grid">
 		<image name="linea-inferior" extra="static">

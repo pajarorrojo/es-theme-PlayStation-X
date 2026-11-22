@@ -1,0 +1,63 @@
+<!-- Project history: https://www.zeldaclassic.com/
+Batocera: https://wiki.batocera.org/systems:zc210 -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Zelda Classic</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Zelda Classic began in 1999 as a fan project inspired by The Legend of Zelda for the NES. It grew into an engine for playing new adventures created with the ZQuest editor.
+
+Batocera runs these adventures from .qst files using the zc210 Libretro core, based on Zelda Classic 2.10.</text>
+			<text lang="es">Zelda Classic nació en 1999 como un proyecto de aficionados inspirado en The Legend of Zelda para NES. Con el tiempo se convirtió en un motor para jugar a nuevas aventuras creadas con el editor ZQuest.
+
+Batocera ejecuta estas aventuras desde archivos .qst con el núcleo Libretro zc210, basado en Zelda Classic 2.10.</text>
+			<text lang="ca">Zelda Classic va néixer el 1999 com un projecte d’aficionats inspirat en The Legend of Zelda per a NES. Amb el temps es va convertir en un motor per jugar a noves aventures creades amb l’editor ZQuest.
+
+Batocera executa aquestes aventures des de fitxers .qst amb el nucli Libretro zc210, basat en Zelda Classic 2.10.</text>
+			<text lang="eu">Zelda Classic 1999an sortu zen, NESeko The Legend of Zelda jokoan oinarritutako zaleen proiektu gisa. Denborarekin, ZQuest editorearekin sortutako abentura berrietara jokatzeko motor bihurtu zen.
+
+Batocerak abentura horiek .qst fitxategietatik exekutatzen ditu, Zelda Classic 2.10ean oinarritutako Libretro zc210 nukleoarekin.</text>
+			<text lang="gl">Zelda Classic naceu en 1999 como un proxecto de afeccionados inspirado en The Legend of Zelda para NES. Co tempo converteuse nun motor para xogar a novas aventuras creadas co editor ZQuest.
+
+Batocera executa estas aventuras desde ficheiros .qst co núcleo Libretro zc210, baseado en Zelda Classic 2.10.</text>
+			<text lang="fr">Zelda Classic a vu le jour en 1999 comme projet de fans inspiré de The Legend of Zelda sur NES. Il est devenu un moteur permettant de jouer à de nouvelles aventures créées avec l’éditeur ZQuest.
+
+Batocera lance ces aventures depuis des fichiers .qst avec le cœur Libretro zc210, basé sur Zelda Classic 2.10.</text>
+			<text lang="pt">O Zelda Classic nasceu em 1999 como um projeto de fãs inspirado em The Legend of Zelda para a NES. Com o tempo, tornou-se um motor para jogar novas aventuras criadas com o editor ZQuest.
+
+O Batocera executa estas aventuras a partir de ficheiros .qst com o núcleo Libretro zc210, baseado no Zelda Classic 2.10.</text>
+			<text lang="it">Zelda Classic nacque nel 1999 come progetto amatoriale ispirato a The Legend of Zelda per NES. Col tempo diventò un motore per giocare a nuove avventure create con l’editor ZQuest.
+
+Batocera esegue queste avventure dai file .qst tramite il core Libretro zc210, basato su Zelda Classic 2.10.</text>
+			<text lang="de">Zelda Classic begann 1999 als Fanprojekt nach dem Vorbild von The Legend of Zelda für das NES. Daraus entstand eine Engine für neue Abenteuer, die mit dem ZQuest-Editor erstellt wurden.
+
+Batocera startet diese Abenteuer aus .qst-Dateien mit dem Libretro-Core zc210, der auf Zelda Classic 2.10 basiert.</text>
+			<text lang="pl">Zelda Classic powstał w 1999 roku jako projekt fanowski inspirowany grą The Legend of Zelda na NES-a. Z czasem rozwinął się w silnik do rozgrywania nowych przygód tworzonych w edytorze ZQuest.
+
+Batocera uruchamia te przygody z plików .qst za pomocą rdzenia Libretro zc210, opartego na Zelda Classic 2.10.</text>
+			<text lang="ru">Zelda Classic появился в 1999 году как фанатский проект, вдохновлённый игрой The Legend of Zelda для NES. Со временем он стал движком для новых приключений, созданных в редакторе ZQuest.
+
+Batocera запускает эти приключения из файлов .qst с помощью ядра Libretro zc210 на базе Zelda Classic 2.10.</text>
+			<text lang="zh">Zelda Classic 始于 1999 年，是受 NES 游戏《塞尔达传说》启发的同人项目，后来发展成一款可运行 ZQuest 编辑器所制作的新冒险的引擎。
+
+Batocera 使用基于 Zelda Classic 2.10 的 Libretro 核心 zc210 运行 .qst 文件中的冒险。</text>
+			<text lang="ja">Zelda Classicは1999年、NES版『ゼルダの伝説』に着想を得たファンプロジェクトとして始まりました。その後、ZQuestエディターで作られた新しい冒険を遊べるエンジンへと発展しました。
+
+Batoceraでは、Zelda Classic 2.10をベースとするLibretroコアzc210で.qstファイルの冒険を実行します。</text>
+			<text lang="ar">بدأ Zelda Classic عام 1999 كمشروع من المعجبين مستوحى من The Legend of Zelda على جهاز NES. وتطوّر إلى محرك يتيح لعب مغامرات جديدة صُممت باستخدام محرر ZQuest.
+
+يشغّل Batocera هذه المغامرات من ملفات .qst باستخدام نواة Libretro zc210 المبنية على Zelda Classic 2.10.</text>
+			<text lang="he">Zelda Classic החל ב-1999 כמיזם מעריצים בהשראת The Legend of Zelda ל-NES. עם הזמן הוא הפך למנוע למשחק בהרפתקאות חדשות שנוצרו בעורך ZQuest.
+
+Batocera מריצה את ההרפתקאות מקובצי .qst באמצעות ליבת Libretro zc210 המבוססת על Zelda Classic 2.10.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>243F25</color>
+			<colorEnd>79602B</colorEnd>
+		</image>
+	</view>
+</theme>

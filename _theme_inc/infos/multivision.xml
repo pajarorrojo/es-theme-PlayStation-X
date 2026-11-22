@@ -74,4 +74,10 @@ Pomimo konkurencji, Othello Multivision jest ceniona przez entuzjastów retro gi
 			<text>Multivision</text>
 		</text>
 	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>EF00E7</color>
+			<colorEnd>0105FF</colorEnd>
+		</image>
+	</view>
 </theme>

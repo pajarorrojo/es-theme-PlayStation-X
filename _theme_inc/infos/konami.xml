@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Konami</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Konami developed arcade games across action, sports, music and other genres. Its catalogue includes Gradius, Contra and the arcade adaptation of Teenage Mutant Ninja Turtles.</text>
+			<text lang="es">Konami desarrolló juegos arcade de acción, deportes, música y otros géneros. Su catálogo incluye Gradius, Contra y la adaptación arcade de Teenage Mutant Ninja Turtles.</text>
+			<text lang="ca">Konami va desenvolupar jocs arcade d'acció, esports, música i altres gèneres. El seu catàleg inclou Gradius, Contra i l'adaptació arcade de Teenage Mutant Ninja Turtles.</text>
+			<text lang="eu">Konami-k arcade jokoak garatu zituen akzio, kirol, musika eta beste genero batzuen artean. Bere katalogoan Gradius, Contra eta Teenage Mutant Ninja Turtles-en arcade moldaketa biltzen dira.</text>
+			<text lang="gl">Konami desenvolveu xogos de arcade de acción, deportes, música e outros xéneros. O seu catálogo inclúe a Gradius, Contra e a adaptación arcade de Teenage Mutant Ninja Turtles.</text>
+			<text lang="fr">Konami a développé des jeux d'arcade dans les domaines de l'action, du sport, de la musique et d'autres genres. Son catalogue comprend Gradius, Contra et l'adaptation arcade de Teenage Mutant Ninja Turtles.</text>
+			<text lang="pt">A Konami desenvolveu jogos de arcade de ação, esportes, música e outros gêneros. Seu catálogo inclui Gradius, Contra e a adaptação arcade de Teenage Mutant Ninja Turtles.</text>
+			<text lang="it">Konami ha sviluppato giochi arcade di azione, sport, musica e altri generi. Il suo catalogo include Gradius, Contra e l'adattamento arcade di Teenage Mutant Ninja Turtles.</text>
+			<text lang="de">Konami entwickelte Arcade-Spiele aus den Bereichen Action, Sport, Musik und anderen Genres. Der Katalog umfasst Gradius, Contra und die Arcade-Adaption von Teenage Mutant Ninja Turtles.</text>
+			<text lang="pl">Konami stworzyło gry zręcznościowe z zakresu akcji, sportu, muzyki i innych gatunków. W jej katalogu znajdują się Gradius, Contra i arkadowa adaptacja Teenage Mutant Ninja Turtles.</text>
+			<text lang="ru">Konami разработала аркадные игры в жанрах экшн, спорт, музыка и другие жанры. В его каталог входят Gradius, Contra и аркадная адаптация Teenage Mutant Ninja Turtles.</text>
+			<text lang="zh">Konami 开发了动作、体育、音乐和其他类型的街机游戏。其目录包括《Gradius》、《魂斗罗》和街机版《忍者神龟》。</text>
+			<text lang="ja">コナミはアクション、スポーツ、音楽などのジャンルにわたるアーケードゲームを開発しました。そのカタログには、グラディウス、コントラ、アーケード版のティーンエイジ ミュータント ニンジャ タートルズが含まれています。</text>
+			<text lang="ar">طورت شركة كونامي ألعاب الأركيد عبر الحركة والرياضة والموسيقى وأنواع أخرى. يشتمل كتالوجها على Gradius وContra وتعديل الممرات لسلاحف النينجا.</text>
+			<text lang="he">Konami פיתחה משחקי ארקייד על פני פעולה, ספורט, מוזיקה וז'אנרים אחרים. הקטלוג שלה כולל Gradius, Contra ועיבוד ארקייד של Teenage Mutant Ninja Turtles.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>ED1C24</color>
+			<colorEnd>F7941D</colorEnd>
+		</image>
 	</view>
 </theme>

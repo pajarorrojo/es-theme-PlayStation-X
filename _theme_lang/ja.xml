@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -80,11 +80,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.gameDescription>ゲームの説明を表示する</theme.gameDescription>
 		<carouselViewName>水平回転木馬</carouselViewName>
 		<ps4StylelViewName>PS4 スタイル</ps4StylelViewName>		
-		<ps5StylelViewName>PS5 スタイル</ps5StylelViewName>		
+		<ps5StylelViewName>PS5 グリッド</ps5StylelViewName>
+		<ps5ClassicViewName>PS5 スタイル</ps5ClassicViewName>
 		<theme.mainImage>注目の画像</theme.mainImage>		
 		<theme.gridImage>カルーセルまたはグリッド画像</theme.gridImage>
 		<fullGridlViewName>フルグリッド</fullGridlViewName>
 		<theme.gamesplash-type>ゲームローディング画面</theme.gamesplash-type>
+		<theme.splashStyle>読み込み画面のスタイル</theme.splashStyle>
 		<image-full-size>フルスクリーン画像</image-full-size>
 		<theme.nav-sounds>ナビゲーションサウンド</theme.nav-sounds>
 		<singlelViewName>試合ごとに</singlelViewName>
@@ -107,6 +109,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.thumbnail-type>ゲームボックスタイプ（優先）</theme.thumbnail-type>
 		<theme.showlogo>ゲームのロゴを表示</theme.showlogo>
 		<theme.topinfoarea>トップ情報エリア</theme.topinfoarea>
+		<theme.showrapoints>RetroAchievementsのポイントを表示</theme.showrapoints>
+		<theme.showrarank>RetroAchievementsのランキングを表示</theme.showrarank>
+		<theme.showrafriends>RetroAchievementsのつながりを表示</theme.showrafriends>
+		<theme.ra.mutual>相互</theme.ra.mutual>
+		<theme.ra.following>フォロー中</theme.ra.following>
+		<theme.ra.followers>フォロワー</theme.ra.followers>
+		<theme.ra.refresh>RetroAchievements の更新</theme.ra.refresh>
+		<theme.ra.refresh.auto>自動再読み込み</theme.ra.refresh.auto>
+		<theme.ra.refresh.manual>通知のみ</theme.ra.refresh.manual>
+		<theme.ra.refresh.notice>RetroAchievements の変更を検出しました。ゲームリストを更新してください。</theme.ra.refresh.notice>
+		<theme.rapointsupdating>RetroAchievementsの変更を検出しました…データを更新中</theme.rapointsupdating>
+		<theme.rapointssetup>有効にするには README を参照</theme.rapointssetup>
+		<theme.hide_ra_setup>このメッセージを非表示</theme.hide_ra_setup>
 		<theme.clean>クリーン / 最小限</theme.clean>
 		<theme.region>地域</theme.region>
 		<theme.europe>ヨーロッパ</theme.europe>

@@ -10,9 +10,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text>ColecoVision is a video game console released in 1982 by Coleco Industries. It features a unique design with detachable controllers that can be rotated to accommodate left or right-handed players. 
 				
 The system also had a powerful graphics processor and sound chip, which allowed for high-quality visuals and sound effects. ColecoVision was known for its library of arcade ports, including Donkey Kong, Zaxxon, and Ms. Pac-Man.</text>        
-			<text lang="es,gl">ColecoVision es una consola de videojuegos lanzada en 1982 por Coleco Industries. Cuenta con un diseño único con controladores desmontables que se pueden girar para acomodar a jugadores diestros o zurdos. 
+			<text lang="es">ColecoVision es una consola de videojuegos lanzada en 1982 por Coleco Industries. Cuenta con un diseño único con controladores desmontables que se pueden girar para acomodar a jugadores diestros o zurdos. 
 				
-El sistema también tenía un procesador gráfico y un chip de sonido potentes, lo que permitía visuales y efectos de sonido de alta calidad. ColecoVision era conocida por su biblioteca de ports arcade, incluyendo Donkey Kong, Zaxxon y Ms. Pac-Man.</text>        
+El sistema también tenía un procesador gráfico y un chip de sonido potentes, lo que permitía visuales y efectos de sonido de alta calidad. ColecoVision era conocida por su biblioteca de ports arcade, incluyendo Donkey Kong, Zaxxon y Ms. Pac-Man.</text>
+			<text lang="gl">ColecoVision é unha consola de videoxogos lanzada en 1982 por Coleco Industries. Ten un deseño único con controladores desmontables que se poden girar para acomodar xogadores dereitos ou esquerdistas.
+
+O sistema tamén tiña un procesador gráfico e un chip de son potente, o que permitía visuais e efectos sonoros de alta calidade. ColecoVision era coñecida pola súa biblioteca de puertos arcade, incluíndo Donkey Kong, Zaxxon e Ms. Pac-Man.</text>        
 			<text lang="ca">ColecoVision és una consola de videojocs llançada el 1982 per Coleco Industries. Compta amb un disseny únic amb controladors desmuntables que es poden girar per acomodar jugadors dretans o esquerrans. 
 				
 El sistema també tenia un processador gràfic i un xip de so potents, el que permetia visuals i efectes de so d'alta qualitat. ColecoVision era coneguda per la seva biblioteca de ports d'arcade, incloent Donkey Kong, Zaxxon i Ms. Pac-Man.</text>        
@@ -37,6 +40,12 @@ System miał również potężny procesor graficzny i chip dźwiękowy, co pozwa
 			<text lang="ru">ColecoVision - игровая приставка, выпущенная в 1982 году компанией Coleco Industries. Она имеет уникальный дизайн с отсоединяемыми контроллерами, которые могут поворачиваться для адаптации под правых или левых игроков. Система также имела мощный графический процессор и звуковой чип, что позволяло использовать высококачественные визуальные и звуковые эффекты. ColecoVision была известна своей библиотекой портов из аркадных игр, включая Donkey Kong, Zaxxon и Ms. Pac-Man.</text>        
 			<text lang="zh">ColecoVision是由Coleco Industries于1982年发布的一款游戏机。它采用可拆卸控制器的独特设计，可以旋转以适应左撇子或右撇子玩家。该系统还具有强大的图形处理器和音频芯片，可以实现高质量的视觉和音效。ColecoVision以其街机移植库而闻名，其中包括Donkey Kong、Zaxxon和Ms. Pac-Man。</text>        
 			<text lang="ja">ColecoVisionは、Coleco Industriesによって1982年にリリースされたビデオゲームコンソールです。左利きまたは右利きのプレイヤーに対応するように回転可能な取り外し可能なコントローラーを備えたユニークなデザインが特徴です。システムには強力なグラフィックスプロセッサーとサウンドチップがあり、高品質のビジュアルとサウンドエフェクトを実現しました。ColecoVisionは、Donkey Kong、Zaxxon、Ms. Pac-Manを含むアーケード移植のライブラリで知られていました。</text>        
+			<text lang="ar">ColecoVision هي وحدة تحكم لألعاب الفيديو تم إصدارها في عام 1982 بواسطة شركة Coleco Industries. تتميز بتصميم فريد من نوعه مع وحدات تحكم قابلة للفصل يمكن تدويرها لاستيعاب اللاعبين الذين يستخدمون اليد اليسرى أو اليمنى.
+
+يحتوي النظام أيضًا على معالج رسومات قوي وشريحة صوت، مما يسمح بمرئيات ومؤثرات صوتية عالية الجودة. اشتهرت شركة ColecoVision بمكتبتها التي تحتوي على منافذ آركيد، بما في ذلك Donkey Kong وZaxxon وMs. Pac-Man.</text>
+			<text lang="he">ColecoVision היא קונסולת משחקי וידאו שיצאה בשנת 1982 על ידי Coleco Industries. הוא כולל עיצוב ייחודי עם בקרים ניתנים להסרה שניתן לסובב כדי להכיל שחקנים שמאליים או ימניים.
+
+למערכת היה גם מעבד גרפי רב עוצמה ושבב סאונד, שאפשרו ויזואליות ואפקטים קוליים באיכות גבוהה. ColecoVision הייתה ידועה בספריית יציאות הארקייד שלה, כולל Donkey Kong, Zaxxon ו-Ms. Pac-Man.</text>
 		</text>
 
 		<text name="system_name" extra="true">

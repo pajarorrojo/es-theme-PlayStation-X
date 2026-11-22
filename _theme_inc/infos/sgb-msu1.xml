@@ -1,0 +1,64 @@
+<!-- The wordmark and cartridge image are based on the theme’s Super Game Boy assets.
+https://wiki.batocera.org/systems:sgb
+https://wiki.batocera.org/systems:sgb-msu1 -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Super Game Boy MSU-1</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Nintendo released the Super Game Boy in 1994. The adapter cartridge let players use Game Boy cartridges on the Super Nintendo, with selectable colour palettes and screen borders.
+
+SGB-MSU1 extends Super Game Boy emulation with MSU-1 support. Compatible game patches can use external audio tracks, for example to play an arranged soundtrack.</text>
+			<text lang="es">Nintendo lanzó Super Game Boy en 1994. Este cartucho adaptador permitía jugar a los juegos de Game Boy en Super Nintendo con paletas de colores y marcos de pantalla seleccionables.
+
+SGB-MSU1 amplía la emulación de Super Game Boy con soporte para MSU-1. Los parches compatibles pueden usar pistas de audio externas, por ejemplo para reproducir una banda sonora con nuevos arreglos.</text>
+			<text lang="ca">Nintendo va llançar Super Game Boy el 1994. Aquest cartutx adaptador permetia jugar als jocs de Game Boy a Super Nintendo amb paletes de colors i marcs de pantalla seleccionables.
+
+SGB-MSU1 amplia l’emulació de Super Game Boy amb compatibilitat amb MSU-1. Els pedaços compatibles poden utilitzar pistes d’àudio externes, per exemple per reproduir una banda sonora amb arranjaments nous.</text>
+			<text lang="eu">Nintendok Super Game Boy kaleratu zuen 1994an. Egokigailu-kartutxo horri esker, Game Boy jokoak Super Nintendon joka zitezkeen, kolore-paletak eta pantaila-markoak aukeratuta.
+
+SGB-MSU1ek MSU-1 euskarria gehitzen dio Super Game Boyren emulazioari. Adabaki bateragarriek kanpoko audio-pistak erabil ditzakete, adibidez moldaketa berriko soinu-banda erreproduzitzeko.</text>
+			<text lang="gl">Nintendo lanzou Super Game Boy en 1994. Este cartucho adaptador permitía xogar aos xogos de Game Boy en Super Nintendo con paletas de cores e marcos de pantalla seleccionables.
+
+SGB-MSU1 amplía a emulación de Super Game Boy con soporte para MSU-1. Os parches compatibles poden usar pistas de audio externas, por exemplo para reproducir unha banda sonora con novos arranxos.</text>
+			<text lang="fr">Nintendo a lancé le Super Game Boy en 1994. Cette cartouche adaptatrice permettait de jouer aux titres Game Boy sur Super Nintendo avec des palettes de couleurs et des bordures d’écran au choix.
+
+SGB-MSU1 ajoute la prise en charge de MSU-1 à l’émulation du Super Game Boy. Les correctifs compatibles peuvent utiliser des pistes audio externes, par exemple pour jouer une bande-son réarrangée.</text>
+			<text lang="pt">A Nintendo lançou o Super Game Boy em 1994. Este cartucho adaptador permitia executar jogos de Game Boy na Super Nintendo com paletas de cores e molduras de ecrã selecionáveis.
+
+O SGB-MSU1 acrescenta suporte para MSU-1 à emulação do Super Game Boy. Os patches compatíveis podem usar faixas de áudio externas, por exemplo para reproduzir uma banda sonora com novos arranjos.</text>
+			<text lang="it">Nintendo lanciò il Super Game Boy nel 1994. Questa cartuccia adattatrice permetteva di giocare ai titoli Game Boy su Super Nintendo con palette di colori e cornici dello schermo selezionabili.
+
+SGB-MSU1 aggiunge il supporto MSU-1 all’emulazione del Super Game Boy. Le patch compatibili possono usare tracce audio esterne, ad esempio per riprodurre una colonna sonora riarrangiata.</text>
+			<text lang="de">Nintendo veröffentlichte den Super Game Boy 1994. Mit dem Adaptermodul ließen sich Game-Boy-Spiele auf dem Super Nintendo mit wählbaren Farbpaletten und Bildschirmrahmen spielen.
+
+SGB-MSU1 ergänzt die Super-Game-Boy-Emulation um MSU-1-Unterstützung. Kompatible Patches können externe Audiospuren nutzen, etwa für neu arrangierte Soundtracks.</text>
+			<text lang="pl">Nintendo wydało Super Game Boy w 1994 roku. Ten adapter pozwalał uruchamiać gry z Game Boya na Super Nintendo i wybierać palety kolorów oraz ramki ekranu.
+
+SGB-MSU1 rozszerza emulację Super Game Boya o obsługę MSU-1. Zgodne łatki mogą korzystać z zewnętrznych ścieżek audio, na przykład odtwarzać muzykę w nowych aranżacjach.</text>
+			<text lang="ru">Nintendo выпустила Super Game Boy в 1994 году. Этот картридж-адаптер позволял запускать игры Game Boy на Super Nintendo и выбирать цветовые палитры и рамки экрана.
+
+SGB-MSU1 добавляет поддержку MSU-1 в эмуляцию Super Game Boy. Совместимые патчи могут использовать внешние аудиодорожки, например для воспроизведения музыки в новой аранжировке.</text>
+			<text lang="zh">任天堂于 1994 年推出 Super Game Boy。这款转接卡带可以在 Super Nintendo 上运行 Game Boy 游戏，并能选择配色方案和画面边框。
+
+SGB-MSU1 为 Super Game Boy 模拟加入了 MSU-1 支持。兼容补丁可以使用外部音轨，例如播放重新编曲的游戏原声。</text>
+			<text lang="ja">任天堂は1994年にスーパーゲームボーイを発売しました。このアダプターカートリッジを使うと、スーパーファミコンでゲームボーイのソフトを遊べ、配色や画面の枠を選べました。
+
+SGB-MSU1はスーパーゲームボーイのエミュレーションにMSU-1対応を追加します。対応パッチを適用すると、アレンジ版のサウンドトラックなどの外部音源を再生できます。</text>
+			<text lang="ar">أطلقت نينتندو Super Game Boy عام 1994. أتاحت خرطوشة المحوّل تشغيل ألعاب Game Boy على Super Nintendo مع إمكانية اختيار لوحات الألوان وإطارات الشاشة.
+
+يضيف SGB-MSU1 دعم MSU-1 إلى محاكاة Super Game Boy. ويمكن للتعديلات المتوافقة استخدام مسارات صوتية خارجية، مثل موسيقى اللعبة بتوزيع جديد.</text>
+			<text lang="he">נינטנדו השיקה את Super Game Boy ב-1994. מחסנית המתאם אפשרה לשחק במשחקי Game Boy על Super Nintendo ולבחור לוחות צבעים ומסגרות תצוגה.
+
+SGB-MSU1 מוסיף תמיכה ב-MSU-1 לאמולציה של Super Game Boy. טלאים תואמים יכולים להשתמש ברצועות שמע חיצוניות, למשל להשמעת פסקול בעיבוד חדש.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F1EFF5</color>
+			<colorEnd>A3A9CC</colorEnd>
+		</image>
+	</view>
+</theme>

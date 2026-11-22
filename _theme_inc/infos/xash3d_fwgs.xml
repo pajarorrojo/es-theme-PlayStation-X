@@ -8,13 +8,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>Xash3D FWGS is a fork of Xash3D Engine, which compatible with GoldSrc engine. Allows play Half-Life out-of-the-box and many Half-Life based modifications.</text>
-			<text lang="es,gl,ca,eu">Xash3D FWGS es una bifurcación del motor Xash3D, que es compatible con el motor GoldSrc. Permite jugar Half-Life fuera de la caja y muchas modificaciones basadas en Half-Life.</text>
+			<text lang="es">Xash3D FWGS es una bifurcación del motor Xash3D, que es compatible con el motor GoldSrc. Permite jugar Half-Life fuera de la caja y muchas modificaciones basadas en Half-Life.</text>
+			<text lang="gl">Xash3D FWGS é unha bifurcación do motor Xash3D, que é compatible co motor GoldSrc. Permite xogar Half-Life fóra da caixa e moitas modificacións baseadas en Half-Life.</text>
+			<text lang="ca">Xash3D FWGS és una bifurcació del motor Xash3D, que és compatible amb el motor GoldSrc. Permet jugar a Half-Life fora de la caixa i moltes modificacions basades en Half-Life.</text>
+			<text lang="eu">Xash3D FWGS Xash3D motorraren bifurkazio bat da, GoldSrc motorrarekin bateragarria dena. Half-Life kaxaz kanpo jokatzeko aukera ematen du, eta aldaketa asko Half-Life-n oinarritzen dira.</text>
 			<text lang="fr">Xash3D FWGS est un fork de Xash3D Engine, compatible avec le moteur GoldSrc. Permet de jouer à Half-Life et à de nombreux mods d'Half-Life.</text>
 			<text lang="pt">O Xash3D FWGS é um fork do Xash3D Engine, compatível com o mecanismo GoldSrc. Permite jogar o Half-Life out-of-the-box e muitas modificações baseadas no Half-Life.</text>
+			<text lang="it">Xash3D FWGS è un fork di Xash3D Engine, compatibile con il motore GoldSrc. Consente di giocare a Half-Life immediatamente e a molte modifiche basate su Half-Life.</text>
+			<text lang="de">Xash3D FWGS ist eine Abzweigung der Xash3D Engine, die mit der GoldSrc Engine kompatibel ist. Ermöglicht das sofortige Spielen von Half-Life und viele auf Half-Life basierende Modifikationen.</text>
+			<text lang="pl">Xash3D FWGS jest rozwidleniem silnika Xash3D, który jest kompatybilny z silnikiem GoldSrc. Umożliwia grę w Half-Life od razu po wyjęciu z pudełka i wiele modyfikacji opartych na Half-Life.</text>
+			<text lang="ru">Xash3D FWGS — это форк Xash3D Engine, совместимый с движком GoldSrc. Позволяет играть в Half-Life «из коробки» и во многие его модификации.</text>
+			<text lang="zh">Xash3D FWGS 是 Xash3D 引擎的一个分支，与 GoldSrc 引擎兼容。允许开箱即用地玩《半条命》以及许多基于《半条命》的修改。</text>
+			<text lang="ja">Xash3D FWGS は、GoldSrc エンジンと互換性のある Xash3D エンジンのフォークです。 Half-Life をすぐにプレイできるほか、Half-Life ベースの多くの変更も可能です。</text>
+			<text lang="ar">Xash3D FWGS عبارة عن شوكة لمحرك Xash3D، وهو متوافق مع محرك GoldSrc. يسمح بلعب Half-Life خارج الصندوق والعديد من التعديلات المستندة إلى Half-Life.</text>
+			<text lang="he">Xash3D FWGS הוא מזלג של Xash3D Engine, התואם למנוע GoldSrc. מאפשר משחק Half-Life מחוץ לקופסה ושינויים רבים מבוססי Half-Life.</text>
 		</text>
 		
 		<text name="system_name" extra="true">
 			<text>Xash3D FWGS</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>F37B21</color>
+			<colorEnd>F8B07A</colorEnd>
+		</image>
 	</view>
 </theme>

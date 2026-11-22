@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>SEGA ST-V</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Sega Titan Video, or ST-V, is a cartridge-based arcade platform related to the Sega Saturn. Its releases include Die Hard Arcade and Radiant Silvergun.</text>
+			<text lang="es">Sega Titan Video, o ST-V, es una plataforma arcade basada en cartuchos relacionada con Sega Saturn. Sus lanzamientos incluyen Die Hard Arcade y Radiant Silvergun.</text>
+			<text lang="ca">Sega Titan Video, o ST-V, és una plataforma arcade basada en cartutxos relacionada amb el Sega Saturn. Els seus llançaments inclouen Die Hard Arcade i Radiant Silvergun.</text>
+			<text lang="eu">Sega Titan Video edo ST-V, Sega Saturn-ekin lotutako kartutxoetan oinarritutako arcade plataforma bat da. Bere bertsioen artean, Die Hard Arcade eta Radiant Silvergun daude.</text>
+			<text lang="gl">Sega Titan Video, ou ST-V, é unha plataforma arcade baseada en cartuchos relacionada coa Sega Saturn. Os seus lanzamentos inclúen Die Hard Arcade e Radiant Silvergun.</text>
+			<text lang="fr">Sega Titan Video, ou ST-V, est une plate-forme d'arcade à cartouche liée à la Sega Saturn. Ses sorties incluent Die Hard Arcade et Radiant Silvergun.</text>
+			<text lang="pt">Sega Titan Video, ou ST-V, é uma plataforma de arcade baseada em cartucho relacionada ao Sega Saturn. Seus lançamentos incluem Die Hard Arcade e Radiant Silvergun.</text>
+			<text lang="it">Sega Titan Video, o ST-V, è una piattaforma arcade basata su cartucce correlata al Sega Saturn. Le sue uscite includono Die Hard Arcade e Radiant Silvergun.</text>
+			<text lang="de">Sega Titan Video oder ST-V ist eine kassettenbasierte Arcade-Plattform, die mit dem Sega Saturn verwandt ist. Zu seinen Veröffentlichungen gehören Die Hard Arcade und Radiant Silvergun.</text>
+			<text lang="pl">Sega Titan Video, w skrócie ST-V, to platforma zręcznościowa oparta na kartridżach, powiązana z Sega Saturn. Do jego wydań należą Die Hard Arcade i Radiant Silvergun.</text>
+			<text lang="ru">Sega Titan Video, или ST-V, — это аркадная платформа на картриджах, родственная Sega Saturn. Среди его релизов — Die Hard Arcade и Radiant Silvergun.</text>
+			<text lang="zh">Sega Titan Video（或 ST-V）是与 Sega Saturn 相关的基于卡带的街机平台。其发行的作品包括《Die Hard Arcade》和《Radiant Silvergun》。</text>
+			<text lang="ja">Sega Titan Video (ST-V) は、セガ サターンに関連するカートリッジ ベースのアーケード プラットフォームです。そのリリースには、Die Hard Arcade と Radiant Silvergun が含まれます。</text>
+			<text lang="ar">Sega Titan Video، أو ST-V، عبارة عن منصة أركيد قائمة على الخرطوشة مرتبطة بـ Sega Saturn. تشمل إصداراتها Die Hard Arcade وRadiant Silvergun.</text>
+			<text lang="he">Sega Titan Video, או ST-V, היא פלטפורמת ארקייד מבוססת מחסניות הקשורה לסגה שבתאי. המהדורות שלו כוללות את Die Hard Arcade ו- Radiant Silvergun.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>009EE0</color>
+			<colorEnd>00448C</colorEnd>
+		</image>
 	</view>
 </theme>

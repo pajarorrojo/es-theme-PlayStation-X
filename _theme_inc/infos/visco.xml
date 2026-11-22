@@ -10,5 +10,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Visco</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>Visco developed arcade games for Neo Geo and other hardware. Its releases include the Breakers fighting games and the Neo Drift Out racing game.</text>
+			<text lang="es">Visco desarrolló juegos arcade para Neo Geo y otro hardware. Sus lanzamientos incluyen los juegos de lucha Breakers y el juego de carreras Neo Drift Out.</text>
+			<text lang="ca">Visco va desenvolupar jocs d'arcade per a Neo Geo i altres maquinari. Els seus llançaments inclouen els jocs de lluita Breakers i el joc de carreres Neo Drift Out.</text>
+			<text lang="eu">Viscok Neo Geo eta beste hardwarerako arcade jokoak garatu zituen. Bere bertsioen artean, Breakers borroka-jokoak eta Neo Drift Out lasterketa-jokoa daude.</text>
+			<text lang="gl">Visco desenvolveu xogos de arcade para Neo Geo e outro hardware. Os seus lanzamentos inclúen os xogos de loita Breakers e o xogo de carreiras Neo Drift Out.</text>
+			<text lang="fr">Visco a développé des jeux d'arcade pour Neo Geo et d'autres matériels. Ses sorties incluent les jeux de combat Breakers et le jeu de course Neo Drift Out.</text>
+			<text lang="pt">Visco desenvolveu jogos de arcade para Neo Geo e outros hardwares. Seus lançamentos incluem os jogos de luta Breakers e o jogo de corrida Neo Drift Out.</text>
+			<text lang="it">Visco ha sviluppato giochi arcade per Neo Geo e altro hardware. Le sue uscite includono i giochi di combattimento Breakers e il gioco di corse Neo Drift Out.</text>
+			<text lang="de">Visco entwickelte Arcade-Spiele für Neo Geo und andere Hardware. Zu seinen Veröffentlichungen gehören die Kampfspiele Breakers und das Rennspiel Neo Drift Out.</text>
+			<text lang="pl">Visco opracowało gry zręcznościowe dla Neo Geo i innego sprzętu. Wśród jej wydań znajdują się bijatyki Breakers i gra wyścigowa Neo Drift Out.</text>
+			<text lang="ru">Visco разработала аркадные игры для Neo Geo и другого оборудования. В число его выпусков входят файтинги Breakers и гоночная игра Neo Drift Out.</text>
+			<text lang="zh">Visco 为 Neo Geo 和其他硬件开发了街机游戏。其发布的游戏包括 Breakers 格斗游戏和 Neo Drift Out 赛车游戏。</text>
+			<text lang="ja">Visco は、ネオジオやその他のハードウェア向けのアーケード ゲームを開発しました。そのリリースには、Breakers 格闘ゲームや Neo Drift Out レーシング ゲームが含まれます。</text>
+			<text lang="ar">قامت Visco بتطوير ألعاب آركيد لـ Neo Geo والأجهزة الأخرى. وتشمل إصداراتها ألعاب القتال Breakers ولعبة السباق Neo Drift Out.</text>
+			<text lang="he">ויסקו פיתחה משחקי ארקייד עבור Neo Geo וחומרה אחרת. המהדורות שלו כוללות את משחקי הלחימה Breakers ומשחק המירוצים Neo Drift Out.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0105FF</color>
+			<colorEnd>EF00EB</colorEnd>
+		</image>
 	</view>
 </theme>

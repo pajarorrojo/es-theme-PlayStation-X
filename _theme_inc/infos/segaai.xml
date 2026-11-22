@@ -1,0 +1,66 @@
+<!-- Hardware photo by Thomas Conté, edited by Ubcule and cut out for this theme.
+https://commons.wikimedia.org/wiki/File:Sega_AI_Computer_(Computer_History_Museum).jpg
+CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+Wordmark from the 1986 Sega leaflet archived by SMS Power:
+https://www.smspower.org/sites/SukaSega-20040122/catalog/AIcom/AI.html -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sega AI Computer</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sega released the AI Computer in Japan in 1986 as an educational computer. It combined a touch-sensitive panel with a separate keyboard and supported voice recognition.
+
+Its Sega Prolog language was based on Prolog and designed for educational applications. The system used Sega My Cards and could also load software from cassette.</text>
+			<text lang="es">Sega lanzó el AI Computer en Japón en 1986 como ordenador educativo. Combinaba un panel táctil con un teclado separado y admitía reconocimiento de voz.
+
+Su lenguaje Sega Prolog, basado en Prolog, se diseñó para aplicaciones educativas. El equipo utilizaba tarjetas Sega My Card y también podía cargar software desde casete.</text>
+			<text lang="ca">Sega va llançar l’AI Computer al Japó el 1986 com a ordinador educatiu. Combinava un panell tàctil amb un teclat separat i admetia el reconeixement de veu.
+
+El llenguatge Sega Prolog, basat en Prolog, es va dissenyar per a aplicacions educatives. L’ordinador utilitzava targetes Sega My Card i també podia carregar programari des de casset.</text>
+			<text lang="eu">Segak AI Computer Japonian kaleratu zuen 1986an, hezkuntzarako ordenagailu gisa. Ukipen-panela eta aparteko teklatua zituen, eta ahots-ezagutza onartzen zuen.
+
+Prologen oinarritutako Sega Prolog lengoaia hezkuntza-aplikazioetarako diseinatu zuten. Ordenagailuak Sega My Card txartelak erabiltzen zituen eta kasetetik ere karga zezakeen softwarea.</text>
+			<text lang="gl">Sega lanzou o AI Computer no Xapón en 1986 como ordenador educativo. Combinaba un panel táctil cun teclado separado e admitía recoñecemento de voz.
+
+A súa linguaxe Sega Prolog, baseada en Prolog, deseñouse para aplicacións educativas. O equipo usaba tarxetas Sega My Card e tamén podía cargar software desde casete.</text>
+			<text lang="fr">Sega a lancé l’AI Computer au Japon en 1986 comme ordinateur éducatif. Il associait une surface tactile à un clavier séparé et prenait en charge la reconnaissance vocale.
+
+Son langage Sega Prolog, basé sur Prolog, était destiné aux applications éducatives. L’ordinateur utilisait des cartes Sega My Card et pouvait aussi charger des logiciels sur cassette.</text>
+			<text lang="pt">A Sega lançou o AI Computer no Japão em 1986 como computador educativo. Combinava um painel tátil com um teclado separado e suportava reconhecimento de voz.
+
+A linguagem Sega Prolog, baseada em Prolog, foi concebida para aplicações educativas. O computador utilizava cartões Sega My Card e também podia carregar software de cassetes.</text>
+			<text lang="it">Sega lanciò l’AI Computer in Giappone nel 1986 come computer didattico. Abbinava un pannello tattile a una tastiera separata e supportava il riconoscimento vocale.
+
+Il linguaggio Sega Prolog, basato su Prolog, era pensato per applicazioni didattiche. Il computer utilizzava schede Sega My Card e poteva anche caricare software da cassetta.</text>
+			<text lang="de">Sega brachte den AI Computer 1986 in Japan als Lerncomputer auf den Markt. Er kombinierte ein berührungsempfindliches Bedienfeld mit einer separaten Tastatur und unterstützte Spracherkennung.
+
+Die Sprache Sega Prolog basierte auf Prolog und war für Lernanwendungen gedacht. Der Computer verwendete Sega My Cards und konnte Software auch von Kassette laden.</text>
+			<text lang="pl">Sega wydała AI Computer w Japonii w 1986 roku jako komputer edukacyjny. Łączył panel dotykowy z oddzielną klawiaturą i obsługiwał rozpoznawanie mowy.
+
+Język Sega Prolog, oparty na Prologu, zaprojektowano do zastosowań edukacyjnych. Komputer korzystał z kart Sega My Card i mógł także wczytywać oprogramowanie z kaset.</text>
+			<text lang="ru">Sega выпустила AI Computer в Японии в 1986 году как учебный компьютер. Он сочетал сенсорную панель с отдельной клавиатурой и поддерживал распознавание речи.
+
+Язык Sega Prolog на основе Prolog предназначался для учебных программ. Компьютер использовал карты Sega My Card и мог загружать программы с кассет.</text>
+			<text lang="zh">世嘉于 1986 年在日本推出了教育电脑 AI Computer。它配有触控面板和独立键盘，并支持语音识别。
+
+其基于 Prolog 的 Sega Prolog 语言面向教育应用。电脑使用 Sega My Card，也可从盒式磁带加载软件。</text>
+			<text lang="ja">セガは1986年に教育用コンピューター「セガAIコンピューター」を日本で発売しました。タッチパネルと独立したキーボードを備え、音声認識にも対応していました。
+
+PrologをベースにしたSEGA PROLOGは教育用途向けに設計されました。セガマイカードを使用し、カセットテープからもソフトを読み込めました。</text>
+			<text lang="ar">أطلقت Sega جهاز AI Computer في اليابان عام 1986 بوصفه حاسوبًا تعليميًا. جمع بين لوحة لمس ولوحة مفاتيح منفصلة ودعم التعرّف على الصوت.
+
+صُممت لغة Sega Prolog المبنية على Prolog للتطبيقات التعليمية. استخدم الحاسوب بطاقات Sega My Card وكان بإمكانه تحميل البرامج من أشرطة الكاسيت أيضًا.</text>
+			<text lang="he">Sega השיקה ביפן את AI Computer ב-1986 כמחשב חינוכי. הוא שילב משטח מגע עם מקלדת נפרדת ותמך בזיהוי קולי.
+
+השפה Sega Prolog, שהתבססה על Prolog, נועדה ליישומים חינוכיים. המחשב השתמש בכרטיסי Sega My Card ויכול היה לטעון תוכנות גם מקלטות.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>17284E</color>
+			<colorEnd>553A64</colorEnd>
+		</image>
+	</view>
+</theme>

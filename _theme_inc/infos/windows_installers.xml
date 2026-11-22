@@ -9,5 +9,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="system_name" extra="true">
 			<text>Windows Installers</text>
 		</text>
+		<text name="system_description" extra="true">
+			<text>This collection provides access to Windows game installers. Use it to set up compatible titles before launching the installed games.</text>
+			<text lang="es">Esta colección proporciona acceso a los instaladores de juegos de Windows. Úselo para configurar títulos compatibles antes de iniciar los juegos instalados.</text>
+			<text lang="ca">Aquesta col·lecció proporciona accés als instal·ladors de jocs de Windows. Utilitzeu-lo per configurar títols compatibles abans de llançar els jocs instal·lats.</text>
+			<text lang="eu">Bilduma honek Windows jokoen instalatzaileetarako sarbidea eskaintzen du. Erabili titulu bateragarriak konfiguratzeko instalatutako jokoak abiarazi aurretik.</text>
+			<text lang="gl">Esta colección proporciona acceso aos instaladores de xogos de Windows. Utilízao para configurar títulos compatibles antes de lanzar os xogos instalados.</text>
+			<text lang="fr">Cette collection donne accès aux installateurs de jeux Windows. Utilisez-le pour configurer des titres compatibles avant de lancer les jeux installés.</text>
+			<text lang="pt">Esta coleção fornece acesso a instaladores de jogos do Windows. Use-o para configurar títulos compatíveis antes de iniciar os jogos instalados.</text>
+			<text lang="it">Questa raccolta fornisce l'accesso ai programmi di installazione dei giochi Windows. Usalo per impostare titoli compatibili prima di avviare i giochi installati.</text>
+			<text lang="de">Diese Sammlung bietet Zugriff auf Windows-Spieleinstallationsprogramme. Verwenden Sie es, um kompatible Titel einzurichten, bevor Sie die installierten Spiele starten.</text>
+			<text lang="pl">Ta kolekcja zapewnia dostęp do instalatorów gier dla systemu Windows. Użyj go, aby skonfigurować kompatybilne tytuły przed uruchomieniem zainstalowanych gier.</text>
+			<text lang="ru">Эта коллекция предоставляет доступ к установщикам игр для Windows. Используйте его для настройки совместимых игр перед запуском установленных игр.</text>
+			<text lang="zh">该集合提供对 Windows 游戏安装程序的访问。在启动已安装的游戏之前，使用它来设置兼容的游戏。</text>
+			<text lang="ja">このコレクションは、Windows ゲーム インストーラーへのアクセスを提供します。インストールされているゲームを起動する前に、互換性のあるタイトルをセットアップするために使用します。</text>
+			<text lang="ar">توفر هذه المجموعة إمكانية الوصول إلى مثبتات ألعاب Windows. استخدمه لإعداد عناوين متوافقة قبل تشغيل الألعاب المثبتة.</text>
+			<text lang="he">אוסף זה מספק גישה למתקינים של משחקי Windows. השתמש בו כדי להגדיר כותרים תואמים לפני הפעלת המשחקים המותקנים.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>0078D4</color>
+			<colorEnd>00BCF2</colorEnd>
+		</image>
 	</view>
 </theme>

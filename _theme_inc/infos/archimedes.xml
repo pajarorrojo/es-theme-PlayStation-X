@@ -11,10 +11,49 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 					
 The first models were introduced in 1987, and systems in the Archimedes family were sold until the mid-1990s.
 			</text>
-			<text lang="es,gl,ca,eu">El Acorn Archimedes fue el primer ordenador personal de propósito general de Acorn Computers basado en su propia CPU RISC ARM de 32 bits. 
+			<text lang="es">El Acorn Archimedes fue el primer ordenador personal de propósito general de Acorn Computers basado en su propia CPU RISC ARM de 32 bits. 
 				
 El nombre también es usado comúnmente para describir ordenadores que están basados en la misma arquitectura, incluso cuando Acorn no incluye 'Archimedes' en el nombre oficial. 
 			</text>
+			<text lang="gl">O Acorn Archimedes foi o primeiro ordenador persoal de propósito xeral de Acorn Computers baseado no seu propio CPU RISC ARM de 32 bits.
+
+O nome tamén se usa comúnmente para describir computadores que están baseados na mesma arquitectura, incluso cando Acorn non inclúe 'Archimedes' no nome oficial.</text>
+			<text lang="ca">L'Acorn Archimedes va ser el primer ordinador personal de propòsit general d'Acorn Computers basat en el seu propi CPU RISC ARM de 32 bits.
+
+El nom també s'utilitza comunament per descriure ordinadors que es basen en la mateixa arquitectura, fins i tot quan Acorn no inclou 'Archimedes' en el nom oficial.</text>
+			<text lang="eu">Acorn Archimedes bere 32 biteko RISC ARM CPUan oinarritutako Acorn Computers-en lehen erabilera orokorreko ordenagailu pertsonala izan zen.
+
+Izen hori ere erabilia da arkitektura berean oinarritutako ordenagailuak deskribatzeko, baita Acorn-ek 'Archimedes' ez badu izena ofizialean sartzen.</text>
+			<text lang="fr">Acorn Archimedes est une famille d'ordinateurs personnels conçus par Acorn Computers de Cambridge, en Angleterre. Les systèmes sont basés sur les processeurs d'architecture ARM d'Acorn et sur les systèmes d'exploitation propriétaires Arthur et RISC OS.
+
+Les premiers modèles ont été introduits en 1987 et les systèmes de la famille Archimède ont été vendus jusqu'au milieu des années 1990.</text>
+			<text lang="pt">Acorn Archimedes é uma família de computadores pessoais projetados pela Acorn Computers de Cambridge, Inglaterra. Os sistemas são baseados nos processadores de arquitetura ARM da própria Acorn e nos sistemas operacionais proprietários Arthur e RISC OS.
+
+Os primeiros modelos foram introduzidos em 1987 e os sistemas da família Arquimedes foram vendidos até meados da década de 1990.</text>
+			<text lang="it">Acorn Archimedes è una famiglia di personal computer progettata da Acorn Computers di Cambridge, Inghilterra. I sistemi sono basati sui processori con architettura ARM di Acorn e sui sistemi operativi proprietari Arthur e RISC OS.
+
+I primi modelli furono introdotti nel 1987 e i sistemi della famiglia Archimede furono venduti fino alla metà degli anni '90.</text>
+			<text lang="de">Acorn Archimedes ist eine Familie von Personalcomputern, die von Acorn Computers aus Cambridge, England, entwickelt wurden. Die Systeme basieren auf Acorns eigenen ARM-Architekturprozessoren und den proprietären Betriebssystemen Arthur und RISC OS.
+
+Die ersten Modelle wurden 1987 eingeführt und Systeme der Archimedes-Familie wurden bis Mitte der 1990er Jahre verkauft.</text>
+			<text lang="pl">Acorn Archimedes to rodzina komputerów osobistych zaprojektowanych przez Acorn Computers z Cambridge w Anglii. Systemy oparte są na procesorach własnej architektury ARM firmy Acorn oraz autorskich systemach operacyjnych Arthur i RISC OS.
+
+Pierwsze modele wprowadzono na rynek w 1987 roku, a systemy z rodziny Archimedesa sprzedawane były do ​​połowy lat 90-tych.</text>
+			<text lang="ru">Acorn Archimedes — семейство персональных компьютеров, разработанных компанией Acorn Computers из Кембриджа, Англия. Системы основаны на процессорах с архитектурой ARM собственной разработки Acorn и собственных операционных системах Arthur и RISC OS.
+
+Первые модели были представлены в 1987 году, а системы семейства Archimedes продавались до середины 1990-х годов.</text>
+			<text lang="zh">Acorn Archimedes 是由英国剑桥 Acorn Computers 设计的个人计算机系列。该系统基于Acorn自己的ARM架构处理器以及专有操作系统Arthur和RISC OS。
+
+第一个型号于 1987 年推出，阿基米德系列系统一直销售到 20 世纪 90 年代中期。</text>
+			<text lang="ja">Acorn Archimedes は、イギリス、ケンブリッジの Acorn Computers によって設計されたパーソナル コンピュータ ファミリです。これらのシステムは、Acorn 独自の ARM アーキテクチャ プロセッサと独自のオペレーティング システム Arthur および RISC OS に基づいています。
+
+最初のモデルは 1987 年に導入され、アルキメデス ファミリのシステムは 1990 年代半ばまで販売されました。</text>
+			<text lang="ar">أكورن أرخميدس هي عائلة من أجهزة الكمبيوتر الشخصية التي صممتها شركة أكورن كمبيوترز في كامبريدج، إنجلترا. تعتمد الأنظمة على معالجات بنية ARM الخاصة بشركة Acorn وأنظمة التشغيل الخاصة Arthur وRISC OS.
+
+تم تقديم النماذج الأولى في عام 1987، وتم بيع الأنظمة من عائلة أرخميدس حتى منتصف التسعينيات.</text>
+			<text lang="he">Acorn Archimedes היא משפחה של מחשבים אישיים שתוכננה על ידי Acorn Computers מקיימברידג', אנגליה. המערכות מבוססות על מעבדי ארכיטקטורת ARM של Acorn ומערכות ההפעלה הקנייניות Arthur ו-RISC OS.
+
+הדגמים הראשונים הוצגו ב-1987, ומערכות ממשפחת ארכימדס נמכרו עד אמצע שנות ה-90.</text>
 		</text>
 
 		<text name="system_name" extra="true">

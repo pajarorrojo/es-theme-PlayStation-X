@@ -7,7 +7,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<view name="system">
 		<text name="system_description" extra="true">
 			<text>A genre characterized by its focus on using music to drive gameplay, often based on more or less realistic interpretations of the music. The list includes karaoke games, rhythm games, dance games, and games with musical instruments.</text>
-			<text lang="es,gl">Género que se caracteriza por centrarse en el uso de la música para desarrollar la jugabilidad, a menudo basada en la interpretación más o menos realista de la misma. La lista incluye juegos de karaoke, juegos de ritmo, juegos de baile y juegos con instrumentos musicales.</text>
+			<text lang="es">Género que se caracteriza por centrarse en el uso de la música para desarrollar la jugabilidad, a menudo basada en la interpretación más o menos realista de la misma. La lista incluye juegos de karaoke, juegos de ritmo, juegos de baile y juegos con instrumentos musicales.</text>
+			<text lang="gl">Xénero que se caracteriza por centrarse no uso da música para desenvolver a jugabilidade, moitas veces baseada na interpretación máis ou menos realista da mesma. A lista inclúe xogos de karaoke, xogos de ritmo, xogos de baile e xogos con instrumentos musicais.</text>
 			<text lang="ca">Gènere que es caracteritza per centrar-se en l'ús de la música per desenvolupar la jugabilitat, sovint basada en la interpretació més o menys realista de la mateixa. La llista inclou jocs de karaoke, jocs de ritme, jocs de ball i jocs amb instruments musicals.</text>
 			<text lang="eu">Musika eta dantza generoak musika erabiliz jokabideak garatzeko aritu egiten da, musika hori interpretazio errealistago edo gutxiago oinarrituta. Karaoke jokoak, erritmo jokoak, dantza jokoak eta instrumentu musikalak dituen jokoak barne hartzen ditu zerrenda horrek.</text>
 			<text lang="fr">Un genre caractérisé par son accent mis sur l'utilisation de la musique pour faire avancer le jeu, souvent basé sur des interprétations plus ou moins réalistes de la musique. La liste comprend des jeux de karaoké, des jeux de rythme, des jeux de danse et des jeux avec des instruments de musique.</text>
@@ -18,6 +19,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">Жанр, который характеризуется фокусом на использовании музыки для развития геймплея, часто основанного на более или менее реалистичном исполнении музыки. Список включает караоке, ритмические игры, игры танцев и игры на музыкальных инструментах.</text>
 			<text lang="zh">这种类型的游戏以使用音乐来开发游戏玩法为特点，通常基于更或者更少现实的演奏方式。列表包括卡拉OK游戏，节奏游戏，舞蹈游戏和乐器游戏。</text>
 			<text lang="ja">音楽を使ってゲームプレイを展開することが特徴のジャンルで、しばしばよりまたはより少しリアルな演奏に基づいています。リストには、カラオケ、リズムゲーム、ダンスゲーム、楽器ゲームが含まれています。</text>
+			<text lang="ar">نوع يتميز بتركيزه على استخدام الموسيقى لتوجيه أسلوب اللعب، وغالبًا ما يعتمد على تفسيرات أكثر أو أقل واقعية للموسيقى. تتضمن القائمة ألعاب الكاريوكي، وألعاب الإيقاع، وألعاب الرقص، وألعاب الآلات الموسيقية.</text>
+			<text lang="he">ז'אנר המאופיין בהתמקדות שלו בשימוש במוזיקה כדי להניע משחק, לעתים קרובות מבוסס על פרשנויות מציאותיות יותר או פחות של המוזיקה. הרשימה כוללת משחקי קריוקי, משחקי קצב, משחקי ריקוד ומשחקים עם כלי נגינה.</text>
 		</text>
 	</view>
 	<view name="system,detailed, grid">

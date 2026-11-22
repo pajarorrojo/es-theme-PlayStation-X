@@ -3,7 +3,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme defaultView="detailed">
    <formatVersion>7</formatVersion>
-      <view name="detailed, grid">
+      <view name="detailed, grid, gamecarousel">
 
       <text name="folders-number" extra="true">
          <text>{system:name}: {system:total} ${GamesNumber}</text>
@@ -26,7 +26,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    </view>
 
-   <view name="system,detailed,grid">
+   <view name="system,detailed,grid, gamecarousel">
 
       
       <text name="systemInfoEx, systemInfoEx2, gameInfoEx, gameInfoExNull, gameInfoEx2" extra="static">

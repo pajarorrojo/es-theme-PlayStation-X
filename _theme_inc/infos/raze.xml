@@ -1,0 +1,55 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Raze</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Raze is a source port that combines several classic Build-engine shooters using technology from GZDoom.
+
+It supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Exhumed, also known as PowerSlave. Each game requires its own original data files.</text>
+			<text lang="es">Raze es un port que reúne varios juegos clásicos de disparos del motor Build y utiliza tecnología de GZDoom.
+
+Admite Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage y Exhumed, también conocido como PowerSlave. Cada juego necesita sus propios archivos de datos originales.</text>
+			<text lang="ca">Raze és un port que agrupa diversos jocs clàssics de trets del motor Build i utilitza tecnologia de GZDoom.
+
+Admet Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage i Exhumed, també conegut com a PowerSlave. Cada joc necessita els seus fitxers de dades originals.</text>
+			<text lang="eu">Raze Build motorreko hainbat tiro-joko klasiko biltzen dituen ataka da, GZDoom-en teknologia erabiltzen duena.
+
+Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage eta Exhumed onartzen ditu. Azken hori PowerSlave izenez ere ezaguna da. Joko bakoitzak bere jatorrizko datu-fitxategiak behar ditu.</text>
+			<text lang="gl">Raze é unha adaptación que reúne varios xogos clásicos de disparos do motor Build e usa tecnoloxía de GZDoom.
+
+Admite Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage e Exhumed, tamén coñecido como PowerSlave. Cada xogo precisa os seus propios ficheiros de datos orixinais.</text>
+			<text lang="fr">Raze est un port qui réunit plusieurs jeux de tir classiques du moteur Build et utilise des technologies de GZDoom.
+
+Il prend en charge Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage et Exhumed, aussi connu sous le nom de PowerSlave. Chaque jeu nécessite ses propres fichiers de données d’origine.</text>
+			<text lang="pt">O Raze é um port que reúne vários jogos de tiro clássicos do motor Build e utiliza tecnologia do GZDoom.
+
+Suporta Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage e Exhumed, também conhecido como PowerSlave. Cada jogo requer os seus ficheiros de dados originais.</text>
+			<text lang="it">Raze è un port che riunisce diversi sparatutto classici del motore Build e usa la tecnologia di GZDoom.
+
+Supporta Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage ed Exhumed, noto anche come PowerSlave. Ogni gioco richiede i propri file originali.</text>
+			<text lang="de">Raze ist eine Portierung, die mehrere klassische Shooter mit der Build-Engine vereint und Technik aus GZDoom nutzt.
+
+Unterstützt werden Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage und Exhumed, auch als PowerSlave bekannt. Jedes Spiel benötigt seine eigenen Originaldateien.</text>
+			<text lang="pl">Raze to port łączący kilka klasycznych strzelanek opartych na silniku Build i wykorzystujący technologię GZDoom.
+
+Obsługuje Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage oraz Exhumed, znane też jako PowerSlave. Każda gra wymaga własnych oryginalnych plików danych.</text>
+			<text lang="ru">Raze — порт, объединяющий несколько классических шутеров на движке Build и использующий технологии GZDoom.
+
+Он поддерживает Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage и Exhumed, также известную как PowerSlave. Для каждой игры нужны её оригинальные файлы.</text>
+			<text lang="zh">Raze 是一个采用 GZDoom 技术的移植项目，整合了多款基于 Build 引擎的经典射击游戏。
+
+它支持《Duke Nukem 3D》《Blood》《Shadow Warrior》《Redneck Rampage》和《Exhumed》（又名《PowerSlave》）。每款游戏都需要各自的原版数据文件。</text>
+			<text lang="ja">Razeは、GZDoomの技術を利用してBuildエンジンのクラシックなシューティングゲームをまとめた移植版です。
+
+Duke Nukem 3D、Blood、Shadow Warrior、Redneck Rampage、Exhumed（別名PowerSlave）に対応します。各ゲームのオリジナルデータが必要です。</text>
+			<text lang="ar">Raze منفذ يجمع عددًا من ألعاب التصويب الكلاسيكية المبنية على محرك Build ويستخدم تقنيات GZDoom.
+
+يدعم Duke Nukem 3D وBlood وShadow Warrior وRedneck Rampage وExhumed المعروفة أيضًا باسم PowerSlave. تحتاج كل لعبة إلى ملفات بياناتها الأصلية.</text>
+			<text lang="he">Raze הוא פורט שמאגד כמה משחקי יריות קלאסיים המבוססים על מנוע Build ומשתמש בטכנולוגיה של GZDoom.
+
+הוא תומך ב-Duke Nukem 3D, ‏Blood, ‏Shadow Warrior, ‏Redneck Rampage ו-Exhumed, הידוע גם בשם PowerSlave. לכל משחק דרושים קובצי הנתונים המקוריים שלו.</text>
+		</text>
+	</view>
+</theme>

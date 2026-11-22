@@ -3,7 +3,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme>
    <formatVersion>7</formatVersion>
-   <view name="detailed,grid">
+   <view name="detailed,grid, gamecarousel">
       <image name="background-gamelist" ifSubset="background-gamelist:fanart" extra="true">
 			<path>firstfile({game:fanart}, {game:thumbnail})</path>
          <minSize>1 1</minSize>
@@ -104,7 +104,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    <!-- parrilla -->
 
-<view name="grid">
+<view name="grid, gamecarousel">
 
    <image name="image-grid, thumbnail-grid,marquee-grid, boxart-grid, cartridge-grid, titleshot-grid, fanart-grid, boxback-grid">
       <maxSize>0.25 0.335</maxSize>
@@ -191,7 +191,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
  <!-- ps4Style -->
 
- <customView name="ps4Style">
+ <customView name="ps4Style, gamecarousel">
 
    <image name="image-grid, thumbnail-grid,marquee-grid, boxart-grid, cartridge-grid, titleshot-grid, fanart-grid, boxback-grid">
       <visible>true</visible>
@@ -383,7 +383,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
    </image>
 </view>
 
-<view name="grid">
+<view name="grid, gamecarousel">
 
    <!-- retardo del video de 0, 05 y 1 seg -->
    <image ifSubset="game-video:window, anim-list:NO,video-gamelist-delay:0.001|0.5|1" name="image-grid, thumbnail-grid,marquee-grid, boxart-grid, cartridge-grid, titleshot-grid, fanart-grid, boxback-grid, image-carousel, thumbnail-carousel,marquee-carousel, boxart-carousel, cartridge-carousel, titleshot-carousel, fanart-carousel, image-ps4Style, thumbnail-ps4Style, fanart-ps4Style, boxart-ps4Style, cartridge-ps4Style, titleshot-ps4Style, marquee-ps4Style, boxback-ps4Style, image-single, thumbnail-single, fanart-single, boxart-single, cartridge-single, titleshot-single, marquee-single, boxback-single, image-full-grid, thumbnail-full-grid,marquee-full-grid, boxart-full-grid, cartridge-full-grid, titleshot-full-grid, fanart-full-grid, boxback-full-grid">

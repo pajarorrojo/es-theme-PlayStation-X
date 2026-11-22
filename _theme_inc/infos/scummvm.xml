@@ -9,12 +9,29 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>Script Creation Utility for Maniac Mansion Virtual Machine (ScummVM) is a set of game engine recreations. Originally designed to play LucasArts adventure games that use the SCUMM system.</text>
-			<text lang="es,gl,ca,eu">ScummVM (Scumm Virtual Machine, máquina virtual de Scumm en español) es un programa informático que permite ejecutar las aventuras gráficas creadas originalmente para el motor SCUMM de LucasArts.
+			<text lang="es">ScummVM (Scumm Virtual Machine, máquina virtual de Scumm en español) es un programa informático que permite ejecutar las aventuras gráficas creadas originalmente para el motor SCUMM de LucasArts.
 
 ScummVM también soporta una variedad de juegos que no utilizan el motor SCUMM, realizados por compañías como Revolution Software o Adventure Soft.
 			</text>
+			<text lang="gl">ScummVM (Scumm Virtual Machine, máquina virtual de Scumm en español) é un programa informático que permite executar as aventuras gráficas creadas orixinalmente para o motor SCUMM de LucasArts.
+
+ScummVM tamén soporta unha variedade de xogos que non usan o motor SCUMM, realizados por compañías como Revolution Software ou Adventure Soft.</text>
+			<text lang="ca">ScummVM (Scumm Virtual Machine, màquina virtual de Scumm en castellà) és un programa informàtic que permet executar les aventures gràfiques creades originàriament per al motor SCUMM de LucasArts.
+
+ScummVM també suporta una varietat de jocs que no utilitzen el motor SCUMM, realitzats per empreses com Revolution Software o Adventure Soft.</text>
+			<text lang="eu">ScummVM (Scumm Virtual Machine, Scumm-en makina birtuala gaztelaniaz) programa informatiko bat da LucasArtseko SCUMM motorrarentzat sortu ziren abentura grafikoak exekutatzeko aukera ematen duena.
+
+ScummVMek SCUMM motorra erabiltzen ez duten hainbat joko ere jasotzen ditu, Revolution Software edo Adventure Soft bezalako enpresek egindakoak.</text>
 			<text lang="fr">ScummVM est une machine virtuelle qui permet de jouer aux jeux qui utilisent le système SCUMM (comme les jeux d'aventure de LucasArts) sur des plates-formes autres que celles originellement supportées par le jeu.</text>
 			<text lang="pt">ScummVM é um software/máquina virtual que visa oferecer suporte para jogos antigos da Lucas Arts. Tais jogos são incompatíveis com os sistemas operacionais de hoje pois fazem exigências exóticas sobre memória.</text>
+			<text lang="it">L'utilità di creazione di script per Maniac Mansion Virtual Machine (ScummVM) è un insieme di ricreazioni del motore di gioco. Originariamente progettato per giocare ai giochi di avventura LucasArts che utilizzano il sistema SCUMM.</text>
+			<text lang="de">Das Script Creation Utility für Maniac Mansion Virtual Machine (ScummVM) ist eine Reihe von Nachbildungen der Spiel-Engine. Ursprünglich für das Spielen von LucasArts-Abenteuerspielen konzipiert, die das SCUMM-System verwenden.</text>
+			<text lang="pl">Narzędzie do tworzenia skryptów dla maszyny wirtualnej Maniac Mansion (ScummVM) to zestaw rekonstrukcji silnika gry. Pierwotnie zaprojektowany do grania w gry przygodowe LucasArts korzystające z systemu SCUMM.</text>
+			<text lang="ru">Утилита создания сценариев для виртуальной машины Maniac Mansion (ScummVM) — это набор обновлений игрового движка. Первоначально разработан для приключенческих игр LucasArts, использующих систему SCUMM.</text>
+			<text lang="zh">Maniac Mansion Virtual Machine (ScummVM) 的脚本创建实用程序是一套游戏引擎游戏。最初设计用于玩使用 SCUMM 系统的 LucasArts 冒险游戏。</text>
+			<text lang="ja">Maniac Mansion Virtual Machine 用スクリプト作成ユーティリティ (ScummVM) は、ゲーム エンジンを再作成するためのセットです。元々は、SCUMM システムを使用する LucasArts アドベンチャー ゲームをプレイするために設計されました。</text>
+			<text lang="ar">أداة إنشاء البرنامج النصي لـ Maniac Mansion Virtual Machine (ScummVM) عبارة عن مجموعة من عمليات إعادة إنشاء محرك اللعبة. تم تصميمها في الأصل للعب ألعاب المغامرات LucasArts التي تستخدم نظام SCUMM.</text>
+			<text lang="he">כלי יצירת סקריפטים עבור מכונה וירטואלית של Maniac Mansion (ScummVM) היא קבוצה של שידורי מנועי משחקים. תוכנן במקור לשחק במשחקי הרפתקאות של LucasArts המשתמשים במערכת SCUMM.</text>
 		</text>
 				
 

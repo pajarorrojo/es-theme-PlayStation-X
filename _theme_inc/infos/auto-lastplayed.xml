@@ -8,7 +8,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>A list of the last 50 games you have played.</text>
-			<text lang="es,gl">Una lista de los últimos 50 juegos a los que has jugado.</text>
+			<text lang="es">Una lista de los últimos 50 juegos a los que has jugado.</text>
+			<text lang="gl">Unha lista dos últimos 50 xogos que xogou.</text>
 			<text lang="ca">Una llista dels últims 50 jocs que has jugat.</text>
 			<text lang="eu">Jolastu dituzun azken 50 jokoaren zerrenda.</text>
 			<text lang="fr">Une liste des 50 derniers jeux auxquels vous avez joué.</text>
@@ -19,15 +20,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text lang="ru">Список последних 50 игр, в которые вы играли.</text>
 			<text lang="zh">最近玩过的50个游戏清单。</text>
 			<text lang="ja">最近プレイした50のゲームのリスト。</text>
+			<text lang="ar">قائمة بآخر 50 لعبة لعبتها.</text>
+			<text lang="he">רשימה של 50 המשחקים האחרונים ששיחקת.</text>
 		</text>
 
 		<text name="system_name" extra="true">
-			<text lang="es,gl">Jugados Recientemente</text>
+			<text lang="es">Jugados Recientemente</text>
+			<text lang="gl">Xogados recentemente</text>
 			<text lang="ca">Recents</text>
 			<text lang="eu">Berriki</text>
 			<text lang="fr">Dernier Joués</text>
 			<text lang="pt">Jogou pela última vez</text>
 		</text>
 
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>4274FD</color>
+			<colorEnd>5100AD</colorEnd>
+		</image>
 	</view>
 </theme>

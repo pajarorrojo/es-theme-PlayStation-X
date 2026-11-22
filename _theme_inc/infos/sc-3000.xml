@@ -1,0 +1,64 @@
+<!-- Hardware photo by Bilby, white-background version by Xiejunmingsa. Resized and isolated for the theme. Model lettering extracted from the same photograph.
+https://commons.wikimedia.org/wiki/File:Sega_SC-3000_wb_(shadow_removed_version).jpg
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sega SC-3000</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sega released the SC-3000 home computer in Japan on 15 July 1983, alongside the SG-1000 console. The two systems shared hardware and could run many of the same game cartridges.
+
+The SC-3000 had a built-in keyboard and could run BASIC from a cartridge. A cassette recorder could save and load programs. Sega later released the SC-3000H with an improved keyboard.</text>
+			<text lang="es">Sega lanzó el ordenador doméstico SC-3000 en Japón el 15 de julio de 1983, junto con la consola SG-1000. Ambos compartían hardware y podían ejecutar muchos de los mismos cartuchos de juego.
+
+El SC-3000 tenía teclado integrado y podía ejecutar BASIC desde un cartucho. Un grabador de casetes permitía guardar y cargar programas. Sega lanzó después el SC-3000H con un teclado mejorado.</text>
+			<text lang="ca">Sega va llançar l’ordinador domèstic SC-3000 al Japó el 15 de juliol de 1983, juntament amb la consola SG-1000. Tots dos compartien maquinari i podien executar molts dels mateixos cartutxos de joc.
+
+L’SC-3000 tenia teclat integrat i podia executar BASIC des d’un cartutx. Un gravador de cassets permetia desar i carregar programes. Sega va llançar després l’SC-3000H amb un teclat millorat.</text>
+			<text lang="eu">Segak SC-3000 etxeko ordenagailua Japonian kaleratu zuen 1983ko uztailaren 15ean, SG-1000 kontsolarekin batera. Bi sistemek hardwarea partekatzen zuten eta joko-kartutxo berberetako asko exekuta zitzaketen.
+
+SC-3000ak teklatu integratua zuen eta BASIC kartutxo batetik exekuta zezakeen. Kasete-grabagailuarekin programak gorde eta karga zitezkeen. Segak gero SC-3000H kaleratu zuen, teklatu hobetuarekin.</text>
+			<text lang="gl">Sega lanzou o ordenador doméstico SC-3000 no Xapón o 15 de xullo de 1983, xunto coa consola SG-1000. Ambos compartían hardware e podían executar moitos dos mesmos cartuchos de xogo.
+
+O SC-3000 tiña teclado integrado e podía executar BASIC desde un cartucho. Un gravador de casetes permitía gardar e cargar programas. Sega lanzou despois o SC-3000H cun teclado mellorado.</text>
+			<text lang="fr">Sega a lancé l’ordinateur familial SC-3000 au Japon le 15 juillet 1983, en même temps que la console SG-1000. Les deux machines partageaient leur matériel et pouvaient faire tourner bon nombre des mêmes cartouches de jeu.
+
+Le SC-3000 comportait un clavier intégré et exécutait le BASIC sur cartouche. Un magnétophone permettait d’enregistrer et de charger des programmes. Sega a ensuite lancé le SC-3000H, doté d’un clavier amélioré.</text>
+			<text lang="pt">A Sega lançou o computador doméstico SC-3000 no Japão a 15 de julho de 1983, juntamente com a consola SG-1000. Os dois sistemas partilhavam hardware e executavam muitos dos mesmos cartuchos de jogos.
+
+O SC-3000 tinha um teclado integrado e podia correr BASIC a partir de um cartucho. Um gravador de cassetes permitia guardar e carregar programas. A Sega lançou depois o SC-3000H, com um teclado melhorado.</text>
+			<text lang="it">Sega lanciò l’home computer SC-3000 in Giappone il 15 luglio 1983, insieme alla console SG-1000. I due sistemi condividevano l’hardware e potevano eseguire molte delle stesse cartucce di gioco.
+
+L’SC-3000 aveva una tastiera integrata e poteva eseguire il BASIC da cartuccia. Un registratore a cassette consentiva di salvare e caricare programmi. Sega lanciò poi l’SC-3000H con una tastiera migliorata.</text>
+			<text lang="de">Sega brachte den Heimcomputer SC-3000 am 15. Juli 1983 zusammen mit der Konsole SG-1000 in Japan auf den Markt. Beide Systeme nutzten ähnliche Hardware und konnten viele derselben Spielmodule ausführen.
+
+Der SC-3000 hatte eine integrierte Tastatur und konnte BASIC von einem Modul starten. Ein Kassettenrekorder diente zum Speichern und Laden von Programmen. Sega brachte später den SC-3000H mit verbesserter Tastatur heraus.</text>
+			<text lang="pl">Sega wprowadziła komputer domowy SC-3000 w Japonii 15 lipca 1983 roku, wraz z konsolą SG-1000. Oba urządzenia korzystały ze wspólnego sprzętu i uruchamiały wiele tych samych kartridży z grami.
+
+SC-3000 miał wbudowaną klawiaturę i mógł uruchamiać BASIC z kartridża. Magnetofon kasetowy umożliwiał zapisywanie i wczytywanie programów. Sega wydała później SC-3000H z ulepszoną klawiaturą.</text>
+			<text lang="ru">Sega выпустила домашний компьютер SC-3000 в Японии 15 июля 1983 года вместе с консолью SG-1000. Две системы имели общую аппаратную основу и запускали многие из одних и тех же игровых картриджей.
+
+SC-3000 имел встроенную клавиатуру и запускал BASIC с картриджа. Кассетный магнитофон позволял сохранять и загружать программы. Позже Sega выпустила SC-3000H с улучшенной клавиатурой.</text>
+			<text lang="zh">世嘉于 1983 年 7 月 15 日在日本同时推出 SC-3000 家用电脑和 SG-1000 游戏机。两者共享硬件架构，可运行许多相同的游戏卡带。
+
+SC-3000 配有内置键盘，可以通过卡带运行 BASIC。通过盒式磁带录音机可以保存和加载程序。世嘉随后推出了键盘改良版 SC-3000H。</text>
+			<text lang="ja">セガは1983年7月15日、家庭用コンピューターSC-3000をゲーム機SG-1000と同時に日本で発売しました。両機種は共通のハードウェアを採用し、多くのゲームカートリッジを共有できました。
+
+SC-3000はキーボードを内蔵し、カートリッジからBASICを実行できました。カセットレコーダーでプログラムを保存・読み込みでき、後にキーボードを改良したSC-3000Hも発売されました。</text>
+			<text lang="ar">أطلقت Sega الحاسوب المنزلي SC-3000 في اليابان في 15 يوليو 1983 إلى جانب جهاز SG-1000. اشترك الجهازان في العتاد وأمكنهما تشغيل كثير من خراطيش الألعاب نفسها.
+
+ضم SC-3000 لوحة مفاتيح مدمجة وأمكنه تشغيل BASIC من خرطوشة. أتاح مسجل الكاسيت حفظ البرامج وتحميلها. وأطلقت Sega لاحقًا طراز SC-3000H بلوحة مفاتيح محسّنة.</text>
+			<text lang="he">Sega השיקה את המחשב הביתי SC-3000 ביפן ב-15 ביולי 1983 לצד קונסולת SG-1000. שתי המערכות חלקו חומרה והפעילו רבות מאותן מחסניות משחק.
+
+ל-SC-3000 הייתה מקלדת מובנית והוא יכול היה להריץ BASIC ממחסנית. רשמקול קלטות אפשר לשמור ולטעון תוכנות. Sega הוציאה בהמשך את SC-3000H עם מקלדת משופרת.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>253A53</color>
+			<colorEnd>131820</colorEnd>
+		</image>
+	</view>
+</theme>

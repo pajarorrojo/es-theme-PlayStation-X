@@ -1,0 +1,63 @@
+<!-- Port: https://github.com/ptitSeb/hydracastlelabyrinth
+Batocera: https://wiki.batocera.org/systems:hcl -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Hydra Castle Labyrinth</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Hydra Castle Labyrinth is a 2D action platformer created by E. Hashimoto and released in 2011. You explore a castle full of branching passages, fight bosses and find items that open new routes.
+
+Batocera runs the SDL port as a standalone game available through the Content Downloader.</text>
+			<text lang="es">Hydra Castle Labyrinth es un juego de acción y plataformas en 2D creado por E. Hashimoto y publicado en 2011. Exploras un castillo lleno de pasadizos, te enfrentas a jefes y encuentras objetos que abren nuevas rutas.
+
+Batocera ejecuta el port SDL como juego independiente, disponible en el descargador de contenido.</text>
+			<text lang="ca">Hydra Castle Labyrinth és un joc d’acció i plataformes en 2D creat per E. Hashimoto i publicat el 2011. Explores un castell ple de passadissos, t’enfrontes a caps i trobes objectes que obren noves rutes.
+
+Batocera executa el port SDL com a joc independent, disponible al descarregador de contingut.</text>
+			<text lang="eu">Hydra Castle Labyrinth E. Hashimotok sortu eta 2011n argitaratutako 2D akzio- eta plataforma-jokoa da. Pasabidez betetako gaztelua esploratzen duzu, buruzagien aurka borrokatzen zara eta bide berriak irekitzen dituzten objektuak aurkitzen dituzu.
+
+Batocerak SDL ataka joko autonomo gisa exekutatzen du. Edukia deskargatzeko tresnan dago eskuragarri.</text>
+			<text lang="gl">Hydra Castle Labyrinth é un xogo de acción e plataformas en 2D creado por E. Hashimoto e publicado en 2011. Exploras un castelo cheo de pasadizos, enfróntaste a xefes e atopas obxectos que abren novas rutas.
+
+Batocera executa o port SDL como xogo independente, dispoñible no descargador de contido.</text>
+			<text lang="fr">Hydra Castle Labyrinth est un jeu d’action et de plates-formes en 2D créé par E. Hashimoto et sorti en 2011. Vous explorez un château rempli de passages, affrontez des boss et trouvez des objets qui ouvrent de nouveaux chemins.
+
+Batocera lance le portage SDL comme jeu autonome, disponible dans le téléchargeur de contenu.</text>
+			<text lang="pt">Hydra Castle Labyrinth é um jogo de ação e plataformas em 2D criado por E. Hashimoto e lançado em 2011. Exploras um castelo cheio de passagens, enfrentas bosses e encontras objetos que abrem novos caminhos.
+
+O Batocera executa o port SDL como jogo autónomo, disponível no gestor de transferências de conteúdos.</text>
+			<text lang="it">Hydra Castle Labyrinth è un gioco d’azione e piattaforme in 2D creato da E. Hashimoto e pubblicato nel 2011. Esplori un castello pieno di passaggi, affronti boss e trovi oggetti che aprono nuove vie.
+
+Batocera esegue il port SDL come gioco autonomo, disponibile tramite lo strumento per scaricare contenuti.</text>
+			<text lang="de">Hydra Castle Labyrinth ist ein 2D-Action-Plattformspiel von E. Hashimoto aus dem Jahr 2011. Du erkundest ein Schloss voller Gänge, kämpfst gegen Bosse und findest Gegenstände, die neue Wege öffnen.
+
+Batocera führt die SDL-Portierung als eigenständiges Spiel aus. Sie ist über den Inhalts-Downloader verfügbar.</text>
+			<text lang="pl">Hydra Castle Labyrinth to platformowa gra akcji 2D stworzona przez E. Hashimoto i wydana w 2011 roku. Eksplorujesz zamek pełen przejść, walczysz z bossami i znajdujesz przedmioty otwierające nowe drogi.
+
+Batocera uruchamia port SDL jako samodzielną grę, dostępną w narzędziu do pobierania zawartości.</text>
+			<text lang="ru">Hydra Castle Labyrinth — двумерный экшен-платформер, созданный Э. Хасимото и выпущенный в 2011 году. Вы исследуете замок с запутанными проходами, сражаетесь с боссами и находите предметы, открывающие новые пути.
+
+Batocera запускает SDL-порт как самостоятельную игру, доступную через загрузчик контента.</text>
+			<text lang="zh">Hydra Castle Labyrinth 是 E. Hashimoto 创作、于 2011 年发布的 2D 动作平台游戏。玩家探索通道纵横的城堡，与头目战斗，并寻找能打开新路线的道具。
+
+Batocera 将 SDL 移植版作为独立游戏运行，可通过内容下载器获取。</text>
+			<text lang="ja">Hydra Castle LabyrinthはE. Hashimotoが制作し、2011年に公開した2Dアクションゲームです。入り組んだ城を探索し、ボスと戦いながら、新たな道を開くアイテムを見つけます。
+
+BatoceraではSDL移植版が単体のゲームとして動作し、コンテンツダウンローダーから入手できます。</text>
+			<text lang="ar">Hydra Castle Labyrinth لعبة منصات وحركة ثنائية الأبعاد ابتكرها E. Hashimoto وصدرت عام 2011. تستكشف قلعة مليئة بالممرات وتواجه الزعماء وتعثر على عناصر تفتح مسارات جديدة.
+
+يشغّل Batocera نسخة SDL كلعبة مستقلة متاحة عبر أداة تنزيل المحتوى.</text>
+			<text lang="he">Hydra Castle Labyrinth הוא משחק פעולה ופלטפורמה דו־ממדי שיצר א׳ השימוטו ויצא ב-2011. חוקרים טירה מלאה במעברים, נלחמים בבוסים ומוצאים חפצים שפותחים דרכים חדשות.
+
+Batocera מריצה את גרסת SDL כמשחק עצמאי שאפשר להוריד דרך כלי הורדת התוכן.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>293C45</color>
+			<colorEnd>574033</colorEnd>
+		</image>
+	</view>
+</theme>

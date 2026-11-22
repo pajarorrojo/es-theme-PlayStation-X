@@ -1,0 +1,65 @@
+<!-- Hardware photo from AKIBA PC Hotline!, cropped and masked for the theme.
+https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1371267.html
+Super MZ wordmark extracted from the original Sharp catalogue.
+https://mzakd.cool.coocan.jp/mzcatarog/mzcl125.html -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sharp MZ-2500</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sharp released the MZ-2500 in Japan in 1985 under the name Super MZ. This 8-bit computer used a Z80B processor running at 6 MHz.
+
+The original MZ-2511 and MZ-2521 models had one or two 3.5-inch floppy drives respectively. Both offered compatibility modes for the MZ-80B and MZ-2000.</text>
+			<text lang="es">Sharp lanzó el MZ-2500 en Japón en 1985 con el nombre Super MZ. Este ordenador de 8 bits utilizaba un procesador Z80B a 6 MHz.
+
+Los modelos originales MZ-2511 y MZ-2521 incorporaban una y dos disqueteras de 3,5 pulgadas respectivamente. Ambos ofrecían modos de compatibilidad con el MZ-80B y el MZ-2000.</text>
+			<text lang="ca">Sharp va llançar l’MZ-2500 al Japó el 1985 amb el nom Super MZ. Aquest ordinador de 8 bits utilitzava un processador Z80B a 6 MHz.
+
+Els models originals MZ-2511 i MZ-2521 incorporaven una i dues disqueteres de 3,5 polzades, respectivament. Tots dos oferien modes de compatibilitat amb l’MZ-80B i l’MZ-2000.</text>
+			<text lang="eu">Sharpek MZ-2500 Japonian kaleratu zuen 1985ean, Super MZ izenarekin. 8 biteko ordenagailuak 6 MHz-eko Z80B prozesadorea zuen.
+
+Jatorrizko MZ-2511 eta MZ-2521 modeloek 3,5 hazbeteko diskete-unitate bat eta bi zituzten, hurrenez hurren. Biek MZ-80B eta MZ-2000 modeloekiko bateragarritasun moduak zituzten.</text>
+			<text lang="gl">Sharp lanzou o MZ-2500 no Xapón en 1985 co nome Super MZ. Este ordenador de 8 bits empregaba un procesador Z80B a 6 MHz.
+
+Os modelos orixinais MZ-2511 e MZ-2521 incorporaban unha e dúas disqueteiras de 3,5 polgadas, respectivamente. Ambos ofrecían modos de compatibilidade co MZ-80B e co MZ-2000.</text>
+			<text lang="fr">Sharp a lancé le MZ-2500 au Japon en 1985 sous le nom de Super MZ. Cet ordinateur 8 bits utilisait un processeur Z80B cadencé à 6 MHz.
+
+Les modèles d’origine MZ-2511 et MZ-2521 intégraient respectivement un et deux lecteurs de disquettes de 3,5 pouces. Tous deux proposaient des modes de compatibilité avec les MZ-80B et MZ-2000.</text>
+			<text lang="pt">A Sharp lançou o MZ-2500 no Japão em 1985 com o nome Super MZ. Este computador de 8 bits usava um processador Z80B a 6 MHz.
+
+Os modelos originais MZ-2511 e MZ-2521 incluíam uma e duas unidades de disquetes de 3,5 polegadas, respetivamente. Ambos ofereciam modos de compatibilidade com o MZ-80B e o MZ-2000.</text>
+			<text lang="it">Sharp lanciò l’MZ-2500 in Giappone nel 1985 con il nome Super MZ. Questo computer a 8 bit utilizzava un processore Z80B a 6 MHz.
+
+I modelli originali MZ-2511 e MZ-2521 disponevano rispettivamente di una e due unità per floppy disk da 3,5 pollici. Entrambi offrivano modalità di compatibilità con MZ-80B e MZ-2000.</text>
+			<text lang="de">Sharp brachte den MZ-2500 1985 unter dem Namen Super MZ in Japan auf den Markt. Der 8-Bit-Rechner verwendete einen Z80B-Prozessor mit 6 MHz.
+
+Die ursprünglichen Modelle MZ-2511 und MZ-2521 hatten ein beziehungsweise zwei 3,5-Zoll-Diskettenlaufwerke. Beide boten Kompatibilitätsmodi für den MZ-80B und den MZ-2000.</text>
+			<text lang="pl">Sharp wprowadził MZ-2500 na rynek japoński w 1985 roku pod nazwą Super MZ. Ten 8-bitowy komputer korzystał z procesora Z80B taktowanego zegarem 6 MHz.
+
+Pierwsze modele MZ-2511 i MZ-2521 miały odpowiednio jedną i dwie stacje dyskietek 3,5 cala. Oba oferowały tryby zgodności z MZ-80B i MZ-2000.</text>
+			<text lang="ru">Sharp выпустила MZ-2500 в Японии в 1985 году под названием Super MZ. Этот 8-битный компьютер оснащался процессором Z80B с частотой 6 МГц.
+
+Первые модели MZ-2511 и MZ-2521 имели один и два дисковода для 3,5-дюймовых дискет соответственно. Обе поддерживали режимы совместимости с MZ-80B и MZ-2000.</text>
+			<text lang="zh">夏普于 1985 年在日本以 Super MZ 的名称推出 MZ-2500。这台 8 位电脑采用 6 MHz 的 Z80B 处理器。
+
+首发的 MZ-2511 和 MZ-2521 分别配有一台和两台 3.5 英寸软驱，均提供 MZ-80B 和 MZ-2000 兼容模式。</text>
+			<text lang="ja">シャープは1985年、Super MZの愛称でMZ-2500を日本で発売しました。6 MHzのZ80Bを搭載した8ビットパソコンです。
+
+初期モデルのMZ-2511とMZ-2521は、3.5インチフロッピーディスクドライブをそれぞれ1基と2基搭載していました。どちらもMZ-80BとMZ-2000の互換モードを備えていました。</text>
+			<text lang="ar">أطلقت شارب حاسوب MZ-2500 في اليابان عام 1985 باسم Super MZ. استخدم هذا الحاسوب ذو الثمانية بتات معالج Z80B بتردد 6 ميغاهرتز.
+
+ضم الطرازان الأصليان MZ-2511 وMZ-2521 محركًا واحدًا ومحركين للأقراص المرنة مقاس 3.5 بوصة على الترتيب. وقدّم كلاهما أوضاع توافق مع MZ-80B وMZ-2000.</text>
+			<text lang="he">שארפ השיקה ביפן את MZ-2500 ב-1985 בשם Super MZ. מחשב 8 הסיביות צויד במעבד Z80B בתדר 6 מגה־הרץ.
+
+הדגמים הראשונים MZ-2511 ו-MZ-2521 כללו כונן תקליטונים אחד ושני כוננים בגודל 3.5 אינץ׳ בהתאמה. שניהם הציעו מצבי תאימות ל-MZ-80B ול-MZ-2000.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>304B7C</color>
+			<colorEnd>171C30</colorEnd>
+		</image>
+	</view>
+</theme>

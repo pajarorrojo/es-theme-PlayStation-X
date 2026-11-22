@@ -1,0 +1,63 @@
+<!-- Game: https://store.steampowered.com/app/584400/Sonic_Mania/
+Port: https://wiki.batocera.org/systems:sonic-mania -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Sonic Mania</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Sega released Sonic Mania in 2017. This 2D platformer lets you play as Sonic, Tails or Knuckles through new zones and reimagined stages from the series’ Mega Drive era.
+
+Batocera runs it as a native port based on the RSDKv5 engine. The port requires the Data.rsdk file from a copy of the original game.</text>
+			<text lang="es">Sega publicó Sonic Mania en 2017. En este juego de plataformas en 2D puedes jugar con Sonic, Tails o Knuckles en zonas nuevas y en versiones renovadas de niveles clásicos de la época de Mega Drive.
+
+Batocera lo ejecuta como port nativo basado en el motor RSDKv5. El port requiere el archivo Data.rsdk de una copia del juego original.</text>
+			<text lang="ca">Sega va publicar Sonic Mania el 2017. En aquest joc de plataformes en 2D pots jugar amb Sonic, Tails o Knuckles en zones noves i en versions renovades de nivells clàssics de l’època de Mega Drive.
+
+Batocera l’executa com a port natiu basat en el motor RSDKv5. El port necessita el fitxer Data.rsdk d’una còpia del joc original.</text>
+			<text lang="eu">Segak Sonic Mania argitaratu zuen 2017an. 2D plataformako joko honetan Sonic, Tails edo Knucklesekin joka daiteke, eremu berrietan eta Mega Drive garaiko maila klasikoen bertsio berrituetan.
+
+Batocerak RSDKv5 motorrean oinarritutako ataka natibo gisa exekutatzen du. Atakak jatorrizko jokoaren kopia bateko Data.rsdk fitxategia behar du.</text>
+			<text lang="gl">Sega publicou Sonic Mania en 2017. Neste xogo de plataformas en 2D podes xogar con Sonic, Tails ou Knuckles en zonas novas e en versións renovadas de niveis clásicos da época de Mega Drive.
+
+Batocera execútao como port nativo baseado no motor RSDKv5. O port precisa o ficheiro Data.rsdk dunha copia do xogo orixinal.</text>
+			<text lang="fr">Sega a sorti Sonic Mania en 2017. Ce jeu de plates-formes en 2D permet d’incarner Sonic, Tails ou Knuckles dans de nouvelles zones et des niveaux classiques de l’époque Mega Drive revisités.
+
+Batocera le lance via un portage natif basé sur le moteur RSDKv5. Ce portage nécessite le fichier Data.rsdk issu d’une copie du jeu d’origine.</text>
+			<text lang="pt">A Sega lançou Sonic Mania em 2017. Neste jogo de plataformas em 2D, podes jogar com Sonic, Tails ou Knuckles em zonas novas e em versões renovadas de níveis clássicos da era Mega Drive.
+
+O Batocera executa-o como um port nativo baseado no motor RSDKv5. O port requer o ficheiro Data.rsdk de uma cópia do jogo original.</text>
+			<text lang="it">Sega pubblicò Sonic Mania nel 2017. In questo platform 2D si può giocare nei panni di Sonic, Tails o Knuckles in zone inedite e in livelli classici dell’era Mega Drive rivisitati.
+
+Batocera lo esegue come port nativo basato sul motore RSDKv5. Il port richiede il file Data.rsdk di una copia del gioco originale.</text>
+			<text lang="de">Sega veröffentlichte Sonic Mania 2017. In diesem 2D-Plattformspiel durchquert man als Sonic, Tails oder Knuckles neue Zonen und neu gestaltete Klassiker aus der Mega-Drive-Ära.
+
+Batocera startet das Spiel als native Portierung auf Basis der RSDKv5-Engine. Dafür ist die Datei Data.rsdk aus einer Kopie des Originalspiels erforderlich.</text>
+			<text lang="pl">Sega wydała Sonic Mania w 2017 roku. W tej platformówce 2D można grać Sonikiem, Tailsem lub Knucklesem na nowych i odświeżonych klasycznych poziomach z czasów Mega Drive.
+
+Batocera uruchamia grę jako natywny port oparty na silniku RSDKv5. Port wymaga pliku Data.rsdk z kopii oryginalnej gry.</text>
+			<text lang="ru">Sega выпустила Sonic Mania в 2017 году. В этом двумерном платформере можно играть за Соника, Тейлза или Наклза и проходить новые зоны и переработанные классические уровни эпохи Mega Drive.
+
+Batocera запускает игру через нативный порт на базе движка RSDKv5. Для порта нужен файл Data.rsdk из копии оригинальной игры.</text>
+			<text lang="zh">世嘉于 2017 年发行《索尼克狂热》。在这款 2D 平台游戏中，玩家可以选择索尼克、塔尔斯或纳克鲁斯，挑战全新区域和重新设计的 Mega Drive 时代经典关卡。
+
+Batocera 通过基于 RSDKv5 引擎的原生移植版运行游戏。移植版需要原版游戏中的 Data.rsdk 文件。</text>
+			<text lang="ja">セガは2017年に『ソニックマニア』を発売しました。ソニック、テイルス、ナックルズを操作し、新規ゾーンやメガドライブ時代の名ステージを再構成したコースに挑む2Dアクションゲームです。
+
+Batoceraでは、RSDKv5エンジンをベースとしたネイティブ移植版で動作します。実行にはオリジナル版のData.rsdkファイルが必要です。</text>
+			<text lang="ar">نشرت سيغا لعبة Sonic Mania عام 2017. في لعبة المنصات ثنائية الأبعاد هذه يمكنك اللعب بسونيك أو تيلز أو ناكلز عبر مناطق جديدة ومراحل كلاسيكية من حقبة Mega Drive أُعيد تصميمها.
+
+يشغّلها Batocera عبر نسخة منقولة تعمل محليًا وتعتمد على محرك RSDKv5. وتتطلب هذه النسخة ملف Data.rsdk من نسخة من اللعبة الأصلية.</text>
+			<text lang="he">סגה הוציאה את Sonic Mania ב-2017. במשחק הפלטפורמה הדו־ממדי אפשר לשחק בתור סוניק, טיילס או נאקלס באזורים חדשים ובגרסאות מחודשות של שלבים קלאסיים מתקופת ה-Mega Drive.
+
+Batocera מריצה את המשחק באמצעות הסבה מקומית המבוססת על מנוע RSDKv5. ההסבה דורשת את הקובץ Data.rsdk מעותק של המשחק המקורי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>164CA2</color>
+			<colorEnd>D78023</colorEnd>
+		</image>
+	</view>
+</theme>

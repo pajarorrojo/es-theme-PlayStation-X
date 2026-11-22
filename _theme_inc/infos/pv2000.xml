@@ -1,0 +1,64 @@
+<!-- Hardware photo from MSX Wiki, cropped for the theme. Logo extracted from the same photograph.
+https://www.msx.org/wiki/Casio_PV-2000
+https://www.msx.org/wiki/images/5/58/Casio_PV-2000.jpg -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Casio PV-2000</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Casio released the PV-2000 in Japan in 1983 under the name RakuGaki. This home computer had a membrane keyboard, a processor compatible with the Z80 and an integrated C83-BASIC interpreter.
+
+It connected to a television and ran games from cartridges, including Galaga and Roc’n Rope. It had its own cartridge format.</text>
+			<text lang="es">Casio lanzó el PV-2000 en Japón en 1983 con el nombre RakuGaki. Este ordenador doméstico tenía un teclado de membrana, un procesador compatible con el Z80 y un intérprete C83-BASIC integrado.
+
+Se conectaba al televisor y ejecutaba juegos en cartucho, entre ellos Galaga y Roc’n Rope. Utilizaba su propio formato de cartuchos.</text>
+			<text lang="ca">Casio va llançar el PV-2000 al Japó el 1983 amb el nom RakuGaki. Aquest ordinador domèstic tenia un teclat de membrana, un processador compatible amb el Z80 i un intèrpret C83-BASIC integrat.
+
+Es connectava al televisor i executava jocs en cartutx, com Galaga i Roc’n Rope. Utilitzava un format de cartutx propi.</text>
+			<text lang="eu">Casiok PV-2000 Japonian merkaturatu zuen 1983an, RakuGaki izenarekin. Etxeko ordenagailuak mintzezko teklatua, Z80rekin bateragarria zen prozesadorea eta C83-BASIC interprete integratua zituen.
+
+Telebistara konektatzen zen eta kartutxoko jokoak exekutatzen zituen, besteak beste Galaga eta Roc’n Rope. Bere kartutxo-formatua erabiltzen zuen.</text>
+			<text lang="gl">Casio lanzou o PV-2000 no Xapón en 1983 co nome RakuGaki. Este ordenador doméstico tiña un teclado de membrana, un procesador compatible co Z80 e un intérprete C83-BASIC integrado.
+
+Conectábase ao televisor e executaba xogos en cartucho, entre eles Galaga e Roc’n Rope. Usaba o seu propio formato de cartuchos.</text>
+			<text lang="fr">Casio a lancé le PV-2000 au Japon en 1983 sous le nom de RakuGaki. Cet ordinateur familial avait un clavier à membrane, un processeur compatible Z80 et un interpréteur C83-BASIC intégré.
+
+Il se branchait sur un téléviseur et faisait tourner des jeux sur cartouche, dont Galaga et Roc’n Rope. Il utilisait son propre format de cartouches.</text>
+			<text lang="pt">A Casio lançou o PV-2000 no Japão em 1983 com o nome RakuGaki. Este computador doméstico tinha um teclado de membrana, um processador compatível com o Z80 e um interpretador C83-BASIC integrado.
+
+Ligava-se ao televisor e executava jogos em cartucho, entre eles Galaga e Roc’n Rope. Utilizava um formato de cartuchos próprio.</text>
+			<text lang="it">Casio lanciò il PV-2000 in Giappone nel 1983 con il nome RakuGaki. Questo home computer aveva una tastiera a membrana, un processore compatibile con lo Z80 e un interprete C83-BASIC integrato.
+
+Si collegava al televisore ed eseguiva giochi su cartuccia, tra cui Galaga e Roc’n Rope. Utilizzava un proprio formato di cartucce.</text>
+			<text lang="de">Casio brachte den PV-2000 1983 in Japan unter dem Namen RakuGaki auf den Markt. Der Heimcomputer hatte eine Folientastatur, einen Z80-kompatiblen Prozessor und einen integrierten C83-BASIC-Interpreter.
+
+Er wurde an einen Fernseher angeschlossen und spielte Module mit Titeln wie Galaga und Roc’n Rope ab. Er verwendete ein eigenes Modulformat.</text>
+			<text lang="pl">Casio wprowadziło PV-2000 na rynek japoński w 1983 roku pod nazwą RakuGaki. Ten komputer domowy miał klawiaturę membranową, procesor zgodny z Z80 i wbudowany interpreter C83-BASIC.
+
+Podłączało się go do telewizora, a gry, w tym Galaga i Roc’n Rope, uruchamiało się z kartridży. Komputer używał własnego formatu kartridży.</text>
+			<text lang="ru">Компания Casio выпустила PV-2000 в Японии в 1983 году под названием RakuGaki. Этот домашний компьютер имел мембранную клавиатуру, процессор, совместимый с Z80, и встроенный интерпретатор C83-BASIC.
+
+Компьютер подключался к телевизору и запускал игры с картриджей, в том числе Galaga и Roc’n Rope. Он использовал собственный формат картриджей.</text>
+			<text lang="zh">卡西欧于 1983 年在日本推出了名为 RakuGaki 的 PV-2000。这款家用电脑配有薄膜键盘、兼容 Z80 的处理器和内置的 C83-BASIC 解释器。
+
+电脑连接电视使用，通过专用卡带运行游戏，其中包括《Galaga》和《Roc’n Rope》。</text>
+			<text lang="ja">カシオは1983年に日本で家庭用コンピューターPV-2000を「楽がき」の名称で発売しました。メンブレンキーボード、Z80互換プロセッサー、C83-BASICインタープリターを搭載していました。
+
+テレビに接続し、専用カートリッジで『ギャラガ』や『ロックンロープ』などのゲームを遊べました。</text>
+			<text lang="ar">أطلقت Casio جهاز PV-2000 في اليابان عام 1983 باسم RakuGaki. ضم هذا الحاسوب المنزلي لوحة مفاتيح غشائية ومعالجًا متوافقًا مع Z80 ومفسر C83-BASIC مدمجًا.
+
+كان يتصل بالتلفاز ويشغّل ألعابًا على خراطيش مثل Galaga وRoc’n Rope. واستخدم صيغة خراطيش خاصة به.</text>
+			<text lang="he">Casio השיקה את PV-2000 ביפן ב-1983 בשם RakuGaki. המחשב הביתי כלל מקלדת ממברנה, מעבד תואם Z80 ומפרש C83-BASIC מובנה.
+
+המחשב התחבר לטלוויזיה והריץ משחקים ממחסניות, ובהם Galaga ו-Roc’n Rope. הוא השתמש בפורמט מחסניות ייעודי.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>EAE6D7</color>
+			<colorEnd>A1B8D0</colorEnd>
+		</image>
+	</view>
+</theme>

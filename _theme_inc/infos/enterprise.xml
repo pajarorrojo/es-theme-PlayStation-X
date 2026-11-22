@@ -1,0 +1,61 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="system_name" extra="true">
+			<text>Enterprise</text>
+		</text>
+		<text name="system_description" extra="true">
+			<text>Enterprise Computers brought the Enterprise home computer to market in 1985. Both models used a 4 MHz Zilog Z80 processor. The Enterprise 64 came with 64 KB of RAM and the Enterprise 128 with 128 KB.
+
+The Nick and Dave chips handled graphics and sound, respectively. The computer featured a built-in joystick and came with the IS-BASIC interpreter on a ROM cartridge.</text>
+			<text lang="es">Enterprise Computers comercializó el ordenador doméstico Enterprise en 1985. Ambos modelos usaban un procesador Zilog Z80 a 4 MHz. El Enterprise 64 tenía 64 KB de RAM y el Enterprise 128, 128 KB.
+
+Los chips Nick y Dave se encargaban de los gráficos y del sonido, respectivamente. El ordenador incorporaba un joystick y se suministraba con el intérprete IS-BASIC en un cartucho ROM.</text>
+			<text lang="ca">Enterprise Computers va comercialitzar l’ordinador domèstic Enterprise el 1985. Tots dos models utilitzaven un processador Zilog Z80 a 4 MHz. L’Enterprise 64 tenia 64 KB de RAM i l’Enterprise 128, 128 KB.
+
+Els xips Nick i Dave s’encarregaven dels gràfics i del so, respectivament. L’ordinador incorporava un joystick i incloïa l’intèrpret IS-BASIC en un cartutx ROM.</text>
+			<text lang="eu">Enterprise Computersek 1985ean merkaturatu zuen Enterprise etxeko ordenagailua. Bi modeloek 4 MHz-eko Zilog Z80 prozesadorea zuten. Enterprise 64ak 64 KB RAM zituen, eta Enterprise 128ak 128 KB.
+
+Nick eta Dave txipek grafikoak eta soinua kudeatzen zituzten, hurrenez hurren. Ordenagailuak joystick integratua zuen eta IS-BASIC interpretea ROM kartutxo batean zekarren.</text>
+			<text lang="gl">Enterprise Computers comercializou o ordenador doméstico Enterprise en 1985. Ambos os modelos usaban un procesador Zilog Z80 a 4 MHz. O Enterprise 64 tiña 64 KB de RAM e o Enterprise 128, 128 KB.
+
+Os chips Nick e Dave encargábanse dos gráficos e do son, respectivamente. O ordenador incorporaba un joystick e incluía o intérprete IS-BASIC nun cartucho ROM.</text>
+			<text lang="fr">Enterprise Computers a commercialisé l’ordinateur familial Enterprise en 1985. Les deux modèles utilisaient un processeur Zilog Z80 à 4 MHz. L’Enterprise 64 disposait de 64 Ko de RAM et l’Enterprise 128 de 128 Ko.
+
+Les puces Nick et Dave géraient respectivement les graphismes et le son. L’ordinateur intégrait un joystick et était livré avec l’interpréteur IS-BASIC sur cartouche ROM.</text>
+			<text lang="pt">A Enterprise Computers lançou o computador doméstico Enterprise em 1985. Ambos os modelos usavam um processador Zilog Z80 a 4 MHz. O Enterprise 64 tinha 64 KB de RAM e o Enterprise 128 tinha 128 KB.
+
+Os chips Nick e Dave tratavam dos gráficos e do som, respetivamente. O computador incluía um joystick integrado e o interpretador IS-BASIC num cartucho ROM.</text>
+			<text lang="it">Enterprise Computers commercializzò l’home computer Enterprise nel 1985. Entrambi i modelli usavano un processore Zilog Z80 a 4 MHz. L’Enterprise 64 aveva 64 KB di RAM e l’Enterprise 128 ne aveva 128.
+
+I chip Nick e Dave gestivano rispettivamente la grafica e il suono. Il computer aveva un joystick integrato e veniva fornito con l’interprete IS-BASIC su cartuccia ROM.</text>
+			<text lang="de">Enterprise Computers brachte den Heimcomputer Enterprise 1985 auf den Markt. Beide Modelle nutzten einen Zilog Z80 mit 4 MHz. Der Enterprise 64 hatte 64 KB RAM, der Enterprise 128 hatte 128 KB.
+
+Die Chips Nick und Dave waren für Grafik und Ton zuständig. Der Computer hatte einen eingebauten Joystick und wurde mit dem IS-BASIC-Interpreter auf einem ROM-Modul ausgeliefert.</text>
+			<text lang="pl">Enterprise Computers wprowadziła komputer domowy Enterprise na rynek w 1985 roku. Oba modele korzystały z procesora Zilog Z80 o taktowaniu 4 MHz. Enterprise 64 miał 64 KB RAM, a Enterprise 128 miał 128 KB.
+
+Układy Nick i Dave odpowiadały odpowiednio za grafikę i dźwięk. Komputer miał wbudowany joystick, a interpreter IS-BASIC dostarczano na kartridżu ROM.</text>
+			<text lang="ru">Компания Enterprise Computers выпустила домашний компьютер Enterprise в 1985 году. Обе модели использовали процессор Zilog Z80 с частотой 4 МГц. У Enterprise 64 было 64 КБ оперативной памяти, а у Enterprise 128 — 128 КБ.
+
+Микросхемы Nick и Dave отвечали за графику и звук соответственно. Компьютер имел встроенный джойстик и поставлялся с интерпретатором IS-BASIC на картридже ПЗУ.</text>
+			<text lang="zh">Enterprise Computers 于 1985 年推出 Enterprise 家用电脑。两款机型均采用 4 MHz 的 Zilog Z80 处理器。Enterprise 64 配有 64 KB 内存，Enterprise 128 配有 128 KB 内存。
+
+Nick 和 Dave 芯片分别负责图形和声音。电脑配有内置摇杆，并随附装有 IS-BASIC 解释器的 ROM 卡带。</text>
+			<text lang="ja">Enterprise Computersは1985年に家庭用コンピューターのEnterpriseを発売しました。両モデルとも4 MHzのZilog Z80を採用し、Enterprise 64は64 KB、Enterprise 128は128 KBのRAMを搭載していました。
+
+NickとDaveの各チップが、それぞれグラフィックスと音声を担当しました。本体にはジョイスティックが組み込まれ、IS-BASICインタープリターはROMカートリッジで付属しました。</text>
+			<text lang="ar">طرحت Enterprise Computers الحاسوب المنزلي Enterprise عام 1985. استخدم الطرازان معالج Zilog Z80 بتردد 4 ميغاهرتز. جاء Enterprise 64 بذاكرة RAM سعتها 64 كيلوبايت، وEnterprise 128 بسعة 128 كيلوبايت.
+
+تولت شريحتا Nick وDave معالجة الرسوم والصوت على الترتيب. ضم الحاسوب عصا تحكم مدمجة، وأُرفق به مفسر IS-BASIC على خرطوشة ROM.</text>
+			<text lang="he">Enterprise Computers השיקה את המחשב הביתי Enterprise ב-1985. שני הדגמים השתמשו במעבד Zilog Z80 בתדר 4 מגה־הרץ. ל-Enterprise 64 היו 64 קילובייט של זיכרון RAM, ול-Enterprise 128 היו 128 קילובייט.
+
+השבבים Nick ו-Dave טיפלו בגרפיקה ובצליל, בהתאמה. המחשב כלל ג׳ויסטיק מובנה והגיע עם מפרש IS-BASIC במחסנית ROM.</text>
+		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>172649</color>
+			<colorEnd>255C55</colorEnd>
+		</image>
+	</view>
+</theme>

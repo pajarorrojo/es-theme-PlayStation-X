@@ -9,13 +9,30 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<text name="system_description" extra="true">
 			<text>An open-source port of Prince of Persia, based on the disassembly of the DOS version, extended with new features.</text>
-			<text lang="es,gl,ca,eu">Un port de código abierto del famoso videojuego Prince Of Persia, ampliado con nuevas características</text>
+			<text lang="es">Un port de código abierto del famoso videojuego Prince Of Persia, ampliado con nuevas características</text>
+			<text lang="gl">Un porto de código aberto do famoso videoxogo Prince Of Persia, ampliado con novas características</text>
+			<text lang="ca">Un port de codi obert del famós videojoc Prince Of Persia, ampliat amb noves característiques</text>
+			<text lang="eu">Prince Of Persia bideo-joko ospetsuaren iturri irekia, ezaugarri berriekin zabalduta</text>
 			<text lang="fr">Un port open-source de Prince of Persia, basé sur le démontage de la version DOS, étendu avec de nouvelles fonctionnalités.</text>
 			<text lang="pt">Um porte de código aberto do Prince of Persia, baseado na desmontagem da versão DOS, ampliado com novos recursos. </text>
+			<text lang="it">Un port open source di Prince of Persia, basato sul disassemblaggio della versione DOS, esteso con nuove funzionalità.</text>
+			<text lang="de">Eine Open-Source-Portierung von Prince of Persia, basierend auf der Disassemblierung der DOS-Version, erweitert um neue Funktionen.</text>
+			<text lang="pl">Otwarty port gry Prince of Persia, oparty na dezasemblacji wersji DOS, rozszerzony o nowe funkcje.</text>
+			<text lang="ru">Порт Prince of Persia с открытым исходным кодом, основанный на дизассемблере версии для DOS, дополненный новыми функциями.</text>
+			<text lang="zh">波斯王子的开源移植，基于DOS版本的反汇编，扩展了新功能。</text>
+			<text lang="ja">Prince of Persia のオープンソース ポート。DOS バージョンの逆アセンブリに基づいており、新機能が拡張されています。</text>
+			<text lang="ar">منفذ مفتوح المصدر لأمير بلاد فارس، يعتمد على تفكيك إصدار DOS، ممتد بميزات جديدة.</text>
+			<text lang="he">נמל קוד פתוח של Prince of Persia, המבוסס על פירוק גרסת ה-DOS, מורחב עם תכונות חדשות.</text>
 		</text>
 
 		<text name="system_name" extra="true">
 			<text>SDLPoP</text>
 		</text>
+	</view>
+	<view name="system,detailed, grid">
+		<image name="linea-inferior" extra="static">
+			<color>FFCC00</color>
+			<colorEnd>FFE066</colorEnd>
+		</image>
 	</view>
 </theme>

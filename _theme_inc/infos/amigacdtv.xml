@@ -8,9 +8,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		
 		<text name="system_description" extra="true">
 			<text>Amiga CDTV (acronym for Commodore Dynamic Total Vision) was a model of the Commodore Amiga personal computer released in March 1991, being the first console in history to have a factory-built CD player.</text>
-			<text lang="es,gl,ca,eu">Amiga CDTV (acrónimo de Commodore Dynamic Total Vision) fue un modelo de la computadora personal Commodore Amiga lanzada en marzo de 1991, siendo la primera consola en la historia en tener un reproductor de CD de fábrica.</text>
+			<text lang="es">Amiga CDTV (acrónimo de Commodore Dynamic Total Vision) fue un modelo de la computadora personal Commodore Amiga lanzada en marzo de 1991, siendo la primera consola en la historia en tener un reproductor de CD de fábrica.</text>
+			<text lang="gl">Amiga CDTV (acrónimo de Commodore Dynamic Total Vision) foi un modelo do ordenador persoal Commodore Amiga lanzado en marzo de 1991, sendo a primeira consola na historia en ter un reproductor de CD de fábrica.</text>
+			<text lang="ca">Amiga CDTV (acrònim de Commodore Dynamic Total Vision) va ser un model de l'ordinador personal Commodore Amiga llançat el març de 1991, sent la primera consola a la història en tenir un reproductor de CD de fàbrica.</text>
+			<text lang="eu">Amiga CDTV (Commodore Dynamic Total Vision izen laburpena) 1991ko martxoan kaleratu zen Commodore Amiga ordenagailu pertsonalaren eredu bat izan zen, historiako lehen kontsola izanik fabrikatutako CD-jogailua duena.</text>
 			<text lang="fr">Amiga CDTV (acronyme de Commodore Dynamic Total Vision) est un modèle d'ordinateur personnel Commodore Amiga lancé en mars 1991, la première console de l'histoire à disposer d'un lecteur de CD fabriqué en usine.</text>
 			<text lang="pt">O Amiga CDTV (acrônimo para Commodore Dynamic Total Vision) foi um modelo do computador pessoal Commodore Amiga lançado em março de 1991, sendo o primeiro console da história, a ter um leitor de CDs de fábrica.</text>
+			<text lang="it">Amiga CDTV (acronimo di Commodore Dynamic Total Vision) era un modello del personal computer Commodore Amiga rilasciato nel marzo 1991, essendo la prima console nella storia ad avere un lettore CD costruito in fabbrica.</text>
+			<text lang="de">Amiga CDTV (Abkürzung für Commodore Dynamic Total Vision) war ein Modell des Commodore Amiga-Personalcomputers, das im März 1991 auf den Markt kam und die erste Konsole in der Geschichte war, die über einen werkseitig hergestellten CD-Player verfügte.</text>
+			<text lang="pl">Amiga CDTV (akronim od Commodore Dynamic Total Vision) to model komputera osobistego Commodore Amiga wydany w marcu 1991 roku, będący pierwszą konsolą w historii posiadającą fabrycznie wbudowany odtwarzacz CD.</text>
+			<text lang="ru">Amiga CDTV (аббревиатура от Commodore Dynamic Total Vision) — модель персонального компьютера Commodore Amiga, выпущенная в марте 1991 года, первая консоль в истории, оснащенная заводским проигрывателем компакт-дисков.</text>
+			<text lang="zh">Amiga CDTV（Commodore Dynamic Total Vision 的缩写）是 1991 年 3 月发布的 Commodore Amiga 个人电脑的一个型号，是历史上第一台配备工厂内置 CD 播放器的游戏机。</text>
+			<text lang="ja">Amiga CDTV (Commodore Dynamic Total Vision の頭字語) は、1991 年 3 月にリリースされた Commodore Amiga パーソナル コンピュータのモデルで、工場で製造された CD プレーヤーを備えた史上初のコンソールでした。</text>
+			<text lang="ar">Amiga CDTV (اختصار لـ Commodore Dynamic Total Vision) كان نموذجًا للكمبيوتر الشخصي Commodore Amiga الذي تم إصداره في مارس 1991، وهو أول وحدة تحكم في التاريخ تحتوي على مشغل أقراص مضغوطة مصنوع في المصنع.</text>
+			<text lang="he">Amiga CDTV (ראשי תיבות של Commodore Dynamic Total Vision) היה דגם של המחשב האישי Commodore Amiga שיצא במרץ 1991, בהיותו הקונסולה הראשונה בהיסטוריה שיש לה נגן CD שנבנה במפעל.</text>
 		</text>
 
 		<text name="system_name" extra="true">
