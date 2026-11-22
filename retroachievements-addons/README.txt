@@ -15,7 +15,7 @@ Installation
 3. Connect to Batocera over SSH.
 4. Run the following command, changing the folder name if yours is different:
 
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
 
 After installation, choose what to display in the theme settings. The addon
 checks for changes after you exit a game and updates the theme automatically by

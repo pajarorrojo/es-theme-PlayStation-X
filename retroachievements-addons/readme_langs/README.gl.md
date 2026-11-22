@@ -10,7 +10,7 @@ A versión 44 inclúe un complemento opcional que conecta PlayStation-X con Retr
 4. Executa o seguinte comando. O exemplo usa o nome do cartafol do ZIP de GitHub; cámbiao se o teu tema ten outro nome.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. Se a instalación ten éxito, recargarase automaticamente a lista de xogos e aparecerán os teus puntos de RetroAchievements e as novas opcións.

@@ -10,7 +10,7 @@ Version 44 enthält ein optionales Addon, das PlayStation-X mit RetroAchievement
 4. Führe den folgenden Befehl aus. Das Beispiel verwendet den Ordnernamen des GitHub-ZIPs; ändere ihn, falls dein Theme-Ordner anders heißt.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. Bei erfolgreicher Installation wird die Spieleliste automatisch neu geladen und deine RetroAchievements-Punkte sowie die neuen Optionen erscheinen.

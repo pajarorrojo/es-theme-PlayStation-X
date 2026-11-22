@@ -10,7 +10,7 @@
 4. Exekutatu komando hau. Adibideak GitHubeko ZIP karpetaren izena darabil; aldatu zure temaren karpetak beste izen bat badu.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. Instalazioa ondo amaitzen bada, joko-zerrenda automatikoki birkargatuko da eta zure RetroAchievements puntuak eta aukera berriak agertuko dira.

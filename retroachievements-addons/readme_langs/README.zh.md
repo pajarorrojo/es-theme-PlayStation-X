@@ -10,7 +10,7 @@
 4. 运行以下命令。 示例使用 GitHub ZIP 的文件夹名称；如果主题文件夹名称不同，请修改该名称。
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. 安装成功后，游戏列表会自动重新加载，并显示你的 RetroAchievements 积分和新选项。

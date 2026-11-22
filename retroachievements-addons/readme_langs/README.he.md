@@ -10,7 +10,7 @@
 4. הריצו את הפקודה הבאה. הדוגמה משתמשת בשם התיקייה של ZIP מ-GitHub; שנו אותו אם לתיקיית ערכת הנושא שם אחר.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. אם ההתקנה תצליח, רשימת המשחקים תיטען מחדש אוטומטית ונקודות RetroAchievements שלך והאפשרויות החדשות יופיעו.

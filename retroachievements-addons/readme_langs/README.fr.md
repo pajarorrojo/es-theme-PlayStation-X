@@ -10,7 +10,7 @@ La version 44 comprend une extension facultative reliant PlayStation-X à RetroA
 4. Exécutez la commande suivante. L’exemple utilise le nom du dossier du ZIP GitHub ; adaptez-le si votre dossier porte un autre nom.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. Si l’installation réussit, la liste des jeux se rechargera automatiquement et vos points RetroAchievements ainsi que les nouvelles options apparaîtront.

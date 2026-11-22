@@ -10,7 +10,7 @@ La versió 44 inclou un addon opcional que connecta PlayStation-X amb RetroAchie
 4. Executa l’ordre següent. L’exemple usa el nom de la carpeta del ZIP de GitHub; canvia’l si el teu tema té un altre nom.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. Si la instal·lació té èxit, es recarregarà automàticament la llista de jocs i apareixeran els teus punts de RetroAchievements i les noves opcions.

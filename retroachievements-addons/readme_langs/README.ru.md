@@ -10,7 +10,7 @@
 4. Выполните следующую команду. В примере указано имя папки из ZIP-архива GitHub; измените его, если папка темы называется иначе.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X-master/retroachievements-addons/ra-addon.py install
+   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
    ```
 
 5. После успешной установки список игр автоматически перезагрузится и появятся ваши очки RetroAchievements и новые параметры.
