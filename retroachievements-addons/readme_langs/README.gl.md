@@ -58,10 +58,10 @@ Cando hai datos do complemento dispoñibles, a pantalla de carga mostra o logo d
 
   | Estado | Significado |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Superado (Softcore) | Xogo superado en modo Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Superado (Hardcore) | Xogo superado en modo Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Completado | Todos os logros obtidos en Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Dominado | Todos os logros obtidos en Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Superado (Softcore) | Xogo superado en modo Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Superado (Hardcore) | Xogo superado en modo Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completado | Todos os logros obtidos en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Dominado | Todos os logros obtidos en Hardcore. |
 
 As coroas poden aparecer nas tarxetas, na liña de información e na pantalla de carga cando hai datos dispoñibles.
 

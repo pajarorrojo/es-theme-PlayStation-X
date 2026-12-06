@@ -58,10 +58,10 @@ Cuando hay datos del addon disponibles, la pantalla de carga muestra el logo de 
 
   | Estado | Significado |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Superado (Softcore) | Juego superado en modo Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Superado (Hardcore) | Juego superado en modo Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Completado | Todos los logros obtenidos en Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Maestría | Todos los logros obtenidos en Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Superado (Softcore) | Juego superado en modo Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Superado (Hardcore) | Juego superado en modo Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completado | Todos los logros obtenidos en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Maestría | Todos los logros obtenidos en Hardcore. |
 
 Las coronas pueden aparecer en tarjetas, en la línea de información y en la pantalla de carga cuando hay datos disponibles.
 

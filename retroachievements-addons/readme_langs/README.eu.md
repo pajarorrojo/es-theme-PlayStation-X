@@ -58,10 +58,10 @@ Gehigarriaren datuak eskuragarri daudenean, kargatzeko pantailak RetroAchievemen
 
   | Egoera | Esanahia |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Gainditua (Softcore) | Jokoa Softcore moduan gainditu da. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Gainditua (Hardcore) | Jokoa Hardcore moduan gainditu da. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Osatua | Lorpen guztiak Softcore-n lortu dira. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Menperatua | Lorpen guztiak Hardcore-n lortu dira. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Gainditua (Softcore) | Jokoa Softcore moduan gainditu da. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Gainditua (Hardcore) | Jokoa Hardcore moduan gainditu da. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Osatua | Lorpen guztiak Softcore-n lortu dira. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Menperatua | Lorpen guztiak Hardcore-n lortu dira. |
 
 ### RetroAchievements-eko azken jarduera
 

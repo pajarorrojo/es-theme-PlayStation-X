@@ -58,10 +58,10 @@ Quando i dati dell’addon sono disponibili, la schermata di caricamento mostra 
 
   | Stato | Significato |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Completato (Softcore) | Gioco completato in modalità Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Completato (Hardcore) | Gioco completato in modalità Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Completo | Tutti gli obiettivi ottenuti in Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Maestria | Tutti gli obiettivi ottenuti in Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Completato (Softcore) | Gioco completato in modalità Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Completato (Hardcore) | Gioco completato in modalità Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completo | Tutti gli obiettivi ottenuti in Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Maestria | Tutti gli obiettivi ottenuti in Hardcore. |
 
 ### Attività recente di RetroAchievements
 

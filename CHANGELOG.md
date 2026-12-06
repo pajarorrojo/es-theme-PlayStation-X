@@ -4,16 +4,15 @@ Version 44.1 (Dec 6, 2026)
 - New: **Latest trophy.** The system and collection ticker shows the game where you last unlocked an achievement and its earned/total trophy count.
 - New: **Latest game finished.** The ticker shows the last game to earn a completion crown and its RetroAchievements award level.
 - New: **Close to mastered.** The ticker highlights an installed game with three or fewer hardcore achievements remaining.
-- New: A theme option shows the trophy counter inside the selected carousel card in the PS4 and PS5 game lists. It is off by default.
+- New: A theme option shows the trophy counter inside the selected carousel card in the PS4 and PS5 game lists. It is On by default.
 - New: The icon row below the description shows earned and total trophies after a game has been launched with RetroAchievements at least once.
-- New: The game loading screen shows the earned/total trophy count next to the trophy icon when RetroAchievements data is available. If you have earned a completion crown for the game, it appears before the trophy.
 - New: The RetroAchievements addon can display a crown icon system to indicate completed games according to their RetroAchievements completion level: Beaten (casual, gray outline), Beaten (hardcore, gray fill), Completed (gold outline), and Mastered (gold fill).
+- New: The game loading screen shows the earned/total trophy count next to the trophy icon when RetroAchievements data is available. If you have earned a completion crown for the game, it appears before the trophy.
 - New: Added **Image slideshow** as the default featured image option, show the scrapped images of the game in a slideshow.
 - Fix: The PlayStation-X logo no longer appears behind the RetroAchievements avatar on the startup splash screen.
 - Fix: Corrected the sound effect that plays when opening the PS5 game list.
-- Fix: A single reload now applies new data.
+- Fix: A single reload now applies new RA data.
 - Change: Restyled the PS4 game list with smaller inactive cards so the selected game stands out.
-- Change: The trophy counter on the selected PS4 card is 10% larger and uses 75% opacity.
 - Change: The genre text and separator dot next to the rating stars are now white in game lists.
 - Change: Adjusted the selection frame in the PS5 view.
 - Added: Overlay art or characters for Space Invaders, Berzerk (Vectrex), Sauron, Twisted Metal and Ecco the Dolphin.

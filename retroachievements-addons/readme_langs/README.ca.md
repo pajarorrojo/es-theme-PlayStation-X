@@ -58,10 +58,10 @@ Quan hi ha dades de l’addon disponibles, la pantalla de càrrega mostra el log
 
   | Estat | Significat |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Superat (Softcore) | Joc superat en mode Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Superat (Hardcore) | Joc superat en mode Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Completat | Tots els assoliments obtinguts en Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Mestratge | Tots els assoliments obtinguts en Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Superat (Softcore) | Joc superat en mode Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Superat (Hardcore) | Joc superat en mode Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completat | Tots els assoliments obtinguts en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Mestratge | Tots els assoliments obtinguts en Hardcore. |
 
 Les corones poden aparèixer a les targetes, a la línia d’informació i a la pantalla de càrrega quan hi ha dades disponibles.
 

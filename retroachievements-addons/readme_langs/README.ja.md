@@ -58,10 +58,10 @@
 
   | 状態 | 意味 |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> クリア（Softcore） | Softcoreでクリア。 |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> クリア（Hardcore） | Hardcoreでクリア。 |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> コンプリート | Softcoreですべての実績を獲得。 |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> マスター | Hardcoreですべての実績を獲得。 |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> クリア（Softcore） | Softcoreでクリア。 |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> クリア（Hardcore） | Hardcoreでクリア。 |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> コンプリート | Softcoreですべての実績を獲得。 |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> マスター | Hardcoreですべての実績を獲得。 |
 
 ### 最近のRetroAchievementsアクティビティ
 

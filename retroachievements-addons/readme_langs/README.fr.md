@@ -58,10 +58,10 @@ Lorsque les données de l’extension sont disponibles, l’écran de chargement
 
   | État | Signification |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Terminé (Softcore) | Jeu terminé en mode Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Terminé (Hardcore) | Jeu terminé en mode Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Complété | Tous les succès obtenus en Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Maîtrisé | Tous les succès obtenus en Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Terminé (Softcore) | Jeu terminé en mode Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Terminé (Hardcore) | Jeu terminé en mode Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Complété | Tous les succès obtenus en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Maîtrisé | Tous les succès obtenus en Hardcore. |
 
 ### Activité récente RetroAchievements
 

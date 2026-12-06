@@ -58,10 +58,10 @@ Gdy dane dodatku są dostępne, ekran ładowania pokazuje logo RetroAchievements
 
   | Status | Znaczenie |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Ukończono (Softcore) | Grę ukończono w trybie Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Ukończono (Hardcore) | Grę ukończono w trybie Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Komplet | Zdobyto wszystkie osiągnięcia w Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Mistrzostwo | Zdobyto wszystkie osiągnięcia w Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Ukończono (Softcore) | Grę ukończono w trybie Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Ukończono (Hardcore) | Grę ukończono w trybie Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Komplet | Zdobyto wszystkie osiągnięcia w Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Mistrzostwo | Zdobyto wszystkie osiągnięcia w Hardcore. |
 
 ### Ostatnia aktywność RetroAchievements
 

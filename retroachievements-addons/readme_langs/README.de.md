@@ -58,10 +58,10 @@ Wenn Addon-Daten verfügbar sind, zeigt der Ladebildschirm das RetroAchievements
 
   | Status | Bedeutung |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Besiegt (Softcore) | Spiel im Softcore-Modus besiegt. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Besiegt (Hardcore) | Spiel im Hardcore-Modus besiegt. |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Abgeschlossen | Alle Erfolge in Softcore erzielt. |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Gemeistert | Alle Erfolge in Hardcore erzielt. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Besiegt (Softcore) | Spiel im Softcore-Modus besiegt. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Besiegt (Hardcore) | Spiel im Hardcore-Modus besiegt. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Abgeschlossen | Alle Erfolge in Softcore erzielt. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Gemeistert | Alle Erfolge in Hardcore erzielt. |
 
 ### Aktuelle RetroAchievements-Aktivität
 

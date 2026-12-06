@@ -97,10 +97,10 @@ When RetroAchievements is enabled and addon data is ready, the theme can show th
 
   | Crown | Status | Meaning |
   | --- | --- | --- |
-  | <img src="_theme_inc/images/ra-crown-outline.svg" alt="Gray outline crown" height="20" style="filter: brightness(0) saturate(100%) invert(55%) sepia(5%) saturate(300%) hue-rotate(180deg) brightness(92%) contrast(88%);"> Gray outline | Beaten (Softcore) | The game was beaten in Softcore mode. |
-  | <img src="_theme_inc/images/ra-crown-filled.svg" alt="Gray filled crown" height="20" style="filter: brightness(0) saturate(100%) invert(55%) sepia(5%) saturate(300%) hue-rotate(180deg) brightness(92%) contrast(88%);"> Gray filled | Beaten (Hardcore) | The game was beaten in Hardcore mode. |
-  | <img src="_theme_inc/images/ra-crown-outline.svg" alt="Gold outline crown" height="20" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Gold outline | Completed | All achievements were earned in Softcore mode. |
-  | <img src="_theme_inc/images/ra-crown-filled.svg" alt="Gold filled crown" height="20" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Gold filled | Mastered | All achievements were earned in Hardcore mode. |
+  | <img src="_theme_inc/images/ra-crown-outline-gray.svg" alt="Gray outline crown" height="20"> Gray outline | Beaten (Softcore) | The game was beaten in Softcore mode. |
+  | <img src="_theme_inc/images/ra-crown-filled-gray.svg" alt="Gray filled crown" height="20"> Gray filled | Beaten (Hardcore) | The game was beaten in Hardcore mode. |
+  | <img src="_theme_inc/images/ra-crown-outline-gold.svg" alt="Gold outline crown" height="20"> Gold outline | Completed | All achievements were earned in Softcore mode. |
+  | <img src="_theme_inc/images/ra-crown-filled-gold.svg" alt="Gold filled crown" height="20"> Gold filled | Mastered | All achievements were earned in Hardcore mode. |
 
 Crowns may appear on game cards, the selected PS4/PS5 card, in the game information row, and on the loading screen when the corresponding game data is available.
 

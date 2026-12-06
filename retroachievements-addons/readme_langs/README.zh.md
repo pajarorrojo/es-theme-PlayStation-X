@@ -58,10 +58,10 @@
 
   | 状态 | 含义 |
   | --- | --- |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> 已通关（Softcore） | 在 Softcore 模式通关。 |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> 已通关（Hardcore） | 在 Hardcore 模式通关。 |
-  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> 已完成 | 在 Softcore 获得全部成就。 |
-  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> 已精通 | 在 Hardcore 获得全部成就。 |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> 已通关（Softcore） | 在 Softcore 模式通关。 |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> 已通关（Hardcore） | 在 Hardcore 模式通关。 |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> 已完成 | 在 Softcore 获得全部成就。 |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> 已精通 | 在 Hardcore 获得全部成就。 |
 
 ### 最近的 RetroAchievements 动态
 
