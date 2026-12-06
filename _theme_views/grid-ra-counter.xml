@@ -1,0 +1,198 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <view name="grid, gamecarousel" ifSubset="info-bar:YES">
+      <stackpanel name="contenedor-iconos">
+         <container name="ra-game-progress" importProperties="ra-progress-slot" if="{global.cheevos} == true &amp;&amp; {ra.games.ready} == true">
+            <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+            <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+
+            <container name="ra-progress-fixed-gray" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-fixed-gray" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>F2BC00</color>
+               </image>
+               <image name="achievement-count-fixed-gray" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+            </container>
+
+            <container name="ra-progress-fixed-gold" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-fixed-gold" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>F2BC00</color>
+               </image>
+               <image name="achievement-count-fixed-gold" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+            </container>
+
+            <container name="ra-progress-hardcore" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-hard" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>F2BC00</color>
+               </image>
+               <image name="achievement-count-hard" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+               </image>
+               <storyboard repeat="forever" ifSubset="ra-points:hardcore">
+                  <animation property="opacity" from="1" to="1" begin="0" duration="2000" mode="linear" />
+                  <animation property="opacity" from="1" to="0" begin="2000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="2150" duration="3050" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 -0.025" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="0" to="1" begin="5200" duration="150" mode="easeInOut" />
+                  <animation property="pos" from="0 -0.025" to="0 0" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+               <storyboard repeat="forever" if="{subset.ra-points} != &apos;hardcore&apos;">
+                  <animation property="opacity" from="0" to="0" begin="0" duration="2200" mode="linear" />
+                  <animation property="opacity" from="0" to="1" begin="2200" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="1" to="1" begin="2350" duration="2650" mode="linear" />
+                  <animation property="pos" from="0 0.025" to="0 0" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="1" to="0" begin="5000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="5150" duration="200" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 0.025" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+            </container>
+
+            <container name="ra-progress-softcore" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-soft" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>B0B0B0</color>
+               </image>
+               <image name="achievement-count-soft" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/soft/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+               <storyboard repeat="forever" ifSubset="ra-points:hardcore">
+                  <animation property="opacity" from="0" to="0" begin="0" duration="2200" mode="linear" />
+                  <animation property="opacity" from="0" to="1" begin="2200" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="1" to="1" begin="2350" duration="2650" mode="linear" />
+                  <animation property="pos" from="0 0.025" to="0 0" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="1" to="0" begin="5000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="5150" duration="200" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 0.025" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+               <storyboard repeat="forever" if="{subset.ra-points} != &apos;hardcore&apos;">
+                  <animation property="opacity" from="1" to="1" begin="0" duration="2000" mode="linear" />
+                  <animation property="opacity" from="1" to="0" begin="2000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="2150" duration="3050" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 -0.025" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="0" to="1" begin="5200" duration="150" mode="easeInOut" />
+                  <animation property="pos" from="0 -0.025" to="0 0" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+            </container>
+         </container>
+      </stackpanel>
+   </view>
+
+   <view name="detailed" ifSubset="info-bar:YES">
+      <stackpanel name="contenedor-gamedata2">
+         <container name="ra-game-progress" importProperties="ra-progress-slot" if="{global.cheevos} == true &amp;&amp; {ra.games.ready} == true">
+            <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+            <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+
+            <container name="ra-progress-fixed-gray" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-fixed-gray" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>F2BC00</color>
+               </image>
+               <image name="achievement-count-fixed-gray" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+            </container>
+
+            <container name="ra-progress-fixed-gold" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-fixed-gold" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>F2BC00</color>
+               </image>
+               <image name="achievement-count-fixed-gold" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+            </container>
+
+            <container name="ra-progress-hardcore" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-hard" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>F2BC00</color>
+               </image>
+               <image name="achievement-count-hard" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+               <storyboard repeat="forever" ifSubset="ra-points:hardcore">
+                  <animation property="opacity" from="1" to="1" begin="0" duration="2000" mode="linear" />
+                  <animation property="opacity" from="1" to="0" begin="2000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="2150" duration="3050" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 -0.025" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="0" to="1" begin="5200" duration="150" mode="easeInOut" />
+                  <animation property="pos" from="0 -0.025" to="0 0" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+               <storyboard repeat="forever" if="{subset.ra-points} != &apos;hardcore&apos;">
+                  <animation property="opacity" from="0" to="0" begin="0" duration="2200" mode="linear" />
+                  <animation property="opacity" from="0" to="1" begin="2200" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="1" to="1" begin="2350" duration="2650" mode="linear" />
+                  <animation property="pos" from="0 0.025" to="0 0" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="1" to="0" begin="5000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="5150" duration="200" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 0.025" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+            </container>
+
+            <container name="ra-progress-softcore" pos="0 0" size="1 1">
+               <visible>exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <image name="trophy-soft" origin="0 0.5" importProperties="ra-progress-trophy-layout">
+                  <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
+                  <color>B0B0B0</color>
+               </image>
+               <image name="achievement-count-soft" origin="0 0.5" importProperties="ra-progress-count-layout">
+                  <path>firstfile("${themePath}/${ra.games.assets}/soft/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+                  <opacity>0.82</opacity>
+                  <linearSmooth>true</linearSmooth>
+                  <tile>true</tile>
+               </image>
+               <storyboard repeat="forever" ifSubset="ra-points:hardcore">
+                  <animation property="opacity" from="0" to="0" begin="0" duration="2200" mode="linear" />
+                  <animation property="opacity" from="0" to="1" begin="2200" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="1" to="1" begin="2350" duration="2650" mode="linear" />
+                  <animation property="pos" from="0 0.025" to="0 0" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="1" to="0" begin="5000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="5150" duration="200" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 0.025" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+               <storyboard repeat="forever" if="{subset.ra-points} != &apos;hardcore&apos;">
+                  <animation property="opacity" from="1" to="1" begin="0" duration="2000" mode="linear" />
+                  <animation property="opacity" from="1" to="0" begin="2000" duration="150" mode="easeInOut" />
+                  <animation property="opacity" from="0" to="0" begin="2150" duration="3050" mode="linear" />
+                  <animation property="pos" from="0 0" to="0 -0.025" begin="2000" duration="350" mode="easeOutCubic" />
+                  <animation property="opacity" from="0" to="1" begin="5200" duration="150" mode="easeInOut" />
+                  <animation property="pos" from="0 -0.025" to="0 0" begin="5000" duration="350" mode="easeOutCubic" />
+               </storyboard>
+            </container>
+         </container>
+      </stackpanel>
+   </view>
+</theme>

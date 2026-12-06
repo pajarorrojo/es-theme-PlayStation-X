@@ -7,10 +7,11 @@
 1. Instalatu aurretik, aktibatu RetroAchievements Batoceran eta hasi saioa zure kontuan.
 2. Editatu temako `retroachievements-addons/api-ra.json` eta sartu Batoceran aktibo dagoen RetroAchievements kontuaren Web API Key, [RetroAchievements kontrol-panelean](https://retroachievements.org/settings?tab=applications) eskuragarri dagoena. Sartu gakoa komatxoen artean. Gorde fitxategia.
 3. Konektatu Batocerara SSH bidez.
-4. Exekutatu komando hau. Adibideak GitHubeko ZIP karpetaren izena darabil; aldatu zure temaren karpetak beste izen bat badu.
+4. Exekutatu komando hau. Aldatu bideko karpetaren izena zure temaren karpetak beste izen bat badu. Komandoak gehigarria instalatu eta dagoeneko jokatu dituzun RetroAchievements jokoen aurrerapena inportatzen du.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
+   ra_addon="/userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py"
+   python3 "$ra_addon" install && python3 "$ra_addon" import-progress
    ```
 
 5. Instalazioa ondo amaitzen bada, joko-zerrenda automatikoki birkargatuko da eta zure RetroAchievements puntuak eta aukera berriak agertuko dira.
@@ -18,6 +19,8 @@
 ### Nola funtzionatzen du
 
 Lehenespenez, Joko batetik irtetean, gehigarriak aldaketak egiaztatzen ditu eta tema automatikoki eguneratzen du. Birbirkarga automatikoak huts egiten badu, erabili **Eguneratu joko-zerrendak** gordetako datuak erakusteko. Azken eguneratze automatikoa `share/system/playstation-x-ra-addon/last-refresh.log` fitxategian erregistratzen da. Batzuetan, baliteke datuak berehala ez eguneratzea eta minutu batzuk behar izatea, sareko konexioaren eta RetroAchievements APIaren kargaren arabera.
+
+Inportatutako datuak aldatzen dituen tema-eguneratze baten ondoren, gehigarriak aurrerapena behin bakarrik inportatzen du abioan. Ez da SSH komandorik berriro exekutatu behar; egoera kontu bakoitzeko gordetzen da, eta huts egiten badu hurrengo abioan berriro saiatzen da. Birkarga automatikoak huts egiten badu, erabili **Eguneratu joko-zerrendak**.
 
 ### RetroAchievements-erako temaren aukera berriak
 
@@ -37,9 +40,45 @@ Instalatu ondoren, aukera hauek daude eskuragarri temaren ezarpenetan:
 
    RetroAchievements-en beste lagun bat nahi? Jarraitu [pajarorrojo](https://retroachievements.org/user/pajarorrojo)!
 
-- **RetroAchievements eguneratzea:** Aukeratu **Birkarga automatikoa** (lehenetsia) edo **Abisua bakarrik**. Abisua bakarrik aukeratuta, gehigarriak datu berriak gordetzen ditu eta joko-zerrenda eskuz eguneratzeko eskatzen du; baliteke bi aldiz egin behar izatea.
+- **RetroAchievements eguneratzea:** Aukeratu **Birkarga automatikoa** (lehenetsia) edo **Abisua bakarrik**. **Abisua bakarrik** aukeran, gehigarriak aldaketak gordetzen ditu eta zerrenda nahi duzunean behin birkargatzeko abisatzen dizu.
 
 Gehigarriaren datuak eskuragarri daudenean, kargatzeko pantailak RetroAchievements logotipoa eta **ready** erakusten ditu temaren bertsioaren ondoan.
+
+### Lorpenak, trofeoak eta koroak (temaren 44.1 bertsioa)
+
+- **Lorpen-kontagailua:** PS4 eta PS5 Classic karruseletako txartel aktiboak lortutako lorpenak/totala erakusten ditu (`21/32` edo `0/32`), jokoa RetroAchievements-ekin behin gutxienez abiarazi ondoren. **Erakutsi trofeoak PS4 / PS5 karruselaren barruan** aukera lehenespenez aktibatuta dago eta ezarpenetan desaktiba daiteke.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/03.jpg" alt="Lorpen-kontagailua PS4 eta PS5 txartel aktiboan" width="720">
+
+- **Informazio-lerroa:** lortutako trofeoak/totala erakusten ditu, `0/N` barne; ikonoa hautatzean RetroAchievements irekitzen da. Karga-pantailak ere kontagailua erakusten du, eta koroa badago trofeoaren aurretik jartzen du.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/04.jpg" alt="Informazio-lerroa koroarekin eta trofeo-kontagailuarekin" width="324">
+
+- **Koroaren egoerak:** ingerada grisa = Softcore-n gainditua; betea grisa = Hardcore-n gainditua; ingerada urrea = Softcore-ko lorpen guztiak; betea urrea = Hardcore-ko lorpen guztiak.
+
+  | Egoera | Esanahia |
+  | --- | --- |
+  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Gainditua (Softcore) | Jokoa Softcore moduan gainditu da. |
+  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Gainditua (Hardcore) | Jokoa Hardcore moduan gainditu da. |
+  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Osatua | Lorpen guztiak Softcore-n lortu dira. |
+  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Menperatua | Lorpen guztiak Hardcore-n lortu dira. |
+
+### RetroAchievements-eko azken jarduera
+
+Sistema eta bildumen ticker-ak azken lorpena, azken koroa eta osatzear dauden jokoak erakuts ditzake.
+
+- **Azken lorpena:** trofeo-ikonoa, lortutako/totala eta azken lorpena desblokeatu den jokoa.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/01.jpg" alt="Azken lorpenaren ticker-a" width="567">
+
+- **Azken koroa:** koroa azkena lortu duen jokoa eta maila.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/02.jpg" alt="Azken koroaren ticker-a" width="510">
+
+- **Osatzear:** instalatutako joko bat, hiru Hardcore lorpen edo gutxiago geratzen zaizkiona.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/09.jpg" alt="Osatzear dauden jokoen ticker-a" width="567">
+
 
 ### RetroAchievements kontua aldatu
 

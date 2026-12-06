@@ -7,10 +7,11 @@ Wersja 44 zawiera opcjonalny dodatek łączący PlayStation-X z RetroAchievement
 1. Przed instalacją włącz RetroAchievements w Batocera i zaloguj się na swoje konto.
 2. Edytuj plik motywu `retroachievements-addons/api-ra.json` i wpisz Web API Key konta RetroAchievements aktywnego w Batocera, dostępny w [panelu kontrolnego RetroAchievements](https://retroachievements.org/settings?tab=applications). Wpisz klucz między cudzysłowami. Zapisz plik.
 3. Połącz się z Batocera przez SSH.
-4. Uruchom poniższe polecenie. Przykład używa nazwy folderu z ZIP-a GitHub; zmień ją, jeśli folder motywu ma inną nazwę.
+4. Uruchom poniższe polecenie. Zmień nazwę folderu w ścieżce, jeśli folder motywu ma inną nazwę. Polecenie instaluje dodatek i importuje postępy w grach RetroAchievements, w które już grano.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
+   ra_addon="/userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py"
+   python3 "$ra_addon" install && python3 "$ra_addon" import-progress
    ```
 
 5. Po udanej instalacji lista gier zostanie automatycznie przeładowana i pojawią się twoje punkty RetroAchievements oraz nowe opcje.
@@ -18,6 +19,8 @@ Wersja 44 zawiera opcjonalny dodatek łączący PlayStation-X z RetroAchievement
 ### Jak to działa
 
 Domyślnie: Po wyjściu z gry dodatek sprawdza zmiany i automatycznie aktualizuje motyw. Jeśli automatyczne odświeżenie się nie powiedzie, użyj opcji **Aktualizuj listy gier**, aby wyświetlić zapisane dane. Ostatnia automatyczna aktualizacja jest zapisana w `share/system/playstation-x-ra-addon/last-refresh.log`. W niektórych przypadkach dane mogą nie zostać zaktualizowane od razu i może to potrwać kilka minut, zależnie od połączenia sieciowego i obciążenia API RetroAchievements.
+
+Po aktualizacji motywu zmieniającej importowane dane dodatek importuje postępy jeden raz przy uruchomieniu. Nie trzeba ponownie wykonywać poleceń SSH; stan jest zapamiętywany dla konta, a po niepowodzeniu import zostanie ponowiony przy następnym uruchomieniu. Jeśli automatyczne odświeżenie nie zadziała, wybierz **Aktualizuj listy gier**.
 
 ### Nowe opcje motywu dla RetroAchievements
 
@@ -37,9 +40,45 @@ Po instalacji w ustawieniach motywu dostępne są następujące opcje:
 
    Chcesz mieć kolejnego znajomego na RetroAchievements? Zaobserwuj [pajarorrojo](https://retroachievements.org/user/pajarorrojo)!
 
-- **Aktualizacje RetroAchievements:** Wybierz **Automatyczne przeładowanie** (domyślne) lub **Tylko powiadomienie**. W trybie powiadomienia dodatek zapisuje nowe dane i prosi o ręczne odświeżenie listy gier; może być konieczne zrobienie tego dwa razy.
+- **Aktualizacje RetroAchievements:** Wybierz **Automatyczne przeładowanie** (domyślne) lub **Tylko powiadomienie**. W trybie **Tylko powiadomienie** dodatek zapisuje zmiany i prosi o jednokrotne odświeżenie listy w dogodnym momencie.
 
 Gdy dane dodatku są dostępne, ekran ładowania pokazuje logo RetroAchievements i **ready** obok wersji motywu.
+
+### Osiągnięcia, trofea i korony (wersja motywu 44.1)
+
+- **Licznik osiągnięć:** Aktywna karta karuzeli PS4 i PS5 Classic pokazuje zdobyte osiągnięcia/łączną liczbę (`21/32` lub `0/32`) po uruchomieniu gry z RetroAchievements co najmniej raz. **Pokaż trofea w karuzeli PS4 / PS5** jest domyślnie włączone i można je wyłączyć w ustawieniach.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/03.jpg" alt="Licznik osiągnięć na aktywnej karcie PS4 i PS5" width="720">
+
+- **Wiersz informacji:** Pokazuje zdobyte trofea/łączną liczbę, także `0/N`; wybór ikony otwiera RetroAchievements. Ekran ładowania pokazuje licznik, a koronę umieszcza przed trofeum.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/04.jpg" alt="Wiersz informacji z koroną i licznikiem trofeów" width="324">
+
+- **Statusy korony:** szary kontur = ukończono w Softcore; szara pełna = ukończono w Hardcore; złoty kontur = wszystkie osiągnięcia w Softcore; złota pełna = wszystkie osiągnięcia w Hardcore.
+
+  | Status | Znaczenie |
+  | --- | --- |
+  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> Ukończono (Softcore) | Grę ukończono w trybie Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> Ukończono (Hardcore) | Grę ukończono w trybie Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Komplet | Zdobyto wszystkie osiągnięcia w Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Mistrzostwo | Zdobyto wszystkie osiągnięcia w Hardcore. |
+
+### Ostatnia aktywność RetroAchievements
+
+Ticker systemów i kolekcji może pokazywać ostatnie osiągnięcie, koronę oraz gry bliskie mistrzostwa.
+
+- **Ostatnie osiągnięcie:** trofeum, postęp zdobyte/łącznie i gra, w której ostatnio odblokowano osiągnięcie.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/01.jpg" alt="Ticker ostatniego osiągnięcia" width="567">
+
+- **Ostatnia korona:** ostatnia gra, która zdobyła koronę, i poziom nagrody.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/02.jpg" alt="Ticker ostatniej korony" width="510">
+
+- **Blisko mistrzostwa:** zainstalowana gra, której pozostały najwyżej trzy osiągnięcia Hardcore.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/09.jpg" alt="Ticker gier bliskich mistrzostwa" width="567">
+
 
 ### Zmiana konta RetroAchievements
 

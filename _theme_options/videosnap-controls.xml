@@ -137,7 +137,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 
          <video ifSubset="game-video:window" name="game-video">
-            <pos>0.154 0.68</pos>
+            <pos>0.154 0.717</pos>
             <maxSize>0.258 0.338</maxSize>
             <maxSize ifSubset="aspect-ratio:4-3|5-4">0.278 0.338</maxSize>
          </video>

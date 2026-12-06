@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="he">
     <theme.welcome>ברוכים הבאים ל-Playstation X עבור</theme.welcome>
     <theme.start>התחלה</theme.start>
+    <ra.label.unlocks>הישגים שהושגו</ra.label.unlocks>
+    <ra.label.completed>משחקים שהושלמו</ra.label.completed>
+    <ra.label.mastered>משחקים בשליטה מלאה</ra.label.mastered>
+    <ra.label.crown>הכתר האחרון</ra.label.crown>
+    <ra.label.near1>כמעט הושלם</ra.label.near1>
+    <ra.label.near2>כמעט הושלם</ra.label.near2>
+		<ra.label.near3>כמעט הושלם</ra.label.near3>
+    <ra.label.progress>ההישג האחרון</ra.label.progress>
     <theme.mostplayed>המשוחק ביותר:</theme.mostplayed>
     <theme.items>פריטים:</theme.items>
     <theme.collections>אוספים</theme.collections>
@@ -110,6 +118,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>הצג את לוגו המשחק</theme.showlogo>
     <theme.topinfoarea>אזור מידע מוביל</theme.topinfoarea>
     <theme.showrapoints>הצגת נקודות RetroAchievements</theme.showrapoints>
+    <theme.showragamecounter>הצגת גביעים בקרוסלת PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>הצגת הדירוג ב-RetroAchievements</theme.showrarank>
 		<theme.showrafriends>הצגת קשרי RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>הדדיים</theme.ra.mutual>

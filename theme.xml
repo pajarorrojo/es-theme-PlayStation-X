@@ -184,7 +184,17 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</subset>
 
 	<!--TOP INFO AREA-->
-	<include>./retroachievements-addons/ra-counter.generated.xml</include>
+	<variables>
+		<ra.system.latest.slot>0</ra.system.latest.slot>
+		<ra.system.latest.title></ra.system.latest.title>
+		<ra.system.library.suffix></ra.system.library.suffix>
+		<ra.system.crown.id></ra.system.crown.id>
+		<ra.system.ready>false</ra.system.ready>
+		<ra.games.ready>false</ra.games.ready>
+		<ra.games.crown.ready>false</ra.games.crown.ready>
+		<ra.games.assets>retroachievements-addons/generated/_inactive_</ra.games.assets>
+	</variables>
+	<include>./retroachievements-addons/ra-state.xml</include>
 	<include>./retroachievements-addons/ra-account-guard.xml</include>
 	<subset name="ra-points" displayName="${theme.showrapoints}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == false" ifSubset="ra-points:setup|softcore|hardcore|no|undefined">
 		<include name="setup" displayName="${theme.rapointssetup}" />
@@ -194,6 +204,10 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="softcore" displayName="Casual (Softcore) (${ra.points.softcore})" />
 		<include name="hardcore" displayName="Hardcore (${ra.points.hardcore})" />
 		<include name="no" displayName="No" />
+	</subset>
+	<subset name="ra-game-counter" displayName="${theme.showragamecounter}" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="yes" displayName="${yes}" />
+		<include name="no" displayName="${no}" />
 	</subset>
 	<subset name="ra-ranking" displayName="${theme.showrarank}" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
 		<include name="no" displayName="${no}" />
@@ -424,8 +438,8 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 
 	<!--OPCIONES DE IMAGENES (PRINCIPAL)-->
 	<subset name="main-origin" displayName="${theme.mainImage}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
+		<include name="gallery" displayName="${theme.mainImageGallery}" />
 		<include name="none" displayName="${none}" tinyScreen="true" />
-		<include name="default" displayName="${default}" />
 		<include name="image" displayName="image" />
 		<include name="thumbnail" displayName="thumbnail (${theme.box})" />
 		<include name="marquee" displayName="marquee (${theme.logo})" />
@@ -645,10 +659,10 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		</sound>
 
 		<helpsystem name="help">
-			<textColor>${helpFontColor}</textColor>
-			<iconColor>${helpIconColor}</iconColor>
+			<textColor>${helpFontColor}cc</textColor>
+			<iconColor>${helpIconColor}cc</iconColor>
 			<pos>0.01 0.955</pos>
-			<fontPath>./_theme_inc/fonts/SST Roman.ttf</fontPath>
+			<fontPath>./_theme_inc/fonts/SST Light.ttf</fontPath>
 			<fontPath tinyScreen="true">./_theme_inc/fonts/SST Bold.ttf</fontPath>
 			<fontSize>0.03</fontSize>
 			<fontSize ifSubset="aspect-ratio:4-3|5-4" tinyScreen="true">0.026</fontSize>
@@ -681,20 +695,24 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	<include>./_theme_views/detailed.xml</include>
 	<include>./_theme_views/grid.xml</include>
 	<include ifSubset="overlay-gamelist-arts:YES">${themePath}/_theme_options/gamelist-overlay.xml</include>
-	<include>./_theme_views/ps4-style.xml</include>
 	<include>./_theme_views/ps5-style.xml</include>
 	<include>./_theme_views/carousel.xml</include>
 	<include>./_theme_views/full-grid.xml</include>
+	<include>./_theme_views/grid-ra-counter.xml</include>
 	<include>./_theme_views/single.xml</include>
 	<include>./_theme_views/front.xml</include>
 	<include>./_theme_options/videosnap-controls.xml</include>
 	<include>./_theme_options/image-sources.xml</include>
+	<include>./_theme_options/main-image-gallery.xml</include>
 	<include>./_theme_views/grid-layouts/${system.theme}.xml</include>
 	<include>./_theme_views/test-media.xml</include>
 	<include>./_theme_inc/infos/${system.theme}.xml</include>
+	<include if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.system.ready} == true">./_theme_views/system-ra.xml</include>
 	<include tinyScreen="true">./_theme_views/force-gridview.xml</include>
 	<include>./videomarks.xml</include>
+	<include>./_theme_views/ps4-style.xml</include>
 	<include>./_theme_views/ps5-classic-style.xml</include>
+	<include>./_theme_views/classic-carousel-details.xml</include>
 
 
 <!-- VARIABLES DE LAYOUT -->
@@ -707,6 +725,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<ra.following.ready>false</ra.following.ready>
 		<ra.followers.ready>false</ra.followers.ready>
 		<subset.ra-points>softcore</subset.ra-points>
+		<subset.ra-game-counter>yes</subset.ra-game-counter>
 		<subset.ra-ranking>yes</subset.ra-ranking>
 		<subset.ra-friends>no</subset.ra-friends>
 		<!-- COLORES MAESTROS -->

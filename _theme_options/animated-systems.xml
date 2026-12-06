@@ -20,7 +20,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     </image>
 
 
-    <image name="marco-activo" extra="static" ifSubset="carousel-type:PS4">
+    <image name="marco-activo" extra="static" ifSubset="carousel-type:PS4|PS5">
       <storyboard>
         <animation property="scale" from="0.94" to="1" duration="300" mode="bump" />
         <animation property="offsetX" to="-0.003" duration="150" mode="ease" autoreverse="true" />

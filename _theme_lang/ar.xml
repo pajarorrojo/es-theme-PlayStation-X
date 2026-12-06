@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="ar">
     <theme.welcome>مرحبًا بك في Playstation X لـ</theme.welcome>
     <theme.start>ابدأ</theme.start>
+    <ra.label.unlocks>الإنجازات المكتسبة</ra.label.unlocks>
+    <ra.label.completed>الألعاب المكتملة</ra.label.completed>
+    <ra.label.mastered>ألعاب تم إتقانها</ra.label.mastered>
+    <ra.label.crown>آخر تاج</ra.label.crown>
+    <ra.label.near1>على وشك الإكمال</ra.label.near1>
+    <ra.label.near2>على وشك الإكمال</ra.label.near2>
+		<ra.label.near3>على وشك الإكمال</ra.label.near3>
+    <ra.label.progress>آخر إنجاز</ra.label.progress>
     <theme.mostplayed>الأكثر لعبًا:</theme.mostplayed>
     <theme.items>العناصر:</theme.items>
     <theme.collections>المجموعات</theme.collections>
@@ -110,6 +118,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>إظهار شعار اللعبة</theme.showlogo>
     <theme.topinfoarea>أهم منطقة المعلومات</theme.topinfoarea>
     <theme.showrapoints>عرض نقاط RetroAchievements</theme.showrapoints>
+    <theme.showragamecounter>عرض الجوائز داخل دوّار PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>عرض ترتيب RetroAchievements</theme.showrarank>
 		<theme.showrafriends>عرض اتصالات RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>متبادلون</theme.ra.mutual>

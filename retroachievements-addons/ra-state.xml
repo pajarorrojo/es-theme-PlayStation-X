@@ -1,0 +1,11 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<!-- ES caches included XML by path. filesize reads the published revision from disk
+	     each time this selector is parsed, including on the first game-list reload. -->
+	<variables>
+		<ra.state.revision>tostring(filesize(${themePath} + '/retroachievements-addons/generated/state/revision'))</ra.state.revision>
+	</variables>
+	<include if="{ra.state.revision} != '0' &amp;&amp; filesize({themePath} + '/retroachievements-addons/ra-counter.generated.xml') &gt; 0">./generated/state/${ra.state.revision}.xml</include>
+	<!-- Existing installations can display their saved data before the first update. -->
+	<include if="{ra.state.revision} == '0' &amp;&amp; filesize({themePath} + '/retroachievements-addons/ra-counter.generated.xml') &gt; 0">./ra-counter.generated.xml</include>
+</theme>

@@ -29,13 +29,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             <container>
                <image name="theLogoImage" pos="0.5" origin="0.5" maxSize="1" linearSmooth="false">
                   <path>{system:logo}</path>
-                  <roundCorners>0.15</roundCorners>
+                  <roundCorners>0.07</roundCorners>
                   </image>
                <image name="theLogoImage" pos="0.5" origin="0.5" maxSize="1" linearSmooth="false">
                   <path ifSubset="colorset:blue">${themePath}/${theme.caratulasPath}/default.png</path>
                   <path ifSubset="colorset:black">${themePath}/${theme.caratulasPath}/default-b.png</path>
                   <visible>!exists({system:logo})</visible>
-                  <roundCorners>0.15</roundCorners>
+                  <roundCorners>0.07</roundCorners>
 
                </image>
                <text name="substitutionText" color="white" alignment="center" multiLine="true">
@@ -79,16 +79,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       </carousel>
 
       <image name="marco-activo" extra="static" tinyScreen="false">
-			<path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
+			<path>${themePath}/_theme_inc/images/marco-activo-sistema-ps5.svg</path>
          <alignment>left</alignment>
          <verticalAlignment>top</verticalAlignment>
-         <zIndex>90</zIndex>
-         <roundCorners>0.15</roundCorners>
+         <zIndex>99</zIndex>
          <origin>0 0</origin>
-         <opacity>0</opacity>
-         <storyboard>
-            <animation property="opacity" to="1" begin="200" duration="500" mode="easeInOut" autoreverse="true" repeat="forever" />
-          </storyboard>
+         <opacity>0.3</opacity>
 
       </image>
 

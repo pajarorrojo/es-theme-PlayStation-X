@@ -302,19 +302,6 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			  <color>eeeeee</color>
 			</text>
 
-			<image name="icono-cheevos">
-				<visible>{game:cheevos}</visible>
-				<path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
-				<linearSmooth>true</linearSmooth>
-				<color>e8c820e6</color>
-				<padding>0 0</padding>
-			   <maxSize>1 1</maxSize>
-				<storyboard>
-					<animation property="opacity" from="1" to="0.6" duration="400" mode="easeInOut" autoreverse="true" repeat="forever" />      
-				 </storyboard>
-			 </image>
-
-
 			<image name="icono-wheel">
 			   <visible>{game:wheelGame} &amp;&amp; {system:showWheel}</visible>
 			   <linearSmooth>true</linearSmooth>
@@ -357,7 +344,65 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 				<storyboard>
 				   <animation property="opacity" from="1" to="0.6" duration="400" mode="easeInOut" autoreverse="true" repeat="forever" />      
 				</storyboard>
-			 </image> 
+			 </image>
+			 <text name="separador-ra-corona">
+				<text>•</text>
+				<fontSize>0.028</fontSize>
+				<color>FFFFFF</color>
+				<fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+				<visible>{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+			</text>
+
+			<image name="icono-ra-corona">
+				<visible>{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+				<path>firstfile("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+				<maxSize>0.024 1.2</maxSize>
+				<maxSize ifSubset="aspect-ratio:21-9">0.019 1.2</maxSize>
+				<maxSize ifSubset="aspect-ratio:16-10|5-3">0.027 1.2</maxSize>
+				<maxSize ifSubset="aspect-ratio:3-2|4-3|5-4">0.033 1.2</maxSize>
+				<maxSize if="{screen.ratio} == &apos;9/16&apos;">0.076 1.2</maxSize>
+				<linearSmooth>true</linearSmooth>
+				<shared>false</shared>
+				<y>0.12</y>
+				<storyboard>
+					<animation property="opacity" from="1" to="0.65" duration="350" mode="easeInOut" autoreverse="true" repeat="forever" />
+				</storyboard>
+			</image>
+
+			<text name="separador-ra-trofeo">
+				<text>•</text>
+				<fontSize>0.028</fontSize>
+				<color>FFFFFF</color>
+				<fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+				<visible>{game:cheevos}</visible>
+			</text>
+
+			<image name="icono-cheevos">
+				<visible>{game:cheevos}</visible>
+				<path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+				<linearSmooth>true</linearSmooth>
+				<color>e8c820e6</color>
+				<padding>0 0</padding>
+			   <maxSize>0.8 0.8</maxSize>
+			   <y>0.12</y>
+				<storyboard>
+					<animation property="opacity" from="1" to="0.6" duration="400" mode="easeInOut" autoreverse="true" repeat="forever" />      
+				 </storyboard>
+			 </image>
+
+			<!-- Contador de trofeos del juego activo, generado por el addon RA. -->
+			 <image name="icono-cheevos-count">
+				<visible>{game:cheevos}</visible>
+				<path>firstfile("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg", "${themePath}/${ra.games.assets}/soft/" + tostring({game:cheevosId}) + ".svg", "${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg", "${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+				<maxSize>0.3 0.8</maxSize>
+				<scale>0.85</scale>
+				<scaleOrigin>0 0.5</scaleOrigin>
+				<x>0</x>
+				<y>0.08</y>
+				<opacity>0.82</opacity>
+				<linearSmooth>true</linearSmooth>
+				<shared>false</shared>
+			 </image>
 
 		  </stackpanel>
 

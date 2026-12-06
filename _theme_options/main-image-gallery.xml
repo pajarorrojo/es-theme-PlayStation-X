@@ -1,0 +1,363 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Seven three-second artwork slots; each navigation event restarts the 21-second sequence. -->
+   <view name="detailed, grid, gamecarousel" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image" extra="true">
+         <path>firstfile({game:image}, {game:fanart}, {game:boxback}, {game:thumbnail}, {game:cartridge}, {game:boxart}, {game:titleshot}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="1" duration="300" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="2000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="1" begin="20000" duration="1000" mode="easeInOut" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="1" duration="300" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="2000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="1" begin="20000" duration="1000" mode="easeInOut" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="1" duration="300" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="2000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="1" begin="20000" duration="1000" mode="easeInOut" />
+
+
+         </storyboard>
+      </image>
+      <image name="main-gallery-titleshot" extra="true">
+         <path>firstfile({game:titleshot}, {game:image}, {game:fanart}, {game:boxback}, {game:thumbnail}, {game:cartridge}, {game:boxart}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="2000" />
+            <animation property="opacity" from="0" to="1" begin="2000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="5000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="2000" />
+            <animation property="opacity" from="0" to="1" begin="2000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="5000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="2000" />
+            <animation property="opacity" from="0" to="1" begin="2000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="5000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+      </image>
+      <image name="main-gallery-fanart" extra="true">
+         <path>firstfile({game:fanart}, {game:boxback}, {game:thumbnail}, {game:cartridge}, {game:boxart}, {game:titleshot}, {game:image}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="17000" />
+            <animation property="opacity" from="0" to="1" begin="17000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="20000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="17000" />
+            <animation property="opacity" from="0" to="1" begin="17000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="20000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="17000" />
+            <animation property="opacity" from="0" to="1" begin="17000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="20000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+      </image>
+      <image name="main-gallery-cartridge" extra="true">
+         <path>firstfile({game:cartridge}, {game:boxart}, {game:titleshot}, {game:image}, {game:fanart}, {game:boxback}, {game:thumbnail}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="8000" />
+            <animation property="opacity" from="0" to="1" begin="8000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="11000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="8000" />
+            <animation property="opacity" from="0" to="1" begin="8000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="11000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="8000" />
+            <animation property="opacity" from="0" to="1" begin="8000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="11000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+      </image>
+      <image name="main-gallery-boxart" extra="true">
+         <path>firstfile({game:boxart}, {game:titleshot}, {game:image}, {game:fanart}, {game:boxback}, {game:thumbnail}, {game:cartridge}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="5000" />
+            <animation property="opacity" from="0" to="1" begin="5000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="8000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="5000" />
+            <animation property="opacity" from="0" to="1" begin="5000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="8000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="5000" />
+            <animation property="opacity" from="0" to="1" begin="5000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="8000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+      </image>
+      <image name="main-gallery-thumbnail" extra="true">
+         <path>firstfile({game:thumbnail}, {game:cartridge}, {game:boxart}, {game:titleshot}, {game:image}, {game:fanart}, {game:boxback}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="11000" />
+            <animation property="opacity" from="0" to="1" begin="11000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="14000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="11000" />
+            <animation property="opacity" from="0" to="1" begin="11000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="14000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="11000" />
+            <animation property="opacity" from="0" to="1" begin="11000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="14000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="0" to="0" begin="20000" duration="1000" />
+
+
+         </storyboard>
+      </image>
+      <image name="main-gallery-boxback" extra="true">
+         <path>firstfile({game:boxback}, {game:thumbnail}, {game:cartridge}, {game:boxart}, {game:titleshot}, {game:image}, {game:fanart}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
+         <linearSmooth>true</linearSmooth>
+         <visible>true</visible>
+         <visible ifSubset="game-video:window">false</visible>
+         <opacity>0</opacity>
+         <storyboard event="open" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="14000" />
+            <animation property="opacity" from="0" to="1" begin="14000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="17000" duration="1000" mode="easeInOut" />
+
+
+         </storyboard>
+         <storyboard event="activateNext" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="14000" />
+            <animation property="opacity" from="0" to="1" begin="14000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="17000" duration="1000" mode="easeInOut" />
+
+
+         </storyboard>
+         <storyboard event="activatePrev" repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="14000" />
+            <animation property="opacity" from="0" to="1" begin="14000" duration="1000" mode="easeInOut" />
+            <animation property="opacity" from="1" to="0" begin="17000" duration="1000" mode="easeInOut" />
+
+
+         </storyboard>
+      </image>
+   </view>
+   <view name="detailed" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <pos>0.760 0.405</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4">0.760 0.345</pos>
+         <maxSize>0.42 0.565</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3">0.42 0.425</maxSize>
+         <maxSize ifSubset="aspect-ratio:5-4">0.418 0.4</maxSize>
+         <origin>0.5 0.5</origin>
+         <zIndex>91</zIndex>
+      </image>
+      <image name="main-gallery-cartridge">
+         <maxSize>0.31395 0.4223375</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3">0.31395 0.3176875</maxSize>
+         <maxSize ifSubset="aspect-ratio:5-4">0.312455 0.299</maxSize>
+      </image>
+   </view>
+   <view name="grid, gamecarousel" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <maxSize>0.25 0.335</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.275 0.335</maxSize>
+         <pos>0.155 0.3</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4">0.145 0.272</pos>
+         <origin>0.5 0.5</origin>
+         <zIndex>91</zIndex>
+      </image>
+      <image name="main-gallery-cartridge">
+         <maxSize>0.186875 0.2504125</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.2055625 0.2504125</maxSize>
+      </image>
+   </view>
+   <customView name="carousel" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <maxSize>0.25 0.335</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.275 0.335</maxSize>
+         <pos>0.155 0.3</pos>
+         <pos ifSubset="aspect-ratio:4-3|5-4">0.145 0.272</pos>
+      </image>
+      <image name="main-gallery-cartridge">
+         <maxSize>0.186875 0.2504125</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.2055625 0.2504125</maxSize>
+      </image>
+   </customView>
+   <customView name="ps4Style, ps5ClassicStyle, gamecarousel" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <maxSize>0.25 0.3</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.275 0.3</maxSize>
+         <pos>0.15 0.73</pos>
+      </image>
+      <image name="main-gallery-cartridge">
+         <maxSize>0.186875 0.22425</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.2055625 0.22425</maxSize>
+      </image>
+   </customView>
+   <customView name="single" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <maxSize>0.25 0.3</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.275 0.3</maxSize>
+         <pos>0.15 0.760</pos>
+      </image>
+      <image name="main-gallery-cartridge">
+         <maxSize>0.186875 0.22425</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.2055625 0.22425</maxSize>
+      </image>
+   </customView>
+   <customView name="full-grid" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <maxSize>0.25 0.335</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.275 0.335</maxSize>
+         <pos>0.142 0.340</pos>
+         <origin tinyScreen="true">0.5 0.52</origin>
+      </image>
+      <image name="main-gallery-cartridge">
+         <maxSize>0.186875 0.2504125</maxSize>
+         <maxSize ifSubset="aspect-ratio:4-3|5-4">0.2055625 0.2504125</maxSize>
+      </image>
+   </customView>
+   <!-- PS5 Grid overrides only its inherited artwork. -->
+   <customView name="ps5Style" ifSubset="main-origin:gallery">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <visible>false</visible>
+         <pos>-2 -2</pos>
+      </image>
+   </customView>
+   <!-- Window video uses the regular image component and its existing delay animation. -->
+   <view name="detailed" ifSubset="main-origin:gallery, game-video:window">
+      <image name="image-detailed" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </view>
+   <view name="grid" ifSubset="main-origin:gallery, game-video:window">
+      <image name="image-grid" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </view>
+   <customView name="carousel" ifSubset="main-origin:gallery, game-video:window">
+      <image name="image-grid">
+         <visible>false</visible>
+         <pos>-2 -2</pos>
+      </image>
+      <image name="image-carousel" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </customView>
+   <customView name="ps4Style, ps5ClassicStyle, gamecarousel" ifSubset="main-origin:gallery, game-video:window">
+      <image name="image-grid">
+         <visible>false</visible>
+         <pos>-2 -2</pos>
+      </image>
+      <image name="image-ps4Style" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </customView>
+   <customView name="single" ifSubset="main-origin:gallery, game-video:window">
+      <image name="image-grid">
+         <visible>false</visible>
+         <pos>-2 -2</pos>
+      </image>
+      <image name="image-single" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </customView>
+   <customView name="full-grid" ifSubset="main-origin:gallery, game-video:window">
+      <image name="image-grid">
+         <visible>false</visible>
+         <pos>-2 -2</pos>
+      </image>
+      <image name="image-full-grid" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </customView>
+   <!-- Full Grid treats its default video mode as a window. -->
+   <customView name="full-grid" ifSubset="main-origin:gallery, game-video:default">
+      <image name="main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback">
+         <visible>false</visible>
+      </image>
+      <image name="image-full-grid" extra="true">
+         <path>{game:image}</path>
+         <visible>true</visible>
+      </image>
+   </customView>
+</theme>

@@ -15,12 +15,13 @@ Installation
 3. Connect to Batocera over SSH.
 4. Run the following command, changing the folder name if yours is different:
 
-   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
+   ra_addon="/userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py"
+   python3 "$ra_addon" install && python3 "$ra_addon" import-progress
 
 After installation, choose what to display in the theme settings. The addon
-checks for changes after you exit a game and updates the theme automatically by
-default. In the theme options, select Notification only to reload the game list
-when you choose. You may need to update the list twice to display new data.
+checks for changes after you exit a game. In Automatic reload mode (default),
+it silently reloads the game list once when data changes. In Notification only
+mode, it saves the changes and prompts you to reload the list once when you choose.
 
 When addon data is available, the loading screen shows the RetroAchievements
 logo and ready beside the theme version.

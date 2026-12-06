@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<variables lang="ja">
 		<theme.welcome>Playstation Xへようこそ</theme.welcome>
 		<theme.start>開始</theme.start>
+		<ra.label.unlocks>獲得した実績</ra.label.unlocks>
+		<ra.label.completed>コンプリートしたゲーム</ra.label.completed>
+		<ra.label.mastered>マスター済み</ra.label.mastered>
+		<ra.label.crown>最新の王冠</ra.label.crown>
+		<ra.label.near1>マスター間近</ra.label.near1>
+		<ra.label.near2>マスター間近</ra.label.near2>
+		<ra.label.near3>マスター間近</ra.label.near3>
+		<ra.label.progress>最新の実績</ra.label.progress>
 		<theme.mostplayed>最もプレイされたもの:</theme.mostplayed>
 		<theme.items>アイテム:</theme.items>
 		<theme.collections>コレクション</theme.collections>
@@ -110,6 +118,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.showlogo>ゲームのロゴを表示</theme.showlogo>
 		<theme.topinfoarea>トップ情報エリア</theme.topinfoarea>
 		<theme.showrapoints>RetroAchievementsのポイントを表示</theme.showrapoints>
+		<theme.showragamecounter>PS4 / PS5カルーセル内にトロフィーを表示</theme.showragamecounter>
 		<theme.showrarank>RetroAchievementsのランキングを表示</theme.showrarank>
 		<theme.showrafriends>RetroAchievementsのつながりを表示</theme.showrafriends>
 		<theme.ra.mutual>相互</theme.ra.mutual>

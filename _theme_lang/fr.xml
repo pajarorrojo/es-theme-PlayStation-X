@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="fr">
     <theme.welcome>Bienvenue sur Playstation X pour</theme.welcome>
     <theme.start>Démarrer</theme.start>
+    <ra.label.unlocks>Succès obtenus</ra.label.unlocks>
+    <ra.label.completed>Jeux terminés</ra.label.completed>
+    <ra.label.mastered>Maîtrisés</ra.label.mastered>
+    <ra.label.crown>Dernière couronne</ra.label.crown>
+    <ra.label.near1>Presque maîtrisé</ra.label.near1>
+    <ra.label.near2>Presque maîtrisé</ra.label.near2>
+		<ra.label.near3>Presque maîtrisé</ra.label.near3>
+    <ra.label.progress>Dernier succès</ra.label.progress>
     <theme.mostplayed>Le plus joué :</theme.mostplayed>
     <theme.items>Nombre d'élements :</theme.items>
     <theme.collections>collections</theme.collections>
@@ -108,6 +116,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Afficher le logo du jeu</theme.showlogo>
     <theme.topinfoarea>Zone d'informations supérieure</theme.topinfoarea>
     <theme.showrapoints>Afficher les points RetroAchievements</theme.showrapoints>
+    <theme.showragamecounter>Afficher les trophées dans le carrousel PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>Afficher le classement RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Afficher les contacts RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>Mutuels</theme.ra.mutual>

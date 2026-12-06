@@ -3,6 +3,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 -->
 <theme>
    <formatVersion>7</formatVersion>
+
    <view name="grid, gamecarousel">
 
       <imagegrid name="gamegrid">
@@ -313,7 +314,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <text name="contenedor-separador-genre">
             <text>•</text>
             <fontSize>0.022</fontSize>
-            <color>${genreColor}</color>
+            <color>ffffff</color>
             <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
             <visible>!empty({game:stars}) &amp;&amp; !empty({game:genre})</visible>
           </text>
@@ -323,11 +324,15 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
             <text>{game:genre}</text>
             <visible>!empty({game:genre})</visible>
-            <color>${genreColor}</color>
+            <color>ffffff</color>
             <autoScrollDelay>3000</autoScrollDelay>
             <singleLineScroll>true</singleLineScroll>
          </text>
       </stackpanel>
+
+      <control name="ra-progress-slot" size="0.11 1" />
+      <image name="ra-progress-trophy-layout" pos="0 0.5" maxSize="0.22 0.90" />
+      <image name="ra-progress-count-layout" pos="0.28 0.5" maxSize="0.72 0.62" />
 
       <!-- stackpanel para iconos de juegos -->
       <stackpanel name="contenedor-iconos" ifSubset="info-bar:YES" >
@@ -619,7 +624,36 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             </storyboard>
          </text>
 
-       </stackpanel>
+         <text name="contenedor-separador-ra-crown" if="{global.cheevos} == true &amp;&amp; {ra.games.crown.ready} == true">
+            <text>•</text>
+            <fontSize>0.022</fontSize>
+            <color>FFFFFF</color>
+            <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+            <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+            <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+         </text>
+
+         <container name="ra-game-crown" size="0.025 1" if="{global.cheevos} == true &amp;&amp; {ra.games.crown.ready} == true">
+            <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+            <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+            <image name="ra-crown" pos="0 0.5" origin="0 0.5" maxSize="1.21 1.21">
+               <path>firstfile("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+            </image>
+            <storyboard>
+               <animation property="opacity" from="1" to="0.65" duration="350" mode="easeInOut" autoreverse="true" repeat="forever" />
+            </storyboard>
+         </container>
+
+         <text name="contenedor-separador-ra-progress" if="{global.cheevos} == true &amp;&amp; {ra.games.ready} == true">
+            <text>•</text>
+            <fontSize>0.022</fontSize>
+            <color>FFFFFF</color>
+            <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+            <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+            <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+         </text>
+
+      </stackpanel>
 
       <text name="gamedesc-grid, system-name">
          <glowColor>00000035</glowColor>

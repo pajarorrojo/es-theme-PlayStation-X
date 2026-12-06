@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="zh">
     <theme.welcome>欢迎来到 Playstation X for</theme.welcome>
     <theme.start>开始</theme.start>
+    <ra.label.unlocks>已获得的成就</ra.label.unlocks>
+    <ra.label.completed>已完成的游戏</ra.label.completed>
+    <ra.label.mastered>已精通</ra.label.mastered>
+    <ra.label.crown>最近的皇冠</ra.label.crown>
+    <ra.label.near1>即将完成</ra.label.near1>
+    <ra.label.near2>即将完成</ra.label.near2>
+		<ra.label.near3>即将完成</ra.label.near3>
+    <ra.label.progress>最近获得的成就</ra.label.progress>
     <theme.mostplayed>最受欢迎：</theme.mostplayed>
     <theme.items>物品：</theme.items>
     <theme.collections>收藏</theme.collections>
@@ -113,6 +121,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>显示游戏徽标</theme.showlogo>
     <theme.topinfoarea>热门信息区域</theme.topinfoarea>
     <theme.showrapoints>显示 RetroAchievements 积分</theme.showrapoints>
+    <theme.showragamecounter>在 PS4 / PS5 轮播中显示奖杯</theme.showragamecounter>
     <theme.showrarank>显示 RetroAchievements 排名</theme.showrarank>
 		<theme.showrafriends>显示 RetroAchievements 关注关系</theme.showrafriends>
 		<theme.ra.mutual>互相关注</theme.ra.mutual>

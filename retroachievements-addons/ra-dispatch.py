@@ -7,9 +7,11 @@ import xml.etree.ElementTree as ET
 
 
 def main():
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         return 1
-    action, config = sys.argv[1:]
+    action, config, *game = sys.argv[1:]
+    if game and action != 'game-start':
+        return 1
     config = Path(config)
     system = config.parent.parent
     try:
@@ -26,7 +28,10 @@ def main():
         script = theme / 'retroachievements-addons' / 'ra-addon.py'
         if not script.is_file():
             return 0
-        os.execv(sys.executable, [sys.executable, str(script), action, '--theme', str(theme), '--config', str(config)])
+        args = [sys.executable, str(script), action, '--theme', str(theme), '--config', str(config)]
+        if game:
+            args.extend(['--rom', game[0]])
+        os.execv(sys.executable, args)
     except (OSError, ET.ParseError):
         return 0
     return 0

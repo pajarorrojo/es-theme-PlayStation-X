@@ -4,6 +4,8 @@
   <variables>
     <!-- Ignore data generated for another account or by an older addon. -->
     <ra.points.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.points.ready>
+    <ra.games.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.games.ready>
+    <ra.games.crown.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.games.crown.ready>
     <ra.rank.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.rank.ready>
     <ra.friends.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.friends.ready>
     <ra.following.ready if="{ra.generated.username} != {global.cheevos.username}">false</ra.following.ready>

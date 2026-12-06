@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="ru">
 <theme.welcome>Добро пожаловать в Playstation X для</theme.welcome>
     <theme.start>Пуск</theme.start>
+    <ra.label.unlocks>Получено достижений</ra.label.unlocks>
+    <ra.label.completed>Завершено игр</ra.label.completed>
+    <ra.label.mastered>Освоено</ra.label.mastered>
+    <ra.label.crown>Последняя корона</ra.label.crown>
+    <ra.label.near1>Почти пройдено</ra.label.near1>
+    <ra.label.near2>Почти пройдено</ra.label.near2>
+		<ra.label.near3>Почти пройдено</ra.label.near3>
+    <ra.label.progress>Последнее достижение</ra.label.progress>
     <theme.mostplayed>Самая запускаемая:</theme.mostplayed>
     <theme.items>Элементы:</theme.items>
     <theme.collections>Коллекции</theme.collections>
@@ -112,6 +120,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Показать логотип игры</theme.showlogo>
     <theme.topinfoarea>Вид верхней инфо-области</theme.topinfoarea>
     <theme.showrapoints>Показывать очки RetroAchievements</theme.showrapoints>
+    <theme.showragamecounter>Показывать трофеи в карусели PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>Показывать место в рейтинге RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Показывать контакты RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>Взаимные</theme.ra.mutual>

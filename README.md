@@ -21,11 +21,11 @@ We hope you enjoy it! Your feedback is always welcome, and if you like the theme
 | ![](https://es-theme-playstation-x.tocapixels.com/42/05.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/42/04.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/01.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/04.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/42/01.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/42/02.jpg) |
-| ![](https://es-theme-playstation-x.tocapixels.com/41/15.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/44/01.png) |
+| ![](https://es-theme-playstation-x.tocapixels.com/44_1/07.png) | ![](https://es-theme-playstation-x.tocapixels.com/44_1/06.png) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/07.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/08.jpg) |
-| ![](https://es-theme-playstation-x.tocapixels.com/41/09.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/10.jpg) |
+| ![](https://es-theme-playstation-x.tocapixels.com/41/09.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/44_1/05.png) |
 | ![](https://es-theme-playstation-x.tocapixels.com/43/05.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/43/03.jpg) |
-| ![](https://es-theme-playstation-x.tocapixels.com/41/13.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/14.jpg) |
+| ![](https://es-theme-playstation-x.tocapixels.com/44_1/08.png) | ![](https://es-theme-playstation-x.tocapixels.com/41/14.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/43/04.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/16.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/17.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/42/03.jpg) |
 | ![](https://es-theme-playstation-x.tocapixels.com/41/19.jpg) | ![](https://es-theme-playstation-x.tocapixels.com/41/20.jpg) |
@@ -38,24 +38,25 @@ We hope you enjoy it! Your feedback is always welcome, and if you like the theme
 
 [Español](retroachievements-addons/readme_langs/README.es.md) | [Català](retroachievements-addons/readme_langs/README.ca.md) | [Euskara](retroachievements-addons/readme_langs/README.eu.md) | [Galego](retroachievements-addons/readme_langs/README.gl.md) | [Français](retroachievements-addons/readme_langs/README.fr.md) | [Português](retroachievements-addons/readme_langs/README.pt.md) | [Italiano](retroachievements-addons/readme_langs/README.it.md) | [Deutsch](retroachievements-addons/readme_langs/README.de.md) | [Polski](retroachievements-addons/readme_langs/README.pl.md) | [Русский](retroachievements-addons/readme_langs/README.ru.md) | [العربية](retroachievements-addons/readme_langs/README.ar.md) | [עברית](retroachievements-addons/readme_langs/README.he.md) | [简体中文](retroachievements-addons/readme_langs/README.zh.md) | [日本語](retroachievements-addons/readme_langs/README.ja.md)
 
-Version 44 includes an optional addon that connects PlayStation-X to RetroAchievements to display your points, global rank and contact counts. **The addon must be installed separately on Batocera.** It has not been tested on Batocera versions earlier than 43.
+Version 44 includes an optional addon that connects PlayStation-X to RetroAchievements. It can show your points, global rank, contact counts, per-game achievement progress, completion crowns and recent achievement activity. **The addon must be installed separately on Batocera.** It has not been tested on Batocera versions earlier than 43.
 
 ### How to install
 
 1. Before installing, enable RetroAchievements in Batocera and sign in to your account.
 2. Edit the theme’s `retroachievements-addons/api-ra.json` file and enter the Web API Key belonging to the RetroAchievements account active in Batocera, available in the [RetroAchievements control panel](https://retroachievements.org/settings?tab=applications). Enter the key between the quotation marks. Save the file.
 3. Connect to Batocera via SSH.
-4. Run the following command. The example uses the GitHub ZIP folder name; change it if your theme folder has a different name.
+4. Run the following command. Change the folder name in the path if your theme folder has a different name. The command installs the addon and then imports progress for RetroAchievements games you have already played.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
+   ra_addon="/userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py"
+   python3 "$ra_addon" install && python3 "$ra_addon" import-progress
    ```
 
 5. If installation succeeds, the game list will reload automatically and your RetroAchievements points and the new options will appear.
 
 ### How it works
 
-By default, after exiting a game, the addon checks for changes and automatically updates the theme with the latest data. If an automatic reload fails, use **Update Gamelists** to display the saved data. The latest automatic update is logged in `share/system/playstation-x-ra-addon/last-refresh.log`. Data may not update immediately and can sometimes take a few minutes, depending on your network connection and the RetroAchievements API load.
+By default, after exiting a game, the addon checks for changes and automatically updates the theme with the latest data. After a theme update that adds or changes imported game progress, the addon performs a one-time progress import at startup; no additional SSH command is needed. The completed import is recorded per RetroAchievements account and is not repeated on every boot. If the import cannot reach the API, it will retry at the next startup. If an automatic reload fails, use **Update Gamelists** to display the saved data. The latest automatic update is logged in `share/system/playstation-x-ra-addon/last-refresh.log`. Data may not update immediately and can sometimes take a few minutes, depending on your network connection and the RetroAchievements API load.
 
 ### New theme options for RetroAchievements
 
@@ -75,9 +76,51 @@ Once installed, these options are available in the theme settings:
 
    Want another RetroAchievements friend? Feel free to follow [pajarorrojo](https://retroachievements.org/user/pajarorrojo)!
 
-- **RetroAchievements updates:** Choose **Automatic reload** (default) or **Notification only**. With notification only, the addon saves new data and asks you to update the game list manually; you may need to do this twice.
+- **RetroAchievements updates:** **Automatic reload** (default) silently reloads the game list once when the addon detects changes after a game. **Notification only** saves the changes and prompts you to reload the list once when you choose.
 
 When addon data is available, the loading screen shows the RetroAchievements logo and **ready** beside the theme version.
+
+### Game achievements counter and completion crowns ("Theme version 44.1")
+
+When RetroAchievements is enabled and addon data is ready, the theme can show the following game-specific progress:
+
+- **Achievement counter:** The selected game card in the PS4 and PS5 Classic carousels can show earned achievements out of the game's total (for example, `21/32` or `0/32`). The counter appears after the game has been launched with RetroAchievements at least once. This is controlled by **Show trophies inside the PS4 / PS5 carousel** and is enabled by default. The counter can be disabled from the theme options.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/03.jpg" alt="Achievement count on the selected PS4 and PS5 carousel card" width="720">
+
+- **Trophy progress in the game information row:** The row beneath the game description can show the earned/total trophy count after the game has been launched with RetroAchievements at least once. The count can be `0/N` when no achievements have been earned yet. The trophy icon remains part of the row and opens the RetroAchievements screen when selected.
+
+- **Loading screen progress:** The loading screen displays the earned/total count beside the trophy. If the game has a completion crown, the crown is placed before the trophy and count.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/04.jpg" alt="Game information row with crown and trophy progress" width="324">
+- **Crown status:** A crown marks the game's highest recorded RetroAchievements completion level. The four statuses are:
+
+  | Crown | Status | Meaning |
+  | --- | --- | --- |
+  | <img src="_theme_inc/images/ra-crown-outline.svg" alt="Gray outline crown" height="20" style="filter: brightness(0) saturate(100%) invert(55%) sepia(5%) saturate(300%) hue-rotate(180deg) brightness(92%) contrast(88%);"> Gray outline | Beaten (Softcore) | The game was beaten in Softcore mode. |
+  | <img src="_theme_inc/images/ra-crown-filled.svg" alt="Gray filled crown" height="20" style="filter: brightness(0) saturate(100%) invert(55%) sepia(5%) saturate(300%) hue-rotate(180deg) brightness(92%) contrast(88%);"> Gray filled | Beaten (Hardcore) | The game was beaten in Hardcore mode. |
+  | <img src="_theme_inc/images/ra-crown-outline.svg" alt="Gold outline crown" height="20" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Gold outline | Completed | All achievements were earned in Softcore mode. |
+  | <img src="_theme_inc/images/ra-crown-filled.svg" alt="Gold filled crown" height="20" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> Gold filled | Mastered | All achievements were earned in Hardcore mode. |
+
+Crowns may appear on game cards, the selected PS4/PS5 card, in the game information row, and on the loading screen when the corresponding game data is available.
+
+### Recent achievement activity
+
+The system and collection information ticker can surface recent RetroAchievements activity:
+
+- **Latest achievement:** Shows the trophy icon, earned/total progress and the game where an achievement was most recently unlocked.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/01.jpg" alt="Latest achievement ticker with trophy progress" width="567">
+
+- **Latest crown:** Shows the most recent game to earn a completion crown and its award level.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/02.jpg" alt="Latest crown ticker" width="510">
+
+- **Close to mastered:** Highlights an installed game when it has three or fewer hardcore achievements remaining.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/09.jpg" alt="Close to mastered ticker with hardcore progress" width="567">
+
+
 
 ### Switch RetroAchievements accounts
 
@@ -85,15 +128,9 @@ Sign in to the new RetroAchievements account in Batocera. The previous account�
 
 
 
-## Important notice to the theme Version 39 and next
-**Warning:** Due to substantial changes in the source code of Batocera EmulationStation regarding theme building, the theme version 39 is only compatible with Batocera 39 or RetroBat 6 and next versions. If you encounter issues, please update your frontend or downgrade to an earlier version of the theme.
-
-https://github.com/pajarorrojo/es-theme-PlayStation-X/releases/tag/Previous-releases
-
-
 ## An improved game lists enviroment!
 
-The game list combines the following theme options: 7 view types (detailed list , grid, horizontal carousel, PS4 Style carousel, PS5 Style grid, full grid and game by game), all scraped image formats for both the main position and within the grid (image, thumbnail, marquee, fanart, boxart, boxback, cartridge, and titleshot, or none), 5 ways to display game videos (window, background video, within the grid, and overlay, or none), background fanart, and the ability to hide or show game descriptions and extra information. And of course, all adapted to the screen aspect ratios already supported by the theme.
+The game list combines the following theme options: 8 view types (detailed list , grid, horizontal carousel, PS4 Style carousel, PS4 Style carousel, PS5 Style grid, full grid and game by game), all scraped image formats for both the main position and within the grid (image, thumbnail, marquee, fanart, boxart, boxback, cartridge, and titleshot, or none), 5 ways to display game videos (window, background video, within the grid, and overlay, or none), background fanart, and the ability to hide or show game descriptions and extra information. The featured image defaults to Image slideshow, which rotates through available artwork, excluding marquee, with a fade every three seconds. The previous static image default remains available. If artwork is missing, another available image is reused. And of course, all adapted to the screen aspect ratios already supported by the theme.
 
 [![Playstation X 37 Re-viewed (All Views)](https://es-theme-playstation-x.tocapixels.com/thumbvideo/thumb-01.jpg)](https://www.youtube.com/watch?v=cbo0sx8Mk3Eb)
 

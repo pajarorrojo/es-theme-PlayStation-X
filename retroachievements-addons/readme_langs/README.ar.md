@@ -7,10 +7,11 @@
 1. قبل التثبيت، فعّل RetroAchievements في Batocera وسجّل الدخول إلى حسابك.
 2. حرر ملف السمة `retroachievements-addons/api-ra.json` وأدخل Web API Key لحساب RetroAchievements النشط في Batocera من [لوحة تحكم RetroAchievements](https://retroachievements.org/settings?tab=applications). أدخل المفتاح بين علامتي الاقتباس. احفظ الملف.
 3. اتصل بـ Batocera عبر SSH.
-4. نفّذ الأمر التالي. يستخدم المثال اسم مجلد ZIP من GitHub؛ غيّره إذا كان لمجلد السمة اسم آخر.
+4. نفّذ الأمر التالي. غيّر اسم المجلد في المسار إذا كان لمجلد السمة اسم آخر. يثبّت الأمر الإضافة ويستورد التقدّم في ألعاب RetroAchievements التي سبق أن لعبتها.
 
    ```sh
-   python3 /userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py install
+   ra_addon="/userdata/themes/es-theme-PlayStation-X/retroachievements-addons/ra-addon.py"
+   python3 "$ra_addon" install && python3 "$ra_addon" import-progress
    ```
 
 5. إذا نجح التثبيت، فستُعاد تحميل قائمة الألعاب تلقائيًا وستظهر نقاط RetroAchievements الخاصة بك والخيارات الجديدة.
@@ -18,6 +19,8 @@
 ### كيف يعمل
 
 افتراضيًا، بعد الخروج من لعبة تتحقق الإضافة من التغييرات وتحدّث السمة تلقائيًا. إذا فشلت إعادة التحميل التلقائية، استخدم **تحديث قوائم الألعاب** لعرض البيانات المحفوظة. يُسجّل آخر تحديث تلقائي في `share/system/playstation-x-ra-addon/last-refresh.log`. في بعض الأحيان، قد لا تُحدَّث البيانات فورًا وقد يستغرق الأمر بضع دقائق، حسب اتصال الشبكة والضغط على واجهة API الخاصة بـ RetroAchievements.
+
+بعد تحديث السمة الذي يغيّر البيانات المستوردة، تستورد الإضافة التقدّم مرة واحدة عند بدء التشغيل؛ لا حاجة لإعادة تنفيذ أوامر SSH. تُسجّل الحالة لكل حساب، وتُعاد المحاولة عند التشغيل التالي إذا فشلت. إذا فشلت إعادة التحميل التلقائية، استخدم **تحديث قوائم الألعاب**.
 
 ### خيارات السمة الجديدة لـ RetroAchievements
 
@@ -37,9 +40,45 @@
 
    هل تريد صديقًا آخر على RetroAchievements؟ تابع [pajarorrojo](https://retroachievements.org/user/pajarorrojo)!
 
-- **تحديثات RetroAchievements:** اختر **إعادة تحميل تلقائية** (الافتراضي) أو **إشعار فقط**. في وضع الإشعار فقط، تحفظ الإضافة البيانات الجديدة وتطلب تحديث قائمة الألعاب يدويًا؛ قد تحتاج إلى تحديثها مرتين.
+- **تحديثات RetroAchievements:** اختر **إعادة تحميل تلقائية** (الافتراضي) أو **إشعار فقط**. في وضع **الإشعار فقط**، تحفظ الإضافة التغييرات وتنبّهك لإعادة تحميل القائمة مرة واحدة في الوقت الذي تختاره.
 
 عند توفر بيانات الإضافة، تعرض شاشة التحميل شعار RetroAchievements وكلمة **ready** بجوار إصدار السمة.
+
+### الإنجازات والكؤوس والتيجان (إصدار السمة 44.1)
+
+- **عدّاد الإنجازات:** تعرض البطاقة المحددة في شريطي PS4 وPS5 الإنجازات المكتسبة/الإجمالي (`21/32` أو `0/32`) بعد تشغيل اللعبة مع RetroAchievements مرة واحدة على الأقل. خيار **إظهار الكؤوس داخل شريط PS4 / PS5** مفعّل افتراضيًا ويمكن تعطيله من الإعدادات.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/03.jpg" alt="عدّاد الإنجازات على البطاقة المحددة في PS4 وPS5" width="720">
+
+- **سطر المعلومات:** يعرض الكؤوس المكتسبة/الإجمالي، بما في ذلك `0/N`؛ تحديد الأيقونة يفتح RetroAchievements. تعرض شاشة التحميل العدّاد أيضًا، ويظهر التاج قبل الكأس إن وُجد.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/04.jpg" alt="سطر المعلومات مع التاج وعدّاد الكؤوس" width="324">
+
+- **حالات التاج:** مخطط رمادي = اجتياز Softcore؛ ممتلئ رمادي = اجتياز Hardcore؛ مخطط ذهبي = جميع إنجازات Softcore؛ ممتلئ ذهبي = جميع إنجازات Hardcore.
+
+  | الحالة | المعنى |
+  | --- | --- |
+  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18"> اجتياز (Softcore) | اجتياز اللعبة في وضع Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18"> اجتياز (Hardcore) | اجتياز اللعبة في وضع Hardcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> إكمال | اكتساب كل إنجازات Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled.svg" height="18" style="filter: brightness(0) saturate(100%) invert(68%) sepia(97%) saturate(1422%) hue-rotate(2deg) brightness(105%) contrast(103%);"> إتقان | اكتساب كل إنجازات Hardcore. |
+
+### نشاط RetroAchievements الأخير
+
+يمكن لشريط الأنظمة والمجموعات عرض آخر إنجاز وآخر تاج والألعاب القريبة من الإتقان.
+
+- **آخر إنجاز:** أيقونة الكأس والتقدّم المكتسب/الإجمالي واللعبة التي فُتح فيها أحدث إنجاز.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/01.jpg" alt="شريط آخر إنجاز" width="567">
+
+- **آخر تاج:** أحدث لعبة حصلت على تاج ومستوى الجائزة.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/02.jpg" alt="شريط آخر تاج" width="510">
+
+- **قريب من الإتقان:** لعبة مثبّتة بقي لها ثلاثة إنجازات Hardcore أو أقل.
+
+  <img src="https://es-theme-playstation-x.tocapixels.com/44_1/09.jpg" alt="شريط الألعاب القريبة من الإتقان" width="567">
+
 
 ### تبديل حساب RetroAchievements
 

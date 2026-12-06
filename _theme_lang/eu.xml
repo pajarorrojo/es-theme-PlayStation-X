@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="eu">
     <theme.welcome>Playstation X-rekin ongi etorri</theme.welcome>
     <theme.start>Hasi</theme.start>
+    <ra.label.unlocks>Lortutako lorpenak</ra.label.unlocks>
+    <ra.label.completed>Osatutako jokoak</ra.label.completed>
+    <ra.label.mastered>Menderatuak</ra.label.mastered>
+    <ra.label.crown>Azken koroa</ra.label.crown>
+    <ra.label.near1>Ia osatuta</ra.label.near1>
+    <ra.label.near2>Ia osatuta</ra.label.near2>
+		<ra.label.near3>Ia osatuta</ra.label.near3>
+    <ra.label.progress>Azken lorpena</ra.label.progress>
     <theme.mostplayed>Jokatuena:</theme.mostplayed>
     <theme.items>Elementu kopurua:</theme.items>
     <theme.collections>bildumak</theme.collections>
@@ -109,6 +117,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Erakutsi jokoaren logotipoa</theme.showlogo>
     <theme.topinfoarea>Goiko informazio eremua</theme.topinfoarea>
     <theme.showrapoints>Erakutsi RetroAchievements puntuak</theme.showrapoints>
+    <theme.showragamecounter>Erakutsi garaikurrak PS4 / PS5 karruselaren barruan</theme.showragamecounter>
     <theme.showrarank>Erakutsi RetroAchievements sailkapena</theme.showrarank>
 		<theme.showrafriends>Erakutsi RetroAchievements kontaktuak</theme.showrafriends>
 		<theme.ra.mutual>Elkarrekikoak</theme.ra.mutual>

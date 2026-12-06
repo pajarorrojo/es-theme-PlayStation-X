@@ -129,17 +129,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             </carousel>
 
             <image name="marco-activo" extra="static">
-               <pos >0.109 0.141</pos>
-               <pos ifSubset="aspect-ratio:16-10">0.103 0.141</pos>
-               <pos ifSubset="aspect-ratio:4-3|5-3">0.105 0.141</pos>
-               <pos ifSubset="aspect-ratio:5-4">0.1 0.141</pos>
-               <pos ifSubset="aspect-ratio:3-2">0.113 0.141</pos>
-               <pos ifSubset="aspect-ratio:21-9">0.123 0.141</pos>
+               <path>${themePath}/_theme_inc/images/marco-activo-sistema-ps5-thin.svg</path>
+               <pos >0.1071 0.138</pos>
+               <pos ifSubset="aspect-ratio:16-10">0.1011 0.138</pos>
+               <pos ifSubset="aspect-ratio:4-3|5-3">0.1031 0.138</pos>
+               <pos ifSubset="aspect-ratio:5-4">0.0981 0.138</pos>
+               <pos ifSubset="aspect-ratio:3-2">0.1111 0.138</pos>
+               <pos ifSubset="aspect-ratio:21-9">0.1211 0.138</pos>
 
 
 
 
-               <maxSize>0.199</maxSize>
+               <maxSize>0.205</maxSize>
                
             </image>
       
@@ -152,10 +153,6 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
                <pos ifSubset="aspect-ratio:5-4">0.268 0.3</pos>
                <pos ifSubset="aspect-ratio:3-2">0.25 0.3</pos>
                <pos ifSubset="aspect-ratio:21-9">0.211 0.3</pos>
-
-
-
-
                <fontSize>0.042</fontSize>
             </text>
       

@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="es">
     <theme.welcome>Bienvenido a Playstation X para</theme.welcome>
     <theme.start>Iniciar</theme.start>
+    <ra.label.unlocks>Logros conseguidos</ra.label.unlocks>
+    <ra.label.completed>Juegos completados</ra.label.completed>
+    <ra.label.mastered>Dominados</ra.label.mastered>
+    <ra.label.crown>Última corona</ra.label.crown>
+		<ra.label.near1>Cerca de completar</ra.label.near1>
+		<ra.label.near2>Cerca de completar</ra.label.near2>
+		<ra.label.near3>Cerca de completar</ra.label.near3>
+    <ra.label.progress>Último logro</ra.label.progress>
     <theme.mostplayed>El más jugado:</theme.mostplayed>
     <theme.items>Número de elementos:</theme.items>
     <theme.collections>colecciones</theme.collections>
@@ -83,6 +91,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ps5StylelViewName>Cuadrícula PS5</ps5StylelViewName>
     <ps5ClassicViewName>Estilo PS5</ps5ClassicViewName>
     <theme.mainImage>Imagen Destacada</theme.mainImage>
+		<theme.mainImageGallery>Pase de imágenes</theme.mainImageGallery>
 		<theme.gridImage>Imagen del carrusel o cuadrícula</theme.gridImage>
     <fullGridlViewName>Cuadrícula ampliada</fullGridlViewName>
     <theme.gamesplash-type>Pantalla de carga de juegos</theme.gamesplash-type>
@@ -110,6 +119,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.showlogo>Mostrar logo del juego</theme.showlogo>
 		<theme.topinfoarea>Area superior de información</theme.topinfoarea>
 		<theme.showrapoints>Mostrar puntos RetroAchievements</theme.showrapoints>
+		<theme.showragamecounter>Mostrar trofeos dentro del carrusel PS4 / PS5</theme.showragamecounter>
 		<theme.showrarank>Mostrar ranking RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Mostrar contactos RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>Mutuos</theme.ra.mutual>

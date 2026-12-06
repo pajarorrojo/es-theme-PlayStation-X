@@ -37,7 +37,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
       <!-- ELEMENTOS A OCULTAR HEREDADOS DE OTRAS VISTAS -->
 
-       <image name="contenedor-gamedata, contenedor-gamedata2, contenedor-iconos, image-detailed, thumbnail-detailed, marquee-detailed, boxart-detailed, cartridge-detailed, fanart-detailed, titleshot-detailed, boxback-detailed" extra="true">
+       <image name="contenedor-gamedata, contenedor-gamedata2, contenedor-iconos, image-detailed, thumbnail-detailed, marquee-detailed, boxart-detailed, cartridge-detailed, fanart-detailed, titleshot-detailed, boxback-detailed, main-gallery-image, main-gallery-titleshot, main-gallery-fanart, main-gallery-cartridge, main-gallery-boxart, main-gallery-thumbnail, main-gallery-boxback" extra="true">
          <visible>false</visible>
          <opacity>0</opacity>
          <pos>-2 -2</pos>

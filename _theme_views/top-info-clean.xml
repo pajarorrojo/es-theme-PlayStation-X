@@ -58,6 +58,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 
    <view name="system">
+
       <image name="frontend-logo" extra="true">
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.png</path>
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.svg</path>
@@ -102,6 +103,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
       <text name="systemInfoEx2" extra="static">
          <text>''+ '${theme.mostplayed}' + ' ' + {system:mostPlayed} ''+</text>
+         <text if="{ra.system.mostPlayed.ready} == true">${theme.mostplayed} ${ra.system.mostPlayed}</text>
          <opacity>0</opacity>
          <visible>{system:total} &gt; 0 ? 1 : 0</visible>
       </text>
@@ -339,7 +341,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <pos>0.02 0.047</pos>
       </image>
 
-      <text name="gameInfoEx, gameInfoExNull, gameInfoEx2, gameInfoEx_extra, systemInfoEx, systemInfoExNull, systemInfoEx2, systemInfoEx_extra, system_name_extra, folders-number, galleryInfoEx" extra="static">
+      <text name="ra-system-header" extra="false">
          <alignment>left</alignment>
          <pos>0.162 0.045</pos>
          <pos ifSubset="frontend:none">0.12 0.047</pos>
@@ -361,7 +363,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <zIndex>99</zIndex>
          <singleLineScroll>true</singleLineScroll>
          <autoScrollDelay>0</autoScrollDelay>
+         <autoScrollSpeed>100</autoScrollSpeed>
       </text>
+      <text name="gameInfoEx, gameInfoExNull, gameInfoEx2, gameInfoEx_extra, systemInfoEx, systemInfoExNull, systemInfoEx2, systemInfoEx_extra, system_name_extra, folders-number, galleryInfoEx" extra="static" importProperties="ra-system-header" />
 
       <image name="puntoazul-2" extra="static">
          <path>${themePath}/_theme_inc/images/punto-azul.png</path>

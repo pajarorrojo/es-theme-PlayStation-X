@@ -23,6 +23,10 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'mega man') || contains(lower({game:name} + ' ' + {game:rom}), 'rockman') ? '${themePath}/${theme.overlayArtsPath}/Mega Man.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'metal slug') ? '${themePath}/${theme.overlayArtsPath}/Metal Slug.png' : ''
           || (contains(lower({game:name} + ' ' + {game:rom}), 'super ghouls') || contains(lower({game:name} + ' ' + {game:rom}), 'makaimura') || ( contains(lower({game:name} + ' ' + {game:rom}), 'ghosts') &amp;&amp; ( contains(lower({game:name} + ' ' + {game:rom}), 'goblins') || contains(lower({game:name} + ' ' + {game:rom}), 'ghouls') ) ) ) ? '${themePath}/${theme.overlayArtsPath}/Ghosts Goblins.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'ecco') ? '${themePath}/${theme.overlayArtsPath}/Ecco the Dolphin.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'lord of the rings') || contains(lower({game:name} + ' ' + {game:rom}), 'lord of the ring') ? '${themePath}/${theme.overlayArtsPath}/Lord of the Rings.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'space invaders') || contains(lower({game:name} + ' ' + {game:rom}), 'spaceinvaders') ? '${themePath}/${theme.overlayArtsPath}/Space Invaders.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'berzerk') || contains('|' + lower({game:name}) + '|', '|frenzy|') ? '${themePath}/${theme.overlayArtsPath}/systems/vectrex.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'rayman') ? '${themePath}/${theme.overlayArtsPath}/Rayman.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'last of us') ? '${themePath}/${theme.overlayArtsPath}/Last of Us.png' : ''
           || contains(lower({game:name}), 'zelda') &amp;&amp; !contains(lower({game:name}), 'ocarina') &amp;&amp; !contains(lower({game:name}), 'breath') ? '${themePath}/${theme.overlayArtsPath}/Zelda.png' : ''
@@ -45,7 +49,32 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
           || contains(lower({game:name} + ' ' + {game:rom}), 'monkey island') ? '${themePath}/${theme.overlayArtsPath}/Monkey Island.png' : ''
           || contains({game:name}, 'Ys') ? '${themePath}/${theme.overlayArtsPath}/Ys.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'bubsy') ? '${themePath}/${theme.overlayArtsPath}/Bubsy.png' : ''
-          || contains(lower({game:name}), 'crash bandicoot') || contains(lower({game:name}), 'crash team racing') || contains(lower({game:rom}), 'crash bandicoot') || contains(lower({game:rom}), 'crash team racing') ? '${themePath}/${theme.overlayArtsPath}/Crash Bandicoot.png' : ''
+          || contains(lower({game:name} + ' ' + {game:rom}), 'twisted metal') ? '${themePath}/${theme.overlayArtsPath}/Twisted Metal.png' : ''
+          || (
+            contains(lower({game:name} + ' ' + {game:rom}), 'crash bandicoot')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash team racing')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash bash')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash nitro kart')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash tag team racing')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash twinsanity')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash of the titans')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash boom bang')
+            || contains(lower({game:name} + ' ' + {game:rom}), 'crash team rumble')
+            || (
+              contains(lower({game:name} + ' ' + {game:rom}), 'crash') &amp;&amp; (
+                contains(lower({game:name} + ' ' + {game:rom}), 'mind over mutant')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'on the run')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'about time')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'wrath of cortex')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'huge adventure')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'n-tranced')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'n. sane')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'fusion')
+                || contains(lower({game:name} + ' ' + {game:rom}), 'purple')
+              )
+            )
+            || (contains(lower({game:name} + ' ' + {game:rom}), 'skylanders') &amp;&amp; contains(lower({game:name} + ' ' + {game:rom}), 'imaginators'))
+          ) ? '${themePath}/${theme.overlayArtsPath}/Crash Bandicoot.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'naruto')  ? '${themePath}/${theme.overlayArtsPath}/Naruto.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'road rash') ? '${themePath}/${theme.overlayArtsPath}/Road Rash.png' : ''
           || contains(lower({game:name} + ' ' + {game:rom}), 'hang-on') || contains(lower({game:name} + ' ' + {game:rom}), 'hang on') || contains(lower({game:name} + ' ' + {game:rom}), 'hangon') ? '${themePath}/${theme.overlayArtsPath}/Hang-On.png' : ''

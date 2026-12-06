@@ -11,8 +11,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	</variables>
 	<include>${themePath}/theme.xml</include>
 	<!-- Splash has no account bindings; read the addon state separately here. -->
-	<include>${themePath}/retroachievements-addons/ra-counter.generated.xml</include>
-
+	<include>${themePath}/retroachievements-addons/ra-state.xml</include>
 
 	<view name="splash">
 
@@ -96,7 +95,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		</text>
 
 		<text name="version" extra="true">
-			<text>Theme by pajarorrojo - Version 44</text>
+			<text>Theme by pajarorrojo - Version 44.1</text>
 			<pos>0.02 0.951</pos>
 			<color>999999</color>
 			<fontPath>${themePath}/_theme_inc/fonts/SST Roman.ttf</fontPath>
@@ -177,7 +176,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<zIndex>9</zIndex>
 		</image>
 
-		<image name="avatar" extra="true">
+		<image name="avatar" extra="true" if="{subset.system-avatar} != &apos;cheevos&apos; || {ra.points.ready} != true || {ra.generated.username} == &apos;_unlinked_&apos;">
+			<path>${themePath}/_theme_options/avatars/${subset.system-avatar}.png</path>
+			<path ifSubset="system-avatar:custom">${themePath}/custom-avatar.png</path>
+			<path ifSubset="system-avatar:cheevos">${themePath}/_theme_options/avatars/psx-logo.png</path>
 			<origin>0.5 0</origin>
 			<pos>0.498 0.34</pos>
 			<maxSize>0.222 0.222</maxSize>
@@ -225,12 +227,6 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<zIndex>99</zIndex>
 		</image>
 
-		<!-- CONFIGURACION EXTRA PARA AVATARES -->
-		<image name="avatar" extra="true">
-			<path>${themePath}/_theme_options/avatars/${subset.system-avatar}.png</path>
-			<path ifSubset="system-avatar:custom">${themePath}/custom-avatar.png</path>
-			<path ifSubset="system-avatar:cheevos">${themePath}/_theme_options/avatars/psx-logo.png</path>
-		</image>
 		<webimage name="ra-splash-avatar" extra="true" ifSubset="system-avatar:cheevos" if="{ra.points.ready} == true &amp;&amp; {ra.generated.username} != &apos;_unlinked_&apos;">
 			<path>https://media.retroachievements.org/UserPic/${ra.generated.username}.png</path>
 			<origin>0.5 0</origin>

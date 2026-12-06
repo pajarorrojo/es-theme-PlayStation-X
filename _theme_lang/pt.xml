@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="pt">
     <theme.welcome>Bem-vindo ao Playstation X para</theme.welcome>
     <theme.start>Iniciar</theme.start>
+    <ra.label.unlocks>Conquistas obtidas</ra.label.unlocks>
+    <ra.label.completed>Jogos completados</ra.label.completed>
+    <ra.label.mastered>Dominados</ra.label.mastered>
+    <ra.label.crown>Última coroa</ra.label.crown>
+    <ra.label.near1>Quase concluído</ra.label.near1>
+    <ra.label.near2>Quase concluído</ra.label.near2>
+		<ra.label.near3>Quase concluído</ra.label.near3>
+    <ra.label.progress>Última conquista</ra.label.progress>
     <theme.mostplayed>O mais jogado:</theme.mostplayed>
     <theme.items>Número de elementos:</theme.items>
     <theme.collections>coleções</theme.collections>
@@ -110,6 +118,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Mostrar logotipo do jogo</theme.showlogo>
     <theme.topinfoarea>Área de informação principal</theme.topinfoarea>
     <theme.showrapoints>Mostrar pontos RetroAchievements</theme.showrapoints>
+    <theme.showragamecounter>Mostrar troféus no carrossel PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>Mostrar classificação RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Mostrar contactos RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>Mútuos</theme.ra.mutual>

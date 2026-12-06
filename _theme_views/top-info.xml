@@ -56,6 +56,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 
    <view name="system">
+
       <image name="frontend-logo" extra="true">
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.png</path>
 			<path>${themePath}/_theme_inc/images/frontend-logos/${subset.frontend}-splash.svg</path>
@@ -111,6 +112,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
       <text name="systemInfoEx2" extra="static">
          <text>''+ '${theme.mostplayed}' + ' ' + {system:mostPlayed} ''+</text>
+         <text if="{ra.system.mostPlayed.ready} == true">${theme.mostplayed} ${ra.system.mostPlayed}</text>
          <opacity>0</opacity>
          <visible>{system:total} &gt; 0 ? 1 : 0</visible>
       </text>
@@ -393,7 +395,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <pos>0.02 0.047</pos>
       </image>
 
-      <text name="gameInfoEx, gameInfoExNull, gameInfoEx2, gameInfoEx_extra, systemInfoEx, systemInfoExNull, systemInfoEx2, systemInfoEx_extra, system_name_extra, folders-number, galleryInfoEx" extra="static">
+      <text name="ra-system-header" extra="false">
          <alignment>left</alignment>
          <pos>0.162 0.045</pos>
          <pos ifSubset="aspect-ratio:4-3|5-4">0.065 0.042</pos>
@@ -413,7 +415,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <zIndex>99</zIndex>
          <singleLineScroll>true</singleLineScroll>
          <autoScrollDelay>0</autoScrollDelay>
+         <autoScrollSpeed>100</autoScrollSpeed>
       </text>
+      <text name="gameInfoEx, gameInfoExNull, gameInfoEx2, gameInfoEx_extra, systemInfoEx, systemInfoExNull, systemInfoEx2, systemInfoEx_extra, system_name_extra, folders-number, galleryInfoEx" extra="static" importProperties="ra-system-header" />
 
       <image name="puntoazul-1" extra="static" if="{psx.top-info.numbers} == true">
          <path>${themePath}/_theme_inc/images/punto-azul.png</path>
@@ -430,7 +434,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       </image>
 
       <text name="version" extra="static" if="{psx.top-info.numbers} == true">
-         <text>v.44</text>
+         <text>v.44.1</text>
          <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes'">${ra.friends}</text>
          <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following'">${ra.following}</text>
          <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'">${ra.followers}</text>
@@ -535,7 +539,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
       <image name="star-picto" extra="static" if="{psx.top-info.numbers} == true">
          <path>${themePath}/_theme_inc/images/star-picto.png</path>
-         <pos>0.856 0.054</pos>
+         <pos>0.856 0.0532</pos>
          <pos ifSubset="aspect-ratio:16-10|5-3">0.86 0.054</pos>
          <maxSize>0.03</maxSize>
          <color>ffffff</color>

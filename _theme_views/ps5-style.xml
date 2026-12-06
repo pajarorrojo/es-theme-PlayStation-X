@@ -44,10 +44,10 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
          <autoLayoutSelectedZoom>1.08</autoLayoutSelectedZoom>
          <margin>0.01 0.013</margin>
          <margin ifSubset="aspect-ratio:21-9">0.005 0.013</margin>
-         <size>0.85 0.6</size>
-         <h ifSubset="aspect-ratio:16-10|4-3|5-4">0.55</h>
-         <pos>0.075 0.34</pos>
-         <y ifSubset="aspect-ratio:16-10|4-3|5-4">0.35</y>
+         <size>0.85 0.59</size>
+         <h ifSubset="aspect-ratio:16-10|4-3|5-4">0.54</h>
+         <pos>0.075 0.35</pos>
+         <y ifSubset="aspect-ratio:16-10|4-3|5-4">0.36</y>
          <zIndex>99</zIndex>
          <opacity>0</opacity>
          <scrollbarAlignment>outer right</scrollbarAlignment>
@@ -203,13 +203,13 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
 
       <stackpanel name="contenedor-iconos">
          <x>0.082</x>
-         <y>0.23</y>
+         <y>0.305</y>
          <zIndex>98</zIndex>
 
       </stackpanel>
 
       <stackpanel name="contenedor-gamedata">
-         <pos>0.082 0.305</pos>
+         <pos>0.082 0.23</pos>
          <zIndex>98</zIndex>
 
       </stackpanel>

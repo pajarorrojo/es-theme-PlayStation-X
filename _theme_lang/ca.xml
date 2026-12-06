@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <variables lang="ca">
     <theme.welcome>Benvingut a Playstation X per</theme.welcome>
     <theme.start>Iniciar</theme.start>
+    <ra.label.unlocks>Assoliments aconseguits</ra.label.unlocks>
+    <ra.label.completed>Jocs completats</ra.label.completed>
+    <ra.label.mastered>Dominats</ra.label.mastered>
+    <ra.label.crown>Última corona</ra.label.crown>
+    <ra.label.near1>A punt de completar</ra.label.near1>
+    <ra.label.near2>A punt de completar</ra.label.near2>
+		<ra.label.near3>A punt de completar</ra.label.near3>
+    <ra.label.progress>Últim assoliment</ra.label.progress>
     <theme.mostplayed>El més jugat:</theme.mostplayed>
     <theme.items>Nombre d'elements:</theme.items>
     <theme.collections>col·leccions</theme.collections>
@@ -109,6 +117,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Mostrar el logo del joc</theme.showlogo>
     <theme.topinfoarea>Àrea superior d'informació</theme.topinfoarea>
     <theme.showrapoints>Mostra els punts de RetroAchievements</theme.showrapoints>
+    <theme.showragamecounter>Mostra trofeus dins del carrusel PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>Mostra el rànquing de RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Mostra connexions de RetroAchievements</theme.showrafriends>
 		<theme.ra.mutual>Mutus</theme.ra.mutual>

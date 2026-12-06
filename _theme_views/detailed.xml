@@ -132,6 +132,22 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             <color>${dimColor}</color>
          </text>
 
+         <text name="gamedata-genre">
+            <fontSize>0.023</fontSize>
+            <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+            <text>•  {game:genre}</text>
+            <visible>!empty({game:genre})</visible>
+            <color>ffffff</color>
+         </text>
+
+         <text name="gamedata-nogenre">
+            <fontSize>0.023</fontSize>
+            <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
+            <text>•  -------------</text>
+            <visible>empty({game:genre})</visible>
+            <color>${dimColor}</color>
+         </text>
+
          <text name="contenedor-separador1">
             <text>•</text>
             <alignment>center</alignment>
@@ -188,22 +204,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
            <color>eeeeee</color>
            <padding>5 0</padding>
          </text>
-         <text name="gamedata-genre">
-            <fontSize>0.023</fontSize>
-            <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
-            <text>•  {game:genre}</text>
-            <visible>!empty({game:genre})</visible>
-            <color>${genreColor}</color>
-         </text>
-
-         <text name="gamedata-nogenre">
-            <fontSize>0.023</fontSize>
-            <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
-            <text>•  -------------</text>
-            <visible>empty({game:genre})</visible>
-            <color>${dimColor}</color>
-         </text>
       </stackpanel>
+
+      <control name="ra-progress-slot" size="0.11 1" />
+      <image name="ra-progress-trophy-layout" pos="0 0.52" maxSize="0.22 0.90" />
+      <image name="ra-progress-count-layout" pos="0.28 0.52" maxSize="0.52 0.6" />
 
 
       <image name="linea-infos" extra="true"  ifSubset="info-bar:YES">

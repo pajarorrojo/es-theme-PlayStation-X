@@ -1,4 +1,4 @@
-﻿<!-- Theme by pajarorrojo
+<!-- Theme by pajarorrojo
 https://github.com/pajarorrojo/es-theme-PlayStation-X 
 -->
 <theme>
@@ -7,6 +7,14 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<variables>
 		<theme.welcome>Welcome to Playstation X for</theme.welcome>
 		<theme.start>Start</theme.start>
+		<ra.label.unlocks>Achievements earned</ra.label.unlocks>
+		<ra.label.completed>Games completed</ra.label.completed>
+		<ra.label.mastered>Mastered</ra.label.mastered>
+		<ra.label.crown>Latest crown</ra.label.crown>
+		<ra.label.near1>Close to mastered</ra.label.near1>
+		<ra.label.near2>Close to mastered</ra.label.near2>
+		<ra.label.near3>Close to mastered</ra.label.near3>
+		<ra.label.progress>Latest achievement</ra.label.progress>
 		<theme.mostplayed>Most played:</theme.mostplayed>
 		<theme.items>Items:</theme.items>
 		<theme.collections>Collections</theme.collections>
@@ -83,6 +91,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<ps5StylelViewName>PS5 Grid</ps5StylelViewName>
 		<ps5ClassicViewName>PS5 Style</ps5ClassicViewName>
 		<theme.mainImage>Featured image</theme.mainImage>
+		<theme.mainImageGallery>Image slideshow</theme.mainImageGallery>
 		<theme.gridImage>Carousel or grid image</theme.gridImage>
 		<fullGridlViewName>Full Grid</fullGridlViewName>
 		<theme.gamesplash-type>Gamesplash type</theme.gamesplash-type>
@@ -107,6 +116,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.showlogo>Show game logo</theme.showlogo>
 		<theme.topinfoarea>Top Info Area</theme.topinfoarea>
 		<theme.showrapoints>Show RetroAchievements points</theme.showrapoints>
+	<theme.showragamecounter>Show trophies inside the PS4 / PS5 carousel</theme.showragamecounter>
 		<theme.showrarank>Show RetroAchievements rank</theme.showrarank>
 		<theme.showrafriends>Show RetroAchievements contacts</theme.showrafriends>
 		<theme.ra.mutual>Mutual</theme.ra.mutual>

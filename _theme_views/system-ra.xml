@@ -1,0 +1,145 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <view name="system" if="{ra.system.slots} != '0'">
+      <control name="systemInfoEx">
+         <storyboard repeat="forever" if="{ra.system.slots} == '1'">
+            <animation property="opacity" from="1" to="0" begin="2000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="1" begin="9000" duration="350" mode="easeIn" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '2'">
+            <animation property="opacity" from="1" to="0" begin="2000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="1" begin="13000" duration="350" mode="easeIn" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '3'">
+            <animation property="opacity" from="1" to="0" begin="2000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="1" begin="17000" duration="350" mode="easeIn" />
+         </storyboard>
+      </control>
+      <control name="systemInfoEx2">
+         <storyboard repeat="forever" if="{ra.system.slots} == '1'">
+            <animation property="opacity" from="0" to="0" duration="6000" />
+            <animation property="opacity" from="0" to="1" begin="6000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="9000" duration="350" mode="easeOut" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '2'">
+            <animation property="opacity" from="0" to="0" duration="10000" />
+            <animation property="opacity" from="0" to="1" begin="10000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="13000" duration="350" mode="easeOut" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '3'">
+            <animation property="opacity" from="0" to="0" duration="14000" />
+            <animation property="opacity" from="0" to="1" begin="14000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="17000" duration="350" mode="easeOut" />
+         </storyboard>
+      </control>
+      <container name="ra-system-hit1" extra="static" importProperties="ra-system-header" opacity="0">
+         <visible>{system:total} &gt; 0</visible>
+         <stackpanel name="ra-hito" pos="0 0" size="1 1" orientation="horizontal" separator="0.12">
+            <container name="crown-slot" if="{ra.system.crown.slot} == '1'" zIndex="0" size="0.06 1">
+               <image name="crown" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.75">
+                  <path>${themePath}/${ra.games.assets}/crown/${ra.system.crown.id}.svg</path>
+                  <linearSmooth>true</linearSmooth>
+               </image>
+            </container>
+            <text name="milestone" importProperties="ra-system-header" zIndex="1" pos="0 0" size="0 1">
+               <text>${ra.system.hit1}</text>
+            </text>
+            <container name="latest-trophy-slot" if="{ra.system.latest.slot} == '1'" zIndex="2" size="0.038 1">
+               <image name="latest-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00">
+                  <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+                  <linearSmooth>true</linearSmooth>
+               </image>
+            </container>
+            <container name="near-trophy-slot" if="{ra.system.near.slot} == '1'" zIndex="2" size="0.038 1">
+               <image name="near-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00"><path>${themePath}/_theme_inc/images/trophy-picto.svg</path><linearSmooth>true</linearSmooth></image>
+            </container>
+            <text name="latest-count" if="{ra.system.latest.slot} == '1'" importProperties="ra-system-header" zIndex="3" pos="0 0" size="0 1">
+               <text>${ra.system.latest.count}</text>
+            </text>
+            <text name="near-count" if="{ra.system.near.slot} == '1'" importProperties="ra-system-header" zIndex="3" pos="0 0" size="0 1"><text>${ra.system.near.count}</text></text>
+            <text name="latest-game" if="{ra.system.latest.slot} == '1' &amp;&amp; {ra.system.latest.title} != ''" importProperties="ra-system-header" zIndex="4" pos="0 0" size="0 1">
+               <text>${ra.system.latest.title}</text>
+            </text>
+            <text name="near-game" if="{ra.system.near.slot} == '1'" importProperties="ra-system-header" zIndex="4" pos="0 0" size="0 1"><text>${ra.system.near.title}</text></text>
+         </stackpanel>
+         <storyboard repeat="forever" if="{ra.system.slots} == '1'">
+            <animation property="opacity" from="0" to="0" duration="2000" />
+            <animation property="opacity" from="0" to="1" begin="2000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="6000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="0" begin="6350" duration="3000" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '2'">
+            <animation property="opacity" from="0" to="0" duration="2000" />
+            <animation property="opacity" from="0" to="1" begin="2000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="6000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="0" begin="6350" duration="7000" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '3'">
+            <animation property="opacity" from="0" to="0" duration="2000" />
+            <animation property="opacity" from="0" to="1" begin="2000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="6000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="0" begin="6350" duration="11000" />
+         </storyboard>
+      </container>
+      <container name="ra-system-hit2" extra="static" importProperties="ra-system-header" opacity="0" if="{ra.system.slots} != '1'">
+         <stackpanel name="ra-hito" pos="0 0" size="1 1" orientation="horizontal" separator="0.12">
+            <container name="crown-slot" if="{ra.system.crown.slot} == '2'" zIndex="0" size="0.06 1">
+               <image name="crown" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.75"><path>${themePath}/${ra.games.assets}/crown/${ra.system.crown.id}.svg</path><linearSmooth>true</linearSmooth></image>
+            </container>
+            <text name="milestone" importProperties="ra-system-header" zIndex="1" pos="0 0" size="0 1">
+               <text>${ra.system.hit2}</text>
+            </text>
+            <container name="latest-trophy-slot" if="{ra.system.latest.slot} == '2'" zIndex="2" size="0.038 1">
+               <image name="latest-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00">
+                  <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+                  <linearSmooth>true</linearSmooth>
+               </image>
+            </container>
+            <container name="near-trophy-slot" if="{ra.system.near.slot} == '2'" zIndex="2" size="0.038 1">
+               <image name="near-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00"><path>${themePath}/_theme_inc/images/trophy-picto.svg</path><linearSmooth>true</linearSmooth></image>
+            </container>
+            <text name="latest-count" if="{ra.system.latest.slot} == '2'" importProperties="ra-system-header" zIndex="3" pos="0 0" size="0 1">
+               <text>${ra.system.latest.count}</text>
+            </text>
+            <text name="near-count" if="{ra.system.near.slot} == '2'" importProperties="ra-system-header" zIndex="3" pos="0 0" size="0 1"><text>${ra.system.near.count}</text></text>
+            <text name="latest-game" if="{ra.system.latest.slot} == '2' &amp;&amp; {ra.system.latest.title} != ''" importProperties="ra-system-header" zIndex="4" pos="0 0" size="0 1">
+               <text>${ra.system.latest.title}</text>
+            </text>
+            <text name="near-game" if="{ra.system.near.slot} == '2'" importProperties="ra-system-header" zIndex="4" pos="0 0" size="0 1"><text>${ra.system.near.title}</text></text>
+         </stackpanel>
+         <visible>{system:total} &gt; 0</visible>
+         <storyboard repeat="forever" if="{ra.system.slots} == '2'">
+            <animation property="opacity" from="0" to="0" duration="6000" />
+            <animation property="opacity" from="0" to="1" begin="6000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="10000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="0" begin="10350" duration="3000" />
+         </storyboard>
+         <storyboard repeat="forever" if="{ra.system.slots} == '3'">
+            <animation property="opacity" from="0" to="0" duration="6000" />
+            <animation property="opacity" from="0" to="1" begin="6000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="10000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="0" begin="10350" duration="7000" />
+         </storyboard>
+      </container>
+      <container name="ra-system-hit3" extra="static" importProperties="ra-system-header" opacity="0" if="{ra.system.slots} == '3'">
+         <stackpanel name="ra-hito" pos="0 0" size="1 1" orientation="horizontal" separator="0.12">
+            <container name="crown-slot" if="{ra.system.crown.slot} == '3'" zIndex="0" size="0.06 1">
+               <image name="crown" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.75"><path>${themePath}/${ra.games.assets}/crown/${ra.system.crown.id}.svg</path><linearSmooth>true</linearSmooth></image>
+            </container>
+            <text name="milestone" importProperties="ra-system-header" zIndex="1" pos="0 0" size="0 1"><text>${ra.system.hit3}</text></text>
+            <container name="near-trophy-slot" if="{ra.system.near.slot} == '3'" zIndex="2" size="0.038 1">
+               <image name="near-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00"><path>${themePath}/_theme_inc/images/trophy-picto.svg</path><linearSmooth>true</linearSmooth></image>
+            </container>
+            <text name="near-count" if="{ra.system.near.slot} == '3'" importProperties="ra-system-header" zIndex="3" pos="0 0" size="0 1"><text>${ra.system.near.count}</text></text>
+            <text name="near-game" if="{ra.system.near.slot} == '3'" importProperties="ra-system-header" zIndex="4" pos="0 0" size="0 1"><text>${ra.system.near.title}</text></text>
+         </stackpanel>
+         <visible>{system:total} &gt; 0</visible>
+         <storyboard repeat="forever">
+            <animation property="opacity" from="0" to="0" duration="10000" />
+            <animation property="opacity" from="0" to="1" begin="10000" duration="350" mode="easeIn" />
+            <animation property="opacity" from="1" to="0" begin="14000" duration="350" mode="easeOut" />
+            <animation property="opacity" from="0" to="0" begin="14350" duration="3000" />
+         </storyboard>
+      </container>
+   </view>
+</theme>
