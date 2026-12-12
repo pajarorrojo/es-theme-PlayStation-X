@@ -407,8 +407,8 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</subset>
 
 	<subset name="video-system-audio" displayName="${theme.videoaudio}" ifSubset="video-system:small-screen|background-option">
-		<include name="false" displayName="${no}" />
 		<include name="true" displayName="${yes}" />
+		<include name="false" displayName="${no}" />
 	</subset>
 
 <subset name="grid-origin" displayName="${theme.gridImage}" appliesTo="grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid">
