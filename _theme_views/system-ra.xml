@@ -45,7 +45,11 @@
                <text>${ra.system.hit1}</text>
             </text>
             <container name="latest-trophy-slot" if="{ra.system.latest.slot} == '1'" zIndex="2" size="0.038 1">
-               <image name="latest-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00">
+               <image name="latest-trophy-hardcore" if="{ra.system.latest.mode} == 'hardcore'" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00">
+                  <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+                  <linearSmooth>true</linearSmooth>
+               </image>
+               <image name="latest-trophy-softcore" if="{ra.system.latest.mode} == 'softcore'" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="B0B0B0">
                   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
                   <linearSmooth>true</linearSmooth>
                </image>
@@ -90,7 +94,11 @@
                <text>${ra.system.hit2}</text>
             </text>
             <container name="latest-trophy-slot" if="{ra.system.latest.slot} == '2'" zIndex="2" size="0.038 1">
-               <image name="latest-trophy" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00">
+               <image name="latest-trophy-hardcore" if="{ra.system.latest.mode} == 'hardcore'" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="F2BC00">
+                  <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+                  <linearSmooth>true</linearSmooth>
+               </image>
+               <image name="latest-trophy-softcore" if="{ra.system.latest.mode} == 'softcore'" pos="0.5 0.49" origin="0.5 0.5" maxSize="1 0.48" color="B0B0B0">
                   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
                   <linearSmooth>true</linearSmooth>
                </image>

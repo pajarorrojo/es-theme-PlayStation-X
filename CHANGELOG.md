@@ -1,3 +1,16 @@
+Version 44.2 (Dec 12, 2026)
+
+- Fix: The RetroAchievements addon no longer triggers unnecessary automatic reloads or change notifications after exiting games on systems without achievements-
+- Fix: Ticker rotation and local play history updates no longer count as RA changes.
+- Fix: The Latest achievement ticker now shows a silver trophy for a Softcore unlock and a gold trophy for a Hardcore unlock, based on the most recent achievement earned.
+- Change: Completion crowns now use outlines for Beaten games and filled crowns for Completed/Mastered awards.
+- Change: Theme options are now organized into clearly labeled groups: General, Customization, RetroAchievements addon, Appearance, System view, Loading Screen and Game lists. Group headings are available in all 15 languages, and option labels have been shortened to avoid repeating the section name.
+- New: The overlay art size can be set to Normal or Compact.
+- New: 3 Intensity options for the background layer to optimize the reading: Original, Dark, and Very dark.
+
+
+
+-----------------------
 Version 44.1 (Dec 6, 2026)
 
 - New: The RetroAchievements addon now includes a per-game trophy counter and achievement notifications. The counter is available after a game has been launched with RetroAchievements at least once.

@@ -5,6 +5,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="es">
+    <theme.section.general>General</theme.section.general>
+    <theme.section.appearance>Apariencia</theme.section.appearance>
+		<theme.systemBackgroundIntensity>Intensidad del fondo de sistemas</theme.systemBackgroundIntensity>
+		<theme.backgroundIntensity>Intensidad del fondo</theme.backgroundIntensity>
+		<theme.backgroundIntensity.original>Original</theme.backgroundIntensity.original>
+		<theme.backgroundIntensity.dimmed>Oscuro</theme.backgroundIntensity.dimmed>
+		<theme.backgroundIntensity.dark>Muy oscuro</theme.backgroundIntensity.dark>
+		<theme.overlayArtSize>Tamaño del arte superpuesto</theme.overlayArtSize>
+		<theme.systemOverlayArtSize>Tamaño del arte superpuesto de sistemas</theme.systemOverlayArtSize>
+		<theme.overlayArtSize.normal>Normal</theme.overlayArtSize.normal>
+		<theme.overlayArtSize.compact>Compacto</theme.overlayArtSize.compact>
+    <theme.section.customization>Personalización</theme.section.customization>
+    <theme.section.systems>Vista de sistemas</theme.section.systems>
+    <theme.section.gamelists>Listas de juegos</theme.section.gamelists>
+    <theme.section.videos>Vídeos</theme.section.videos>
+    <theme.section.retroachievements>RetroAchievements addon</theme.section.retroachievements>
+    <theme.section.loading>Pantalla de carga</theme.section.loading>
+
     <theme.welcome>Bienvenido a Playstation X para</theme.welcome>
     <theme.start>Iniciar</theme.start>
     <ra.label.unlocks>Logros conseguidos</ra.label.unlocks>
@@ -39,19 +57,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <never>Nunca</never>
     <always>Siempre</always>
     <iconset>Tipo de Iconos y botones</iconset>
-    <theme.frontend>Selecciona tu frontend favorito</theme.frontend>
+    <theme.frontend>Logo del frontend</theme.frontend>
     <gameBar>Mostrar la información de juegos</gameBar>
-    <CarouselImageSize>Tamaño del carrusel de sistemas</CarouselImageSize>
-    <theme.videoBackground>Mostrar vídeos en la vista de sistemas</theme.videoBackground>
+    <CarouselImageSize>Tamaño del carrusel</CarouselImageSize>
+    <theme.videoBackground>Mostrar vídeos</theme.videoBackground>
     <theme.videoRandom>Mostrar vídeo de juego aleatorio</theme.videoRandom>
     <ifnospot>Si no existe video del sistema</ifnospot>
-    <theme.system-description>Mostrar descripciones de sistemas</theme.system-description>
+    <theme.system-description>Mostrar descripciones</theme.system-description>
     <theme.animated-background>Fondo animado (ondas)</theme.animated-background>
     <theme.backgroundVideoOption>Vídeo de fondo</theme.backgroundVideoOption>
     <theme.windowVideoOption>Vídeo en ventana</theme.windowVideoOption>
     <theme.insideVideoOption>Dentro de la cuadrícula</theme.insideVideoOption>
     <theme.smallScreenOption>Ventana pequeña</theme.smallScreenOption>
-    <theme.videoaudio>Activar el audio en los vídeos de sistemas</theme.videoaudio>
+    <theme.videoaudio>Activar el audio de los vídeos</theme.videoaudio>
     <theme.Avatar>Escoge tu imagen de Avatar</theme.Avatar>
     <theme.username>Escoge un Nick</theme.username>
     <custom>Personalizado</custom>
@@ -64,8 +82,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridvideo>Mostrar vídeos de juegos</theme.gridvideo>
     <theme.videoSnapAudio>Activar el audio en los vídeos de juegos</theme.videoSnapAudio>
     <theme.animatedList>Transiciones animadas en la lista de juegos</theme.animatedList>
-    <theme.animatedSystem>Transiciones animadas en la vista de sistemas</theme.animatedSystem>
-    <theme.aspect-ratio>Selecciona tu tipo de pantalla</theme.aspect-ratio>
+    <theme.animatedSystem>Transiciones animadas</theme.animatedSystem>
+    <theme.aspect-ratio>Relación de aspecto</theme.aspect-ratio>
     <theme.oversizeVideoOption>Video superpuesto</theme.oversizeVideoOption>
     <theme.bato35compatilble>Solo compatible en batocera 35 o superior</theme.bato35compatilble>
     <theme.netplay-required>Activa netplay en el sistema para mostrar tu nombre de usuario o selecciona otro nick en las opciones del tema</theme.netplay-required>
@@ -81,7 +99,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridorigin>Imágenes de la cuadrícula</theme.gridorigin>
     <theme.carouselMainOrigin>Imagen principal en la vista de carrusel</theme.carouselMainOrigin>
     <theme.carouselOrigin>Imágenes del carrusel</theme.carouselOrigin>
-    <theme.systemBackground>Imagen de fondo en la vista de sistemas</theme.systemBackground>
+    <theme.systemBackground>Imagen de fondo</theme.systemBackground>
 		<randomFanart>Fanart aleatorio</randomFanart>
     <theme.gamelistBackground>Imagen de fondo en la lista de juegos</theme.gamelistBackground>
     <theme.forced>forzado</theme.forced>
@@ -119,6 +137,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.showlogo>Mostrar logo del juego</theme.showlogo>
 		<theme.topinfoarea>Area superior de información</theme.topinfoarea>
 		<theme.showrapoints>Mostrar puntos RetroAchievements</theme.showrapoints>
+		<theme.ra.setup.label>Mostrar puntos y logros</theme.ra.setup.label>
 		<theme.showragamecounter>Mostrar trofeos dentro del carrusel PS4 / PS5</theme.showragamecounter>
 		<theme.showrarank>Mostrar ranking RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Mostrar contactos RetroAchievements</theme.showrafriends>
@@ -137,12 +156,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.europe>Europa</theme.europe>
 		<theme.usa>Estados Unidos</theme.usa>
 		<theme.japan>Japón</theme.japan>
-    <theme.overlayExtra>Mostrar artes superpuestos en la vista de sistemas</theme.overlayExtra>
+    <theme.overlayExtra>Mostrar artes superpuestos</theme.overlayExtra>
     <theme.gamelistOverlayExtra>Mostrar artes superpuestos en la lista de juegos</theme.gamelistOverlayExtra>
     <theme.nonumbers>Sin números de versión y año</theme.nonumbers>
     <theme.highVramRequired>(requiere valores elevados de VRAM)</theme.highVramRequired>
-    <CarouselType>Estilo de carrusel de sistemas</CarouselType>
-    <theme.SystemConsole>Imagen de consola en la vista de sistemas</theme.SystemConsole>
-    <theme.SystemLogo>Imagen de logo en la vista de sistemas</theme.SystemLogo>
+    <CarouselType>Estilo de carrusel</CarouselType>
+    <theme.SystemConsole>Imagen de consola</theme.SystemConsole>
+    <theme.SystemLogo>Imagen de logo</theme.SystemLogo>
   </variables>
 </theme>

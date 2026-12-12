@@ -1,6 +1,6 @@
 # Avviso importante per la versione 44: nuovo addon RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-La versione 44 include un addon opzionale che collega PlayStation-X a RetroAchievements per mostrare punti, posizione globale e numero di contatti. **L’addon deve essere installato separatamente su Batocera.** Non è stato testato su versioni di Batocera precedenti alla 43.
+La versione 44 include un addon opzionale che collega PlayStation-X a RetroAchievements per mostrare punti, posizione globale, numero di contatti, contatori di trofei per gioco e sistema di corone di completamento. **L’addon deve essere installato separatamente su Batocera.** Non è stato testato su versioni di Batocera precedenti alla 43.
 
 ### Come installare
 
@@ -59,8 +59,8 @@ Quando i dati dell’addon sono disponibili, la schermata di caricamento mostra 
   | Stato | Significato |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Completato (Softcore) | Gioco completato in modalità Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Completato (Hardcore) | Gioco completato in modalità Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completo | Tutti gli obiettivi ottenuti in Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Completo | Tutti gli obiettivi ottenuti in Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completato (Hardcore) | Gioco completato in modalità Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Maestria | Tutti gli obiettivi ottenuti in Hardcore. |
 
 ### Attività recente di RetroAchievements

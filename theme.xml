@@ -18,7 +18,13 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	<include>./custom-username.xml</include>
 
 
-	<!--THEME OPTIONS-->
+	<!-- THEME OPTIONS -->
+
+
+
+	<subset name="separator-general" displayName="&#10;------ ${theme.section.general} ------">
+		<include name=" " displayName=" " />
+	</subset>
 
 	<subset name="region" displayName="${theme.region}">
 		<include name="eu" displayName="${theme.europe}"/>
@@ -26,9 +32,23 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="jp" displayName="${theme.japan}"/>
 	</subset>
 
+<subset name="frontend" displayName="${theme.frontend}">
+		<include ifNotArch="windows" name="Batocera" displayName="batocera" />
+		<include name="none" displayName="${none}" tinyScreen="true" />
+		<include name="Retrobat" displayName="retrobat" />
+		<include name="RetroAchievements" displayName="RetroAchievements" />
+		<include ifArch="windows" name="Batocera" displayName="batocera" />
+		<include name="Batocera" displayName="batocera" />
+		<include name="Batocera plus" displayName="batocera plus" />
+		<include name="Emuelec" displayName="emuelec" />
+		<include name="EmulationStation" displayName="EmulationStation" />
+		<include name="Jelos" displayName="JELOS" />
+		<include name="Knulli" displayName="Knulli" />
+		<include name="Projectarcade" displayName="ProjectArcade" />
+		<include name="Rocknix" displayName="Rocknix" />
+		<include name="none" displayName="${none}" tinyScreen="false" />
+	</subset>
 
-
-	<!--RELACION DE ASPECTO (auto deteccion)-->
 	<subset name="aspect-ratio" displayName="${theme.aspect-ratio}">
 		<include if="${screen.width} == '800' &amp;&amp; ${screen.height} == '480' " name="5-3" displayName="5:3 (${theme.detected})" /> <!--FIX 5:3 no detectado por ES (ojo, solo para pantallas tiny <= 480p)-->
 		<include if="${screen.width} == '1200' &amp;&amp; ${screen.height} == '720' " name="5-3" displayName="5:3 (${theme.detected})" /> <!--FIX 5:3 no detectado por ES-->
@@ -50,27 +70,11 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="5-3" displayName="5:3" />
 	</subset>
 
-
-	<!--FRONTEND-->
-	<subset name="frontend" displayName="${theme.frontend}">
-		<include ifNotArch="windows" name="Batocera" displayName="batocera" />
-		<include name="none" displayName="${none}" tinyScreen="true" />
-		<include name="Retrobat" displayName="retrobat" />
-		<include name="RetroAchievements" displayName="RetroAchievements" />
-		<include ifArch="windows" name="Batocera" displayName="batocera" />
-		<include name="Batocera" displayName="batocera" />
-		<include name="Batocera plus" displayName="batocera plus" />
-		<include name="Emuelec" displayName="emuelec" />
-		<include name="EmulationStation" displayName="EmulationStation" />
-		<include name="Jelos" displayName="JELOS" />
-		<include name="Knulli" displayName="Knulli" />
-		<include name="Projectarcade" displayName="ProjectArcade" />
-		<include name="Rocknix" displayName="Rocknix" />
-		<include name="none" displayName="${none}" tinyScreen="false" />
+	<subset name="separator-customization" displayName="&#10;------ ${theme.section.customization} ------">
+		<include name=" " displayName=" " />
 	</subset>
 
-	<!--AVATARES-->
-	<subset name="system-avatar" displayName="${theme.Avatar}">
+<subset name="system-avatar" displayName="${theme.Avatar}">
 		<include if="{global.cheevos} == true" name="cheevos" displayName="Retroachievements Avatar: ${global.cheevos.username}" />
 		<include name="psx-logo" displayName="PS-X" />
 		<include name="custom" displayName="${custom}" />
@@ -149,8 +153,6 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="wonderboy" displayName="Wonderboy" />
 	</subset>
 
-
-	<!--NICKNAMES-->
 	<subset name="system-username" displayName="${theme.username}">
 		<include if="{global.cheevos} == true" name="cheevos" displayName="Retroachievements ID: ${global.cheevos.username}" />
 		<include ifNotArch="windows" if="{global.netplay} == true" name="netplay" displayName="Netplay ID: ${global.netplay.username}" />
@@ -183,9 +185,30 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="Sub Zero" displayName="Sub Zero" />
 	</subset>
 
-	<!--TOP INFO AREA-->
+	<subset name="iconset" displayName="${iconset}">
+		<include name="psx" displayName="PSX">./_theme_options/iconsets/psx.xml</include>
+		<include name="psx-light" displayName="PSX LIGHT">./_theme_options/iconsets/psx-light.xml</include>
+		<include name="psx-color" displayName="PSX COLOR">./_theme_options/iconsets/psx-color.xml</include>
+		<include name="psx-color-2" displayName="PSX COLOR 2">./_theme_options/iconsets/psx-color-2.xml</include>
+		<include name="xbox" displayName="XBOX - STEAM - PC">./_theme_options/iconsets/xbox.xml</include>
+		<include name="xbox-color" displayName="XBOX - STEAM - PC COLOR">./_theme_options/iconsets/xbox-color.xml</include>
+		<include name="snes" displayName="SNES - SWITCH">./_theme_options/iconsets/snes.xml</include>
+		<include name="position" displayName="POSITION">./_theme_options/iconsets/posicion.xml</include>
+		<include name="arcade" displayName="ARCADE">./_theme_options/iconsets/arcade.xml</include>
+	</subset>
+
+	<subset name="nav-sound" displayName="${theme.nav-sounds}">
+		<include name="ps5" displayName="PlayStation 5">./_theme_options/sound-effects/ps5.xml</include>
+		<include name="ps4" displayName="PlayStation 4">./_theme_options/sound-effects/ps4.xml</include>
+		<include name="ps3" displayName="PlayStation 3">./_theme_options/sound-effects/ps3.xml</include>
+		<include name="ps2" displayName="PlayStation 2">./_theme_options/sound-effects/ps2.xml</include>
+		<include name="sd" displayName="Steam Deck">./_theme_options/sound-effects/sd.xml</include>
+		<include name="ff" displayName="Final Fantasy">./_theme_options/sound-effects/ff.xml</include>
+	</subset>
+
 	<variables>
 		<ra.system.latest.slot>0</ra.system.latest.slot>
+		<ra.system.latest.mode>unknown</ra.system.latest.mode>
 		<ra.system.latest.title></ra.system.latest.title>
 		<ra.system.library.suffix></ra.system.library.suffix>
 		<ra.system.crown.id></ra.system.crown.id>
@@ -196,24 +219,32 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</variables>
 	<include>./retroachievements-addons/ra-state.xml</include>
 	<include>./retroachievements-addons/ra-account-guard.xml</include>
-	<subset name="ra-points" displayName="${theme.showrapoints}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == false" ifSubset="ra-points:setup|softcore|hardcore|no|undefined">
+
+	<subset name="separator-retroachievements" displayName="&#10;------ ${theme.section.retroachievements} ------" if="{global.cheevos} == false || {ra.points.ready} == false" ifNotArch="windows" ifSubset="ra-points:setup|softcore|hardcore|no|undefined">
+		<include name=" " displayName=" " />
+	</subset>
+
+	<subset name="separator-retroachievements" displayName="&#10;------ ${theme.section.retroachievements} ------" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name=" " displayName=" " />
+	</subset>
+
+	<subset name="ra-points" displayName="${theme.ra.setup.label}" ifNotArch="windows" if="{global.cheevos} == false || {ra.points.ready} == false" ifSubset="ra-points:setup|softcore|hardcore|no|undefined">
 		<include name="setup" displayName="${theme.rapointssetup}" />
 		<include name="hide-setup" displayName="${theme.hide_ra_setup}" />
 	</subset>
+
 	<subset name="ra-points" displayName="${theme.showrapoints}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
 		<include name="softcore" displayName="Casual (Softcore) (${ra.points.softcore})" />
 		<include name="hardcore" displayName="Hardcore (${ra.points.hardcore})" />
 		<include name="no" displayName="No" />
 	</subset>
-	<subset name="ra-game-counter" displayName="${theme.showragamecounter}" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
-		<include name="yes" displayName="${yes}" />
-		<include name="no" displayName="${no}" />
-	</subset>
+
 	<subset name="ra-ranking" displayName="${theme.showrarank}" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
 		<include name="no" displayName="${no}" />
 		<include name="yes" displayName="${yes} (${ra.rank})" if="{ra.rank.ready} == true" />
 		<include name="yes" displayName="${yes}" if="{ra.rank.ready} == false" />
 	</subset>
+
 	<subset name="ra-friends" displayName="${theme.showrafriends}" tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
 		<include name="no" displayName="${no}" />
 		<include name="following" displayName="${theme.ra.following} (${ra.following})" if="{ra.following.ready} == true" />
@@ -223,6 +254,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="yes" displayName="${theme.ra.mutual} (${ra.friends})" if="{ra.friends.ready} == true" />
 		<include name="yes" displayName="${theme.ra.mutual}" if="{ra.friends.ready} == false" />
 	</subset>
+
 	<subset name="ra-friends" displayName="${theme.showrafriends}" tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
 		<include name="no" displayName="${no}" />
 		<include name="following" displayName="${theme.ra.following} (${ra.following})" if="{ra.following.ready} == true" />
@@ -232,54 +264,36 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="yes" displayName="${theme.ra.mutual} (${ra.friends})" if="{ra.friends.ready} == true" />
 		<include name="yes" displayName="${theme.ra.mutual}" if="{ra.friends.ready} == false" />
 	</subset>
+
+	<subset name="ra-game-counter" displayName="${theme.showragamecounter}" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
+		<include name="yes" displayName="${yes}" />
+		<include name="no" displayName="${no}" />
+	</subset>
+
 	<subset name="ra-refresh" displayName="${theme.ra.refresh}" ifNotArch="windows" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true">
 		<include name="automatic" displayName="${theme.ra.refresh.auto}" />
 		<include name="manual" displayName="${theme.ra.refresh.manual}" />
 	</subset>
+
+	<subset name="separator-appearance" displayName="&#10;------ ${theme.section.appearance} ------">
+		<include name=" " displayName=" " />
+	</subset>
+
 	<subset name="top-info" displayName="${theme.topinfoarea}">
 		<include tinyScreen="true" name="clean" displayName="${theme.clean}">./_theme_views/top-info-clean.xml</include>
 		<include name="default" displayName="${default}">./_theme_views/top-info.xml</include>
 		<include name="no-numbers" displayName="${theme.nonumbers}" if="{global.cheevos} == false || {ra.points.ready} == false || {subset.ra-points} == 'no'">./_theme_views/top-info.xml</include>
 		<include name="clean" displayName="${theme.clean}">./_theme_views/top-info-clean.xml</include>
 	</subset>
+
 	<!-- Keep the top bar available when a saved selection is hidden from the menu. -->
 	<include if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'" ifSubset="top-info:no-numbers">./_theme_views/top-info.xml</include>
 
-	<!-- ESTILO DE CARRUSEL-->
-	<subset name="carousel-type" displayName="${CarouselType}">
-		<include name="PS5" displayName="PlayStation 5">./_theme_options/systemcarousels/carousel-ps5.xml</include>
-		<include name="PS4" displayName="PlayStation 4">./_theme_options/systemcarousels/carousel-ps4.xml</include>
-		<include name="PS3" displayName="PlayStation 3">./_theme_options/systemcarousels/carousel-ps3.xml</include>
-	</subset>
-
-	<!--TAMAÑO CARRUSEL-->
-	<subset name="carousel" displayName="${CarouselImageSize}">
-		<include name="big" displayName="${big}" tinyScreen="true">./_theme_options/carousel-sizes/big.xml</include>
-		<include name="medium" displayName="${medium}">./_theme_options/carousel-sizes/medium.xml</include>
-		<include name="big" displayName="${big}" tinyScreen="false">./_theme_options/carousel-sizes/big.xml</include>
-		<include name="small" displayName="${small}">./_theme_options/carousel-sizes/small.xml</include>
-	</subset>
-
-	<!--SETS DE ICONOS-->
-	<subset name="iconset" displayName="${iconset}">
-		<include name="psx" displayName="PSX">./_theme_options/iconsets/psx.xml</include>
-		<include name="psx-light" displayName="PSX LIGHT">./_theme_options/iconsets/psx-light.xml</include>
-		<include name="psx-color" displayName="PSX COLOR">./_theme_options/iconsets/psx-color.xml</include>
-		<include name="psx-color-2" displayName="PSX COLOR 2">./_theme_options/iconsets/psx-color-2.xml</include>
-		<include name="xbox" displayName="XBOX - STEAM - PC">./_theme_options/iconsets/xbox.xml</include>
-		<include name="xbox-color" displayName="XBOX - STEAM - PC COLOR">./_theme_options/iconsets/xbox-color.xml</include>
-		<include name="snes" displayName="SNES">./_theme_options/iconsets/snes.xml</include>
-		<include name="position" displayName="POSITION">./_theme_options/iconsets/posicion.xml</include>
-		<include name="arcade" displayName="ARCADE">./_theme_options/iconsets/arcade.xml</include>
-	</subset>
-
-	<!--JUEGO DE COLORES-->
 	<subset name="colorset" displayName="${theme.colorset}">
 		<include name="black" displayName="${black}">./_theme_options/colorsets/black.xml</include>
 		<include name="blue" displayName="${blue}">./_theme_options/colorsets/blue.xml</include>
 	</subset>
 
-	<!--JUEGO DE COLORES SECUNDARIOS-->
 	<subset name="secondary_colorset" displayName="${theme.secondaryColorset}">
 		<include name="default" displayName="${default}" />
 		<include name="yellow" displayName="${yellow}">./_theme_options/colorsets/secondary_colors/yellow.xml</include>
@@ -295,33 +309,89 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 
 
 
-	<!--ARTE SUPERPUESTO-->
-	<subset name="overlay-arts" displayName="${theme.overlayExtra}">
+
+
+
+
+
+
+
+	<subset name="animated-backg" displayName="${theme.animated-background}">
+		<include ifArch="bcm2712,rpi5,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-background.xml</include>
+		<include name="NO" displayName="${no}" />
+		<include ifNotArch="bcm2712, rpi5,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-background.xml</include>
+	</subset>
+
+	<subset name="anim-system" displayName="${theme.animatedSystem}">
 		<include name="YES" displayName="${yes}" />
 		<include name="NO" displayName="${no}" />
 	</subset>
 
-	<!--TIPO DE BACKGROUND EN VISTA DE SISTEMAS-->
+	<subset name="separator-systems" displayName="&#10;------ ${theme.section.systems} ------">
+		<include name=" " displayName=" " />
+	</subset>
+
+	<subset name="carousel-type" displayName="${CarouselType}">
+		<include name="PS5" displayName="PlayStation 5">./_theme_options/systemcarousels/carousel-ps5.xml</include>
+		<include name="PS4" displayName="PlayStation 4">./_theme_options/systemcarousels/carousel-ps4.xml</include>
+		<include name="PS3" displayName="PlayStation 3">./_theme_options/systemcarousels/carousel-ps3.xml</include>
+	</subset>
+
+	<subset name="carousel" displayName="${CarouselImageSize}">
+		<include name="big" displayName="${big}" tinyScreen="true">./_theme_options/carousel-sizes/big.xml</include>
+		<include name="medium" displayName="${medium}">./_theme_options/carousel-sizes/medium.xml</include>
+		<include name="big" displayName="${big}" tinyScreen="false">./_theme_options/carousel-sizes/big.xml</include>
+		<include name="small" displayName="${small}">./_theme_options/carousel-sizes/small.xml</include>
+	</subset>
+
 	<subset name="background-system" displayName="${theme.systemBackground}">
 		<include name="default" displayName="${default}" />
 		<include name="fanart" displayName="${randomFanart}" />
 		<include name="none" displayName="${none}" />
 	</subset>
 
-	<!--IMAGEN CONSOLA-->
+	<subset name="system-background-intensity" displayName="${theme.systemBackgroundIntensity}">
+		<include name="original" displayName="${theme.backgroundIntensity.original}" />
+		<include name="dimmed" displayName="${theme.backgroundIntensity.dimmed}" />
+		<include name="dark" displayName="${theme.backgroundIntensity.dark}" />
+	</subset>
+
+	<subset name="overlay-arts" displayName="${theme.overlayExtra}">
+		<include name="YES" displayName="${yes}" />
+		<include name="NO" displayName="${no}" />
+	</subset>
+
+	<subset name="overlay-art-size" displayName="${theme.systemOverlayArtSize}">
+		<include name="normal" displayName="${theme.overlayArtSize.normal}" />
+		<include name="compact" displayName="${theme.overlayArtSize.compact}" />
+	</subset>
+
 	<subset name="system-console" displayName="${theme.SystemConsole}">
 		<include name="YES" displayName="${yes}" />
 		<include name="NO" displayName="${no}" />
 	</subset>
 
-	<!--IMAGEN LOGO-->
 	<subset name="system-logo" displayName="${theme.SystemLogo}">
 		<include name="YES" displayName="${yes}" />
 		<include name="NO" displayName="${no}" />
 	</subset>
 
-	<!--OPCIONES DE VIDEO SISTEMAS-->
-	<subset name="video-system" displayName="${theme.videoBackground}">
+<subset name="system-description" displayName="${theme.system-description}">
+		<include name="NO" displayName="${no}" tinyScreen="true" />
+		<include name="YES" displayName="${yes}">./_theme_options/enable-system-description.xml</include>
+		<include name="NO" displayName="${no}" tinyScreen="false" />
+	</subset>
+
+	<!-- Load system animations after carousel options have been registered. -->
+	<include ifSubset="anim-system:YES">./_theme_options/animated-systems.xml</include>
+
+	<subset name="system-rom-folder" displayName="${theme.romFolder}">
+		<include name="NO" displayName="${no}" />
+		<include name="YES" displayName="${yes}"/>
+		<include name="dim" displayName="${dim}" />
+	</subset>
+
+<subset name="video-system" displayName="${theme.videoBackground}">
 		<include name="NO" displayName="${VideoOff}" tinyScreen="true">./_theme_options/systemvideo/video-bg.xml</include>
 		<include name="NO" ifNotArch="bcm2711, bcm2712,rpi5,rpi4,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" displayName="${VideoOff}">./_theme_options/systemvideo/video-bg.xml</include>
 		<include  name="small-screen" displayName="${theme.smallScreenOption}">./_theme_options/systemvideo/enable-video-small.xml</include>
@@ -330,102 +400,18 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 
 	</subset>
 
-	<!--RANDOM VIDEOS ON/OFF-->
 	<subset name="video-system-random" displayName="${theme.videoRandom}" ifSubset="video-system:small-screen|background-option">
 		<include name="enable-ifnospot" displayName="${ifnospot}" />
 		<include name="enable-random" displayName="${always}" />
 		<include name="disable-random" displayName="${never}" />
 	</subset>
 
-	<!--AUDIO VIDEOS SISTEMAS ON/OFF-->
 	<subset name="video-system-audio" displayName="${theme.videoaudio}" ifSubset="video-system:small-screen|background-option">
 		<include name="false" displayName="${no}" />
 		<include name="true" displayName="${yes}" />
 	</subset>
 
-	<!--SONIDOS DE NAVEGACION-->
-	<subset name="nav-sound" displayName="${theme.nav-sounds}">
-		<include name="ps5" displayName="PlayStation 5">./_theme_options/sound-effects/ps5.xml</include>
-		<include name="ps4" displayName="PlayStation 4">./_theme_options/sound-effects/ps4.xml</include>
-		<include name="ps3" displayName="PlayStation 3">./_theme_options/sound-effects/ps3.xml</include>
-		<include name="ps2" displayName="PlayStation 2">./_theme_options/sound-effects/ps2.xml</include>
-		<include name="sd" displayName="Steam Deck">./_theme_options/sound-effects/sd.xml</include>
-		<include name="ff" displayName="Final Fantasy">./_theme_options/sound-effects/ff.xml</include>
-	</subset>
-
-
-	<!--DESCRIPCIONES-->
-	<subset name="system-description" displayName="${theme.system-description}">
-		<include name="NO" displayName="${no}" tinyScreen="true" />
-		<include name="YES" displayName="${yes}">./_theme_options/enable-system-description.xml</include>
-		<include name="NO" displayName="${no}" tinyScreen="false" />
-	</subset>
-
-	<!--ANIMACIONES DE VISTA SISTEMAS-->
-	<subset name="anim-system" displayName="${theme.animatedSystem}">
-		<include name="YES" displayName="${yes}">./_theme_options/animated-systems.xml</include>
-		<include name="NO" displayName="${no}" />
-	</subset>
-
-	<subset name="splash-style" displayName="${theme.splashStyle}">
-		<include name="ps5" displayName="${ps5ClassicViewName}" />
-		<include name="ps4" displayName="${ps4StylelViewName}" />
-	</subset>
-
-	<!--MOSTRAR AYUDA HOTKEYS-->
-	<subset ifNotArch="windows,x86,x86_64,x86-64-v3" name="hotkey-guide" displayName="${theme.hotkey}">
-		<include tinyScreen="true" name="NO" displayName="${no}" />
-		<include name="YES" displayName="${yes}" />
-		<include tinyScreen="false" name="NO" displayName="${no}" />
-	</subset>
-
-	<subset ifArch="windows,x86,x86_64,x86-64-v3" name="hotkey-guide" displayName="${theme.hotkey-x86}">
-		<include tinyScreen="true" name="never" displayName="${never}" />
-		<include name="splash" displayName="${theme.hotkey.splash}" />
-		<include name="both" displayName="${theme.hotkey.both}" />
-		<include name="gamesplash" displayName="${theme.hotkey.gamesplash}" />
-		<include tinyScreen="false" name="never" displayName="${never}" />
-	</subset>
-
-	<!-- MOSTRAR INFO CARPETA ROMS -->
-	<subset name="system-rom-folder" displayName="${theme.romFolder}">
-		<include name="NO" displayName="${no}" />
-		<include name="YES" displayName="${yes}"/>
-		<include name="dim" displayName="${dim}" />
-	</subset>
-
-	<!--FONDO ANIMADO-->
-	<subset name="animated-backg" displayName="${theme.animated-background}">
-		<include ifArch="bcm2712,rpi5,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-background.xml</include>
-		<include name="NO" displayName="${no}" />
-		<include ifNotArch="bcm2712, rpi5,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-background.xml</include>
-	</subset>
-	
-<!--OPCIONES GAMELISTS-->
-
-	<!--ARTE SUPERPUESTO-->
-	<subset name="overlay-gamelist-arts" displayName="${theme.gamelistOverlayExtra}"  appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, single">
-		<include tinyScreen="true" name="NO" displayName="${no}" />
-		<include if="{screen.ratio} == '4/3' || {screen.ratio} == '5/4'" name="NO" displayName="${no}" />
-		<include name="YES" displayName="${yes}" />
-		<include name="NO" displayName="${no}" />
-	</subset>
-
-	<!-- MOSTRAR /  OCULTAR DESCRIPCIONES DE JUEGOS -->
-	<subset name="game-description" displayName="${theme.gameDescription}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
-		<include tinyScreen="true" name="no" displayName="${no}" />
-		<include name="si" displayName="${yes}" />
-		<include name="no" displayName="${no}" />
-	</subset>
-
-	<!--BARRA DE INFO JUEGOS-->
-	<subset name="info-bar" displayName="${gameBar}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
-		<include name="YES" displayName="${yes}" />
-		<include name="NO" displayName="${no}" />
-	</subset>
-
-	<!--OPCIONES DE IMAGENES (EN LA CUADRICULA)-->
-	<subset name="grid-origin" displayName="${theme.gridImage}" appliesTo="grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid">
+<subset name="grid-origin" displayName="${theme.gridImage}" appliesTo="grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid">
 		<include name="default" displayName="${default}" />
 		<include name="image" displayName="image" />
 		<include name="thumbnail" displayName="thumbnail  (${theme.box})" />
@@ -436,8 +422,12 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="cartridge" displayName="cartridge" />
 	</subset>
 
-	<!--OPCIONES DE IMAGENES (PRINCIPAL)-->
-	<subset name="main-origin" displayName="${theme.mainImage}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
+	<subset name="showlogo" displayName="${theme.showlogo}" appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, single">
+		<include name="enabled" displayName="${yes}" />
+		<include name="disabled" displayName="${no}" />
+	</subset>
+
+<subset name="main-origin" displayName="${theme.mainImage}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
 		<include name="gallery" displayName="${theme.mainImageGallery}" />
 		<include name="none" displayName="${none}" tinyScreen="true" />
 		<include name="image" displayName="image" />
@@ -451,7 +441,6 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="none" displayName="${none}" tinyScreen="false" />
 	</subset>
 
-	<!-- CAJA EN VISTA CLASICA Y SINGLE -->
 	<subset name="thumbnail-type" displayName="${theme.thumbnail-type}" appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, single" >
 		<include name="thumbnail" displayName="thumbnail (${default})" />
 		<include name="boxart" displayName="boxart" />
@@ -460,14 +449,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="none" displayName="${none}" />
 	</subset>
 
-	<!-- LOGO EN VISTA CLASICA Y SINGLE -->
-	<subset name="showlogo" displayName="${theme.showlogo}" appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, single">
-		<include name="enabled" displayName="${yes}" />
-		<include name="disabled" displayName="${no}" />
-	</subset>
-
-	<!--OPCIONES DE SNAPVIDEO-->
-	<subset name="game-video" displayName="${theme.gridvideo}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
+<subset name="game-video" displayName="${theme.gridvideo}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include tinyScreen="true" name="oversize" displayName="${theme.oversizeVideoOption}" />
 		<include name="default" displayName="${default}" />
 		<include name="window" displayName="${theme.windowVideoOption}" />
@@ -477,13 +459,11 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="off" displayName="${VideoOff}" />
 	</subset>
 
-	<!--AUDIO VIDEOSNAP ON/OFF-->
 	<subset name="videosnap-audio" displayName="${theme.videoSnapAudio}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include name="true" displayName="${yes}" />
 		<include name="false" displayName="${no}" />
 	</subset>
 
-	<!--OPCIONES DE RETARDO DE VIDEO-->
 	<subset name="video-gamelist-delay" displayName="${theme.videoGamelistDelay}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single" ifSubset="game-video:window|background|inside|oversize|default">
 		<include name="1" displayName="1s" />
 		<include name="2" displayName="2s" />
@@ -492,15 +472,42 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name="0.5" displayName="0.5s" />
 	</subset>
 
-	<!-- IMAGEN DE FONDO EN LA LISTA DE JUEGOS -->
-	<subset name="background-gamelist" displayName="${theme.gamelistBackground}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
+<subset name="game-description" displayName="${theme.gameDescription}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, carousel, full-grid, single">
+		<include tinyScreen="true" name="no" displayName="${no}" />
+		<include name="si" displayName="${yes}" />
+		<include name="no" displayName="${no}" />
+	</subset>
+
+	<subset name="info-bar" displayName="${gameBar}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
+		<include name="YES" displayName="${yes}" />
+		<include name="NO" displayName="${no}" />
+	</subset>
+
+<subset name="background-gamelist" displayName="${theme.gamelistBackground}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
 		<include name="fanart" displayName="fanart" />
 		<include name="default" displayName="${default}" />
 		<include name="none" displayName="${none}" />
 	</subset>
 
-	<!--ANIMACION DE LISTAS-->
-	<!-- Register the PlayStation views in menu order before the animation options load. -->
+	<subset name="gamelist-background-intensity" displayName="${theme.backgroundIntensity}" appliesTo="detailed, grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid, single">
+		<include name="original" displayName="${theme.backgroundIntensity.original}" />
+		<include name="dimmed" displayName="${theme.backgroundIntensity.dimmed}" />
+		<include name="dark" displayName="${theme.backgroundIntensity.dark}" />
+	</subset>
+
+	<subset name="overlay-gamelist-arts" displayName="${theme.gamelistOverlayExtra}"  appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, single">
+		<include tinyScreen="true" name="NO" displayName="${no}" />
+		<include if="{screen.ratio} == '4/3' || {screen.ratio} == '5/4'" name="NO" displayName="${no}" />
+		<include name="YES" displayName="${yes}" />
+		<include name="NO" displayName="${no}" />
+	</subset>
+
+	<subset name="gamelist-overlay-art-size" displayName="${theme.overlayArtSize}" appliesTo="ps4Style, ps5ClassicStyle, gamecarousel, single">
+		<include name="normal" displayName="${theme.overlayArtSize.normal}" />
+		<include name="compact" displayName="${theme.overlayArtSize.compact}" />
+	</subset>
+
+	<!-- Register custom views before loading list animations. -->
 	<customView name="ps4Style" displayName="${ps4StylelViewName}" />
 	<customView name="ps5ClassicStyle" displayName="${ps5ClassicViewName}" />
 	<customView name="ps5Style" displayName="${ps5StylelViewName}" />
@@ -511,7 +518,28 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include ifNotArch="bcm2711, bcm2712, rpi5,rpi4,windows,x86,x86_64,x86-64-v3,odroidc4,odroidxu4" name="YES" displayName="${yes}">./_theme_options/animated-list.xml</include>
 	</subset>
 
-	
+	<subset name="separator-loading" displayName="&#10;------ ${theme.section.loading} ------">
+		<include name=" " displayName=" " />
+	</subset>
+
+	<subset name="splash-style" displayName="${theme.splashStyle}">
+		<include name="ps5" displayName="${ps5ClassicViewName}" />
+		<include name="ps4" displayName="${ps4StylelViewName}" />
+	</subset>
+
+	<subset ifNotArch="windows,x86,x86_64,x86-64-v3" name="hotkey-guide" displayName="${theme.hotkey}">
+		<include tinyScreen="true" name="NO" displayName="${no}" />
+		<include name="YES" displayName="${yes}" />
+		<include tinyScreen="false" name="NO" displayName="${no}" />
+	</subset>
+
+	<subset ifArch="windows,x86,x86_64,x86-64-v3" name="hotkey-guide" displayName="${theme.hotkey-x86}">
+		<include tinyScreen="true" name="never" displayName="${never}" />
+		<include name="splash" displayName="${theme.hotkey.splash}" />
+		<include name="both" displayName="${theme.hotkey.both}" />
+		<include name="gamesplash" displayName="${theme.hotkey.gamesplash}" />
+		<include tinyScreen="false" name="never" displayName="${never}" />
+	</subset>
 
 <!-- ELEMENTOS SCREEN -->
 	<view name="screen">
@@ -713,6 +741,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	<include>./_theme_views/ps4-style.xml</include>
 	<include>./_theme_views/ps5-classic-style.xml</include>
 	<include>./_theme_views/classic-carousel-details.xml</include>
+	<include>./_theme_options/background-intensity.xml</include>
 
 
 <!-- VARIABLES DE LAYOUT -->

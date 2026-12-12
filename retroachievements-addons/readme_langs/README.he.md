@@ -1,6 +1,6 @@
 # הודעה חשובה לגרסה 44: תוסף RetroAchievements חדש <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-גרסה 44 כוללת תוסף אופציונלי המחבר את PlayStation-X ל-RetroAchievements ומציג נקודות, דירוג עולמי ומספר אנשי קשר. **יש להתקין את התוסף בנפרד ב-Batocera.** הוא לא נבדק בגרסאות Batocera שקדמו לגרסה 43.
+גרסה 44 כוללת תוסף אופציונלי המחבר את PlayStation-X ל-RetroAchievements ומציג נקודות, דירוג עולמי, מספר אנשי קשר, מוני גביעים לכל משחק ומערכת כתרים להשלמת משחקים. **יש להתקין את התוסף בנפרד ב-Batocera.** הוא לא נבדק בגרסאות Batocera שקדמו לגרסה 43.
 
 ### איך להתקין
 
@@ -59,8 +59,8 @@
   | מצב | משמעות |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> הושלם (Softcore) | המשחק הושלם במצב Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> הושלם (Hardcore) | המשחק הושלם במצב Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> הושלם במלואו | כל ההישגים הושגו ב־Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> הושלם במלואו | כל ההישגים הושגו ב־Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> הושלם (Hardcore) | המשחק הושלם במצב Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> שליטה מלאה | כל ההישגים הושגו ב־Hardcore. |
 
 ### פעילות RetroAchievements אחרונה

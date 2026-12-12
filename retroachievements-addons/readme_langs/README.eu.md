@@ -1,6 +1,6 @@
 # 44. bertsiorako ohar garrantzitsua: RetroAchievements gehigarri berria <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-44. bertsioak PlayStation-X RetroAchievements-ekin konektatzeko aukerako gehigarri bat du, puntuak, sailkapen globala eta kontaktu kopurua erakusteko. **Gehigarria bereiz instalatu behar da Batoceran.** Ez da probatu Batocera 43 baino lehenagoko bertsioetan.
+44. bertsioak PlayStation-X RetroAchievements-ekin konektatzeko aukerako gehigarri bat du, puntuak, sailkapen globala, kontaktu kopurua, joko bakoitzeko garaikur-kontagailuak eta jokoak osatzeko koroen sistema erakusteko. **Gehigarria bereiz instalatu behar da Batoceran.** Ez da probatu Batocera 43 baino lehenagoko bertsioetan.
 
 ### Nola instalatu
 
@@ -59,8 +59,8 @@ Gehigarriaren datuak eskuragarri daudenean, kargatzeko pantailak RetroAchievemen
   | Egoera | Esanahia |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Gainditua (Softcore) | Jokoa Softcore moduan gainditu da. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Gainditua (Hardcore) | Jokoa Hardcore moduan gainditu da. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Osatua | Lorpen guztiak Softcore-n lortu dira. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Osatua | Lorpen guztiak Softcore-n lortu dira. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Gainditua (Hardcore) | Jokoa Hardcore moduan gainditu da. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Menperatua | Lorpen guztiak Hardcore-n lortu dira. |
 
 ### RetroAchievements-eko azken jarduera

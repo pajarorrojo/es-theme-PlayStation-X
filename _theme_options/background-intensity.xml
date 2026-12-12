@@ -1,0 +1,64 @@
+<!-- Theme by pajarorrojo
+https://github.com/pajarorrojo/es-theme-PlayStation-X
+-->
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- A fixed shade with explicit RGBA alpha. Background media and their animations are independent. -->
+   <view name="system">
+      <image name="background-intensity-shade" extra="static">
+         <path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
+         <pos>0 0</pos>
+         <origin>0 0</origin>
+         <size>1 1</size>
+         <visible>true</visible>
+         <opacity>1</opacity>
+         <color>00000000</color>
+         <colorEnd>00000000</colorEnd>
+         <color ifSubset="system-background-intensity:dimmed">00000059</color>
+         <colorEnd ifSubset="system-background-intensity:dimmed">00000059</colorEnd>
+         <color ifSubset="system-background-intensity:dark">00000099</color>
+         <colorEnd ifSubset="system-background-intensity:dark">00000099</colorEnd>
+         <zIndex>49</zIndex>
+         <tile>false</tile>
+         <autoFade>false</autoFade>
+      </image>
+   </view>
+   <view name="detailed, grid, gamecarousel">
+      <image name="background-intensity-shade" extra="static">
+         <path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
+         <pos>0 0</pos>
+         <origin>0 0</origin>
+         <size>1 1</size>
+         <visible>true</visible>
+         <opacity>1</opacity>
+         <color>00000000</color>
+         <colorEnd>00000000</colorEnd>
+         <color ifSubset="gamelist-background-intensity:dimmed">00000033</color>
+         <colorEnd ifSubset="gamelist-background-intensity:dimmed">00000033</colorEnd>
+         <color ifSubset="gamelist-background-intensity:dark">00000066</color>
+         <colorEnd ifSubset="gamelist-background-intensity:dark">00000066</colorEnd>
+         <zIndex>51.5</zIndex>
+         <tile>false</tile>
+         <autoFade>false</autoFade>
+      </image>
+   </view>
+   <customView name="ps4Style, ps5ClassicStyle, ps5Style, carousel, full-grid, single">
+      <image name="background-intensity-shade" extra="static">
+         <path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
+         <pos>0 0</pos>
+         <origin>0 0</origin>
+         <size>1 1</size>
+         <visible>true</visible>
+         <opacity>1</opacity>
+         <color>00000000</color>
+         <colorEnd>00000000</colorEnd>
+         <color ifSubset="gamelist-background-intensity:dimmed">00000033</color>
+         <colorEnd ifSubset="gamelist-background-intensity:dimmed">00000033</colorEnd>
+         <color ifSubset="gamelist-background-intensity:dark">00000066</color>
+         <colorEnd ifSubset="gamelist-background-intensity:dark">00000066</colorEnd>
+         <zIndex>51.5</zIndex>
+         <tile>false</tile>
+         <autoFade>false</autoFade>
+      </image>
+   </customView>
+</theme>

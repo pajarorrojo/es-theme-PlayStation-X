@@ -34,11 +34,15 @@ We hope you enjoy it! Your feedback is always welcome, and if you like the theme
 
 [![Playstation X Config guide](https://es-theme-playstation-x.tocapixels.com/thumbvideo/psx-video-guide.jpg)](https://www.youtube.com/watch?v=6xfdHXLDhWs)
 
+## Theme configuration
+
+Theme options are grouped under General, Customization, RetroAchievements addon, Appearance, System view, and Loading screen. Game list options are ordered by cards and carousel, featured image, videos, information, and background and effects. System video settings are included under System view, and the frontend logo selector is under General. Background intensity offers Original (the default), Dark, and Very dark. The additional darkening is 35% and 60% in the system view, and 20% and 40% in game lists to account for their darker base backgrounds. System view controls the system background, while game lists have an independent setting that can be overridden per system through Customize list. The setting darkens background images and videos while keeping foreground content and windowed videos at their existing brightness. Section headings are translated into the theme’s 15 supported languages, and options appear according to the selected view and available features.
+
 ## Important notice for theme version 44: New RetroAchievements addon <img src="retroachievements-addons/readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
 [Español](retroachievements-addons/readme_langs/README.es.md) | [Català](retroachievements-addons/readme_langs/README.ca.md) | [Euskara](retroachievements-addons/readme_langs/README.eu.md) | [Galego](retroachievements-addons/readme_langs/README.gl.md) | [Français](retroachievements-addons/readme_langs/README.fr.md) | [Português](retroachievements-addons/readme_langs/README.pt.md) | [Italiano](retroachievements-addons/readme_langs/README.it.md) | [Deutsch](retroachievements-addons/readme_langs/README.de.md) | [Polski](retroachievements-addons/readme_langs/README.pl.md) | [Русский](retroachievements-addons/readme_langs/README.ru.md) | [العربية](retroachievements-addons/readme_langs/README.ar.md) | [עברית](retroachievements-addons/readme_langs/README.he.md) | [简体中文](retroachievements-addons/readme_langs/README.zh.md) | [日本語](retroachievements-addons/readme_langs/README.ja.md)
 
-Version 44 includes an optional addon that connects PlayStation-X to RetroAchievements. It can show your points, global rank, contact counts, per-game achievement progress, completion crowns and recent achievement activity. **The addon must be installed separately on Batocera.** It has not been tested on Batocera versions earlier than 43.
+Version 44 includes an optional addon that connects PlayStation-X to RetroAchievements. It can show your points, global rank, contact counts, per-game trophy counters, completion crowns and recent achievement activity. **The addon must be installed separately on Batocera.** It has not been tested on Batocera versions earlier than 43.
 
 ### How to install
 
@@ -76,7 +80,7 @@ Once installed, these options are available in the theme settings:
 
    Want another RetroAchievements friend? Feel free to follow [pajarorrojo](https://retroachievements.org/user/pajarorrojo)!
 
-- **RetroAchievements updates:** **Automatic reload** (default) silently reloads the game list once when the addon detects changes after a game. **Notification only** saves the changes and prompts you to reload the list once when you choose.
+- **RetroAchievements updates:** After a game, changes to your RA profile, trophy counters or crowns trigger one automatic game list reload (the default) or a prompt to reload if you selected **Notification only**. Playing a game without achievements or rotating the ticker alone won't trigger either.
 
 When addon data is available, the loading screen shows the RetroAchievements logo and **ready** beside the theme version.
 
@@ -98,8 +102,8 @@ When RetroAchievements is enabled and addon data is ready, the theme can show th
   | Crown | Status | Meaning |
   | --- | --- | --- |
   | <img src="_theme_inc/images/ra-crown-outline-gray.svg" alt="Gray outline crown" height="20"> Gray outline | Beaten (Softcore) | The game was beaten in Softcore mode. |
-  | <img src="_theme_inc/images/ra-crown-filled-gray.svg" alt="Gray filled crown" height="20"> Gray filled | Beaten (Hardcore) | The game was beaten in Hardcore mode. |
-  | <img src="_theme_inc/images/ra-crown-outline-gold.svg" alt="Gold outline crown" height="20"> Gold outline | Completed | All achievements were earned in Softcore mode. |
+  | <img src="_theme_inc/images/ra-crown-filled-gray.svg" alt="Gray filled crown" height="20"> Gray filled | Completed | All achievements were earned in Softcore mode. |
+  | <img src="_theme_inc/images/ra-crown-outline-gold.svg" alt="Gold outline crown" height="20"> Gold outline | Beaten (Hardcore) | The game was beaten in Hardcore mode. |
   | <img src="_theme_inc/images/ra-crown-filled-gold.svg" alt="Gold filled crown" height="20"> Gold filled | Mastered | All achievements were earned in Hardcore mode. |
 
 Crowns may appear on game cards, the selected PS4/PS5 card, in the game information row, and on the loading screen when the corresponding game data is available.
@@ -108,7 +112,7 @@ Crowns may appear on game cards, the selected PS4/PS5 card, in the game informat
 
 The system and collection information ticker can surface recent RetroAchievements activity:
 
-- **Latest achievement:** Shows the trophy icon, earned/total progress and the game where an achievement was most recently unlocked.
+- **Latest achievement:** Shows the trophy icon, earned/total progress and the game where an achievement was most recently unlocked. The trophy is silver for a Softcore unlock and gold for a Hardcore unlock.
 
   <img src="https://es-theme-playstation-x.tocapixels.com/44_1/01.jpg" alt="Latest achievement ticker with trophy progress" width="567">
 
@@ -218,6 +222,8 @@ You can also use a fully customized username and image, for this you will find t
 
 
 ### HOW TO CUSTOMIZE THE SYSTEMS VIEW
+
+In System view, System overlay art size offers Normal (the default) and Compact. Game lists have a separate Overlay art size setting, also Normal by default, which can be overridden for each system in Customize list. Compact scales overlay art to 66.5% of its normal width and height, anchored to the bottom edge with a 7% margin on the right. In the system view, hiding both the console image and the logo moves the compact overlay 10% of the screen width to the right.
 
 Multiple options for the system view are available, background random fanart, snap videos or advertising videos, carousel size, background video or windowed video, etc:
 

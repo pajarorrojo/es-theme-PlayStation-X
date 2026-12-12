@@ -1,6 +1,6 @@
 # إشعار مهم للإصدار 44: إضافة RetroAchievements الجديدة <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-يتضمن الإصدار 44 إضافة اختيارية تربط PlayStation-X بـ RetroAchievements لعرض نقاطك وترتيبك العالمي وعدد جهات الاتصال. **يجب تثبيت الإضافة بشكل منفصل على Batocera.** لم تُختبر على إصدارات Batocera الأقدم من 43.
+يتضمن الإصدار 44 إضافة اختيارية تربط PlayStation-X بـ RetroAchievements لعرض نقاطك وترتيبك العالمي وعدد جهات الاتصال وعدادات الجوائز لكل لعبة ونظام تيجان إكمال الألعاب. **يجب تثبيت الإضافة بشكل منفصل على Batocera.** لم تُختبر على إصدارات Batocera الأقدم من 43.
 
 ### طريقة التثبيت
 
@@ -59,8 +59,8 @@
   | الحالة | المعنى |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> اجتياز (Softcore) | اجتياز اللعبة في وضع Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> اجتياز (Hardcore) | اجتياز اللعبة في وضع Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> إكمال | اكتساب كل إنجازات Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> إكمال | اكتساب كل إنجازات Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> اجتياز (Hardcore) | اجتياز اللعبة في وضع Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> إتقان | اكتساب كل إنجازات Hardcore. |
 
 ### نشاط RetroAchievements الأخير

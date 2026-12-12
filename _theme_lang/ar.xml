@@ -5,6 +5,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="ar">
+    <theme.section.general>عام</theme.section.general>
+    <theme.section.appearance>المظهر</theme.section.appearance>
+		<theme.systemBackgroundIntensity>شدة خلفية الأنظمة</theme.systemBackgroundIntensity>
+		<theme.backgroundIntensity>شدة الخلفية</theme.backgroundIntensity>
+		<theme.backgroundIntensity.original>أصلية</theme.backgroundIntensity.original>
+		<theme.backgroundIntensity.dimmed>داكنة</theme.backgroundIntensity.dimmed>
+		<theme.backgroundIntensity.dark>داكنة جدًا</theme.backgroundIntensity.dark>
+		<theme.overlayArtSize>حجم الرسومات المتراكبة</theme.overlayArtSize>
+		<theme.systemOverlayArtSize>حجم الرسومات المتراكبة للأنظمة</theme.systemOverlayArtSize>
+		<theme.overlayArtSize.normal>عادي</theme.overlayArtSize.normal>
+		<theme.overlayArtSize.compact>مصغّر</theme.overlayArtSize.compact>
+    <theme.section.customization>التخصيص</theme.section.customization>
+    <theme.section.systems>عرض الأنظمة</theme.section.systems>
+    <theme.section.gamelists>قوائم الألعاب</theme.section.gamelists>
+    <theme.section.videos>الفيديو</theme.section.videos>
+    <theme.section.retroachievements>RetroAchievements addon</theme.section.retroachievements>
+    <theme.section.loading>شاشة التحميل</theme.section.loading>
+
     <theme.welcome>مرحبًا بك في Playstation X لـ</theme.welcome>
     <theme.start>ابدأ</theme.start>
     <ra.label.unlocks>الإنجازات المكتسبة</ra.label.unlocks>
@@ -39,17 +57,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <never>أبدًا</never>
     <always>دائمًا</always>
     <iconset>مجموعة الأزرار والأيقونات</iconset>
-    <theme.frontend>اختر واجهة المستخدم المفضلة لديك</theme.frontend>
+    <theme.frontend>شعار الواجهة</theme.frontend>
     <gameBar> إظهار معلومات اللعبة</gameBar>
-    <CarouselImageSize>حجم دائرة الدائري للأنظمة</CarouselImageSize>
-    <theme.videoBackground>إظهار مقاطع الفيديو في وضع النظام</theme.videoBackground>
-    <theme.system-description>إظهار وصف النظام</theme.system-description>
+    <CarouselImageSize>حجم العرض الدائري</CarouselImageSize>
+    <theme.videoBackground>إظهار الفيديو</theme.videoBackground>
+    <theme.system-description>إظهار الأوصاف</theme.system-description>
     <theme.animated-background>خلفية متحركة (موجات)</theme.animated-background>
     <theme.backgroundVideoOption>مقطع فيديو خلفية</theme.backgroundVideoOption>
     <theme.windowVideoOption>مقطع فيديو في النافذة</theme.windowVideoOption>
     <theme.insideVideoOption>داخل البلاطة</theme.insideVideoOption>
     <theme.smallScreenOption>شاشة صغيرة</theme.smallScreenOption>
-    <theme.videoaudio>تمكين الصوت في مقاطع الفيديو النظامية</theme.videoaudio>
+    <theme.videoaudio>تفعيل صوت الفيديو</theme.videoaudio>
     <theme.videoRandom>إظهار لقطات الفيديو العشوائية</theme.videoRandom>
     <ifnospot>إذا لم يتم العثور على مقطع فيديو النظام</ifnospot>
     <theme.Avatar>اختر صورة أفاتارك</theme.Avatar>
@@ -64,8 +82,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridvideo>عرض فيديو للألعاب</theme.gridvideo>
     <theme.videoSnapAudio>تشغيل الصوت في فيديو الألعاب</theme.videoSnapAudio>
     <theme.animatedList>انتقالات متحركة في قائمة الألعاب</theme.animatedList>
-    <theme.animatedSystem>انتقالات متحركة في عرض الأنظمة</theme.animatedSystem>
-    <theme.aspect-ratio>حدد نوع الشاشة الخاصة بك</theme.aspect-ratio>
+    <theme.animatedSystem>انتقالات متحركة</theme.animatedSystem>
+    <theme.aspect-ratio>نسبة العرض إلى الارتفاع</theme.aspect-ratio>
     <theme.oversizeVideoOption>تكبير الفيديو</theme.oversizeVideoOption>
     <theme.bato35compatilble>متوافق فقط في batocera 35 أو أحدث</theme.bato35compatilble>
     <theme.netplay-required>الرجاء تمكين اللعب الجماعي لعرض اسم المستخدم الخاص بك أو اختيار اسم مستعار آخر في خيارات السمة</theme.netplay-required>
@@ -81,7 +99,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridorigin>صور الشبكة</theme.gridorigin>
     <theme.carouselMainOrigin>الصورة الرئيسية في عرض الدائري</theme.carouselMainOrigin>
     <theme.carouselOrigin>صور الدائري</theme.carouselOrigin>
-    <theme.systemBackground>صورة الخلفية في عرض الأنظمة</theme.systemBackground>
+    <theme.systemBackground>صورة الخلفية</theme.systemBackground>
     <randomFanart>فن آرت عشوائي</randomFanart>
     <theme.gamelistBackground>صورة خلفية قائمة الألعاب</theme.gamelistBackground>
     <theme.forced>مجبور</theme.forced>
@@ -118,6 +136,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>إظهار شعار اللعبة</theme.showlogo>
     <theme.topinfoarea>أهم منطقة المعلومات</theme.topinfoarea>
     <theme.showrapoints>عرض نقاط RetroAchievements</theme.showrapoints>
+		<theme.ra.setup.label>إظهار النقاط والإنجازات</theme.ra.setup.label>
     <theme.showragamecounter>عرض الجوائز داخل دوّار PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>عرض ترتيب RetroAchievements</theme.showrarank>
 		<theme.showrafriends>عرض اتصالات RetroAchievements</theme.showrafriends>
@@ -136,12 +155,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.europe>أوروبا</theme.europe>
     <theme.usa>الولايات المتحدة</theme.usa>
     <theme.japan>اليابان</theme.japan>
-    <theme.overlayExtra>عرض الفنون المتراكبة في عرض الأنظمة</theme.overlayExtra>
+    <theme.overlayExtra>عرض الرسومات المتراكبة</theme.overlayExtra>
     <theme.gamelistOverlayExtra>عرض الفنون المتراكبة في قائمة الألعاب</theme.gamelistOverlayExtra>
     <theme.nonumbers>بدون أرقام الإصدار والسنة</theme.nonumbers>
     <theme.highVramRequired>(يتطلب قيم VRAM مرتفعة)</theme.highVramRequired>
-    <CarouselType>نمط عرض الكاروسيل للأنظمة</CarouselType>
-    <theme.SystemConsole>صورة وحدة التحكم في عرض الأنظمة</theme.SystemConsole>
-    <theme.SystemLogo>صورة الشعار في عرض الأنظمة</theme.SystemLogo>
+    <CarouselType>نمط العرض الدائري</CarouselType>
+    <theme.SystemConsole>صورة الجهاز</theme.SystemConsole>
+    <theme.SystemLogo>صورة الشعار</theme.SystemLogo>
   </variables>
 </theme>

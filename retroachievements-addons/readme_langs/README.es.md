@@ -1,6 +1,6 @@
 # Aviso importante para la versión 44 del tema: nuevo addon de RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-La versión 44 incluye un addon opcional que conecta PlayStation-X con RetroAchievements para mostrar tus puntos, posición global y número de contactos. **El addon debe instalarse por separado en Batocera.** No se ha probado en versiones de Batocera anteriores a la 43.
+La versión 44 incluye un addon opcional que conecta PlayStation-X con RetroAchievements para mostrar tus puntos, posición global, número de contactos, contadores de trofeos por juego y sistema de coronas de finalización. **El addon debe instalarse por separado en Batocera.** No se ha probado en versiones de Batocera anteriores a la 43.
 
 ### Cómo instalar
 
@@ -59,8 +59,8 @@ Cuando hay datos del addon disponibles, la pantalla de carga muestra el logo de 
   | Estado | Significado |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Superado (Softcore) | Juego superado en modo Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Superado (Hardcore) | Juego superado en modo Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completado | Todos los logros obtenidos en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Completado | Todos los logros obtenidos en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Superado (Hardcore) | Juego superado en modo Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Maestría | Todos los logros obtenidos en Hardcore. |
 
 Las coronas pueden aparecer en tarjetas, en la línea de información y en la pantalla de carga cuando hay datos disponibles.

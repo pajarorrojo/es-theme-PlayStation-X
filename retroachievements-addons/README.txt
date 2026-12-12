@@ -1,7 +1,8 @@
 PlayStation-X RetroAchievements Addon
 ====================================
 
-The addon displays RetroAchievements points, rank and contacts in the theme.
+The addon displays RetroAchievements points, rank, contacts, per-game trophy
+counters and completion crowns in the theme.
 It must be installed separately on Batocera and has not been tested on versions
 before Batocera 43.
 

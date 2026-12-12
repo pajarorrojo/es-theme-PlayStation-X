@@ -1,6 +1,6 @@
 # Avis important pour la version 44 : nouvelle extension RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-La version 44 comprend une extension facultative reliant PlayStation-X à RetroAchievements pour afficher vos points, votre classement mondial et votre nombre de contacts. **L’extension doit être installée séparément sur Batocera.** Elle n’a pas été testée sur les versions de Batocera antérieures à la 43.
+La version 44 comprend une extension facultative reliant PlayStation-X à RetroAchievements pour afficher vos points, votre classement mondial, votre nombre de contacts, les compteurs de trophées par jeu et le système de couronnes de complétion. **L’extension doit être installée séparément sur Batocera.** Elle n’a pas été testée sur les versions de Batocera antérieures à la 43.
 
 ### Installation
 
@@ -59,8 +59,8 @@ Lorsque les données de l’extension sont disponibles, l’écran de chargement
   | État | Signification |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Terminé (Softcore) | Jeu terminé en mode Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Terminé (Hardcore) | Jeu terminé en mode Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Complété | Tous les succès obtenus en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Complété | Tous les succès obtenus en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Terminé (Hardcore) | Jeu terminé en mode Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Maîtrisé | Tous les succès obtenus en Hardcore. |
 
 ### Activité récente RetroAchievements

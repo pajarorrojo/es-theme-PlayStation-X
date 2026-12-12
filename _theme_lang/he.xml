@@ -5,6 +5,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="he">
+    <theme.section.general>כללי</theme.section.general>
+    <theme.section.appearance>מראה</theme.section.appearance>
+		<theme.systemBackgroundIntensity>עוצמת רקע המערכות</theme.systemBackgroundIntensity>
+		<theme.backgroundIntensity>עוצמת הרקע</theme.backgroundIntensity>
+		<theme.backgroundIntensity.original>מקורי</theme.backgroundIntensity.original>
+		<theme.backgroundIntensity.dimmed>כהה</theme.backgroundIntensity.dimmed>
+		<theme.backgroundIntensity.dark>כהה מאוד</theme.backgroundIntensity.dark>
+		<theme.overlayArtSize>גודל האיורים בשכבת העל</theme.overlayArtSize>
+		<theme.systemOverlayArtSize>גודל האיורים בשכבת העל למערכות</theme.systemOverlayArtSize>
+		<theme.overlayArtSize.normal>רגיל</theme.overlayArtSize.normal>
+		<theme.overlayArtSize.compact>קומפקטי</theme.overlayArtSize.compact>
+    <theme.section.customization>התאמה אישית</theme.section.customization>
+    <theme.section.systems>תצוגת מערכות</theme.section.systems>
+    <theme.section.gamelists>רשימות משחקים</theme.section.gamelists>
+    <theme.section.videos>וידאו</theme.section.videos>
+    <theme.section.retroachievements>RetroAchievements addon</theme.section.retroachievements>
+    <theme.section.loading>מסך טעינה</theme.section.loading>
+
     <theme.welcome>ברוכים הבאים ל-Playstation X עבור</theme.welcome>
     <theme.start>התחלה</theme.start>
     <ra.label.unlocks>הישגים שהושגו</ra.label.unlocks>
@@ -39,17 +57,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <never>אף פעם</never>
     <always>תמיד</always>
     <iconset>סט לחצנים וסמלים</iconset>
-    <theme.frontend>בחר את ה-Frontend המועדף עליך</theme.frontend>
+    <theme.frontend>לוגו הממשק</theme.frontend>
     <gameBar>הצג מידע על המשחק</gameBar>
-    <CarouselImageSize>גודל קרוסלת המערכות</CarouselImageSize>
-    <theme.videoBackground>הצג וידאו בתצוגת המערכת</theme.videoBackground>
-    <theme.system-description>הצג תיאור מערכת</theme.system-description>
+    <CarouselImageSize>גודל הקרוסלה</CarouselImageSize>
+    <theme.videoBackground>הצגת סרטונים</theme.videoBackground>
+    <theme.system-description>הצגת תיאורים</theme.system-description>
     <theme.animated-background>רקע מונפש (גלים)</theme.animated-background>
     <theme.backgroundVideoOption>וידאו רקע</theme.backgroundVideoOption>
     <theme.windowVideoOption>וידאו חלון</theme.windowVideoOption>
     <theme.insideVideoOption>בתוך התמונה</theme.insideVideoOption>
     <theme.smallScreenOption>מסך קטן</theme.smallScreenOption>
-    <theme.videoaudio>הפעל קול בוידאו של המערכת</theme.videoaudio>
+    <theme.videoaudio>הפעלת שמע בסרטונים</theme.videoaudio>
     <theme.videoRandom>הצג שטח סרטוני וידאו אקראי</theme.videoRandom>
     <ifnospot>אם אין וידאו במערכת</ifnospot>
     <theme.Avatar>בחר תמונת אוואטר</theme.Avatar>
@@ -64,8 +82,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridvideo>הצגת וידאו עבור משחקים</theme.gridvideo>
     <theme.videoSnapAudio>הפעלת צליל בצפייה בוידאו של משחקים</theme.videoSnapAudio>
     <theme.animatedList>מעברי התאמה בתצוגת רשימת משחקים</theme.animatedList>
-    <theme.animatedSystem>מעברי התאמה בתצוגת מערכות</theme.animatedSystem>
-    <theme.aspect-ratio>בחר סוג מסך</theme.aspect-ratio>
+    <theme.animatedSystem>מעברים מונפשים</theme.animatedSystem>
+    <theme.aspect-ratio>יחס גובה-רוחב</theme.aspect-ratio>
     <theme.oversizeVideoOption>גודל וידאו גדול יותר</theme.oversizeVideoOption>
     <theme.bato35compatilble>רק תואם עם בטוצ'רה 35 או גבוהה יותר</theme.bato35compatilble>
     <theme.netplay-required>יש לאפשר Netplay כדי להציג את הכינוי שלך או לבחור כינוי אחר באפשרויות הנושא</theme.netplay-required>
@@ -81,7 +99,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridorigin>תמונות רשת</theme.gridorigin>
     <theme.carouselMainOrigin>תמונה ראשית בתצוגת קרוסלה</theme.carouselMainOrigin>
     <theme.carouselOrigin>תמונות קרוסלה</theme.carouselOrigin>
-    <theme.systemBackground>תמונת רקע בתצוגת מערכות</theme.systemBackground>
+    <theme.systemBackground>תמונת רקע</theme.systemBackground>
     <randomFanart>פאנארט אקראי</randomFanart>
     <theme.gamelistBackground>תמונת רקע של רשימת המשחקים</theme.gamelistBackground>
     <theme.forced>מאולץ</theme.forced>
@@ -118,6 +136,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>הצג את לוגו המשחק</theme.showlogo>
     <theme.topinfoarea>אזור מידע מוביל</theme.topinfoarea>
     <theme.showrapoints>הצגת נקודות RetroAchievements</theme.showrapoints>
+		<theme.ra.setup.label>הצגת נקודות והישגים</theme.ra.setup.label>
     <theme.showragamecounter>הצגת גביעים בקרוסלת PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>הצגת הדירוג ב-RetroAchievements</theme.showrarank>
 		<theme.showrafriends>הצגת קשרי RetroAchievements</theme.showrafriends>
@@ -136,12 +155,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.europe>אירופה</theme.europe>
     <theme.usa>ארצות הברית</theme.usa>
     <theme.japan>יפן</theme.japan>
-    <theme.overlayExtra>הצגת אמנות חפופה בתצוגת מערכות</theme.overlayExtra>
+    <theme.overlayExtra>הצגת איורים בשכבת על</theme.overlayExtra>
     <theme.gamelistOverlayExtra>הצגת אמנות חפופה ברשימת המשחקים</theme.gamelistOverlayExtra>
     <theme.nonumbers>ללא מספרי גרסה ושנה</theme.nonumbers>
     <theme.highVramRequired>(דורש ערכי VRAM גבוהים)</theme.highVramRequired>
-    <CarouselType>סגנון קרוסלת מערכות</CarouselType>
-    <theme.SystemConsole>תמונת קונסולה בתצוגת המערכות</theme.SystemConsole>
-    <theme.SystemLogo>תמונת לוגו בתצוגת המערכות</theme.SystemLogo>    
+    <CarouselType>סגנון הקרוסלה</CarouselType>
+    <theme.SystemConsole>תמונת קונסולה</theme.SystemConsole>
+    <theme.SystemLogo>תמונת לוגו</theme.SystemLogo>    
   </variables>
 </theme>

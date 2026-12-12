@@ -1,6 +1,6 @@
 # バージョン44の重要なお知らせ：新しいRetroAchievementsアドオン <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-バージョン44には、PlayStation-XをRetroAchievementsに接続し、ポイント、全体ランキング、連絡先の数を表示するオプションのアドオンが含まれます。**アドオンはBatoceraに別途インストールする必要があります。** Batocera 43より前のバージョンではテストしていません。
+バージョン44には、PlayStation-XをRetroAchievementsに接続し、ポイント、全体ランキング、連絡先の数、ゲームごとのトロフィーカウンター、クリア状況を示す王冠システムを表示するオプションのアドオンが含まれます。**アドオンはBatoceraに別途インストールする必要があります。** Batocera 43より前のバージョンではテストしていません。
 
 ### インストール方法
 
@@ -59,8 +59,8 @@
   | 状態 | 意味 |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> クリア（Softcore） | Softcoreでクリア。 |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> クリア（Hardcore） | Hardcoreでクリア。 |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> コンプリート | Softcoreですべての実績を獲得。 |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> コンプリート | Softcoreですべての実績を獲得。 |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> クリア（Hardcore） | Hardcoreでクリア。 |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> マスター | Hardcoreですべての実績を獲得。 |
 
 ### 最近のRetroAchievementsアクティビティ

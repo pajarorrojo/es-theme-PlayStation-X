@@ -5,6 +5,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="pl">
+    <theme.section.general>Ogólne</theme.section.general>
+    <theme.section.appearance>Wygląd</theme.section.appearance>
+		<theme.systemBackgroundIntensity>Intensywność tła systemów</theme.systemBackgroundIntensity>
+		<theme.backgroundIntensity>Intensywność tła</theme.backgroundIntensity>
+		<theme.backgroundIntensity.original>Oryginalna</theme.backgroundIntensity.original>
+		<theme.backgroundIntensity.dimmed>Ciemne</theme.backgroundIntensity.dimmed>
+		<theme.backgroundIntensity.dark>Bardzo ciemne</theme.backgroundIntensity.dark>
+		<theme.overlayArtSize>Rozmiar nakładek graficznych</theme.overlayArtSize>
+		<theme.systemOverlayArtSize>Rozmiar nakładek graficznych systemów</theme.systemOverlayArtSize>
+		<theme.overlayArtSize.normal>Normalny</theme.overlayArtSize.normal>
+		<theme.overlayArtSize.compact>Kompaktowy</theme.overlayArtSize.compact>
+    <theme.section.customization>Personalizacja</theme.section.customization>
+    <theme.section.systems>Widok systemów</theme.section.systems>
+    <theme.section.gamelists>Listy gier</theme.section.gamelists>
+    <theme.section.videos>Filmy</theme.section.videos>
+    <theme.section.retroachievements>RetroAchievements addon</theme.section.retroachievements>
+    <theme.section.loading>Ekran ładowania</theme.section.loading>
+
     <theme.welcome>Witaj w Playstation X dla</theme.welcome>
     <theme.start>Start</theme.start>
     <ra.label.unlocks>Zdobyte osiągnięcia</ra.label.unlocks>
@@ -39,17 +57,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <never>Nigdy</never>
     <always>Zawsze</always>
     <iconset>Zestaw przycisków i ikon</iconset>
-    <theme.frontend>Wybierz swój ulubiony interfejs</theme.frontend>
+    <theme.frontend>Logo frontendu</theme.frontend>
     <gameBar>Pokaż informacje o grze</gameBar>
-    <CarouselImageSize>Rozmiar karuzeli systemów</CarouselImageSize>
-    <theme.videoBackground>Pokaż filmy w widoku systemu</theme.videoBackground>
-    <theme.system-description>Pokaż opisy systemów</theme.system-description>
+    <CarouselImageSize>Rozmiar karuzeli</CarouselImageSize>
+    <theme.videoBackground>Pokaż filmy</theme.videoBackground>
+    <theme.system-description>Pokaż opisy</theme.system-description>
     <theme.animated-background>Animowane tło (fale)</theme.animated-background>
     <theme.backgroundVideoOption>Video w tle</theme.backgroundVideoOption>
     <theme.windowVideoOption>Video w oknie</theme.windowVideoOption>
     <theme.insideVideoOption>Wewnątrz kafelka</theme.insideVideoOption>
     <theme.smallScreenOption>Mały ekran</theme.smallScreenOption>
-    <theme.videoaudio>Włącz dźwięk w filmach systemowych</theme.videoaudio>
+    <theme.videoaudio>Włącz dźwięk filmów</theme.videoaudio>
     <theme.videoRandom>Pokaż losowe miniatury filmów</theme.videoRandom>
     <ifnospot>Jeśli brak filmów systemowych</ifnospot>
     <theme.Avatar>Wybierz swój obraz Avatar</theme.Avatar>
@@ -64,8 +82,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridvideo>Wyświetlaj miniaturki wideo gier</theme.gridvideo>
     <theme.videoSnapAudio>Włącz dźwięk w wideo gier</theme.videoSnapAudio>
     <theme.animatedList>Animowane przejścia w liście gier</theme.animatedList>
-    <theme.animatedSystem>Animowane przejścia w widoku systemów</theme.animatedSystem>
-    <theme.aspect-ratio>Wybierz typ ekranu</theme.aspect-ratio>
+    <theme.animatedSystem>Animowane przejścia</theme.animatedSystem>
+    <theme.aspect-ratio>Proporcje obrazu</theme.aspect-ratio>
     <theme.oversizeVideoOption>Przeskaluj wideo</theme.oversizeVideoOption>
     <theme.bato35compatilble>Tylko kompatybilne w batocera 35 lub nowszej</theme.bato35compatilble>
     <theme.netplay-required>Proszę włączyć netplay, aby wyświetlić swoją nazwę użytkownika lub wybrać inną nazwę w opcjach motywu</theme.netplay-required>
@@ -81,7 +99,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridorigin>Obrazy siatki</theme.gridorigin>
     <theme.carouselMainOrigin>Główny obraz w widoku karuzeli</theme.carouselMainOrigin>
     <theme.carouselOrigin>Obrazy karuzeli</theme.carouselOrigin>
-    <theme.systemBackground>Zdjęcie tła w widoku systemów</theme.systemBackground>
+    <theme.systemBackground>Obraz tła</theme.systemBackground>
     <randomFanart>Losowe fanart</randomFanart>
     <theme.gamelistBackground>Obraz tła na liście gier</theme.gamelistBackground>
     <theme.forced>wymuszony</theme.forced>
@@ -118,6 +136,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Pokaż logo gry</theme.showlogo>
     <theme.topinfoarea>Najważniejszy obszar informacyjny</theme.topinfoarea>
     <theme.showrapoints>Pokaż punkty RetroAchievements</theme.showrapoints>
+		<theme.ra.setup.label>Pokaż punkty i osiągnięcia</theme.ra.setup.label>
     <theme.showragamecounter>Pokaż trofea w karuzeli PS4 / PS5</theme.showragamecounter>
     <theme.showrarank>Pokaż pozycję w rankingu RetroAchievements</theme.showrarank>
 		<theme.showrafriends>Pokaż kontakty RetroAchievements</theme.showrafriends>
@@ -136,12 +155,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.europe>Europa</theme.europe>
     <theme.usa>Stany Zjednoczone</theme.usa>
     <theme.japan>Japonia</theme.japan>
-    <theme.overlayExtra>Wyświetl sztukę nakładającą się na widok systemów</theme.overlayExtra>
+    <theme.overlayExtra>Pokaż nakładki graficzne</theme.overlayExtra>
     <theme.gamelistOverlayExtra>Wyświetl sztukę nakładającą się na listę gier</theme.gamelistOverlayExtra>
     <theme.nonumbers>Brak numerów wersji i roku</theme.nonumbers>
     <theme.highVramRequired>(wymaga wysokich wartości VRAM)</theme.highVramRequired>
-    <CarouselType>Styl karuzeli systemów</CarouselType>
-    <theme.SystemConsole>Obraz konsoli w widoku systemów</theme.SystemConsole>
-    <theme.SystemLogo>Obraz logo w widoku systemów</theme.SystemLogo>
+    <CarouselType>Styl karuzeli</CarouselType>
+    <theme.SystemConsole>Obraz konsoli</theme.SystemConsole>
+    <theme.SystemLogo>Obraz logo</theme.SystemLogo>
   </variables>
 </theme>

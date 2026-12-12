@@ -1,6 +1,6 @@
 # Avís important per a la versió 44: nou addon de RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-La versió 44 inclou un addon opcional que connecta PlayStation-X amb RetroAchievements per mostrar els punts, la posició global i el nombre de contactes. **Cal instal·lar l’addon per separat a Batocera.** No s’ha provat en versions de Batocera anteriors a la 43.
+La versió 44 inclou un addon opcional que connecta PlayStation-X amb RetroAchievements per mostrar els punts, la posició global, el nombre de contactes, els comptadors de trofeus per joc i el sistema de corones de finalització. **Cal instal·lar l’addon per separat a Batocera.** No s’ha provat en versions de Batocera anteriors a la 43.
 
 ### Com instal·lar
 
@@ -59,8 +59,8 @@ Quan hi ha dades de l’addon disponibles, la pantalla de càrrega mostra el log
   | Estat | Significat |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Superat (Softcore) | Joc superat en mode Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Superat (Hardcore) | Joc superat en mode Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completat | Tots els assoliments obtinguts en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Completat | Tots els assoliments obtinguts en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Superat (Hardcore) | Joc superat en mode Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Mestratge | Tots els assoliments obtinguts en Hardcore. |
 
 Les corones poden aparèixer a les targetes, a la línia d’informació i a la pantalla de càrrega quan hi ha dades disponibles.

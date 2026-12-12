@@ -1,6 +1,6 @@
 # 版本 44 重要提示：全新的 RetroAchievements 插件 <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-版本 44 包含一个可选插件，可将 PlayStation-X 连接到 RetroAchievements，显示积分、全球排名和联系人数量。**必须在 Batocera 上单独安装此插件。** 此插件未在低于 43 的 Batocera 版本上测试。
+版本 44 包含一个可选插件，可将 PlayStation-X 连接到 RetroAchievements，显示积分、全球排名、联系人数量、各游戏的奖杯计数器和通关皇冠系统。**必须在 Batocera 上单独安装此插件。** 此插件未在低于 43 的 Batocera 版本上测试。
 
 ### 安装方法
 
@@ -59,8 +59,8 @@
   | 状态 | 含义 |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> 已通关（Softcore） | 在 Softcore 模式通关。 |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> 已通关（Hardcore） | 在 Hardcore 模式通关。 |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> 已完成 | 在 Softcore 获得全部成就。 |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> 已完成 | 在 Softcore 获得全部成就。 |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> 已通关（Hardcore） | 在 Hardcore 模式通关。 |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> 已精通 | 在 Hardcore 获得全部成就。 |
 
 ### 最近的 RetroAchievements 动态

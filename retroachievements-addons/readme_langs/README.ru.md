@@ -1,6 +1,6 @@
 # Важная информация о версии 44: новое дополнение RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-Версия 44 включает необязательное дополнение, которое подключает PlayStation-X к RetroAchievements и показывает очки, место в общем рейтинге и количество контактов. **Дополнение необходимо установить в Batocera отдельно.** Оно не проверялось в версиях Batocera до 43.
+Версия 44 включает необязательное дополнение, которое подключает PlayStation-X к RetroAchievements и показывает очки, место в общем рейтинге, количество контактов, счётчики трофеев для каждой игры и систему корон за прохождение игр. **Дополнение необходимо установить в Batocera отдельно.** Оно не проверялось в версиях Batocera до 43.
 
 ### Как установить
 
@@ -59,8 +59,8 @@
   | Статус | Значение |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Пройдена (Softcore) | Игра пройдена в Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Пройдена (Hardcore) | Игра пройдена в Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Завершена | Все достижения получены в Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Завершена | Все достижения получены в Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Пройдена (Hardcore) | Игра пройдена в Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Освоена | Все достижения получены в Hardcore. |
 
 ### Последняя активность RetroAchievements

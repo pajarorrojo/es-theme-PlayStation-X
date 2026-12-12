@@ -1,6 +1,6 @@
 # Ważna informacja o wersji 44: nowy dodatek RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-Wersja 44 zawiera opcjonalny dodatek łączący PlayStation-X z RetroAchievements, aby wyświetlać punkty, pozycję w rankingu i liczbę kontaktów. **Dodatek należy zainstalować osobno w Batocera.** Nie był testowany w wersjach Batocera wcześniejszych niż 43.
+Wersja 44 zawiera opcjonalny dodatek łączący PlayStation-X z RetroAchievements, aby wyświetlać punkty, pozycję w rankingu, liczbę kontaktów, liczniki trofeów dla poszczególnych gier i system koron za ukończenie gier. **Dodatek należy zainstalować osobno w Batocera.** Nie był testowany w wersjach Batocera wcześniejszych niż 43.
 
 ### Jak zainstalować
 
@@ -59,8 +59,8 @@ Gdy dane dodatku są dostępne, ekran ładowania pokazuje logo RetroAchievements
   | Status | Znaczenie |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Ukończono (Softcore) | Grę ukończono w trybie Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Ukończono (Hardcore) | Grę ukończono w trybie Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Komplet | Zdobyto wszystkie osiągnięcia w Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Komplet | Zdobyto wszystkie osiągnięcia w Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Ukończono (Hardcore) | Grę ukończono w trybie Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Mistrzostwo | Zdobyto wszystkie osiągnięcia w Hardcore. |
 
 ### Ostatnia aktywność RetroAchievements

@@ -174,6 +174,7 @@ def fetch_game_progress(config, game_id):
         progress['award'] = award
     elif 'HighestAwardKind' in data and award is None:
         progress['award'] = ''
+    progress.update(game_metadata(data))
     achievements = data.get('Achievements')
     if isinstance(achievements, dict):
         unlock_dates = {}
@@ -182,9 +183,10 @@ def fetch_game_progress(config, game_id):
             unlock_dates[mode] = [date for date in dates if date]
         dates = unlock_dates['normal'] + unlock_dates['hardcore']
         if dates:
-            progress['last_unlock'] = max(dates)
+            latest = max(dates)
+            progress['last_unlock'] = latest
+            progress['last_unlock_mode'] = 'hardcore' if latest in unlock_dates['hardcore'] else 'softcore'
             progress['unlock_dates'] = unlock_dates
-    progress.update(game_metadata(data))
     return progress
 
 
@@ -420,6 +422,8 @@ def save_history(config_path, theme, username, data, updates=None, library=None,
                 continue
             game = ET.SubElement(games, 'game', id=str(game_id))
         progress = progress.copy()
+        if progress.get('last_unlock', game.get('last_unlock')) != game.get('last_unlock'):
+            game.attrib.pop('last_unlock_mode', None)
         # Only dated unlocks since tracking began count towards monthly activity.
         # Replaying a game recomputes these counts rather than adding them twice.
         for mode, dates in progress.pop('unlock_dates', {}).items():
@@ -504,8 +508,8 @@ def counter_svg(value):
 
 def crown_svg(award):
     """Render one of the four RA completion states with the existing shadow."""
-    filled = award in ('beaten-hardcore', 'mastered')
-    color = '#F2BC00' if award in ('completed', 'mastered') else '#B0B0B0'
+    filled = award in ('completed', 'mastered')
+    color = '#F2BC00' if award in ('beaten-hardcore', 'mastered') else '#B0B0B0'
     fill = color if filled else 'none'
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">'
@@ -525,6 +529,28 @@ def state_revision(path):
         return (path.parent / 'generated/state/revision').stat().st_size
     except FileNotFoundError:
         return 0
+
+
+def published_ra_progress(output, xml):
+    """Compare the displayed account data and per-game counters/crowns, excluding collection tickers."""
+    if xml is None:
+        return None
+    try:
+        variables = ET.fromstring(xml).find('variables')
+    except ET.ParseError:
+        return xml  # Replacing an unreadable publication also requires a reload.
+    if variables is None:
+        return None
+    profile = {item.tag: item.text for item in variables}
+    username = profile.get('ra.generated.username')
+    manifest = None
+    if username:
+        account = hashlib.sha256(username.casefold().encode('utf-8')).hexdigest()
+        try:
+            manifest = (output.parent / 'generated' / account / '.manifest.json').read_bytes()
+        except FileNotFoundError:
+            pass
+    return profile, manifest
 
 
 def publish_state(path, xml, assets_changed):
@@ -872,7 +898,18 @@ def nearby_hardcore_goal(progress, system_dir, system, installed_ids=None):
             f'{hardcore}/{total}', f'{title} [{display_system}]')
 
 
-def system_summaries(root, games, library_totals=None, system_dir=None, cache_path=None):
+def latest_unlock_mode(game):
+    mode = game.get('last_unlock_mode')
+    if mode in ('softcore', 'hardcore'):
+        return mode
+    if game.get('hardcore') == '0':
+        return 'softcore'
+    if game.get('normal') and game.get('hardcore') == game.get('normal'):
+        return 'hardcore'
+    return 'unknown'
+
+
+def system_summaries(root, games, library_totals=None, system_dir=None, cache_path=None, missing_modes=None):
     by_system = {}
     for game in games:
         for system in game.get('systems', '').split():
@@ -953,6 +990,10 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
                 put('near.title', '· ' + goal[2])
                 highlights.append(goal[0] + ' ·')
         if latest is not None and latest is not crown:
+            mode = latest_unlock_mode(latest)
+            if mode == 'unknown' and missing_modes is not None:
+                missing_modes.add(int(latest.get('id')))
+            put('latest.mode', mode)
             put('latest.slot', len(highlights) + 1)
             put('latest.count', latest.get('normal') + '/' + latest.get('total'))
             put('latest.title', '· ' + latest.get('title'))
@@ -968,7 +1009,7 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
         put('slots', len(highlights))
 
 
-def render(path, data=None, username=None, games=(), library_totals=None, system_dir=None, cache_path=None):
+def render(path, data=None, username=None, games=(), library_totals=None, system_dir=None, cache_path=None, recover_modes=None):
     root = ET.Element('theme')
     ET.SubElement(root, 'formatVersion').text = '7'
     variables = ET.SubElement(root, 'variables')
@@ -976,7 +1017,15 @@ def render(path, data=None, username=None, games=(), library_totals=None, system
     if data is not None and username:
         ET.SubElement(variables, 'ra.generated.username').text = username
         games = tuple(games)
-        system_summaries(root, games, library_totals, system_dir, cache_path)
+        missing_modes = set()
+        system_summaries(root, games, library_totals, system_dir, cache_path, missing_modes)
+        if missing_modes and recover_modes:
+            recovered = recover_modes(missing_modes)
+            if recovered is not None:
+                return render(path, data, username, recovered, library_totals, system_dir, cache_path)
+        # A recovered mode can change the trophy even when the fraction stays the same.
+        modes = sorted((g.get('id'), latest_unlock_mode(g)) for g in games if g.get('last_unlock'))
+        ET.SubElement(variables, 'ra.latest.modes').text = hashlib.sha256(json.dumps(modes).encode()).hexdigest()
         assets, games_ready, crowns_ready, assets_changed = sync_game_assets(path, username, games)
         ET.SubElement(variables, 'ra.games.assets').text = assets
         ET.SubElement(variables, 'ra.games.ready').text = 'true' if games_ready else 'false'
@@ -1121,13 +1170,34 @@ def run(config_path, theme, action, initial_data=None, game_id=None, system_name
     elif system_name and game_id in updates:
         updates[game_id]['current_system'] = system_name
     games = save_history(config_path, theme, username, data, updates, library, library_totals)
+    # Older completion imports lack per-achievement dates. Look up only mixed
+    # games selected by a ticker, sharing each lookup across collections.
+    def recover_modes(ids):
+        details = {}
+        for gid in sorted(ids):
+            try:
+                progress = fetch_game_progress(config, gid)
+            except urllib.error.HTTPError as error:
+                if error.code == 404:
+                    continue
+                break
+            except OSError:
+                break  # Retry after connectivity returns.
+            except (ValueError, AttributeError):
+                continue
+            if progress.get('last_unlock_mode'):
+                details[gid] = progress
+        if details:
+            return save_history(config_path, theme, username, data, details, library_totals=library_totals)
+        return None
+
     if render(output, data, username, games, library_totals, config_path.parent.parent,
-               config_path.parent / 'collection-library.json'):
-        print('RA points or game progress updated.')
+               config_path.parent / 'collection-library.json', recover_modes):
+        print('RetroAchievements theme files updated.')
     elif action == 'import-progress':
         print('The theme already displays the saved data.')
     else:
-        print('RA points unchanged.')
+        print('RetroAchievements theme files unchanged.')
     return 0
 
 
@@ -1319,6 +1389,8 @@ def refresh(config_path, theme, action, system_dir, initial_data=None):
     pending = config_path.parent / 'reload-pending'
     previous_revision = state_revision(output)
     before = output.read_bytes() if output.is_file() else None
+    if action == 'game-end':
+        previous_progress = published_ra_progress(output, before)
     run_action = 'update' if automatic else action
     migration_marker = None
     if action in ('start', 'import-progress'):
@@ -1339,7 +1411,15 @@ def refresh(config_path, theme, action, system_dir, initial_data=None):
         config = json.loads(config_path.read_text(encoding='utf-8'))
         config['progress_import_version'] = migration_marker
         atomic_write(config_path, json.dumps(config, indent=2, ensure_ascii=False) + '\n', True)
-    if action == 'enable' or state_revision(output) != previous_revision or output.read_bytes() != before:
+    after = output.read_bytes()
+    if action == 'game-end':
+        # A new ticker pick or local play time can change the XML even after a game without achievements.
+        changed = published_ra_progress(output, after) != previous_progress
+        if not changed:
+            print('RetroAchievements profile, trophy counters and crowns unchanged.')
+    else:
+        changed = state_revision(output) != previous_revision or after != before
+    if action == 'enable' or changed:
         pending.touch()
     if pending.exists():
         if not active_theme(system_dir, theme):

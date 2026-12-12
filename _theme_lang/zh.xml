@@ -5,6 +5,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="zh">
+    <theme.section.general>常规</theme.section.general>
+    <theme.section.appearance>外观</theme.section.appearance>
+		<theme.systemBackgroundIntensity>系统背景亮度</theme.systemBackgroundIntensity>
+		<theme.backgroundIntensity>背景亮度</theme.backgroundIntensity>
+		<theme.backgroundIntensity.original>原始</theme.backgroundIntensity.original>
+		<theme.backgroundIntensity.dimmed>暗</theme.backgroundIntensity.dimmed>
+		<theme.backgroundIntensity.dark>很暗</theme.backgroundIntensity.dark>
+		<theme.overlayArtSize>叠加美术图大小</theme.overlayArtSize>
+		<theme.systemOverlayArtSize>系统叠加美术图大小</theme.systemOverlayArtSize>
+		<theme.overlayArtSize.normal>正常</theme.overlayArtSize.normal>
+		<theme.overlayArtSize.compact>紧凑</theme.overlayArtSize.compact>
+    <theme.section.customization>个性化</theme.section.customization>
+    <theme.section.systems>系统视图</theme.section.systems>
+    <theme.section.gamelists>游戏列表</theme.section.gamelists>
+    <theme.section.videos>视频</theme.section.videos>
+    <theme.section.retroachievements>RetroAchievements addon</theme.section.retroachievements>
+    <theme.section.loading>加载画面</theme.section.loading>
+
     <theme.welcome>欢迎来到 Playstation X for</theme.welcome>
     <theme.start>开始</theme.start>
     <ra.label.unlocks>已获得的成就</ra.label.unlocks>
@@ -39,17 +57,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <never>从不</never>
     <always>始终</always>
     <iconset>按钮和图标集</iconset>
-    <theme.frontend>选择您喜欢的前端</theme.frontend>
+    <theme.frontend>前端标志</theme.frontend>
     <gameBar>显示游戏信息</gameBar>
-    <CarouselImageSize>系统旋转木马大小</CarouselImageSize>
-    <theme.videoBackground>在系统视图中显示视频</theme.videoBackground>
-    <theme.system-description>显示系统说明</theme.system-description>
+    <CarouselImageSize>轮播大小</CarouselImageSize>
+    <theme.videoBackground>显示视频</theme.videoBackground>
+    <theme.system-description>显示描述</theme.system-description>
     <theme.animated-background>动画背景（波浪）</theme.animated-background>
     <theme.backgroundVideoOption>背景视频</theme.backgroundVideoOption>
     <theme.windowVideoOption>窗口视频</theme.windowVideoOption>
     <theme.insideVideoOption>在方格内</theme.insideVideoOption>
     <theme.smallScreenOption>小屏幕</theme.smallScreenOption>
-    <theme.videoaudio>启用系统视频中的音频</theme.videoaudio>
+    <theme.videoaudio>启用视频声音</theme.videoaudio>
     <theme.videoRandom>显示随机视频快照</theme.videoRandom>
     <ifnospot>如果不存在系统视频</ifnospot>
     <theme.Avatar>选择您的 Avatar 图像</theme.Avatar>
@@ -64,8 +82,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridvideo>显示游戏视频快照</theme.gridvideo>
     <theme.videoSnapAudio>在游戏视频中开启音频</theme.videoSnapAudio>
     <theme.animatedList>游戏列表中的动画过渡效果</theme.animatedList>
-    <theme.animatedSystem>系统视图中的动画过渡效果</theme.animatedSystem>
-    <theme.aspect-ratio>选择您的屏幕类型</theme.aspect-ratio>
+    <theme.animatedSystem>过渡动画</theme.animatedSystem>
+    <theme.aspect-ratio>宽高比</theme.aspect-ratio>
     <theme.oversizeVideoOption>超大视频</theme.oversizeVideoOption>
     <theme.bato35compatilble>仅适用于batocera 35或更高版本</theme.bato35compatilble>
     <theme.netplay-required>请启用网络游戏以显示您的用户名或在主题选项中选择其他昵称</theme.netplay-required>
@@ -81,7 +99,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridorigin>网格图像</theme.gridorigin>
     <theme.carouselMainOrigin>旋转木马视图中的主图像</theme.carouselMainOrigin>
     <theme.carouselOrigin>旋转木马图像</theme.carouselOrigin>
-    <theme.systemBackground>系统视图中的背景图片</theme.systemBackground>
+    <theme.systemBackground>背景图片</theme.systemBackground>
     <randomFanart>随机Fanart</randomFanart>
     <theme.gamelistBackground>游戏列表背景图像</theme.gamelistBackground>
     <theme.forced>強制</theme.forced>
@@ -121,6 +139,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>显示游戏徽标</theme.showlogo>
     <theme.topinfoarea>热门信息区域</theme.topinfoarea>
     <theme.showrapoints>显示 RetroAchievements 积分</theme.showrapoints>
+		<theme.ra.setup.label>显示积分和成就</theme.ra.setup.label>
     <theme.showragamecounter>在 PS4 / PS5 轮播中显示奖杯</theme.showragamecounter>
     <theme.showrarank>显示 RetroAchievements 排名</theme.showrarank>
 		<theme.showrafriends>显示 RetroAchievements 关注关系</theme.showrafriends>
@@ -139,12 +158,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.europe>欧洲</theme.europe>
     <theme.usa>美国</theme.usa>
     <theme.japan>日本</theme.japan>  
-    <theme.overlayExtra>显示系统视图中的叠加艺术</theme.overlayExtra>
+    <theme.overlayExtra>显示叠加美术图</theme.overlayExtra>
     <theme.gamelistOverlayExtra>在游戏列表中显示叠加艺术</theme.gamelistOverlayExtra>
     <theme.nonumbers>没有版本号和年份</theme.nonumbers>
     <theme.highVramRequired>(需要较高的VRAM值)</theme.highVramRequired>
-    <CarouselType>系统轮播样式</CarouselType>
-    <theme.SystemConsole>系统视图中的主机图像</theme.SystemConsole>
-    <theme.SystemLogo>系统视图中的标志图像</theme.SystemLogo>
+    <CarouselType>轮播样式</CarouselType>
+    <theme.SystemConsole>主机图片</theme.SystemConsole>
+    <theme.SystemLogo>标志图片</theme.SystemLogo>
   </variables>
 </theme>

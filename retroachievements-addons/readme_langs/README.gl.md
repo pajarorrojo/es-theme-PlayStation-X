@@ -1,6 +1,6 @@
 # Aviso importante para a versión 44: novo complemento de RetroAchievements <img src="../readme_assets/ra-icon.webp" alt="RetroAchievements" width="40">
 
-A versión 44 inclúe un complemento opcional que conecta PlayStation-X con RetroAchievements para mostrar os teus puntos, posición global e número de contactos. **O complemento debe instalarse por separado en Batocera.** Non se probou en versións de Batocera anteriores á 43.
+A versión 44 inclúe un complemento opcional que conecta PlayStation-X con RetroAchievements para mostrar os teus puntos, posición global, número de contactos, contadores de trofeos por xogo e sistema de coroas de finalización. **O complemento debe instalarse por separado en Batocera.** Non se probou en versións de Batocera anteriores á 43.
 
 ### Como instalar
 
@@ -59,8 +59,8 @@ Cando hai datos do complemento dispoñibles, a pantalla de carga mostra o logo d
   | Estado | Significado |
   | --- | --- |
   | <img src="../../_theme_inc/images/ra-crown-outline-gray.svg" height="18"> Superado (Softcore) | Xogo superado en modo Softcore. |
-  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Superado (Hardcore) | Xogo superado en modo Hardcore. |
-  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Completado | Todos os logros obtidos en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-filled-gray.svg" height="18"> Completado | Todos os logros obtidos en Softcore. |
+  | <img src="../../_theme_inc/images/ra-crown-outline-gold.svg" height="18"> Superado (Hardcore) | Xogo superado en modo Hardcore. |
   | <img src="../../_theme_inc/images/ra-crown-filled-gold.svg" height="18"> Dominado | Todos os logros obtidos en Hardcore. |
 
 As coroas poden aparecer nas tarxetas, na liña de información e na pantalla de carga cando hai datos dispoñibles.

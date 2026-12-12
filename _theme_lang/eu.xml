@@ -5,6 +5,24 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="eu">
+    <theme.section.general>Orokorra</theme.section.general>
+    <theme.section.appearance>Itxura</theme.section.appearance>
+		<theme.systemBackgroundIntensity>Sistemen atzeko planoaren intentsitatea</theme.systemBackgroundIntensity>
+		<theme.backgroundIntensity>Atzeko planoaren intentsitatea</theme.backgroundIntensity>
+		<theme.backgroundIntensity.original>Jatorrizkoa</theme.backgroundIntensity.original>
+		<theme.backgroundIntensity.dimmed>Iluna</theme.backgroundIntensity.dimmed>
+		<theme.backgroundIntensity.dark>Oso iluna</theme.backgroundIntensity.dark>
+		<theme.overlayArtSize>Gainjarritako irudiaren tamaina</theme.overlayArtSize>
+		<theme.systemOverlayArtSize>Sistemen gainjarritako irudiaren tamaina</theme.systemOverlayArtSize>
+		<theme.overlayArtSize.normal>Normala</theme.overlayArtSize.normal>
+		<theme.overlayArtSize.compact>Trinkoa</theme.overlayArtSize.compact>
+    <theme.section.customization>Pertsonalizazioa</theme.section.customization>
+    <theme.section.systems>Sistemen ikuspegia</theme.section.systems>
+    <theme.section.gamelists>Joko-zerrendak</theme.section.gamelists>
+    <theme.section.videos>Bideoak</theme.section.videos>
+    <theme.section.retroachievements>RetroAchievements addon</theme.section.retroachievements>
+    <theme.section.loading>Karga-pantaila</theme.section.loading>
+
     <theme.welcome>Playstation X-rekin ongi etorri</theme.welcome>
     <theme.start>Hasi</theme.start>
     <ra.label.unlocks>Lortutako lorpenak</ra.label.unlocks>
@@ -39,19 +57,19 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <never>Inoiz ez</never>
     <always>Beti</always>
     <iconset>Ikono eta botoi mota</iconset>
-    <theme.frontend>Zure front end gogokoena hautatu</theme.frontend>
+    <theme.frontend>Frontendaren logotipoa</theme.frontend>
     <gameBar>Erakutsi jokoaren informazioa</gameBar>
-    <CarouselImageSize>Sistemen karruselaren tamaina</CarouselImageSize>
-    <theme.videoBackground>Sistemen bistaratzean bideoak erakutsi</theme.videoBackground>
+    <CarouselImageSize>Karruselaren tamaina</CarouselImageSize>
+    <theme.videoBackground>Erakutsi bideoak</theme.videoBackground>
     <theme.videoRandom>Joko aleatorioaren bideoa erakutsi</theme.videoRandom>
     <ifnospot>Sistemaren bideoa ez badago</ifnospot>
-    <theme.system-description>Sistemaren deskribapenak erakutsi</theme.system-description>
+    <theme.system-description>Erakutsi deskribapenak</theme.system-description>
     <theme.animated-background>Fondo animatu (onda)</theme.animated-background>
     <theme.backgroundVideoOption>Fondo bideoa</theme.backgroundVideoOption>
     <theme.windowVideoOption>Bideoa leihoan</theme.windowVideoOption>
     <theme.insideVideoOption>Grilla barruan</theme.insideVideoOption>
     <theme.smallScreenOption>Pantaila txiki</theme.smallScreenOption>
-    <theme.videoaudio>Sistemaren bideoetan audioa aktibatu</theme.videoaudio>
+    <theme.videoaudio>Gaitu bideoen audioa</theme.videoaudio>
     <theme.Avatar>Zure Avatar irudia hautatu</theme.Avatar>
     <theme.username>Nick bat hautatu</theme.username>
     <custom>Pertsonalizatua</custom>
@@ -64,8 +82,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridMainorigin>Irudi nagusiaren jatorria laukizko ikuspegiaren aurretik</theme.gridMainorigin>
     <theme.videoSnapAudio>Joko bideoetan audioa gaitu</theme.videoSnapAudio>
     <theme.animatedList>Joko zerrendan trantsizio animatuak</theme.animatedList>
-    <theme.animatedSystem>Sistemaren zerrendan trantsizio animatuak</theme.animatedSystem>
-    <theme.aspect-ratio>Pantaila mota zuretzat aukeratu</theme.aspect-ratio>
+    <theme.animatedSystem>Trantsizio animatuak</theme.animatedSystem>
+    <theme.aspect-ratio>Aspektu-erlazioa</theme.aspect-ratio>
     <theme.oversizeVideoOption>Bideo gainjartua</theme.oversizeVideoOption>
     <theme.bato35compatilble>Bakarrik batocera 35 edo bertsio handiagoetan egokia</theme.bato35compatilble>
     <theme.netplay-required>Sistema batean netplay gaitu zure erabiltzaile izena erakusteko edo beste nik bat aukeratzeko</theme.netplay-required>
@@ -81,7 +99,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.gridorigin>Sareta irudiak</theme.gridorigin>
     <theme.carouselMainOrigin>Nagusia irudia karusel ikuspegian</theme.carouselMainOrigin>
     <theme.carouselOrigin>Karuselaren irudiak</theme.carouselOrigin>
-    <theme.systemBackground>Sistemen ikuspegiaren atzeko irudia</theme.systemBackground>
+    <theme.systemBackground>Atzeko planoko irudia</theme.systemBackground>
     <randomFanart>Ausazko fanart</randomFanart>
     <theme.gamelistBackground>Atzeko irudia jokoen zerrendan</theme.gamelistBackground>
     <theme.forced>bortitua</theme.forced>
@@ -117,6 +135,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.showlogo>Erakutsi jokoaren logotipoa</theme.showlogo>
     <theme.topinfoarea>Goiko informazio eremua</theme.topinfoarea>
     <theme.showrapoints>Erakutsi RetroAchievements puntuak</theme.showrapoints>
+		<theme.ra.setup.label>Erakutsi puntuak eta lorpenak</theme.ra.setup.label>
     <theme.showragamecounter>Erakutsi garaikurrak PS4 / PS5 karruselaren barruan</theme.showragamecounter>
     <theme.showrarank>Erakutsi RetroAchievements sailkapena</theme.showrarank>
 		<theme.showrafriends>Erakutsi RetroAchievements kontaktuak</theme.showrafriends>
@@ -135,12 +154,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <theme.europe>Europa</theme.europe>
     <theme.usa>Estatu Batuak</theme.usa>
     <theme.japan>Japonia</theme.japan>
-    <theme.overlayExtra>Systemen ikuspegiaren gaineko arteak erakutsi</theme.overlayExtra>
+    <theme.overlayExtra>Erakutsi gainjarritako irudiak</theme.overlayExtra>
     <theme.gamelistOverlayExtra>Jokoen zerrendan gaineko arteak erakutsi</theme.gamelistOverlayExtra>
     <theme.nonumbers>Ez bertsio eta urteko zenbakiak</theme.nonumbers>
     <theme.highVramRequired>(VRAM balio altuak behar ditu)</theme.highVramRequired>
-    <CarouselType>Sistemaren karusel estiloa</CarouselType>
-    <theme.SystemConsole>Konsolaren irudia sistema ikuspegian</theme.SystemConsole>
-    <theme.SystemLogo>Logotipoaren irudia sistema ikuspegian</theme.SystemLogo>
+    <CarouselType>Karruselaren estiloa</CarouselType>
+    <theme.SystemConsole>Kontsolaren irudia</theme.SystemConsole>
+    <theme.SystemLogo>Logotipoaren irudia</theme.SystemLogo>
   </variables>
 </theme>

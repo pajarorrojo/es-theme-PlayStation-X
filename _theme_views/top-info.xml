@@ -434,7 +434,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       </image>
 
       <text name="version" extra="static" if="{psx.top-info.numbers} == true">
-         <text>v.44.1</text>
+         <text>v.44.2</text>
          <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.friends.ready} == true &amp;&amp; {subset.ra-friends} == 'yes'">${ra.friends}</text>
          <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.following.ready} == true &amp;&amp; {subset.ra-friends} == 'following'">${ra.following}</text>
          <text tinyScreen="false" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.followers.ready} == true &amp;&amp; {subset.ra-friends} == 'followers'">${ra.followers}</text>

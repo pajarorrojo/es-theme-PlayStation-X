@@ -53,13 +53,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <tile>false</tile>
          <autoFade>false</autoFade>
          <size>0 1</size>
+         <size ifSubset="overlay-art-size:compact">0 0.665</size>
          <path>${themePath}/${theme.overlayArtsPath}/systems/${system.theme}.png</path>
          <path region="jp">${themePath}/${theme.overlayArtsPath}/systems/jp/${system.theme}-jp.png</path>
          <path region="us">${themePath}/${theme.overlayArtsPath}/systems/us/${system.theme}-us.png</path>
          <zIndex>98</zIndex>
          <opacity>0</opacity>
          <origin>1 0.5</origin>
+         <origin ifSubset="overlay-art-size:compact">1 1</origin>
          <pos>1 0.5</pos>
+         <pos ifSubset="overlay-art-size:compact">0.93 1</pos>
+         <pos ifSubset="overlay-art-size:compact, system-console:NO, system-logo:NO">1.03 1</pos>
       </image>
 
       <image name="linea-inferior" extra="static">
