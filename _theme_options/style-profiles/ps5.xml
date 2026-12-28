@@ -1,0 +1,11 @@
+<theme defaultView="ps5ClassicStyle">
+   <formatVersion>7</formatVersion>
+   <variables>
+      <profile.secondary_colorset>default</profile.secondary_colorset>
+      <profile.colorset>black</profile.colorset>
+      <profile.carousel-type>PS5</profile.carousel-type>
+      <profile.system-id>ps5</profile.system-id>
+      <profile.nav-sound>ps5</profile.nav-sound>
+      <profile.splash-style>ps5</profile.splash-style>
+   </variables>
+</theme>

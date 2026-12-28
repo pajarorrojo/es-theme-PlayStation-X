@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="ar">
+    <theme.styleProfile>ملف النمط</theme.styleProfile>
+    <theme.followProfile>حسب ملف النمط</theme.followProfile>
     <theme.section.general>عام</theme.section.general>
     <theme.section.appearance>المظهر</theme.section.appearance>
 		<theme.systemBackgroundIntensity>شدة خلفية الأنظمة</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>الألعاب المكتملة</ra.label.completed>
     <ra.label.mastered>ألعاب تم إتقانها</ra.label.mastered>
     <ra.label.crown>آخر تاج</ra.label.crown>
+    <ra.label.completedGames>الألعاب المكتملة</ra.label.completedGames>
     <ra.label.near1>على وشك الإكمال</ra.label.near1>
     <ra.label.near2>على وشك الإكمال</ra.label.near2>
 		<ra.label.near3>على وشك الإكمال</ra.label.near3>
     <ra.label.progress>آخر إنجاز</ra.label.progress>
+    <ra.label.pts>نقطة</ra.label.pts>
+    <ra.label.common>شائع</ra.label.common>
+    <ra.label.uncommon>غير شائع</ra.label.uncommon>
+    <ra.label.rare>نادر</ra.label.rare>
+    <ra.label.veryRare>نادر جدًا</ra.label.veryRare>
+    <ra.label.ultraRare>فائق الندرة</ra.label.ultraRare>
+    <ra.label.session>آخر جلسة لعب</ra.label.session>
     <theme.mostplayed>الأكثر لعبًا:</theme.mostplayed>
     <theme.items>العناصر:</theme.items>
     <theme.collections>المجموعات</theme.collections>
@@ -143,7 +153,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>متبادلون</theme.ra.mutual>
 		<theme.ra.following>أتابعهم</theme.ra.following>
 		<theme.ra.followers>المتابعون</theme.ra.followers>
-		<theme.ra.refresh>تحديثات RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh>تحديث البيانات</theme.ra.refresh>
 		<theme.ra.refresh.auto>إعادة تحميل تلقائية</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>إشعار فقط</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>تم رصد تغييرات RetroAchievements. حدّث قائمة الألعاب.</theme.ra.refresh.notice>

@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="ru">
+    <theme.styleProfile>Профиль оформления</theme.styleProfile>
+    <theme.followProfile>Согласно профилю оформления</theme.followProfile>
     <theme.section.general>Общие</theme.section.general>
     <theme.section.appearance>Оформление</theme.section.appearance>
 		<theme.systemBackgroundIntensity>Интенсивность фона систем</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>Завершено игр</ra.label.completed>
     <ra.label.mastered>Освоено</ra.label.mastered>
     <ra.label.crown>Последняя корона</ra.label.crown>
+    <ra.label.completedGames>Пройденные игры</ra.label.completedGames>
     <ra.label.near1>Почти пройдено</ra.label.near1>
     <ra.label.near2>Почти пройдено</ra.label.near2>
 		<ra.label.near3>Почти пройдено</ra.label.near3>
     <ra.label.progress>Последнее достижение</ra.label.progress>
+    <ra.label.pts>очк.</ra.label.pts>
+    <ra.label.common>Обычное</ra.label.common>
+    <ra.label.uncommon>Необычное</ra.label.uncommon>
+    <ra.label.rare>Редкое</ra.label.rare>
+    <ra.label.veryRare>Очень редкое</ra.label.veryRare>
+    <ra.label.ultraRare>Ультраредкое</ra.label.ultraRare>
+    <ra.label.session>Последняя игра</ra.label.session>
     <theme.mostplayed>Самая запускаемая:</theme.mostplayed>
     <theme.items>Элементы:</theme.items>
     <theme.collections>Коллекции</theme.collections>
@@ -145,7 +155,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>Взаимные</theme.ra.mutual>
 		<theme.ra.following>Подписки</theme.ra.following>
 		<theme.ra.followers>Подписчики</theme.ra.followers>
-		<theme.ra.refresh>Обновление RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh>Обновление данных</theme.ra.refresh>
 		<theme.ra.refresh.auto>Автоматическая перезагрузка</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>Только уведомление</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>Обнаружены изменения RetroAchievements. Обновите список игр.</theme.ra.refresh.notice>

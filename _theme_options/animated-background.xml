@@ -12,7 +12,7 @@
           </video>
 
           <video name="default_background" extra="static">
-               <path>${themePath}/_theme_options/colorsets/${subset.colorset}/background-movie.mp4</path>
+               <path>${themePath}/_theme_options/colorsets/${style.colorset}/background-movie.mp4</path>
           </video>
 
 

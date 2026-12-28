@@ -66,16 +66,19 @@
                <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
                <color>F2BC00</color>
                <visible>{game:cheevos} &amp;&amp; {system:showCheevos}</visible>
+               <visible if="{system.name} == &apos;all&apos;">{game:cheevos}</visible>
                <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos}</visible>
                <visible if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {ra.games.ready} == true">{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; !exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+               <visible if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {ra.games.ready} == true &amp;&amp; {system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; !exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
                <visible if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {ra.games.ready} == true &amp;&amp; {system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; !exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
             </image>
             <container name="ps5-trophy-single-gray" if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {global.cheevos} == true &amp;&amp; {ra.games.ready} == true" pos="0 0" size="1 1">
                <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg")</visible>
                <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg")</visible>
                <image name="cheevos-with-count" importProperties="card-trophy-scale" maxSize="0.135 0.135" zIndex="1">
                   <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
-                  <color>F2BC00</color>
+                  <color>B0B0B0</color>
                </image>
                <image name="ps5-game-achievement-count" importProperties="card-counter-scale" origin="0 0.5" maxSize="0.7375 0.092" horizontalAlignment="left" zIndex="2">
                   <path>firstfile("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
@@ -85,6 +88,7 @@
             </container>
             <container name="ps5-trophy-single-gold" if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {global.cheevos} == true &amp;&amp; {ra.games.ready} == true" pos="0 0" size="1 1">
                <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg")</visible>
                <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg")</visible>
                <image name="cheevos-with-count-gold" importProperties="card-trophy-scale" maxSize="0.135 0.135" zIndex="1">
                   <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
@@ -98,6 +102,7 @@
             </container>
             <container name="ps5-trophy-hardcore" if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {global.cheevos} == true &amp;&amp; {ra.games.ready} == true" pos="0 0" size="1 1">
                <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
                <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
                <image name="cheevos-with-count" importProperties="card-trophy-scale" maxSize="0.135 0.135" zIndex="1">
                   <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
@@ -128,6 +133,7 @@
             </container>
             <container name="ps5-trophy-softcore" if="{subset.ra-game-counter} == &apos;yes&apos; &amp;&amp; {global.cheevos} == true &amp;&amp; {ra.games.ready} == true" pos="0 0" size="1 1">
                <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
+               <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
                <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg")</visible>
                <image name="cheevos-with-count" importProperties="card-trophy-scale" maxSize="0.135 0.135" zIndex="1">
                   <path>${themePath}/_theme_inc/images/trophy-picto-shadow.svg</path>
@@ -322,5 +328,12 @@
       <image name="overlay-front" extra="true">
          <path>${themePath}/_theme_inc/images/overlay-full-grid.png</path>
       </image>
+   </customView>
+
+   <customView name="ps5ClassicStyle">
+      <video name="game-video" extra="true" ifSubset="game-video:default|inside">
+         <origin>0.5 0.5</origin>
+         <pos>0.176 ${ps5CardVideoCenterY}</pos>
+      </video>
    </customView>
 </theme>

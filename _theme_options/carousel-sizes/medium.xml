@@ -6,7 +6,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
       <!-- PS4 PS4 PS4 -->
 
-   <view name="system" ifSubset="carousel-type:PS4">
+   <view name="system" if="({style.carousel-type} == 'PS4')">
       <!-- CARRUSEL MEDIANO -->
       <carousel name="systemcarousel">
          <logoSize>0.195</logoSize>
@@ -107,30 +107,54 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
          <!-- PS5 PS5 PS5 -->
 
-         <view name="system" ifSubset="carousel-type:PS5">
-            <carousel name="systemcarousel">
-               <logoSize>0.13</logoSize>
+         <view name="system" if="({style.carousel-type} == 'PS5')">
+<carousel name="systemcarousel">
+               <logoSize>0.126</logoSize>
                <logoScale>1.5</logoScale>
                <scaledLogoSpacing>1.05</scaledLogoSpacing>
                <maxLogoCount >22</maxLogoCount>
                <maxLogoCount ifSubset="aspect-ratio:16-10|5-3">20</maxLogoCount>
                <maxLogoCount ifSubset="aspect-ratio:4-3">17</maxLogoCount>
                <maxLogoCount ifSubset="aspect-ratio:5-4">16</maxLogoCount>
-               <maxLogoCount ifSubset="aspect-ratio:3-2">19</maxLogoCount>               
+               <maxLogoCount ifSubset="aspect-ratio:3-2">19</maxLogoCount>
                <maxLogoCount ifSubset="aspect-ratio:21-9">29</maxLogoCount>
 
 
 
 
-               <pos>-0.685 0.13</pos>
+               <pos>-0.685 0.134</pos>
                <size >1.7 1</size>
                <size ifSubset="aspect-ratio:4-3|5-4|3-2">1.73 1</size>
 
-            </carousel>
+                     <!-- Prolongar el carrusel fuera de pantalla conservando separación y selección. -->
+         <logoSize tinyScreen="true">0.19656</logoSize>
+         <scaledLogoSpacing tinyScreen="true">1.02</scaledLogoSpacing>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:16-9">17</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9">1.945391 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9">-0.807696 0.134</pos>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:16-10">15</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-10">1.907246 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-10">-0.788623 0.134</pos>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:21-9">22</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:21-9">1.918145 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:21-9">-0.794073 0.134</pos>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:4-3">13</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:4-3">1.983536 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:4-3">-0.811768 0.134</pos>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:5-4">12</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-4">1.953020 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-4">-0.796510 0.134</pos>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:3-2">14</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:3-2">1.898770 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:3-2">-0.769384 0.134</pos>
+         <maxLogoCount tinyScreen="true" ifSubset="aspect-ratio:5-3">16</maxLogoCount>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-3">1.953020 1</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-3">-0.811511 0.134</pos>
+      </carousel>
 
             <image name="marco-activo" extra="static">
                <path>${themePath}/_theme_inc/images/marco-activo-sistema-ps5-thin.svg</path>
-               <pos >0.1071 0.138</pos>
+               <pos >0.1071 0.1385</pos>
                <pos ifSubset="aspect-ratio:16-10">0.1011 0.138</pos>
                <pos ifSubset="aspect-ratio:4-3|5-3">0.1031 0.138</pos>
                <pos ifSubset="aspect-ratio:5-4">0.0981 0.138</pos>
@@ -145,7 +169,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             </image>
       
       
-            <text name="system_name" extra="true">
+<text name="system_name" extra="true">
                <text>{system:fullName}.proper()</text>
                <pos >0.228 0.3</pos>
                <pos ifSubset="aspect-ratio:16-10|5-3">0.233 0.3</pos>
@@ -154,7 +178,16 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
                <pos ifSubset="aspect-ratio:3-2">0.25 0.3</pos>
                <pos ifSubset="aspect-ratio:21-9">0.211 0.3</pos>
                <fontSize>0.042</fontSize>
-            </text>
+               <fontSize tinyScreen="true">0.0504</fontSize>
+      <!-- Título junto al borde derecho y la parte inferior de la tarjeta activa. -->
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9">0.258924 0.419810</pos>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-10">0.268137 0.419810</pos>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:21-9">0.239180 0.419810</pos>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:4-3">0.301565 0.419810</pos>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-4">0.308936 0.419810</pos>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:3-2">0.289280 0.419810</pos>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-3">0.264452 0.419810</pos>
+      </text>
       
             <text name="fullName" extra="true">
                <pos>0.164 0.136</pos>
@@ -175,7 +208,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          </view>
 
      <!-- PS3 PS3 PS3 -->
-     <view name="system"  ifSubset="carousel-type:PS3">
+     <view name="system"  if="({style.carousel-type} == 'PS3')">
       <carousel name="systemcarousel">
          <logoScale>1.8</logoScale>
          <logoSize>0.1</logoSize>

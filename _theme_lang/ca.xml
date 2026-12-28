@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="ca">
+    <theme.styleProfile>Perfil d’estil</theme.styleProfile>
+    <theme.followProfile>Segons el perfil d’estil</theme.followProfile>
     <theme.section.general>General</theme.section.general>
     <theme.section.appearance>Aparença</theme.section.appearance>
 		<theme.systemBackgroundIntensity>Intensitat del fons de sistemes</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>Jocs completats</ra.label.completed>
     <ra.label.mastered>Dominats</ra.label.mastered>
     <ra.label.crown>Última corona</ra.label.crown>
+    <ra.label.completedGames>Jocs completats</ra.label.completedGames>
     <ra.label.near1>A punt de completar</ra.label.near1>
     <ra.label.near2>A punt de completar</ra.label.near2>
 		<ra.label.near3>A punt de completar</ra.label.near3>
     <ra.label.progress>Últim assoliment</ra.label.progress>
+    <ra.label.pts>pts</ra.label.pts>
+    <ra.label.common>Comú</ra.label.common>
+    <ra.label.uncommon>Poc comú</ra.label.uncommon>
+    <ra.label.rare>Rar</ra.label.rare>
+    <ra.label.veryRare>Molt rar</ra.label.veryRare>
+    <ra.label.ultraRare>Ultrarar</ra.label.ultraRare>
+    <ra.label.session>Última partida</ra.label.session>
     <theme.mostplayed>El més jugat:</theme.mostplayed>
     <theme.items>Nombre d'elements:</theme.items>
     <theme.collections>col·leccions</theme.collections>
@@ -142,7 +152,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>Mutus</theme.ra.mutual>
 		<theme.ra.following>Seguint</theme.ra.following>
 		<theme.ra.followers>Seguidors</theme.ra.followers>
-		<theme.ra.refresh>Actualització de RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh>Actualització de dades</theme.ra.refresh>
 		<theme.ra.refresh.auto>Recàrrega automàtica</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>Només avís</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>Canvis detectats a RetroAchievements. Actualitza la llista de jocs.</theme.ra.refresh.notice>

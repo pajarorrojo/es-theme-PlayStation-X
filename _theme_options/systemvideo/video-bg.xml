@@ -20,6 +20,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
                   <path ifSubset="video-system-random:disable-random|enable-ifnospot">${themePath}/_theme_inc/videos/${system.theme}.mp4</path>
                   <delay>1</delay>
                   <zIndex>47</zIndex>
+                  <audio>true</audio>
                   <audio ifSubset="video-system-audio:false">false</audio>
             </video>
       </view>
@@ -71,7 +72,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
       </view>
 
-      <view name="system" ifSubset="carousel-type:PS3">
+      <view name="system" if="({style.carousel-type} == 'PS3')">
 
             <stackpanel name="contenedor-systemdata" extra="true">
                   <pos>0.02 0.52</pos>

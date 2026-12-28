@@ -26,6 +26,15 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<include name=" " displayName=" " />
 	</subset>
 
+	<!-- Profiles set defaults only; explicit option and list-view selections take precedence. -->
+	<subset name="style-profile" displayName="${theme.styleProfile}">
+		<include name="ps5" displayName="PlayStation 5">./_theme_options/style-profiles/ps5.xml</include>
+		<include name="ps4" displayName="PlayStation 4">./_theme_options/style-profiles/ps4.xml</include>
+		<include name="ps3" displayName="PlayStation 3">./_theme_options/style-profiles/ps3.xml</include>
+	</subset>
+	<!-- Resolve before top-info, colours, sounds and carousel sizing consume these values. -->
+	<include>./_theme_options/style-profiles/resolve.xml</include>
+
 	<subset name="region" displayName="${theme.region}">
 		<include name="eu" displayName="${theme.europe}"/>
 		<include name="us" displayName="${theme.usa}"/>
@@ -198,6 +207,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</subset>
 
 	<subset name="nav-sound" displayName="${theme.nav-sounds}">
+		<include name="auto" displayName="${theme.followProfile}">./_theme_options/sound-effects/${style.nav-sound}.xml</include>
 		<include name="ps5" displayName="PlayStation 5">./_theme_options/sound-effects/ps5.xml</include>
 		<include name="ps4" displayName="PlayStation 4">./_theme_options/sound-effects/ps4.xml</include>
 		<include name="ps3" displayName="PlayStation 3">./_theme_options/sound-effects/ps3.xml</include>
@@ -212,7 +222,11 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 		<ra.system.latest.title></ra.system.latest.title>
 		<ra.system.library.suffix></ra.system.library.suffix>
 		<ra.system.crown.id></ra.system.crown.id>
+		<ra.system.crowns.ready>false</ra.system.crowns.ready>
+		<ra.system.crown.slot>0</ra.system.crown.slot>
+		<ra.system.near.slot>0</ra.system.near.slot>
 		<ra.system.ready>false</ra.system.ready>
+		<ra.system.cards.v2.ready>false</ra.system.cards.v2.ready>
 		<ra.games.ready>false</ra.games.ready>
 		<ra.games.crown.ready>false</ra.games.crown.ready>
 		<ra.games.assets>retroachievements-addons/generated/_inactive_</ra.games.assets>
@@ -288,13 +302,16 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 
 	<!-- Keep the top bar available when a saved selection is hidden from the menu. -->
 	<include if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != 'no'" ifSubset="top-info:no-numbers">./_theme_views/top-info.xml</include>
+	<include if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.games.ready} == true &amp;&amp; {ra.system.cards.v2.ready} == true &amp;&amp; {subset.ra-points} != 'no'">./_theme_views/game-ra.xml</include>
 
 	<subset name="colorset" displayName="${theme.colorset}">
+		<include name="auto" displayName="${theme.followProfile}">./_theme_options/colorsets/${style.colorset}.xml</include>
 		<include name="black" displayName="${black}">./_theme_options/colorsets/black.xml</include>
 		<include name="blue" displayName="${blue}">./_theme_options/colorsets/blue.xml</include>
 	</subset>
 
 	<subset name="secondary_colorset" displayName="${theme.secondaryColorset}">
+		<include name="auto" displayName="${theme.followProfile}">./_theme_options/style-profiles/secondary-color.xml</include>
 		<include name="default" displayName="${default}" />
 		<include name="yellow" displayName="${yellow}">./_theme_options/colorsets/secondary_colors/yellow.xml</include>
 		<include name="green" displayName="${green}">./_theme_options/colorsets/secondary_colors/green.xml</include>
@@ -332,6 +349,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</subset>
 
 	<subset name="carousel-type" displayName="${CarouselType}">
+		<include name="auto" displayName="${theme.followProfile}">./_theme_options/systemcarousels/carousel-${style.system-id}.xml</include>
 		<include name="PS5" displayName="PlayStation 5">./_theme_options/systemcarousels/carousel-ps5.xml</include>
 		<include name="PS4" displayName="PlayStation 4">./_theme_options/systemcarousels/carousel-ps4.xml</include>
 		<include name="PS3" displayName="PlayStation 3">./_theme_options/systemcarousels/carousel-ps3.xml</include>
@@ -407,8 +425,8 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</subset>
 
 	<subset name="video-system-audio" displayName="${theme.videoaudio}" ifSubset="video-system:small-screen|background-option">
-		<include name="false" displayName="${no}" />
 		<include name="true" displayName="${yes}" />
+		<include name="false" displayName="${no}" />
 	</subset>
 
 <subset name="grid-origin" displayName="${theme.gridImage}" appliesTo="grid, ps4Style, ps5ClassicStyle, gamecarousel, ps5Style, carousel, full-grid">
@@ -523,6 +541,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 	</subset>
 
 	<subset name="splash-style" displayName="${theme.splashStyle}">
+		<include name="auto" displayName="${theme.followProfile}" />
 		<include name="ps5" displayName="${ps5ClassicViewName}" />
 		<include name="ps4" displayName="${ps4StylelViewName}" />
 	</subset>
@@ -664,7 +683,7 @@ PlayStation-X RetroAchievements addon identity: playstation-x-ra-v1
 
 		<menuButton name="menubutton">
 			<path>./_theme_inc/images/button.png</path>
-			<filledPath ifSubset="colorset:black">./_theme_inc/images/button_filled.png</filledPath>
+			<filledPath if="({style.colorset} == 'black')">./_theme_inc/images/button_filled.png</filledPath>
 		  </menuButton>
 
 

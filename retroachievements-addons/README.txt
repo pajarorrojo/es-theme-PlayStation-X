@@ -33,4 +33,4 @@ data, replace the Web API Key in retroachievements-addons/api-ra.json with
 the new account's key and run the installation command again over SSH.
 
 For full instructions, see the main theme README. Translations are available
-in the readme_langs folder.
+in ../readme_langs/.

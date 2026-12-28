@@ -1,0 +1,37 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Keep effective values separate from the saved subset selections. -->
+   <variables>
+      <style.secondary_colorset>${profile.secondary_colorset}</style.secondary_colorset>
+      <style.colorset>${profile.colorset}</style.colorset>
+      <style.carousel-type>${profile.carousel-type}</style.carousel-type>
+      <style.system-id>${profile.system-id}</style.system-id>
+      <style.nav-sound>${profile.nav-sound}</style.nav-sound>
+      <style.splash-style>${profile.splash-style}</style.splash-style>
+      <style.colorset ifSubset="colorset:black">black</style.colorset>
+      <style.colorset ifSubset="colorset:blue">blue</style.colorset>
+      <style.carousel-type ifSubset="carousel-type:PS5">PS5</style.carousel-type>
+      <style.system-id ifSubset="carousel-type:PS5">ps5</style.system-id>
+      <style.carousel-type ifSubset="carousel-type:PS4">PS4</style.carousel-type>
+      <style.system-id ifSubset="carousel-type:PS4">ps4</style.system-id>
+      <style.carousel-type ifSubset="carousel-type:PS3">PS3</style.carousel-type>
+      <style.system-id ifSubset="carousel-type:PS3">ps3</style.system-id>
+      <style.nav-sound ifSubset="nav-sound:ps5">ps5</style.nav-sound>
+      <style.nav-sound ifSubset="nav-sound:ps4">ps4</style.nav-sound>
+      <style.nav-sound ifSubset="nav-sound:ps3">ps3</style.nav-sound>
+      <style.nav-sound ifSubset="nav-sound:ps2">ps2</style.nav-sound>
+      <style.nav-sound ifSubset="nav-sound:sd">sd</style.nav-sound>
+      <style.nav-sound ifSubset="nav-sound:ff">ff</style.nav-sound>
+      <style.splash-style ifSubset="splash-style:ps5">ps5</style.splash-style>
+      <style.splash-style ifSubset="splash-style:ps4">ps4</style.splash-style>
+      <style.secondary_colorset ifSubset="secondary_colorset:default">default</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:yellow">yellow</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:green">green</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:purple">purple</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:orange">orange</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:red">red</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:pink">pink</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:blue">blue</style.secondary_colorset>
+      <style.secondary_colorset ifSubset="secondary_colorset:black">black</style.secondary_colorset>
+   </variables>
+</theme>

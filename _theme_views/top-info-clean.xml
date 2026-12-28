@@ -13,7 +13,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
    <!--RELOJ-->
    <view name="screen">
-      <text name="clock">
+<text name="clock">
          <fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
          <alignment>right</alignment>
          <size>0.075 0.038</size>
@@ -31,6 +31,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <glowSize>1</glowSize>
          <glowOffset>3 2</glowOffset>
          <backgroundColor>ff000000</backgroundColor>
+         <visible tinyScreen="true">false</visible>
+         <visible tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10|21-9">true</visible>
       </text>
 
       <controllerActivity name="controllerActivity">
@@ -180,16 +182,16 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <maxSize>0.096</maxSize>
          <maxSize ifSubset="aspect-ratio:3-2">0.085 0.1</maxSize>
          <path>${themePath}/${theme.caratulasPath}/default.png</path>
-         <path ifSubset="colorset:black">${themePath}/${theme.caratulasPath}/default-b.png</path>
+         <path if="({style.colorset} == 'black')">${themePath}/${theme.caratulasPath}/default-b.png</path>
          <path>${themePath}/${theme.caratulasPath}/${system.theme}.jpg</path>
          <path>${themePath}/${theme.caratulasPath}/${system.theme}.png</path>
-         <path ifSubset="colorset:black">${themePath}/${theme.caratulasPath}/${system.theme}-b.png</path>
+         <path if="({style.colorset} == 'black')">${themePath}/${theme.caratulasPath}/${system.theme}-b.png</path>
          <path>${themePath}/${theme.caratulasPath}/iconset/${system.theme}.svg</path>
          <path>${themePath}/${theme.caratulasPath}/iconset/${system.theme}.png</path>
          <path>${themePath}/${theme.caratulasPath}/iconset/${system.theme}-us.svg</path>
          <path>${themePath}/${theme.caratulasPath}/iconset/${system.theme}-us.png</path>
-         <roundCorners ifSubset="carousel-type:PS5">0.15</roundCorners>
-         <roundCorners ifSubset="carousel-type:PS3|PS4">0</roundCorners>
+         <roundCorners if="({style.carousel-type} == 'PS5')">0.15</roundCorners>
+         <roundCorners if="({style.carousel-type} == 'PS3' || {style.carousel-type} == 'PS4')">0</roundCorners>
          <autoFade>false</autoFade>
          <opacity>0</opacity>
          <saturation>0</saturation>
@@ -350,6 +352,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <size>0.487 0.05</size>
          <size ifSubset="aspect-ratio:4-3">0.6 0.055</size>
          <size ifSubset="aspect-ratio:5-4|3-2|5-3">0.5 0.055</size>
+         <!-- Aprovechar el espacio hasta el trofeo en las pantallas tiny panorámicas. -->
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10|21-9">0.606 0.05</size>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10|21-9" if="{ra.points.visible} == true">0.586 0.05</size>
          <color>FFFFFF</color>
          <fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
          <fontPath tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
@@ -461,7 +466,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <pos ifSubset="aspect-ratio:3-2" tinyScreen="true" if="{ra.points.visible} == true">0.620 0.039</pos>
        </webimage>
 
-       <text name="username" extra="static">
+<text name="username" extra="static">
          <text>${subset.system-username}</text>
          <text ifSubset="system-username:custom">${custom.nick}</text>
          <text ifSubset="system-username:cheevos" if="{global.cheevos} == true">${cheevos.username}</text>
@@ -511,9 +516,31 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <size ifSubset="aspect-ratio:3-2" tinyScreen="false" if="{ra.points.visible} == true">0.11248 0.04</size>
          <size ifSubset="aspect-ratio:3-2" tinyScreen="true">0.42856 0.04</size>
          <size ifSubset="aspect-ratio:3-2" tinyScreen="true" if="{ra.points.visible} == true">0.13585 0.04</size>
+         <!-- Alinear la cabecera tiny con el tamaño y el centro del reloj. -->
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:16-9">0.02900</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9">0.74000 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.10269 0.038</size>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:16-10">0.02900</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-10">0.74200 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-10" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.10388 0.038</size>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:21-9">0.02900</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:21-9">0.74000 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:21-9" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.10657 0.038</size>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:4-3">0.03200</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:4-3">0.74500 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:4-3" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.12350 0.038</size>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:5-4">0.03200</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-4">0.74500 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-4" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.12340 0.038</size>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:3-2">0.02900</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:3-2">0.66500 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:3-2" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.13585 0.038</size>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:5-3">0.02900</fontSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-3">0.74000 0.05000</pos>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-3" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {subset.ra-points} != &apos;no&apos;">0.10660 0.038</size>
       </text>
 
-      <image name="star-picto" extra="static" if="{ra.points.visible} == true">
+<image name="star-picto" extra="static" if="{ra.points.visible} == true">
          <path>${themePath}/_theme_inc/images/star-picto.png</path>
          <pos>0.856 0.057</pos>
          <pos ifSubset="aspect-ratio:16-10|5-3">0.86 0.057</pos>
@@ -539,9 +566,25 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <pos ifSubset="aspect-ratio:3-2">0.755 0.057</pos>
          <pos ifSubset="aspect-ratio:3-2" tinyScreen="true">0.825 0.062</pos>
          <pos ifSubset="aspect-ratio:16-9" tinyScreen="false">0.856 0.0555</pos>
+         <!-- Alinear la cabecera tiny con el tamaño y el centro del reloj. -->
+         <origin tinyScreen="true">0 0.5</origin>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:16-9">0.01631 0.02900</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9">0.85469 0.06900</pos>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:16-10">0.01812 0.02900</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-10">0.85788 0.06900</pos>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:21-9">0.01243 0.02900</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:21-9">0.85857 0.06900</pos>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:4-3">0.02400 0.03200</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:4-3">0.88200 0.06900</pos>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:5-4">0.02560 0.03200</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-4">0.88040 0.06900</pos>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:3-2">0.01933 0.02900</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:3-2">0.82367 0.06900</pos>
+         <maxSize tinyScreen="true" ifSubset="aspect-ratio:5-3">0.01740 0.02900</maxSize>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-3">0.85860 0.06900</pos>
       </image>
 
-      <text name="psx-ra-points" extra="static" if="{ra.points.visible} == true">
+<text name="psx-ra-points" extra="static" if="{ra.points.visible} == true">
          <text>${ra.points.softcore}</text>
          <text if="{subset.ra-points} == 'hardcore'">${ra.points.hardcore}</text>
          <pos>0.875 0.059</pos>
@@ -579,9 +622,31 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <pos ifSubset="aspect-ratio:16-9" tinyScreen="false">0.875 0.056</pos>
          <pos ifSubset="aspect-ratio:16-9" tinyScreen="false">0.875 0.0545</pos>
          <fontSize ifSubset="aspect-ratio:16-10" tinyScreen="false">0.027</fontSize>
+         <!-- Alinear la cabecera tiny con el tamaño y el centro del reloj. -->
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:16-9">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9">0.87500 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:16-10">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-10">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-10">0.88000 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:21-9">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:21-9">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:21-9">0.87500 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:4-3">0.03200</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:4-3">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:4-3">0.91000 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:5-4">0.03200</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-4">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-4">0.91000 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:3-2">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:3-2">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:3-2">0.84700 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:5-3">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-3">0.06500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-3">0.88000 0.05000</pos>
       </text>
 
-      <text name="psx-ra-rank" extra="static" if="{ra.points.visible} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes'">
+<text name="psx-ra-rank" extra="static" if="{ra.points.visible} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes'">
          <text>${ra.rank}</text>
          <opacity>0</opacity>
          <pos>0.8575 0.059</pos>
@@ -617,6 +682,28 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <fontSize ifSubset="aspect-ratio:16-9" tinyScreen="false">0.027</fontSize>
          <pos ifSubset="aspect-ratio:16-9" tinyScreen="false">0.8575 0.0545</pos>
          <fontSize ifSubset="aspect-ratio:16-10" tinyScreen="false">0.027</fontSize>
+         <!-- Alinear la cabecera tiny con el tamaño y el centro del reloj. -->
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:16-9">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-9">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-9">0.85750 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:16-10">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:16-10">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:16-10">0.86150 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:21-9">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:21-9">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:21-9">0.85750 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:4-3">0.03200</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:4-3">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:4-3">0.88530 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:5-4">0.03200</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-4">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-4">0.88530 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:3-2">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:3-2">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:3-2">0.83000 0.05000</pos>
+         <fontSize tinyScreen="true" ifSubset="aspect-ratio:5-3">0.02900</fontSize>
+         <size tinyScreen="true" ifSubset="aspect-ratio:5-3">0.08500 0.038</size>
+         <pos tinyScreen="true" ifSubset="aspect-ratio:5-3">0.86150 0.05000</pos>
       </text>
 
       <control name="star-picto" if="{global.cheevos} == true &amp;&amp; {ra.points.ready} == true &amp;&amp; {ra.rank.ready} == true &amp;&amp; {subset.ra-ranking} == 'yes' &amp;&amp; {subset.ra-points} != 'no'">
@@ -663,5 +750,20 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <zIndex>9999</zIndex>
          <visible>false</visible>
       </image>
+   </view>
+
+   <!-- Reclaim the unused Plus space on wide layouts; keep compact layouts unchanged. -->
+   <view name="detailed, grid, system, gamecarousel" ifSubset="aspect-ratio:16-9|16-10|21-9" tinyScreen="false">
+      <image name="info-picto" extra="static">
+         <pos>0.085 0.047</pos>
+      </image>
+      <text name="ra-system-header" extra="false">
+         <pos>0.122 0.045</pos>
+         <size>0.518 0.05</size>
+      </text>
+      <text name="gameInfoEx, gameInfoExNull, gameInfoEx2, gameInfoEx_extra, systemInfoEx, systemInfoExNull, systemInfoEx2, systemInfoEx_extra, system_name_extra, folders-number, galleryInfoEx" extra="static">
+         <pos>0.122 0.045</pos>
+         <size>0.518 0.05</size>
+      </text>
    </view>
 </theme>

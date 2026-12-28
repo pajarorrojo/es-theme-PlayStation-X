@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<formatVersion>7</formatVersion>
 
 	<variables>
+    <theme.styleProfile>Style profile</theme.styleProfile>
+    <theme.followProfile>Follow style profile</theme.followProfile>
 		<theme.section.general>General</theme.section.general>
 		<theme.section.appearance>Appearance</theme.section.appearance>
 		<theme.systemBackgroundIntensity>System background intensity</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<ra.label.completed>Games completed</ra.label.completed>
 		<ra.label.mastered>Mastered</ra.label.mastered>
 		<ra.label.crown>Latest crown</ra.label.crown>
+		<ra.label.completedGames>Games beaten</ra.label.completedGames>
 		<ra.label.near1>Close to mastered</ra.label.near1>
 		<ra.label.near2>Close to mastered</ra.label.near2>
 		<ra.label.near3>Close to mastered</ra.label.near3>
 		<ra.label.progress>Latest achievement</ra.label.progress>
+		<ra.label.pts>pts</ra.label.pts>
+		<ra.label.common>Common</ra.label.common>
+		<ra.label.uncommon>Uncommon</ra.label.uncommon>
+		<ra.label.rare>Rare</ra.label.rare>
+		<ra.label.veryRare>Very rare</ra.label.veryRare>
+		<ra.label.ultraRare>Ultra rare</ra.label.ultraRare>
+		<ra.label.session>Last session</ra.label.session>
 		<theme.mostplayed>Most played:</theme.mostplayed>
 		<theme.items>Items:</theme.items>
 		<theme.collections>Collections</theme.collections>
@@ -141,7 +151,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>Mutual</theme.ra.mutual>
 		<theme.ra.following>Following</theme.ra.following>
 		<theme.ra.followers>Followers</theme.ra.followers>
-		<theme.ra.refresh>RetroAchievements updates</theme.ra.refresh>
+		<theme.ra.refresh>Data updates</theme.ra.refresh>
 		<theme.ra.refresh.auto>Automatic reload</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>Notification only</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>RetroAchievements changes detected. Refresh the game list.</theme.ra.refresh.notice>

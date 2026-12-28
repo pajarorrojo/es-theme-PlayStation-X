@@ -12,6 +12,7 @@ from pathlib import Path
 import random
 import re
 import shlex
+import subprocess
 import sys
 import tempfile
 import time
@@ -51,7 +52,9 @@ def atomic_write(path, data, private=False):
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temporary = tempfile.mkstemp(dir=path.parent, prefix='.' + path.name)
     try:
-        with os.fdopen(fd, 'w', encoding='utf-8') as stream:
+        with os.fdopen(fd, 'wb') as stream:
+            if isinstance(data, str):
+                data = data.encode('utf-8')
             stream.write(data)
         os.chmod(temporary, 0o600 if private else 0o644)
         os.replace(temporary, path)
@@ -151,7 +154,7 @@ def fetch(config):
     return result
 
 
-def fetch_game_progress(config, game_id):
+def fetch_game_progress(config, game_id, *, session=None):
     query = urllib.parse.urlencode({'y': config['api_key'], 'u': config['username'], 'g': game_id, 'a': 1})
     request = urllib.request.Request(
         'https://retroachievements.org/API/API_GetGameInfoAndUserProgress.php?' + query,
@@ -187,7 +190,56 @@ def fetch_game_progress(config, game_id):
             progress['last_unlock'] = latest
             progress['last_unlock_mode'] = 'hardcore' if latest in unlock_dates['hardcore'] else 'softcore'
             progress['unlock_dates'] = unlock_dates
+        if achievements and len(achievements) == fields['total']:
+            progress.update(achievement_cards(data, session))
     return progress
+
+
+def achievement_cards(data, session=None):
+    """Keep only the badges and text needed for this game's ticker."""
+    players = data.get('NumDistinctPlayers') or data.get('NumDistinctPlayersCasual')
+    start, end = session or ('', '')
+    latest = None
+    earned = score = 0
+    for key, item in data['Achievements'].items():
+        if not isinstance(item, dict):
+            return {}
+        soft, hard = (utc_date(item.get(k)) for k in ('DateEarned', 'DateEarnedHardcore'))
+        date = max(soft, hard)
+        points = item.get('Points')
+        if date and start and start <= date <= end:
+            # A Hardcore unlock can populate both dates for the same achievement.
+            earned += 1
+            if type(points) is int and points >= 0:
+                score += points
+        title = item.get('Title')
+        if not date or not isinstance(title, str) or not title.strip():
+            continue
+        card = {'title': title.strip()}
+        if type(points) is int and points >= 0:
+            card['points'] = points
+        badge = str(item.get('BadgeName', ''))
+        if re.fullmatch(r'[0-9]{1,14}', badge):
+            card['badge'] = badge
+        count = item.get('NumAwarded')
+        if type(players) is int and players > 0 and type(count) is int and 0 <= count <= players:
+            card['rate'] = 100 * count / players
+        rank = (date, bool(hard and date == hard), str(key))
+        if latest is None or rank > latest[0]:
+            latest = rank, dict(card, mode='Hardcore' if rank[1] else 'Softcore')
+    cards = {'latest': latest[1]} if latest else {}
+    if not cards:
+        return {}
+    result = {'cards': json.dumps(cards, ensure_ascii=False, sort_keys=True)}
+    if start and end:
+        result['session_count'] = str(earned)
+        result['session_points'] = str(score)
+        result['session_mode'] = latest[1]['mode'] if earned else ''
+        result['session_crown'] = ''
+        award = data.get('HighestAwardKind')
+        if isinstance(award, str) and award in GAME_AWARDS and start <= utc_date(data.get('HighestAwardDate')) <= end:
+            result['session_crown'] = award
+    return result
 
 
 def utc_date(value):
@@ -373,7 +425,8 @@ def fetch_game_awards(config):
             raise ValueError('Incomplete completion progress')
 
 
-def save_history(config_path, theme, username, data, updates=None, library=None, library_totals=None):
+def save_history(config_path, theme, username, data, updates=None, library=None, library_totals=None,
+                 *, expected_games=None):
     account = username.casefold()
     filename = hashlib.sha256(account.encode('utf-8')).hexdigest() + '.xml'
     path = config_path.parent / 'accounts' / filename
@@ -415,13 +468,26 @@ def save_history(config_path, theme, username, data, updates=None, library=None,
     games = root.find('games')
     if games is None:
         games = ET.SubElement(root, 'games')
+    by_id = {game.get('id'): game for game in games.findall('game')}
     for game_id, progress in (updates or {}).items():
-        game = games.find(f"game[@id='{game_id}']")
+        game = by_id.get(str(game_id))
+        # Si una partida o importación ha cambiado el juego, prevalece el estado nuevo.
+        if expected_games is not None and (game is None or game.attrib != expected_games.get(game_id)):
+            continue
         if game is None:
             if progress == {'award': ''}:
                 continue
             game = ET.SubElement(games, 'game', id=str(game_id))
+            by_id[str(game_id)] = game
         progress = progress.copy()
+        # A summary import can advance the counts without listing individual unlocks.
+        changed_progress = any(k in progress and game.get(k) != progress[k]
+                               for k in ('normal', 'hardcore', 'total', 'last_unlock'))
+        if changed_progress and 'cards' not in progress:
+            game.attrib.pop('cards', None)
+        if (changed_progress or 'current_system' in progress) and 'session_count' not in progress:
+            for key in ('session_count', 'session_points', 'session_crown', 'session_mode'):
+                game.attrib.pop(key, None)
         if progress.get('last_unlock', game.get('last_unlock')) != game.get('last_unlock'):
             game.attrib.pop('last_unlock_mode', None)
         # Only dated unlocks since tracking began count towards monthly activity.
@@ -506,6 +572,51 @@ def counter_svg(value):
     )
 
 
+def completion_svg(normal, hardcore, total):
+    """Combined completion bar: hardcore is a subset of total earned progress."""
+    percent = max(1, int(normal * 100 / total + 0.5))
+    digits = str(percent)
+    scale = 0.132
+    width = sum(COUNTER_GLYPHS[c][1] for c in digits) * scale + 60.5
+    x = (583.2 - width) / 2
+    glyphs = []
+    for character in digits:
+        path, advance = COUNTER_GLYPHS[character]
+        glyphs.append(f'<path d="{path}" transform="translate({x:.3f} 101) scale({scale} -{scale})"/>')
+        x += advance * scale
+    glyphs.extend([
+        f'<path d="M{x + 4.4:.3f} 93.5l47.3-82.5h5.5l-47.3 82.5z"/>',
+        f'<circle cx="{x + 12.1:.3f}" cy="23.1" r="11"/><circle cx="{x + 48.4:.3f}" cy="82.5" r="11"/>',
+    ])
+    label = ''.join(glyphs)
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="583.2" height="110" viewBox="0 0 583.2 110">'
+        '<rect x="0" y="37.66" width="583.2" height="34.68" fill="#454343"/>'
+        f'<rect x="0" y="37.66" width="{583.2 * normal / total:.3f}" height="34.68" fill="#29AAE3"/>'
+        f'<rect x="0" y="37.66" width="{583.2 * hardcore / total:.3f}" height="34.68" fill="#F2BC00"/>'
+        '<g fill="#000000" stroke="#000000" stroke-width="6" opacity=".8" transform="translate(5 6)">'
+        + label + '</g><g fill="#FFFFFF">' + label + '</g></svg>\n'
+    )
+
+
+def counter_completion_svg(value, normal, hardcore, total):
+    """Keep the gap independent of the fraction's intrinsic glyph width."""
+    ET.register_namespace('', 'http://www.w3.org/2000/svg')
+    counter = ET.fromstring(counter_svg(value))
+    if normal == 0:
+        return ET.tostring(counter, encoding='unicode') + '\n'
+    count_width = float(counter.get('width'))
+    bar = ET.fromstring(completion_svg(normal, hardcore, total))
+    # A constant gap in the same coordinate system as the counter glyphs.
+    group = ET.SubElement(counter, '{http://www.w3.org/2000/svg}g',
+                          transform=f'translate({count_width + 70:.3f} 0)')
+    group.extend(list(bar))
+    width = count_width + 70 + 583.2
+    counter.set('width', f'{width:.3f}')
+    counter.set('viewBox', f'0 0 {width:.3f} 110')
+    return ET.tostring(counter, encoding='unicode') + '\n'
+
+
 def crown_svg(award):
     """Render one of the four RA completion states with the existing shadow."""
     filled = award in ('completed', 'mastered')
@@ -547,8 +658,10 @@ def published_ra_progress(output, xml):
     if username:
         account = hashlib.sha256(username.casefold().encode('utf-8')).hexdigest()
         try:
-            manifest = (output.parent / 'generated' / account / '.manifest.json').read_bytes()
-        except FileNotFoundError:
+            files = json.loads((output.parent / 'generated' / account / '.manifest.json').read_bytes())
+            # Collection membership can change on every exit. Compare cards by game instead.
+            manifest = {k: v for k, v in files.items() if not k.startswith('cards/')}
+        except (FileNotFoundError, ValueError, AttributeError):
             pass
     return profile, manifest
 
@@ -581,12 +694,240 @@ def remove_account_state(path):
     # Keep the sequence across accounts so a cached filename is never reused.
 
 
-def sync_game_assets(path, username, games):
+def cache_badges(theme, updates, limit=6):
+    """Fetch only public badge art. A missing image must never block progress."""
+    directory = theme / 'retroachievements-addons/generated/badges'
+    seen = set()
+    for progress in updates.values():
+        badge = latest_card(progress).get('badge', '')
+        if not isinstance(badge, str) or not re.fullmatch(r'[0-9]{1,14}', badge) or badge in seen:
+            continue
+        seen.add(badge)
+        target = directory / (badge + '.png')
+        if target.is_file():
+            continue
+        if not limit:
+            return
+        limit -= 1
+        request = urllib.request.Request(
+            f'https://media.retroachievements.org/Badge/{badge}.png',
+            headers={'User-Agent': 'PlayStation-X-Optional-Counter/1.0', 'Accept': 'image/png'})
+        try:
+            with urllib.request.urlopen(request, timeout=6) as response:
+                png = response.read(256 * 1024 + 1)
+            if len(png) <= 256 * 1024 and png.startswith(b'\x89PNG\r\n\x1a\n') and png.endswith(b'IEND\xaeB\x60\x82'):
+                atomic_write(target, png)
+        except urllib.error.HTTPError as error:
+            if error.code != 404:
+                return
+        except OSError:
+            return
+
+
+def latest_card(game):
+    if not game.get('cards'):
+        return {}
+    try:
+        card = json.loads(game.get('cards')).get('latest')
+    except (ValueError, AttributeError):
+        return {}
+    return card if isinstance(card, dict) and isinstance(card.get('title'), str) else {}
+
+
+def card_text(value):
+    # These strings become literals in ES's expression parser, not just XML text.
+    value = ' '.join(value.split()).translate(str.maketrans('"{}$?', '”()＄？'))
+    return ''.join(c for c in value if c.isprintable() and c not in '\ufffe\uffff')
+
+
+def rarity_label(rate):
+    # Older histories store a formatted percentage, including "<0.1%".
+    try:
+        value = float(str(rate).lstrip('<').rstrip('%'))
+    except ValueError:
+        return ''
+    if not 0 <= value <= 100:
+        return ''
+    if value < 5:
+        return 'ultraRare'
+    if value < 10:
+        return 'veryRare'
+    if value < 20:
+        return 'rare'
+    return 'uncommon' if value <= 50 else 'common'
+
+
+def achievement_line(card):
+    title = card_text(card['title'])
+    if 'points' in card:
+        title += ' (' + str(card['points']) + ' ${ra.label.pts})'
+    parts = [title]
+    rarity = rarity_label(card.get('rate'))
+    if rarity:
+        parts.append('${ra.label.' + rarity + '}')
+    if card.get('mode') in ('Softcore', 'Hardcore'):
+        parts.append(card['mode'])
+    return ' · '.join(parts)
+
+
+def card_timeline(panel, start, end, cycle):
+    # Restart on selection, including when moving backwards through a collection.
+    for event in ('open', 'activateNext', 'activatePrev'):
+        board = ET.SubElement(panel, 'storyboard', event=event, repeat='forever')
+        def fade(begin, duration, initial, final):
+            if duration > 0:
+                ET.SubElement(board, 'animation', property='opacity', begin=str(begin),
+                              duration=str(duration), mode='easeOut',
+                              **{'from': str(initial), 'to': str(final)})
+        fade(0, start, 0, 0)
+        instant = start == 0 and event in ('activateNext', 'activatePrev')
+        fade(start, 1 if instant else 350, 1 if instant else 0, 1)
+        if panel.tag != 'container':
+            ET.SubElement(board, 'animation', property='offsetY', begin=str(start),
+                          duration='350', mode='easeOut', **{'from': '0.02', 'to': '0'})
+        fade(end - 350, 350, 1, 0)
+        if panel.tag != 'container':
+            ET.SubElement(board, 'animation', property='offsetY', begin=str(end - 350),
+                          duration='350', mode='easeOut', **{'from': '0', 'to': '-0.02'})
+        fade(end, cycle - end, 0, 0)
+    # Match the native ticker: retire the outgoing game's whole panel promptly.
+    for event in ('deactivateNext', 'deactivatePrev'):
+        board = ET.SubElement(panel, 'storyboard', event=event)
+        ET.SubElement(board, 'animation', property='opacity', to='0',
+                      duration='100', mode='linear')
+
+
+def card_line_motion(line, start, end, cycle):
+    """Move the inner row in its parent's coordinates, together with its badge."""
+    for event in ('open', 'activateNext', 'activatePrev'):
+        board = ET.SubElement(line, 'storyboard', event=event, repeat='forever')
+        instant = start == 0 and event in ('activateNext', 'activatePrev')
+        for begin, duration, initial, final in [
+                (0, start, '0 0.4', '0 0.4'),
+                (start, 1 if instant else 350, '0 0' if instant else '0 0.4', '0 0'),
+                (end - 350, 350, '0 0', '0 -0.4'),
+                (end, cycle - end, '0 -0.4', '0 -0.4')]:
+            if duration > 0:
+                ET.SubElement(board, 'animation', property='pos', begin=str(begin),
+                              duration=str(duration), mode='easeOut',
+                              **{'from': initial, 'to': final})
+
+
+def ticker_rows(entries, badge_dir):
+    rows = {}
+    for game in sorted(entries, key=lambda g: g.get('id', '')):
+        gid = game.get('id', '')
+        card = latest_card(game)
+        if not card or not re.fullmatch(r'[1-9][0-9]*', gid):
+            continue
+        badge = card.get('badge', '')
+        if not isinstance(badge, str) or not re.fullmatch(r'[0-9]{1,14}', badge) or not (badge_dir / (badge + '.png')).is_file():
+            badge = ''
+        summary = ''
+        count = game.get('session_count', '0')
+        if count.isdecimal() and int(count) > 1:
+            summary = count + ' (' + game.get('session_points', '0') + ' ${ra.label.pts})'
+        mode = card.get('mode', '')
+        rows[gid] = (achievement_line(card), badge, summary,
+                     'F2BC00' if mode == 'Hardcore' else 'B0B0B0')
+    return rows
+
+
+def game_card_xml(entries, badge_dir):
+    rows = ticker_rows(entries, badge_dir)
+    if not rows:
+        return None
+    root = ET.Element('theme')
+    ET.SubElement(root, 'formatVersion').text = '7'
+    view = ET.SubElement(root, 'view', name='detailed, grid, gamecarousel')
+
+    def selected(ids):
+        return '{game:cheevos} && inlist("' + ','.join(ids) + '", tostring({game:cheevosId}))'
+
+    for name, check in [('gameInfoEx, gameInfoEx2', '{game:gametime} > 0'),
+                        ('gameInfoExNull', '{game:gametime} == 0')]:
+        element = ET.SubElement(view, 'text', name=name, extra='static')
+        ET.SubElement(element, 'visible').text = check + ' && ((' + selected(rows) + ') == 0)'
+
+    # Keep the native info icon and match the system ticker's inline image layout.
+    groups = {}
+    for gid, (_, badge, summary, color) in rows.items():
+        groups.setdefault((bool(badge), bool(summary), color if summary else ''), []).append(gid)
+    for (has_badge, has_summary, trophy_color), ids in groups.items():
+        duration = 4000
+        start = duration if has_summary else 0
+        stats_start = duration + start
+        stats_end = stats_start + 2500
+        cycle = stats_end + 2500
+        # Bound the parser's ternary depth even for the All Games collection.
+        for offset in range(0, len(ids), 24):
+            group = ids[offset:offset + 24]
+            suffix = str(group[0])
+
+            def binding(column):
+                cases = []
+                for gid in group:
+                    value = rows[gid][column]
+                    if column == 1:
+                        value = '${themePath}/retroachievements-addons/generated/badges/' + value + '.png'
+                    cases.append(f'{{game:cheevosId}} == {gid} ? "{value}" : ')
+                return ''.join(cases) + '""'
+
+            def slide(tag, name, begin, end):
+                element = ET.SubElement(view, tag, name='ra-' + name + '-' + suffix, extra='static',
+                                        importProperties='ra-system-header', opacity='0',
+                                        visible=selected(group))
+                card_timeline(element, begin, end, cycle)
+                return element
+
+            if has_summary:
+                summary = slide('container', 'session', duration, 2 * duration)
+                summary.set('clipChildren', 'true')
+                summary_line = ET.SubElement(summary, 'stackpanel', name='line', pos='0 0', size='1 1',
+                                             orientation='horizontal', separator='0.19')
+                heading = ET.SubElement(summary_line, 'text', name='label', importProperties='ra-system-header',
+                                        zIndex='1', pos='0 0', size='0 1')
+                ET.SubElement(heading, 'text').text = '${ra.label.session} · ${ra.label.unlocks}:'
+                trophy_slot = ET.SubElement(summary_line, 'container', name='trophy-slot', zIndex='2', size='0.046 1')
+                trophy = ET.SubElement(trophy_slot, 'image', name='trophy', pos='0.5 0.49', origin='0.5 0.5',
+                                       maxSize='1 0.58', linearSmooth='true', color=trophy_color)
+                ET.SubElement(trophy, 'path').text = '${themePath}/_theme_inc/images/trophy-picto.svg'
+                count_text = ET.SubElement(summary_line, 'text', name='count', importProperties='ra-system-header',
+                                           zIndex='3', pos='0 0', size='0 1')
+                ET.SubElement(count_text, 'text').text = binding(2)
+                card_line_motion(summary_line, duration, 2 * duration, cycle)
+            panel = slide('container', 'latest', 0, duration)
+            panel.set('clipChildren', 'true')
+            line = ET.SubElement(panel, 'stackpanel', name='line', pos='0 0', size='1 1',
+                                 orientation='horizontal', separator='0.10')
+            label = ET.SubElement(line, 'text', name='label', importProperties='ra-system-header',
+                                  zIndex='1', pos='0 0', size='0 1')
+            ET.SubElement(label, 'text').text = '${ra.label.progress}:'
+            if has_badge:
+                slot = ET.SubElement(line, 'container', name='badge-slot', zIndex='2', size='0.07 1')
+                image = ET.SubElement(slot, 'image', name='badge', pos='0.5 0.5', origin='0.5 0.5',
+                                      maxSize='0.9 0.846', linearSmooth='true', roundCorners='0.08')
+                ET.SubElement(image, 'path').text = binding(1)
+            title = ET.SubElement(line, 'text', name='achievement', importProperties='ra-system-header',
+                                  zIndex='3', pos='0 0', size='0 1')
+            ET.SubElement(title, 'text').text = binding(0)
+            card_line_motion(line, 0, duration, cycle)
+            stats = slide('text', 'stats', stats_start, stats_end)
+            ET.SubElement(stats, 'text').text = ('{game:gametime} > 0 ? "${theme-timesPlayedLabel} " + {game:playcount}'
+                                                ' + "  •  ${theme-gameTimeLabel} " + {game:gametime}.expandseconds()'
+                                                ' : "${theme-timesPlayedLabel} 0"')
+            played = slide('text', 'played', stats_end, cycle)
+            ET.SubElement(played, 'text').text = ('{game:gametime} > 0 ? "${theme-lastplayedLabel}: "'
+                                                  ' + {game:lastplayed}.elapsed().proper() : "${theme-timesPlayedLabel} " + {game:playcount}')
+    return ET.tostring(root, encoding='unicode') + '\n'
+
+
+def sync_game_assets(path, username, games, card_files=None):
     """Build the disposable O(1) lookup cache used by the game carousel."""
     account = hashlib.sha256(username.casefold().encode('utf-8')).hexdigest()
     relative_root = Path('retroachievements-addons') / 'generated' / account
     root = path.parent.parent / relative_root
-    desired = {}
+    desired = dict(card_files or {})
     data_ids = set()
     crown_ids = set()
 
@@ -611,12 +952,19 @@ def sync_game_assets(path, username, games):
             continue
         data_ids.add(game_id)
         desired[Path('data') / f'{game_id}.flag'] = '1\n'
-        if normal > hardcore:
+        if normal > 0:
+            desired[Path('completion') / f'{game_id}.svg'] = completion_svg(normal, hardcore, total)
+        if normal > hardcore > 0:
             desired[Path('soft') / f'{game_id}.svg'] = counter_svg(f'{normal}/{total}')
             desired[Path('hard') / f'{game_id}.svg'] = counter_svg(f'{hardcore}/{total}')
+            desired[Path('row-soft') / f'{game_id}.svg'] = counter_completion_svg(f'{normal}/{total}', normal, hardcore, total)
+            desired[Path('row-hard') / f'{game_id}.svg'] = counter_completion_svg(f'{hardcore}/{total}', normal, hardcore, total)
         else:
-            mode = 'fixed-gold' if hardcore > 0 else 'fixed-gray'
+            # Zero progress keeps the theme's yellow trophy; gray means earned
+            # Softcore progress with no earned Hardcore counterpart.
+            mode = 'fixed-gold' if hardcore > 0 or normal == 0 else 'fixed-gray'
             desired[Path(mode) / f'{game_id}.svg'] = counter_svg(f'{normal}/{total}')
+            desired[Path('row-' + mode) / f'{game_id}.svg'] = counter_completion_svg(f'{normal}/{total}', normal, hardcore, total)
 
     changed = False
     root.mkdir(parents=True, exist_ok=True)
@@ -909,7 +1257,7 @@ def latest_unlock_mode(game):
     return 'unknown'
 
 
-def system_summaries(root, games, library_totals=None, system_dir=None, cache_path=None, missing_modes=None):
+def system_summaries(root, games, library_totals=None, system_dir=None, cache_path=None, missing_modes=None, card_files=None, badge_dir=None):
     by_system = {}
     for game in games:
         for system in game.get('systems', '').split():
@@ -934,7 +1282,7 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
                         entry.set('title', f"{entry.get('title')} [{platforms}]")
                     by_system[name].append(entry)
 
-    for system in sorted(by_system.keys() | (library_totals or {}).keys() | most_played.keys()):
+    for system in sorted(by_system.keys() | (library_totals or {}).keys() | most_played.keys() | {'recent'}):
         if not re.fullmatch(r"[\w .&!():+’'-]+", system):
             continue
         entries = by_system.get(system, [])
@@ -945,6 +1293,15 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
             ET.SubElement(variables, 'ra.system.' + key).text = str(value)
 
         put('ready', 'true')
+        if card_files is not None and system != 'neverplayed':
+            # Recent membership is held in memory by ES until gamelists are saved.
+            # Bind by the selected game's ID so cached progress works immediately.
+            content = game_card_xml(games if system == 'recent' else entries, badge_dir)
+            if content:
+                filename = hashlib.sha256(content.encode()).hexdigest() + '.xml'
+                card_files[Path('cards') / filename] = content
+                put('cards', filename)
+                put('cards.v2.ready', 'true')
         if system in most_played:
             _, title, platform = most_played[system]
             put('mostPlayed', f'{title} [{platform}]')
@@ -968,8 +1325,22 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
             put(mode + '.completed', len(completed))
             put(mode + '.games', sum(c > 0 for c in counts))
 
+        # Cada juego cuenta una sola vez, aunque tenga varias ROM en la colección.
+        awards = {g.get('id'): g.get('award') for g in entries
+                  if g.get('id') and g.get('award') in GAME_AWARDS}
+        highlights = []
+        if awards:
+            total = len(awards)
+            suffix = f' [{total}]:' if total > 2 else ':'
+            highlights.append('${ra.label.completedGames}' + suffix)
+            for award in GAME_AWARDS:
+                put('crowns.' + award, sum(value == award for value in awards.values()))
+            put('crowns.ready', 'true')
+
         if system == 'neverplayed':
-            put('slots', 0)
+            if highlights:
+                put('hit1', highlights[0])
+            put('slots', len(highlights))
             continue
 
         dated = [g for g in entries if g.get('title')]
@@ -977,11 +1348,16 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
                     key=lambda g: (g.get('award_date'), g.get('id')), default=None)
         latest = max((g for g in progress if g.get('title') and g.get('last_unlock')),
                      key=lambda g: (g.get('last_unlock'), g.get('id')), default=None)
-        highlights = []
         put('crown.slot', 0)
         put('near.slot', 0)
         put('near.count', '')
         put('near.title', '')
+        if crown is not None:
+            labels = {'beaten-softcore': 'Beaten (casual)', 'beaten-hardcore': 'Beaten (hardcore)',
+                      'completed': 'Completed', 'mastered': 'Mastered'}
+            put('crown.id', crown.get('id'))
+            put('crown.slot', len(highlights) + 1)
+            highlights.append('${ra.label.crown} · ' + crown.get('title') + ' · ' + labels[crown.get('award')])
         if system_dir is not None:
             goal = nearby_hardcore_goal(progress, system_dir, system, collections.get(system))
             if goal:
@@ -998,12 +1374,6 @@ def system_summaries(root, games, library_totals=None, system_dir=None, cache_pa
             put('latest.count', latest.get('normal') + '/' + latest.get('total'))
             put('latest.title', '· ' + latest.get('title'))
             highlights.append('${ra.label.progress} ·')
-        if crown is not None:
-            labels = {'beaten-softcore': 'Beaten (casual)', 'beaten-hardcore': 'Beaten (hardcore)',
-                      'completed': 'Completed', 'mastered': 'Mastered'}
-            put('crown.id', crown.get('id'))
-            put('crown.slot', len(highlights) + 1)
-            highlights.append('${ra.label.crown} · ' + crown.get('title') + ' · ' + labels[crown.get('award')])
         for index, title in enumerate(highlights, start=1):
             put('hit' + str(index), title)
         put('slots', len(highlights))
@@ -1018,7 +1388,9 @@ def render(path, data=None, username=None, games=(), library_totals=None, system
         ET.SubElement(variables, 'ra.generated.username').text = username
         games = tuple(games)
         missing_modes = set()
-        system_summaries(root, games, library_totals, system_dir, cache_path, missing_modes)
+        card_files = {}
+        system_summaries(root, games, library_totals, system_dir, cache_path, missing_modes,
+                         card_files, path.parent / 'generated/badges')
         if missing_modes and recover_modes:
             recovered = recover_modes(missing_modes)
             if recovered is not None:
@@ -1026,7 +1398,10 @@ def render(path, data=None, username=None, games=(), library_totals=None, system
         # A recovered mode can change the trophy even when the fraction stays the same.
         modes = sorted((g.get('id'), latest_unlock_mode(g)) for g in games if g.get('last_unlock'))
         ET.SubElement(variables, 'ra.latest.modes').text = hashlib.sha256(json.dumps(modes).encode()).hexdigest()
-        assets, games_ready, crowns_ready, assets_changed = sync_game_assets(path, username, games)
+        cards = ticker_rows(games, path.parent / 'generated/badges')
+        if cards:
+            ET.SubElement(variables, 'ra.cards.revision').text = hashlib.sha256(json.dumps(cards).encode()).hexdigest()
+        assets, games_ready, crowns_ready, assets_changed = sync_game_assets(path, username, games, card_files)
         ET.SubElement(variables, 'ra.games.assets').text = assets
         ET.SubElement(variables, 'ra.games.ready').text = 'true' if games_ready else 'false'
         ET.SubElement(variables, 'ra.games.crown.ready').text = 'true' if crowns_ready else 'false'
@@ -1084,7 +1459,7 @@ def clear_previous_account_xml(config, username, theme):
     return False
 
 
-def run(config_path, theme, action, initial_data=None, game_id=None, system_name=None):
+def run(config_path, theme, action, initial_data=None, game_id=None, system_name=None, session=None):
     validate_theme(theme)
     library_totals = {}
     output = theme / 'retroachievements-addons' / 'ra-counter.generated.xml'
@@ -1150,7 +1525,9 @@ def run(config_path, theme, action, initial_data=None, game_id=None, system_name
     library = None
     if game_id is not None:
         try:
-            updates[game_id] = {**fetch_game_progress(config, game_id), 'played_on_account': 'true'}
+            progress = fetch_game_progress(config, game_id, session=session)
+            updates[game_id] = {**progress, 'played_on_account': 'true'}
+            cache_badges(theme, updates)
         except (OSError, ValueError, AttributeError):
             print('Could not retrieve game achievements. Keeping any previous progress.', file=sys.stderr)
     if action == 'import-progress':
@@ -1162,14 +1539,20 @@ def run(config_path, theme, action, initial_data=None, game_id=None, system_name
         print(f'Imported progress for {len(updates)} of {len(ids)} played RetroAchievements games.')
         try:
             awards = fetch_game_awards(config)
+            awards_ready = True
             for awarded_id, award in awards.items():
                 updates.setdefault(awarded_id, {}).update(award)
             print(f'Imported {sum(bool(item.get("award")) for item in awards.values())} game completion awards.')
         except (OSError, ValueError):
+            awards_ready = False
             print('Could not import game completion awards. Keeping previous awards.', file=sys.stderr)
     elif system_name and game_id in updates:
         updates[game_id]['current_system'] = system_name
     games = save_history(config_path, theme, username, data, updates, library, library_totals)
+    if action == 'import-progress':
+        settings = json.loads(config_path.read_text(encoding='utf-8'))
+        settings['ticker_catalog'] = username.casefold() if awards_ready else ''
+        atomic_write(config_path, json.dumps(settings, indent=2, ensure_ascii=False) + '\n', True)
     # Older completion imports lack per-achievement dates. Look up only mixed
     # games selected by a ticker, sharing each lookup across collections.
     def recover_modes(ids):
@@ -1188,11 +1571,13 @@ def run(config_path, theme, action, initial_data=None, game_id=None, system_name
             if progress.get('last_unlock_mode'):
                 details[gid] = progress
         if details:
+            cache_badges(theme, details)
             return save_history(config_path, theme, username, data, details, library_totals=library_totals)
         return None
 
     if render(output, data, username, games, library_totals, config_path.parent.parent,
-               config_path.parent / 'collection-library.json', recover_modes):
+               config_path.parent / 'collection-library.json',
+               None if action in ('start', 'import-progress', 'enable') else recover_modes):
         print('RetroAchievements theme files updated.')
     elif action == 'import-progress':
         print('The theme already displays the saved data.')
@@ -1367,6 +1752,7 @@ def refresh(config_path, theme, action, system_dir, initial_data=None):
                                        batocera_username(system_dir, require_active=False)):
             return 0
         if action == 'game-end':
+            ended = datetime.now(timezone.utc).isoformat(timespec='seconds')
             session_path = config_path.parent / 'current-game.json'
             session = None
             try:
@@ -1391,7 +1777,7 @@ def refresh(config_path, theme, action, system_dir, initial_data=None):
     before = output.read_bytes() if output.is_file() else None
     if action == 'game-end':
         previous_progress = published_ra_progress(output, before)
-    run_action = 'update' if automatic else action
+    run_action = 'update' if action == 'game-end' else action
     migration_marker = None
     if action in ('start', 'import-progress'):
         config = json.loads(config_path.read_text(encoding='utf-8'))
@@ -1404,7 +1790,9 @@ def refresh(config_path, theme, action, system_dir, initial_data=None):
         result = run(config_path, theme, run_action, initial_data)
     else:
         system_name = Path(session['rom']).relative_to(system_dir.parent / 'roms').parts[0]
-        result = run(config_path, theme, 'update', initial_data, game_id, system_name)
+        started = utc_date(session.get('started'))
+        window = (started, ended) if started and started <= ended else None
+        result = run(config_path, theme, 'update', initial_data, game_id, system_name, session=window)
     if result != 0:
         return result
     if migration_marker and run_action == 'import-progress':
@@ -1446,9 +1834,181 @@ def refresh(config_path, theme, action, system_dir, initial_data=None):
     return result
 
 
+def launch_ticker_sync(config_path, theme):
+    log = config_path.parent / 'ticker-sync.log'
+    try:
+        with log.open('ab') as stream:
+            subprocess.Popen([sys.executable, str(Path(__file__).resolve()), 'sync-tickers',
+                              '--config', str(config_path.resolve()), '--theme', str(theme.resolve())],
+                             stdin=subprocess.DEVNULL, stdout=stream, stderr=stream, start_new_session=True)
+    except OSError:
+        print('Could not start ticker sync. It will retry on startup.', file=sys.stderr)
+
+
+def sync_tickers(config_path, theme):
+    folder = config_path.parent
+    with (folder / '.ticker.lock').open('a') as worker:
+        try:
+            fcntl.flock(worker, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            return
+        (folder / 'ticker-sync.log').write_text('', encoding='utf-8')
+        print('Checking installed games for missing achievement tickers.', flush=True)
+        sync_ticker_history(config_path, theme)
+
+
+def sync_ticker_history(config_path, theme):
+    folder = config_path.parent
+    system = folder.parent
+    output = theme / 'retroachievements-addons/ra-counter.generated.xml'
+    username = batocera_username(system)
+    if not username:
+        return
+    account = username.casefold()
+    config = json.loads(config_path.read_text(encoding='utf-8'))
+    config['username'] = username
+
+    def active():
+        current = json.loads(config_path.read_text(encoding='utf-8'))
+        return (current.get('enabled') is True and current.get('api_key')
+                and current['api_key'] == config.get('api_key')
+                and current.get('linked_username_info', '').casefold() == account
+                and batocera_username(system) == username and active_theme(system, theme))
+
+    if not active():
+        return
+    # La red y las esperas quedan fuera del bloqueo de los eventos de juego.
+    _, systems, unreadable = library_games(system)
+    catalog = None
+    if not systems:
+        print('No RetroAchievements game IDs found.')
+        return
+    if config.get('ticker_catalog') != account:
+        try:
+            catalog = fetch_game_awards(config)
+        except (OSError, ValueError):
+            print('Ticker catalog unavailable. Retrying on next startup.')
+            return
+    with (folder / '.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if not active():
+            return
+        if catalog is not None:
+            # Conservar los datos de las partidas registradas durante la descarga.
+            games = save_history(config_path, theme, username, {})
+            known = {g.get('id') for g in games if g.get('normal') not in (None, '0') or latest_card(g)}
+            additions = {gid: item for gid, item in catalog.items() if str(gid) not in known}
+        else:
+            additions = {}
+        games = save_history(config_path, theme, username, {}, additions, (systems, unreadable))
+        if catalog is not None:
+            settings = json.loads(config_path.read_text(encoding='utf-8'))
+            settings['ticker_catalog'] = account
+            atomic_write(config_path, json.dumps(settings, indent=2, ensure_ascii=False) + '\n', True)
+
+    queued = []
+    badges = output.parent / 'generated/badges'
+    for game in games:
+        gid = game.get('id', '')
+        if not gid.isdecimal() or int(gid) not in systems:
+            continue
+        card = latest_card(game)
+        if card:
+            badge = card.get('badge', '')
+            if not isinstance(badge, str) or not re.fullmatch(r'[0-9]{1,14}', badge) or (badges / (badge + '.png')).is_file():
+                continue
+        elif not (game.get('last_unlock') or any(game.get(k, '').isdecimal() and int(game.get(k)) > 0
+                                               for k in ('normal', 'hardcore'))):
+            continue
+        queued.append(game)
+    queued.sort(key=lambda g: g.get('last_unlock', ''), reverse=True)
+    if not queued and not additions:
+        print('No pending tickers.')
+        return
+    print(f'Ticker sync: {len(queued)} pending.', flush=True)
+    # El historial de cada cuenta sirve de punto de reanudación tras un apagado.
+    details = {}
+    snapshots = {}
+    failures = 0
+    skipped = 0
+    for index, game in enumerate(queued, 1):
+        if not active():
+            return
+        gid = int(game.get('id'))
+        if latest_card(game):
+            time.sleep(1)
+            cache_badges(theme, {gid: game})
+        else:
+            for attempt in range(3):
+                time.sleep(2)
+                if not active():
+                    return
+                try:
+                    progress = fetch_game_progress(config, gid)
+                    failures = 0
+                    if latest_card(progress):
+                        details[gid] = progress
+                        snapshots[gid] = game.attrib.copy()
+                        cache_badges(theme, {gid: progress})
+                    break
+                except urllib.error.HTTPError as error:
+                    if error.code == 404:
+                        break
+                    if error.code in (401, 403):
+                        failures = 3
+                        break
+                    failures += 1
+                    delay = (error.headers or {}).get('Retry-After', '')
+                    if failures < 3:
+                        time.sleep(max(5 * 2 ** attempt, int(delay) if delay.isdecimal() else 0))
+                except OSError:
+                    failures += 1
+                except (ValueError, AttributeError):
+                    break
+            if gid not in details:
+                skipped += 1
+        if index % 5 == 0 or index == len(queued) or failures >= 3:
+            with (folder / '.lock').open('a') as lock:
+                fcntl.flock(lock, fcntl.LOCK_EX)
+                if not active():
+                    return
+                if details:
+                    save_history(config_path, theme, username, {}, details, expected_games=snapshots)
+                    details.clear()
+                    snapshots.clear()
+            print(f'Ticker sync: {index}/{len(queued)} checked.', flush=True)
+            if failures >= 3:
+                break
+
+    # Publicar una sola vez con el perfil más reciente, sin interrumpir una partida.
+    with (folder / '.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if not active():
+            return
+        cached = json.loads((folder / 'points-cache.json').read_text(encoding='utf-8'))
+        if cached['username'].casefold() != account:
+            return
+        totals = {}
+        games = save_history(config_path, theme, username, {}, library_totals=totals)
+        if render(output, points(cached['points']), username, games, totals, system, folder / 'collection-library.json'):
+            pending = folder / 'reload-pending'
+            pending.touch()
+            if not (folder / 'current-game.json').exists():
+                if manual_refresh_selected(system):
+                    notify_points_update(system, manual=True)
+                    pending.unlink(missing_ok=True)
+                elif reload_gamelists():
+                    pending.unlink(missing_ok=True)
+    remaining = len(queued) - index + skipped if queued else 0
+    if remaining:
+        print(f'{remaining} games pending. Retrying on next startup.')
+    else:
+        print('Ticker sync complete.')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=('install', 'update', 'enable', 'disable', 'import-progress', *HOOK_EVENTS))
+    parser.add_argument('action', choices=('install', 'update', 'enable', 'disable', 'import-progress', 'sync-tickers', *HOOK_EVENTS))
     parser.add_argument('--config', type=Path, default=Path('/userdata/system/playstation-x-ra-addon/config.json'))
     parser.add_argument('--theme', type=Path, default=Path(__file__).resolve().parent.parent)
     parser.add_argument('--rom')
@@ -1471,6 +2031,9 @@ def main():
         except ValueError:
             print('This addon requires the PlayStation-X theme.', file=sys.stderr)
             return 1
+        if args.action == 'sync-tickers':
+            sync_tickers(args.config, args.theme)
+            return 0
         created_config = False
         initial_data = None
         replacement_key = None
@@ -1527,7 +2090,8 @@ def main():
                 linked = config.get('linked_username_info', '')
                 if (args.rom and username and config.get('enabled') is True and
                         linked.casefold() == username.casefold() and active_theme(system_dir, args.theme)):
-                    atomic_write(session, json.dumps({'rom': args.rom, 'username': username.casefold()}),
+                    atomic_write(session, json.dumps({'rom': args.rom, 'username': username.casefold(),
+                                                      'started': datetime.now(timezone.utc).isoformat(timespec='seconds')}),
                                  private=True)
                     print('Game recorded for RetroAchievements progress lookup.')
                 else:
@@ -1558,6 +2122,8 @@ def main():
                     if created_config:
                         args.config.unlink(missing_ok=True)
                     print('Installation incomplete. Check the API key and retry.', file=sys.stderr)
+            if result == 0 and args.action in ('install', 'enable', 'start', 'import-progress'):
+                launch_ticker_sync(args.config, args.theme)
             return result
     except (OSError, ValueError, AttributeError):
         print('Counter failed. Check configuration, paths and write permissions.', file=sys.stderr)

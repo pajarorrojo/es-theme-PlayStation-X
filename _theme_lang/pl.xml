@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="pl">
+    <theme.styleProfile>Profil stylu</theme.styleProfile>
+    <theme.followProfile>Zgodnie z profilem stylu</theme.followProfile>
     <theme.section.general>Ogólne</theme.section.general>
     <theme.section.appearance>Wygląd</theme.section.appearance>
 		<theme.systemBackgroundIntensity>Intensywność tła systemów</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>Ukończone gry</ra.label.completed>
     <ra.label.mastered>Opanowane</ra.label.mastered>
     <ra.label.crown>Ostatnia korona</ra.label.crown>
+    <ra.label.completedGames>Ukończone gry</ra.label.completedGames>
     <ra.label.near1>Prawie ukończono</ra.label.near1>
     <ra.label.near2>Prawie ukończono</ra.label.near2>
 		<ra.label.near3>Prawie ukończono</ra.label.near3>
     <ra.label.progress>Ostatnie osiągnięcie</ra.label.progress>
+    <ra.label.pts>pkt</ra.label.pts>
+    <ra.label.common>Pospolite</ra.label.common>
+    <ra.label.uncommon>Niepospolite</ra.label.uncommon>
+    <ra.label.rare>Rzadkie</ra.label.rare>
+    <ra.label.veryRare>Bardzo rzadkie</ra.label.veryRare>
+    <ra.label.ultraRare>Ultrarzadkie</ra.label.ultraRare>
+    <ra.label.session>Ostatnia sesja</ra.label.session>
     <theme.mostplayed>Najczęściej grane:</theme.mostplayed>
     <theme.items>Przedmioty:</theme.items>
     <theme.collections>Kolekcje</theme.collections>
@@ -143,7 +153,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>Wzajemni</theme.ra.mutual>
 		<theme.ra.following>Obserwowani</theme.ra.following>
 		<theme.ra.followers>Obserwujący</theme.ra.followers>
-		<theme.ra.refresh>Aktualizacje RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh>Aktualizacja danych</theme.ra.refresh>
 		<theme.ra.refresh.auto>Automatyczne przeładowanie</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>Tylko powiadomienie</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>Wykryto zmiany RetroAchievements. Odśwież listę gier.</theme.ra.refresh.notice>

@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="eu">
+    <theme.styleProfile>Estilo-profila</theme.styleProfile>
+    <theme.followProfile>Estilo-profilaren arabera</theme.followProfile>
     <theme.section.general>Orokorra</theme.section.general>
     <theme.section.appearance>Itxura</theme.section.appearance>
 		<theme.systemBackgroundIntensity>Sistemen atzeko planoaren intentsitatea</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>Osatutako jokoak</ra.label.completed>
     <ra.label.mastered>Menderatuak</ra.label.mastered>
     <ra.label.crown>Azken koroa</ra.label.crown>
+    <ra.label.completedGames>Amaitutako jokoak</ra.label.completedGames>
     <ra.label.near1>Ia osatuta</ra.label.near1>
     <ra.label.near2>Ia osatuta</ra.label.near2>
 		<ra.label.near3>Ia osatuta</ra.label.near3>
     <ra.label.progress>Azken lorpena</ra.label.progress>
+    <ra.label.pts>pt</ra.label.pts>
+    <ra.label.common>Arrunta</ra.label.common>
+    <ra.label.uncommon>Ezohikoa</ra.label.uncommon>
+    <ra.label.rare>Arraroa</ra.label.rare>
+    <ra.label.veryRare>Oso arraroa</ra.label.veryRare>
+    <ra.label.ultraRare>Izugarri arraroa</ra.label.ultraRare>
+    <ra.label.session>Azken partida</ra.label.session>
     <theme.mostplayed>Jokatuena:</theme.mostplayed>
     <theme.items>Elementu kopurua:</theme.items>
     <theme.collections>bildumak</theme.collections>
@@ -142,7 +152,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>Elkarrekikoak</theme.ra.mutual>
 		<theme.ra.following>Jarraitzen</theme.ra.following>
 		<theme.ra.followers>Jarraitzaileak</theme.ra.followers>
-		<theme.ra.refresh>RetroAchievements eguneratzea</theme.ra.refresh>
+		<theme.ra.refresh>Datuen eguneratzea</theme.ra.refresh>
 		<theme.ra.refresh.auto>Birkarga automatikoa</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>Abisua bakarrik</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>Aldaketak hauteman dira RetroAchievements-en. Eguneratu jokoen zerrenda.</theme.ra.refresh.notice>

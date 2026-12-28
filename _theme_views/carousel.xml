@@ -83,7 +83,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <origin>0 0</origin>
       </image>
 
-      <image name="gridtile.cheevos" if="{global.cheevos} == true &amp;&amp; {system.showCheevos} == true">
+      <image name="gridtile.cheevos" if="{global.cheevos} == true">
          <path>${themePath}/_theme_inc/images/cheevos.svg</path>
          <pos>0.84 0.785</pos>
          <maxSize>0.18 0.18</maxSize>
@@ -92,6 +92,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <origin>0 0</origin>
          <color>Ffffff</color>
          <opacity>{system:showCheevos} ? "1" : "0"</opacity>
+         <opacity if="{system.name} == &apos;all&apos;">1</opacity>
       </image>
    
    </customView>

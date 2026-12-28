@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="zh">
+    <theme.styleProfile>风格配置</theme.styleProfile>
+    <theme.followProfile>跟随风格配置</theme.followProfile>
     <theme.section.general>常规</theme.section.general>
     <theme.section.appearance>外观</theme.section.appearance>
 		<theme.systemBackgroundIntensity>系统背景亮度</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>已完成的游戏</ra.label.completed>
     <ra.label.mastered>已精通</ra.label.mastered>
     <ra.label.crown>最近的皇冠</ra.label.crown>
+    <ra.label.completedGames>已通关游戏</ra.label.completedGames>
     <ra.label.near1>即将完成</ra.label.near1>
     <ra.label.near2>即将完成</ra.label.near2>
 		<ra.label.near3>即将完成</ra.label.near3>
     <ra.label.progress>最近获得的成就</ra.label.progress>
+    <ra.label.pts>分</ra.label.pts>
+    <ra.label.common>普通</ra.label.common>
+    <ra.label.uncommon>不常见</ra.label.uncommon>
+    <ra.label.rare>稀有</ra.label.rare>
+    <ra.label.veryRare>非常稀有</ra.label.veryRare>
+    <ra.label.ultraRare>极其稀有</ra.label.ultraRare>
+    <ra.label.session>上次游玩</ra.label.session>
     <theme.mostplayed>最受欢迎：</theme.mostplayed>
     <theme.items>物品：</theme.items>
     <theme.collections>收藏</theme.collections>
@@ -146,7 +156,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>互相关注</theme.ra.mutual>
 		<theme.ra.following>正在关注</theme.ra.following>
 		<theme.ra.followers>关注者</theme.ra.followers>
-		<theme.ra.refresh>RetroAchievements 更新</theme.ra.refresh>
+		<theme.ra.refresh>数据更新</theme.ra.refresh>
 		<theme.ra.refresh.auto>自动重新加载</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>仅通知</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>检测到 RetroAchievements 数据变化。请刷新游戏列表。</theme.ra.refresh.notice>

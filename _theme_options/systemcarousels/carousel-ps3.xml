@@ -64,27 +64,27 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
                   <padding>0.04 0 0.04 0</padding>
                </text>
 
-               <storyboard ifSubset="nav-sound:ps2">
+               <storyboard if="({style.nav-sound} == 'ps2')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps2/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ps3">
+               <storyboard if="({style.nav-sound} == 'ps3')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps3/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ps4">
+               <storyboard if="({style.nav-sound} == 'ps4')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps4/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ff">
+               <storyboard if="({style.nav-sound} == 'ff')">
                   <sound  path="${themePath}/_theme_inc/sound-effects/ff/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="300" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:sd">
+               <storyboard if="({style.nav-sound} == 'sd')">
                   <sound  path="${themePath}/_theme_inc/sound-effects/sd/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="400" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ps5">
+               <storyboard if="({style.nav-sound} == 'ps5')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps5/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>

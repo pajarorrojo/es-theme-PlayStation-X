@@ -39,7 +39,7 @@
       <ps5FocusHeight>0.227962963</ps5FocusHeight>
       <ps5FocusHeight tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.328266667</ps5FocusHeight>
       <ps5FocusHeight tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.355622222</ps5FocusHeight>
-      <ps5VideoLogoY>0.167916667</ps5VideoLogoY>
+      <ps5VideoLogoY>0.17</ps5VideoLogoY>
       <ps5VideoLogoY tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.182840000</ps5VideoLogoY>
       <ps5VideoLogoY tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.186910000</ps5VideoLogoY>
       <ps5VideoLogoHeight>0.054266667</ps5VideoLogoHeight>
@@ -48,17 +48,27 @@
       <ps5VideoLogoTravel>0.067833333</ps5VideoLogoTravel>
       <ps5VideoLogoTravel tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.097680000</ps5VideoLogoTravel>
       <ps5VideoLogoTravel tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.105820000</ps5VideoLogoTravel>
+      <ps5CardVideoWidth>${ps5CarouselFocus} * 0.975</ps5CardVideoWidth>
+      <ps5CardVideoHeight>${ps5FocusHeight} * 0.975</ps5CardVideoHeight>
+      <ps5CardVideoTop>0.128 + ${ps5FocusHeight} * 0.0375</ps5CardVideoTop>
+      <ps5CardVideoCenterY>${ps5CardVideoTop} + ${ps5CardVideoHeight} / 2</ps5CardVideoCenterY>
    </variables>
    <customView name="ps5ClassicStyle" inherits="gamecarousel" displayName="${ps5ClassicViewName}" />
    <customView name="ps5ClassicStyle, gamecarousel">
       <control name="card-solo-trophy-scale">
          <pos>0.06 0.83</pos>
+         <scale>0.96</scale>
+         <scaleOrigin>0 0.5</scaleOrigin>
       </control>
       <control name="card-trophy-scale">
          <pos>0.06 0.8125</pos>
+         <scale>0.96</scale>
+         <scaleOrigin>0 0.5</scaleOrigin>
       </control>
       <control name="card-counter-scale">
          <pos>0.2225 0.88</pos>
+         <scale>0.96</scale>
+         <scaleOrigin>0 0.5</scaleOrigin>
          <opacity>0.75</opacity>
       </control>
       <gamecarousel name="gamecarousel">
@@ -73,23 +83,22 @@
          <logoSize>0.023374610047 0.608857142857</logoSize>
          <logoSize tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.023675852964 0.722032941176</logoSize>
          <logoSize tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.023729316993 0.718780540541</logoSize>
-         <maxLogoCount>41</maxLogoCount>
+         <maxLogoCount>43</maxLogoCount>
          <logoScale>1.337183030050</logoScale>
          <defaultTransition>slide</defaultTransition>
          <transitionSpeed>420</transitionSpeed>
-         <!-- The engine applies the multiplier to the whole pitch, including the gap. -->
-         <scaledLogoSpacing>0.958359011943</scaledLogoSpacing>
-         <scaledLogoSpacing tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">0.970709971544</scaledLogoSpacing>
-         <scaledLogoSpacing tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">0.972901996711</scaledLogoSpacing>
+         <scaledLogoSpacing>1.228359011943</scaledLogoSpacing>
+         <scaledLogoSpacing tinyScreen="true" ifSubset="aspect-ratio:16-9|16-10">1.240709971544</scaledLogoSpacing>
+         <scaledLogoSpacing tinyScreen="true" ifSubset="aspect-ratio:4-3|5-4">1.242901996711</scaledLogoSpacing>
          <color>00000000</color>
          <minLogoOpacity>1</minLogoOpacity>
          <zIndex>60</zIndex>
          <itemTemplate>
             <container name="card" pos="0 0" origin="0 0" size="1 1">
-               <image name="card-background" pos="0.5 0.5" origin="0.5 0.5" size="0.984 0.984" roundCorners="0.105" zIndex="5">
+               <image name="card-background" pos="0.5 0.5" origin="0.5 0.5" size="0.90 0.90" roundCorners="0.115" zIndex="5">
                   <path>${themePath}/${theme.caratulasPath}/default-gamelist.png</path>
                </image>
-               <image name="art" pos="0.5 0.5" origin="0.5 0.5" minSize="1 1" roundCorners="0.07776" zIndex="10">
+               <image name="art" pos="0.5 0.5" origin="0.5 0.5" minSize="0.925 0.925" roundCorners="0.065" zIndex="10">
                   <path>firstfile({game:${subset.grid-origin}}, {game:thumbnail}, {game:image}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
                   <path ifSubset="grid-origin:default|marquee">firstfile({game:fanart}, {game:thumbnail}, {game:image}, "${themePath}/_theme_inc/images/no-image-default.png")</path>
                   <color ifSubset="grid-origin:default|marquee">a0a0a0ff</color>
@@ -106,6 +115,7 @@
                   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
                   <color>F2BC00</color>
                   <visible>{game:cheevos} &amp;&amp; {system:showCheevos}</visible>
+                  <visible if="{system.name} == &apos;all&apos;">{game:cheevos}</visible>
                   <storyboard event="activate">
                      <animation property="opacity" from="0" to="0" duration="1" mode="linear" />
                   </storyboard>
@@ -117,18 +127,18 @@
          </itemTemplate>
          <storyboard ifSubset="anim-list:YES">
             <animation property="pos" from="0 0.1840" duration="500" mode="easeOutCubic" />
-            <sound path="${themePath}/_theme_inc/sound-effects/${subset.nav-sound}/enter-gamelist.ogg"/>
+            <sound path="${themePath}/_theme_inc/sound-effects/${style.nav-sound}/enter-gamelist.ogg"/>
          </storyboard>
          <storyboard ifSubset="anim-list:NO">
-            <sound path="${themePath}/_theme_inc/sound-effects/${subset.nav-sound}/enter-gamelist.ogg"/>
+            <sound path="${themePath}/_theme_inc/sound-effects/${style.nav-sound}/enter-gamelist.ogg"/>
          </storyboard>
       </gamecarousel>
 
       <video name="game-video" extra="true" ifSubset="game-video:default|inside">
          
-         <pos>0.176 0.134</pos>
-         <minSize>${ps5CarouselFocus} ${ps5FocusHeight}</minSize>
-         <roundCorners>0.07</roundCorners>
+         <pos>0.176 ${ps5CardVideoTop}</pos>
+         <minSize>${ps5CardVideoWidth} ${ps5CardVideoHeight}</minSize>
+         <roundCorners>0.088</roundCorners>
       </video>
 
       <image name="ps5-video-logo" extra="true" ifSubset="game-video:default|inside, grid-origin:default|marquee">

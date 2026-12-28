@@ -4,12 +4,12 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
    <formatVersion>7</formatVersion>
 
-   <variables ifSubset="colorset:blue">
+   <variables if="({style.colorset} == 'blue')">
       <menuSelectedColor>ffffff</menuSelectedColor>
       <menuSelectorColor>DF0024a6</menuSelectorColor>
       <menuSelectorColorEnd>DF0024</menuSelectorColorEnd>
    </variables>
-   <variables ifSubset="colorset:black">
+   <variables if="({style.colorset} == 'black')">
       <menuSelectedColor>DF0024e6</menuSelectedColor>
    </variables>
    <variables>

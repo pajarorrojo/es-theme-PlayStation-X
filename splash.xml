@@ -18,7 +18,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<text name="label">
 			<fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
 			<pos>0 0.703</pos>
-			<pos ifSubset="splash-style:ps5">0 0.8556</pos>
+			<pos if="({style.splash-style} == 'ps5')">0 0.8556</pos>
 			<color>${splash.labelColor}</color>
 			<fontSize>0.030</fontSize>
 			<fontSize ifSubset="aspect-ratio:4-3|5-4" tinyScreen="true">0.023</fontSize>
@@ -31,8 +31,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<image name="progressbar">
 			<origin>0 0</origin>
 			<pos>0.250 0.703</pos>
-			<pos ifSubset="splash-style:ps5">0.250 0.8436</pos>
-			<size ifSubset="splash-style:ps5">0.5 0.0028</size>
+			<pos if="({style.splash-style} == 'ps5')">0.250 0.8436</pos>
+			<size if="({style.splash-style} == 'ps5')">0.5 0.0028</size>
 			<rotation>0</rotation>
 			<rotationOrigin>1.1 1.6</rotationOrigin>
 			<color>${splash.progressbar}</color>
@@ -41,17 +41,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<image name="progressbar:active">
 			<color>${splash.progressbarActive}</color>
 			<colorEnd>${splash.progressbarActiveEnd}</colorEnd>
-			<color ifSubset="splash-style:ps5">${psx-theme-yellow}</color>
-			<colorEnd ifSubset="splash-style:ps5">${psx-theme-yellow}</colorEnd>
+			<color if="({style.splash-style} == 'ps5')">${psx-theme-yellow}</color>
+			<colorEnd if="({style.splash-style} == 'ps5')">${psx-theme-yellow}</colorEnd>
 			<gradientType>vertical</gradientType>
 			<size>0.5 0.04</size>
-			<size ifSubset="splash-style:ps5">0.5 0.0028</size>
+			<size if="({style.splash-style} == 'ps5')">0.5 0.0028</size>
 		</image>
 
 		<image name="background">
 			<linearSmooth>true</linearSmooth>
-			<path>${themePath}/_theme_options/colorsets/${subset.colorset}/background.jpg</path>
-			<path ifSubset="splash-style:ps5">${themePath}/_theme_inc/images/background-splash-ps5.png</path>
+			<path>${themePath}/_theme_options/colorsets/${style.colorset}/background.jpg</path>
+			<path if="({style.splash-style} == 'ps5')">${themePath}/_theme_inc/images/background-splash-ps5.png</path>
 			<origin>0.5 0.5</origin>
 			<pos>0.5 0.5</pos>
 			<minSize>1 1</minSize>
@@ -95,7 +95,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		</text>
 
 		<text name="version" extra="true">
-			<text>Theme by pajarorrojo - Version 44.2</text>
+			<text>Theme by pajarorrojo - Version 44.3</text>
 			<pos>0.02 0.951</pos>
 			<color>999999</color>
 			<fontPath>${themePath}/_theme_inc/fonts/SST Roman.ttf</fontPath>
@@ -106,7 +106,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 
 		<image name="ra-addon-icon" extra="static" if="{ra.points.ready} == true &amp;&amp; {ra.generated.username} != &apos;_unlinked_&apos;">
-			<path>${themePath}/retroachievements-addons/readme_assets/ra-icon.webp</path>
+			<path>${themePath}/_theme_inc/images/ra-icon.webp</path>
 			<origin>0 0.5</origin>
 			<pos>0.465 0.966</pos>
 			<maxSize>0.024 0.027</maxSize>
@@ -148,8 +148,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
 			<fontSize>0.04</fontSize>
 			<fontSize ifSubset="aspect-ratio:4-3|5-4">0.038</fontSize>
-			<fontSize ifSubset="splash-style:ps5">0.04224</fontSize>
-			<fontSize ifSubset="splash-style:ps5,aspect-ratio:4-3|5-4">0.0396</fontSize>
+			<fontSize if="({style.splash-style} == 'ps5')">0.04224</fontSize>
+			<fontSize ifSubset="aspect-ratio:4-3|5-4" if="({style.splash-style} == 'ps5')">0.0396</fontSize>
 			<fontPath tinyScreen="true">${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
 			<forceUppercase tinyScreen="true">true</forceUppercase>
 			<alignment>center</alignment>
@@ -165,13 +165,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<image name="avatarFrame" extra="true">
 			<origin>0.5 0</origin>
-			<origin ifSubset="splash-style:ps5">0.5 0.5</origin>
+			<origin if="({style.splash-style} == 'ps5')">0.5 0.5</origin>
 			<path>${themePath}/_theme_inc/images/frame-splash.png</path>
-			<path ifSubset="splash-style:ps5">${themePath}/_theme_inc/images/frame-splash-ps5.svg</path>
+			<path if="({style.splash-style} == 'ps5')">${themePath}/_theme_inc/images/frame-splash-ps5.svg</path>
 			<pos>0.5 0.326</pos>
-			<pos ifSubset="splash-style:ps5">0.5 0.4535</pos>
+			<pos if="({style.splash-style} == 'ps5')">0.5 0.4535</pos>
 			<maxSize>0.255 0.255</maxSize>
-			<maxSize ifSubset="splash-style:ps5">0.2807805 0.2807805</maxSize>
+			<maxSize if="({style.splash-style} == 'ps5')">0.2807805 0.2807805</maxSize>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>9</zIndex>
 		</image>
@@ -183,9 +183,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<origin>0.5 0</origin>
 			<pos>0.498 0.34</pos>
 			<maxSize>0.222 0.222</maxSize>
-			<origin ifSubset="splash-style:ps5">0.5 0.5</origin>
-			<pos ifSubset="splash-style:ps5">0.5 0.4535</pos>
-			<maxSize ifSubset="splash-style:ps5">0.1735965 0.1735965</maxSize>
+			<origin if="({style.splash-style} == 'ps5')">0.5 0.5</origin>
+			<pos if="({style.splash-style} == 'ps5')">0.5 0.4535</pos>
+			<maxSize if="({style.splash-style} == 'ps5')">0.1735965 0.1735965</maxSize>
 			<backgroundColor>ff000000</backgroundColor>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>10</zIndex>
@@ -200,7 +200,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<text ifSubset="system-username:netplay">PlayStation-X</text>
    
 			<pos>0 0.59</pos>
-			<pos ifSubset="splash-style:ps5">0 0.6097</pos>
+			<pos if="({style.splash-style} == 'ps5')">0 0.6097</pos>
 			<size>1 0.034</size>
 			<color>ffffff</color>
 			<fontPath>${themePath}/_theme_inc/fonts/SST Light.ttf</fontPath>
@@ -217,11 +217,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 		<image name="linea-inferior" extra="static">
 			<path>${themePath}/_theme_inc/images/pixel-blanco.png</path>
-			<visible ifSubset="splash-style:ps5">false</visible>
+			<visible if="({style.splash-style} == 'ps5')">false</visible>
 			<pos>0 0.935</pos>
 			<size>1 0.002</size>
 			<size tinyScreen="true">1 0.005</size>
-         	<color ifSubset="colorset:black">0070d1</color>
+			<color if="({style.colorset} == 'black')">0070d1</color>
 			<backgroundColor>ff000000</backgroundColor>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>99</zIndex>
@@ -232,9 +232,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			<origin>0.5 0</origin>
 			<pos>0.498 0.34</pos>
 			<maxSize>0.222 0.222</maxSize>
-			<origin ifSubset="splash-style:ps5">0.5 0.5</origin>
-			<pos ifSubset="splash-style:ps5">0.5 0.4535</pos>
-			<maxSize ifSubset="splash-style:ps5">0.1735965 0.1735965</maxSize>
+			<origin if="({style.splash-style} == 'ps5')">0.5 0.5</origin>
+			<pos if="({style.splash-style} == 'ps5')">0.5 0.4535</pos>
+			<maxSize if="({style.splash-style} == 'ps5')">0.1735965 0.1735965</maxSize>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>11</zIndex>
 		</webimage>

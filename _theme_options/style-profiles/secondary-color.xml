@@ -1,0 +1,4 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <include if="{style.secondary_colorset} != 'default'">${themePath}/_theme_options/colorsets/secondary_colors/${style.secondary_colorset}.xml</include>
+</theme>

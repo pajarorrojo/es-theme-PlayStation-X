@@ -7,7 +7,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <image name="logo">
          <path>${themePath}/${theme.caratulasPath}/${system.theme}.jpg</path>
          <path>${themePath}/${theme.caratulasPath}/${system.theme}.png</path>
-         <path ifSubset="colorset:black">${themePath}/${theme.caratulasPath}/${system.theme}-b.png</path>
+         <path if="({style.colorset} == 'black')">${themePath}/${theme.caratulasPath}/${system.theme}-b.png</path>
          <tile>false</tile>
          <linearSmooth>true</linearSmooth>
          <zIndex>0</zIndex>
@@ -29,13 +29,17 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             <container>
                <image name="theLogoImage" pos="0.5" origin="0.5" maxSize="1" linearSmooth="false">
                   <path>{system:logo}</path>
-                  <roundCorners>0.07</roundCorners>
+                  <maxSize ifSubset="carousel:small">0.9711</maxSize>
+                  <maxSize ifSubset="carousel:big">0.9629</maxSize>
+                  <roundCorners>0.14</roundCorners>
                   </image>
                <image name="theLogoImage" pos="0.5" origin="0.5" maxSize="1" linearSmooth="false">
-                  <path ifSubset="colorset:blue">${themePath}/${theme.caratulasPath}/default.png</path>
-                  <path ifSubset="colorset:black">${themePath}/${theme.caratulasPath}/default-b.png</path>
+                  <path if="({style.colorset} == 'blue')">${themePath}/${theme.caratulasPath}/default.png</path>
+                  <path if="({style.colorset} == 'black')">${themePath}/${theme.caratulasPath}/default-b.png</path>
                   <visible>!exists({system:logo})</visible>
-                  <roundCorners>0.07</roundCorners>
+                  <maxSize ifSubset="carousel:small">0.9711</maxSize>
+                  <maxSize ifSubset="carousel:big">0.9629</maxSize>
+                  <roundCorners>0.14</roundCorners>
 
                </image>
                <text name="substitutionText" color="white" alignment="center" multiLine="true">
@@ -50,27 +54,27 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
                   <pos>0.19 0</pos>
                   <padding>0.04 0 0.04 0</padding>
                </text>
-               <storyboard ifSubset="nav-sound:ps2">
+               <storyboard if="({style.nav-sound} == 'ps2')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps2/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ps3">
+               <storyboard if="({style.nav-sound} == 'ps3')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps3/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ps4">
+               <storyboard if="({style.nav-sound} == 'ps4')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps4/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ff">
+               <storyboard if="({style.nav-sound} == 'ff')">
                   <sound  path="${themePath}/_theme_inc/sound-effects/ff/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="300" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:sd">
+               <storyboard if="({style.nav-sound} == 'sd')">
                   <sound  path="${themePath}/_theme_inc/sound-effects/sd/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="400" mode="easeOutCubic" />
                </storyboard>
-               <storyboard ifSubset="nav-sound:ps5">
+               <storyboard if="({style.nav-sound} == 'ps5')">
                   <sound path="${themePath}/_theme_inc/sound-effects/ps5/enter-system.ogg"/>
                   <animation property="y" from="0.5" duration="500" mode="easeOutCubic" />
                </storyboard>

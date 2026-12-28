@@ -50,10 +50,10 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
          <zIndex>60</zIndex>
          <storyboard ifSubset="anim-list:YES">
             <animation property="pos" from="0 0.184" to="0 0.134" duration="500" mode="easeOutCubic" />
-            <sound path="${themePath}/_theme_inc/sound-effects/${subset.nav-sound}/enter-gamelist.ogg"/>
+            <sound path="${themePath}/_theme_inc/sound-effects/${style.nav-sound}/enter-gamelist.ogg"/>
          </storyboard>
          <storyboard ifSubset="anim-list:NO">
-            <sound path="${themePath}/_theme_inc/sound-effects/${subset.nav-sound}/enter-gamelist.ogg"/>
+            <sound path="${themePath}/_theme_inc/sound-effects/${style.nav-sound}/enter-gamelist.ogg"/>
          </storyboard>
          <itemTemplate>
             <container name="card" pos="0 0" origin="0 0" size="1 1">
@@ -77,6 +77,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
                   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
                   <color>F2BC00</color>
                   <visible>{game:cheevos} &amp;&amp; {system:showCheevos}</visible>
+                  <visible if="{system.name} == &apos;all&apos;">{game:cheevos}</visible>
                   <storyboard event="activate"><animation property="opacity" from="0" to="0" duration="1" mode="linear" /></storyboard>
                   <storyboard event="deactivate"><animation property="opacity" from="1" to="1" duration="1" mode="linear" /></storyboard>
                </image>

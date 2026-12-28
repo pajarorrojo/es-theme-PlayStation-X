@@ -378,7 +378,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			</text>
 
 			<image name="icono-cheevos">
-				<visible>{game:cheevos}</visible>
+				<visible>{game:cheevos} &amp;&amp; !exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
 				<path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
 				<linearSmooth>true</linearSmooth>
 				<color>e8c820e6</color>
@@ -391,20 +391,91 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 			 </image>
 
 			<!-- Contador de trofeos del juego activo, generado por el addon RA. -->
-			 <image name="icono-cheevos-count">
-				<visible>{game:cheevos}</visible>
-				<path>firstfile("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg", "${themePath}/${ra.games.assets}/soft/" + tostring({game:cheevosId}) + ".svg", "${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg", "${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
-				<maxSize>0.3 0.8</maxSize>
-				<scale>0.85</scale>
-				<scaleOrigin>0 0.5</scaleOrigin>
-				<x>0</x>
-				<y>0.08</y>
-				<opacity>0.82</opacity>
-				<linearSmooth>true</linearSmooth>
-				<shared>false</shared>
-			 </image>
+			 <image name="splash-trophy-fixed-gray">
+   <visible>{game:cheevos} &amp;&amp; (exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg"))</visible>
+   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+   <color>B0B0B0</color>
+   <linearSmooth>true</linearSmooth>
+   <maxSize>0.8 0.8</maxSize>
+   <origin>0 0.5</origin>
+   <y>0.5</y>
+</image>
 
-		  </stackpanel>
+
+<image name="splash-achievement-count-fixed-gray">
+   <visible>{game:cheevos} &amp;&amp; (exists("${themePath}/${ra.games.assets}/fixed-gray/" + tostring({game:cheevosId}) + ".svg"))</visible>
+   <path>firstfile("${themePath}/${ra.games.assets}/row-fixed-gray/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+   <opacity>0.82</opacity>
+   <linearSmooth>true</linearSmooth>
+   <tile>false</tile>
+   <linearSmooth>true</linearSmooth>
+   <scale>0.85</scale>
+   <scaleOrigin>0 0.5</scaleOrigin>
+   <maxSize>0.35 0.8</maxSize>
+   <origin>0 0.5</origin>
+   <y>0.5</y>
+</image>
+
+
+<image name="splash-trophy-fixed-gold">
+   <visible>{game:cheevos} &amp;&amp; (exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg"))</visible>
+   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+   <color>F2BC00</color>
+   <linearSmooth>true</linearSmooth>
+   <maxSize>0.8 0.8</maxSize>
+   <origin>0 0.5</origin>
+   <y>0.5</y>
+</image>
+
+
+<image name="splash-achievement-count-fixed-gold">
+   <visible>{game:cheevos} &amp;&amp; (exists("${themePath}/${ra.games.assets}/fixed-gold/" + tostring({game:cheevosId}) + ".svg"))</visible>
+   <path>firstfile("${themePath}/${ra.games.assets}/row-fixed-gold/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+   <opacity>0.82</opacity>
+   <linearSmooth>true</linearSmooth>
+   <tile>false</tile>
+   <linearSmooth>true</linearSmooth>
+   <scale>0.85</scale>
+   <scaleOrigin>0 0.5</scaleOrigin>
+   <maxSize>0.35 0.8</maxSize>
+   <origin>0 0.5</origin>
+   <y>0.5</y>
+</image>
+
+
+<image name="splash-trophy-hard">
+   <visible>{game:cheevos} &amp;&amp; (exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg"))</visible>
+   <path>${themePath}/_theme_inc/images/trophy-picto.svg</path>
+   <color>F2BC00</color>
+   <linearSmooth>true</linearSmooth>
+   <maxSize>0.8 0.8</maxSize>
+   <origin>0 0.5</origin>
+   <y>0.5</y>
+</image>
+
+
+<image name="splash-achievement-count-hard">
+   <visible>{game:cheevos} &amp;&amp; (exists("${themePath}/${ra.games.assets}/hard/" + tostring({game:cheevosId}) + ".svg"))</visible>
+   <path>firstfile("${themePath}/${ra.games.assets}/row-hard/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
+   <opacity>0.82</opacity>
+   <linearSmooth>true</linearSmooth>
+   <scale>0.85</scale>
+   <scaleOrigin>0 0.5</scaleOrigin>
+   <maxSize>0.35 0.8</maxSize>
+   <origin>0 0.5</origin>
+   <y>0.5</y>
+</image>
+
+
+
+
+
+
+
+
+
+
+</stackpanel>
 
 		<!-- Anterior a v41 -->
 

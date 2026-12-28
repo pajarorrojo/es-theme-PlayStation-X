@@ -4,9 +4,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 <theme>
    <formatVersion>7</formatVersion>
    <variables>
-      <menuSelectedColor ifSubset="secondary_colorset:default">ffffff</menuSelectedColor>
-      <menuSelectorColor ifSubset="secondary_colorset:default">0070d1</menuSelectorColor>
-      <menuSelectorColorEnd ifSubset="secondary_colorset:default">003791</menuSelectorColorEnd>
+      <menuSelectedColor if="{style.secondary_colorset} == 'default'">ffffff</menuSelectedColor>
+      <menuSelectorColor if="{style.secondary_colorset} == 'default'">0070d1</menuSelectorColor>
+      <menuSelectorColorEnd if="{style.secondary_colorset} == 'default'">003791</menuSelectorColorEnd>
       <menuGrouptitle>3CAEFB</menuGrouptitle>
       <menuFontcolor>DFDCDC</menuFontcolor>
       <menuSeparatorColor>555555</menuSeparatorColor>
@@ -14,10 +14,10 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       <menuTitleColor>DFDCDC</menuTitleColor>
       <menubgColor>003791</menubgColor>
       <backgroundgrid>2E6DB4</backgroundgrid>
-      <backgroundgridSelect ifSubset="secondary_colorset:default">F3C300</backgroundgridSelect>
+      <backgroundgridSelect if="{style.secondary_colorset} == 'default'">F3C300</backgroundgridSelect>
       <menuFooter>555555</menuFooter>
       <gamelistSelectedColor>3CAEFB</gamelistSelectedColor>
-      <gamelistSelectorColor ifSubset="secondary_colorset:default">F3C300</gamelistSelectorColor>
+      <gamelistSelectorColor if="{style.secondary_colorset} == 'default'">F3C300</gamelistSelectorColor>
       <helpFontColor>DFDCDC</helpFontColor>
       <helpIconColor>DFDCDC</helpIconColor>
       <developerColor>00AC97</developerColor>
@@ -32,11 +32,11 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
       <splash.progressbarActiveEnd>003791</splash.progressbarActiveEnd>
       <splash.progressbar>ffffff80</splash.progressbar>
       <splash.labelColor>ffffff</splash.labelColor>
-      <sistema.lineainferior ifSubset="secondary_colorset:default">0070d1</sistema.lineainferior>
+      <sistema.lineainferior if="{style.secondary_colorset} == 'default'">0070d1</sistema.lineainferior>
       <sistema.pie>030a18</sistema.pie>
-      <gamelist.starFill ifSubset="secondary_colorset:default">DF0024</gamelist.starFill>
+      <gamelist.starFill if="{style.secondary_colorset} == 'default'">DF0024</gamelist.starFill>
       <ps4Style.tile.background>020C29</ps4Style.tile.background>
-      <grid.starFill ifSubset="secondary_colorset:default">F3C300</grid.starFill>
+      <grid.starFill if="{style.secondary_colorset} == 'default'">F3C300</grid.starFill>
       <dimColor>808080</dimColor>
    </variables>
 

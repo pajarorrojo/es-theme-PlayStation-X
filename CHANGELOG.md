@@ -1,3 +1,22 @@
+Version 44.3 (Dec 28, 2026)
+- New: Added a Style profile selector with PS5 (default), PS4 and PS3 options. Each profile combines theme defaults to match the corresponding console interface, including the system carousel, default game list view, loading screen, sounds and primary color.
+- New: Added a user guide to the README explaining each theme option in detail.
+- New: The README is now available in all 15 languages supported by the theme.
+- New: RA ADDON - Added a Games beaten summary to the system and collection ticker, with counters for all four crown types.
+- New: RA ADDON - The top info ticker now shows the title and badge of the latest achievement earned in the selected game.
+- New: RA ADDON - The top info ticker now shows the points and trophies earned during the last game session when more than one trophy was earned.
+- New: RA ADDON - A progress bar and percentage now appear beside the trophy counter after at least one trophy has been earned.
+- Fix: Normalized the volume of all system advertisement videos.
+- Fix: Fixed trophy visibility in the All games list.
+- Fix: RA ADDON - The trophy counter no longer alternates with a zero Hardcore count when achievements have only been earned in Softcore.
+- Change: Slightly adjusted the PS5 carousel in the system and game list views.
+- Change: Adjusted the top info area to accommodate the new trophy messages in the ticker.
+- Change: Adjusted the system carousel and top info area for tiny screens.
+
+
+
+
+-----------------------
 Version 44.2 (Dec 12, 2026)
 
 - Fix: The RetroAchievements addon no longer triggers unnecessary automatic reloads or change notifications after exiting games on systems without achievements-

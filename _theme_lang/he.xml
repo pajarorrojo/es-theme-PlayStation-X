@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
   <formatVersion>7</formatVersion>
   
   <variables lang="he">
+    <theme.styleProfile>פרופיל עיצוב</theme.styleProfile>
+    <theme.followProfile>לפי פרופיל העיצוב</theme.followProfile>
     <theme.section.general>כללי</theme.section.general>
     <theme.section.appearance>מראה</theme.section.appearance>
 		<theme.systemBackgroundIntensity>עוצמת רקע המערכות</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
     <ra.label.completed>משחקים שהושלמו</ra.label.completed>
     <ra.label.mastered>משחקים בשליטה מלאה</ra.label.mastered>
     <ra.label.crown>הכתר האחרון</ra.label.crown>
+    <ra.label.completedGames>משחקים שהושלמו</ra.label.completedGames>
     <ra.label.near1>כמעט הושלם</ra.label.near1>
     <ra.label.near2>כמעט הושלם</ra.label.near2>
 		<ra.label.near3>כמעט הושלם</ra.label.near3>
     <ra.label.progress>ההישג האחרון</ra.label.progress>
+    <ra.label.pts>נק׳</ra.label.pts>
+    <ra.label.common>נפוץ</ra.label.common>
+    <ra.label.uncommon>לא נפוץ</ra.label.uncommon>
+    <ra.label.rare>נדיר</ra.label.rare>
+    <ra.label.veryRare>נדיר מאוד</ra.label.veryRare>
+    <ra.label.ultraRare>נדיר במיוחד</ra.label.ultraRare>
+    <ra.label.session>משחק אחרון</ra.label.session>
     <theme.mostplayed>המשוחק ביותר:</theme.mostplayed>
     <theme.items>פריטים:</theme.items>
     <theme.collections>אוספים</theme.collections>
@@ -143,7 +153,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>הדדיים</theme.ra.mutual>
 		<theme.ra.following>במעקב</theme.ra.following>
 		<theme.ra.followers>עוקבים</theme.ra.followers>
-		<theme.ra.refresh>עדכוני RetroAchievements</theme.ra.refresh>
+		<theme.ra.refresh>עדכון נתונים</theme.ra.refresh>
 		<theme.ra.refresh.auto>טעינה מחדש אוטומטית</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>הודעה בלבד</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>זוהו שינויים ב-RetroAchievements. יש לרענן את רשימת המשחקים.</theme.ra.refresh.notice>

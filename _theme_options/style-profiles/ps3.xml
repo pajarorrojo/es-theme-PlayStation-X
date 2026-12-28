@@ -1,0 +1,11 @@
+<theme defaultView="ps4Style">
+   <formatVersion>7</formatVersion>
+   <variables>
+      <profile.secondary_colorset>black</profile.secondary_colorset>
+      <profile.colorset>black</profile.colorset>
+      <profile.carousel-type>PS3</profile.carousel-type>
+      <profile.system-id>ps3</profile.system-id>
+      <profile.nav-sound>ps3</profile.nav-sound>
+      <profile.splash-style>ps4</profile.splash-style>
+   </variables>
+</theme>

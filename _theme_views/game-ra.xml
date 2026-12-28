@@ -1,0 +1,5 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Reuse ra-system-header from the active top bar, including its responsive styles. -->
+   <include>${themePath}/${ra.games.assets}/cards/${ra.system.cards}</include>
+</theme>

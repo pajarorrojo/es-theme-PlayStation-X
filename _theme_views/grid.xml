@@ -102,6 +102,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <origin>0 0</origin>
          <color>F2BC00</color>
          <opacity>{system:showCheevos} ? "1" : "0"</opacity>
+         <opacity if="{system.name} == &apos;all&apos;">1</opacity>
       </image>
 
       <image name="gridtile.cheevos" if="{system.name} == 'retroachievements'">
@@ -330,9 +331,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          </text>
       </stackpanel>
 
-      <control name="ra-progress-slot" size="0.11 1" />
-      <image name="ra-progress-trophy-layout" pos="0 0.5" maxSize="0.22 0.90" />
-      <image name="ra-progress-count-layout" pos="0.28 0.5" maxSize="0.72 0.62" />
+      <control name="ra-progress-slot" size="0.1 1" />
+      <image name="ra-progress-trophy-layout" pos="0.000000 0.5" maxSize="0.242000 0.90" />
+      <image name="ra-progress-count-layout" pos="0.307999 0.5" maxSize="3 0.62" />
 
       <!-- stackpanel para iconos de juegos -->
       <stackpanel name="contenedor-iconos" ifSubset="info-bar:YES" >
@@ -630,11 +631,13 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             <color>FFFFFF</color>
             <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
             <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+            <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
             <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
          </text>
 
          <container name="ra-game-crown" size="0.025 1" if="{global.cheevos} == true &amp;&amp; {ra.games.crown.ready} == true">
             <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
+            <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
             <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg")</visible>
             <image name="ra-crown" pos="0 0.5" origin="0 0.5" maxSize="1.21 1.21">
                <path>firstfile("${themePath}/${ra.games.assets}/crown/" + tostring({game:cheevosId}) + ".svg", "${themePath}/_theme_inc/images/pix-transp.png")</path>
@@ -650,6 +653,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
             <color>FFFFFF</color>
             <fontPath>${themePath}/_theme_inc/fonts/SST Bold.ttf</fontPath>
             <visible>{game:cheevos} &amp;&amp; {system:showCheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
+            <visible if="{system.name} == &apos;all&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
             <visible if="{system.name} == &apos;retroachievements&apos;">{game:cheevos} &amp;&amp; exists("${themePath}/${ra.games.assets}/data/" + tostring({game:cheevosId}) + ".flag")</visible>
          </text>
 

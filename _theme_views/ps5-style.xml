@@ -123,6 +123,7 @@ https://githugam.com/pajarorrojo/es-theme-PlayStation-X
          <origin>0 0</origin>
          <color>F2BC00</color>
          <opacity>{system:showCheevos} ? "1" : "0"</opacity>
+         <opacity if="{system.name} == &apos;all&apos;">1</opacity>
       </image>
 
       <image name="gridtile.cheevos" if="{system.name} == 'retroachievements'">

@@ -5,6 +5,8 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 	<formatVersion>7</formatVersion>
 	
 	<variables lang="ja">
+    <theme.styleProfile>スタイルプロファイル</theme.styleProfile>
+    <theme.followProfile>スタイルプロファイルに従う</theme.followProfile>
     <theme.section.general>全般</theme.section.general>
     <theme.section.appearance>外観</theme.section.appearance>
 		<theme.systemBackgroundIntensity>システム画面の背景の明るさ</theme.systemBackgroundIntensity>
@@ -29,10 +31,18 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<ra.label.completed>コンプリートしたゲーム</ra.label.completed>
 		<ra.label.mastered>マスター済み</ra.label.mastered>
 		<ra.label.crown>最新の王冠</ra.label.crown>
+		<ra.label.completedGames>クリアしたゲーム</ra.label.completedGames>
 		<ra.label.near1>マスター間近</ra.label.near1>
 		<ra.label.near2>マスター間近</ra.label.near2>
 		<ra.label.near3>マスター間近</ra.label.near3>
 		<ra.label.progress>最新の実績</ra.label.progress>
+		<ra.label.pts>点</ra.label.pts>
+		<ra.label.common>コモン</ra.label.common>
+		<ra.label.uncommon>アンコモン</ra.label.uncommon>
+		<ra.label.rare>レア</ra.label.rare>
+		<ra.label.veryRare>ベリーレア</ra.label.veryRare>
+		<ra.label.ultraRare>ウルトラレア</ra.label.ultraRare>
+		<ra.label.session>前回のプレイ</ra.label.session>
 		<theme.mostplayed>最もプレイされたもの:</theme.mostplayed>
 		<theme.items>アイテム:</theme.items>
 		<theme.collections>コレクション</theme.collections>
@@ -143,7 +153,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 		<theme.ra.mutual>相互</theme.ra.mutual>
 		<theme.ra.following>フォロー中</theme.ra.following>
 		<theme.ra.followers>フォロワー</theme.ra.followers>
-		<theme.ra.refresh>RetroAchievements の更新</theme.ra.refresh>
+		<theme.ra.refresh>データの更新</theme.ra.refresh>
 		<theme.ra.refresh.auto>自動再読み込み</theme.ra.refresh.auto>
 		<theme.ra.refresh.manual>通知のみ</theme.ra.refresh.manual>
 		<theme.ra.refresh.notice>RetroAchievements の変更を検出しました。ゲームリストを更新してください。</theme.ra.refresh.notice>

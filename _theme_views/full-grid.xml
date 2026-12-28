@@ -84,6 +84,7 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
          <pos>0.777 0.777</pos>
          <maxSize>0.2  0.2</maxSize>
          <opacity>{system:showCheevos} ? "1" : "0"</opacity>
+         <opacity if="{system.name} == &apos;all&apos;">1</opacity>
       </image>
 
       <image name="gridtile.favorite">
@@ -159,9 +160,9 @@ https://github.com/pajarorrojo/es-theme-PlayStation-X
 
 
 
-      <control name="ra-progress-slot" size="0.26 1" />
-      <image name="ra-progress-trophy-layout" pos="0 0.5" maxSize="0.205 1.10" />
-      <image name="ra-progress-count-layout" pos="0.25 0.5" maxSize="0.50 0.98" />
+      <control name="ra-progress-slot" size="0.205 1" />
+      <image name="ra-progress-trophy-layout" pos="0.000000 0.5" maxSize="0.260001 1.10" />
+      <image name="ra-progress-count-layout" pos="0.317074 0.5" maxSize="3 0.98" />
 
       <stackpanel name="contenedor-iconos">
          <clipChildren>false</clipChildren>
